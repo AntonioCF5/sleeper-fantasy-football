@@ -4,7 +4,7 @@
 Dinastía. ÚNICA fuente de verdad: la tarea programada `roast-semanal-gallamijos`
 lee este archivo; todo apodo, chiste, momento o regla nueva se agrega AQUÍ en el
 mismo commit en que aparezca (regla de coherencia). Última actualización:
-2026-11-24.*
+2026-12-01.*
 
 ---
 
@@ -325,6 +325,9 @@ comparar el borrador contra la edición anterior.
 | 2026-11-24 | Gallamijos J11: ACCIÓN DE GRACIAS como apertura (Jro91 con 2 en bye ganó · Sukuna le perdió a ese lineup · Zenitsu "arrancó de pavo y hoy es el que trincha") · callback publicado «Casualidad» → "esta semana le llegó la cuenta" + *¿Quién quiere ser millonario?* "¿Es su respuesta final, Jebus? —McCarthy" · Trade del Payaso DESIERTO + *Ocean's Eleven* "nadie salió robado. Todavía" · *Terminator* «Hasta la vista, baby» (Salado Bebé) · *El juego del calamar* "la muñeca ya volteó" (Termómetro) · "Putiza y Muerto en el mismo boleto" · "a 0.1 de la Putiza" · Treadwell titular en 0 · "La pizarra de Pepe Silvia, sin hilo" · "domingo sin sufrir, raro en un Galla" · brindis de Thanksgiving (pierna/hueso de la suerte) | usados — descansar. Thanksgiving es estacional |
 | 2026-11-24 | Dinastía J11: CIERRE DE VENTANILLA como apertura ("Trades cerrados desde la semana 2: 0. Ni el Bebé se mandó una a sí mismo") · *Memento* "los firmó y se le olvidó para qué" (Dave, K y DEF vacías con Slye y CAR en banca) · *Rul Kubrick* / *El resplandor* «¡Aquí está Rul!» · "Desde Bucarest se ve el marcador; la banca, no" · *Los Simpson* «¡Ja-ja!» (Fer eliminado) · *Ghost* (Pitts en bye) · *Star Wars* «Yo soy tu padre» (Palpitote La Dona-Dave) · «Era el 14,000,606» · "De La Cagada a MVP en 7 días" · "uno ganó y el otro es Fer" · "la ventanilla cerró; la banca, no" | usados — descansar |
 | 2026-11-24 | Moldes a descansar (editor J11): "Nº en puntos, Nº en la tabla" (3 ediciones seguidas) · "5 victorias máximas y el 8º tiene N" · "Pobre X" en el Salado (J9, J10 seguidas — se evitó en la J11) · "con la proyección pidiéndolo" más de 2 veces por nota | descansar |
+| 2026-12-01 | Gallamijos J12: ALERTA SÍSMICA como apertura (sismo real 6.8 Chiapas 30-nov, meme «Con este frío todavía se atreve a temblar»; "magnitud 230.9… Daños reportados: TDManiacs"; callback "el lunes en la noche volvió a temblar, en Tampa") · *Ted Lasso* «Believe». Aquí, no. (Jebus/Bills) · *Survivor México* "se apagan 10 antorchas" (Termómetro) · *Moneyball* (Gallagher/Milton) · *El Chavo* «se me chispoteó» (Chapo/Bijan) · "El tragadagas se tragó la ventaja completa" · "Pooh se terminó el frasco" · "El autopick lo armó contendiente; el Chapo, velorio" · "Sufrir le sale rentable" (Cano) · árbol de Navidad con regalos por manager (cierre) | usados — descansar |
+| 2026-12-01 | Dinastía J12: PRUEBA DE PATERNIDAD como apertura (Rul–Mijo positivo, La Dona–Dave negativo) + *Laura en América* «que pase el desgraciado» · "ni el Santos pierde tan parejo" (Fer 0-12) · *Los Vengadores* completos en la cancha (inversión del 10-20) · *Hakuna matata* (Amarante campeón 5-7) · "empatarle al Bebé ya es ganarle una elección" · "Pedí mal" (autocita del cierre 11-24) · "Pinche Winnie" · cierre "Tarea para la jornada 13" | usados — descansar |
+| 2026-12-01 | Moldes a descansar (editor J12): "Gana X: la Nª seguida" en el Palpitote (2 ediciones) · casilla vacía de Dave (J11 y J12) · cierre en lista de deseos/regalos por persona · "con la proyección pidiéndolo" >2 por nota | descansar |
 
 **Apodos y términos de trato** — misma regla: el que se usó la edición
 pasada descansa la siguiente. El validador los lee de esta tabla, así que
@@ -332,13 +335,13 @@ hay que MOVER el estado a "libre" cuando ya pasó una edición.
 
 | Última vez | Término | Estado |
 |---|---|---|
-| 2026-11-10 | humanos promedio | usado (Gallamijos 11-10) — descansar |
-| 2026-11-10 | corazones | usado (Dinastía 11-10) — descansar |
+| 2026-11-10 | humanos promedio | libre |
+| 2026-11-10 | corazones | libre |
 | 2026-11-24 | mis amores | usado (Dinastía 11-24) — descansar |
-| 2026-11-17 | coaches | usado en el CIERRE Gallamijos 11-17 — libre desde el 12-01 |
+| 2026-12-01 | coaches | usado (Gallamijos 12-01) — descansar |
 | 2026-11-24 | bola de pendejos hermosos | usado (Gallamijos 11-24) — descansar |
 | — | cabrones | libre (comodín, no cuenta como apodo de trato) |
-| 2026-10-13 | criaturas | libre (ya descansó la edición del 10-20) |
+| 2026-12-01 | criaturas | usado (Dinastía 12-01) — descansar |
 | 2026-09-09 | pinches salados | libre (tema de la sal: viene del himno, es vocabulario renovable) |
 | 2026-10-20 | señores del fantasy | libre (ya descansó la edición del 10-27) |
 
@@ -492,6 +495,8 @@ existe solo para re-revisar algo ya enviado.
 | 2026-11-17 | Dinastía (jornada 10) | "📣 *COMUNICADO OFICIAL DE LA COMISIÓN:* fecha límite de trades, semana 11… las ofertas que no se puedan rechazar, a cualquier hora. Firma: el Bebé Blatter. / Buenos días, caballeros." *(usa 'comunicado' del banco; guiño al Padrino)* |
 | 2026-11-24 | Gallamijos (jornada 11) | "🦃 *ACCIÓN DE GRACIAS:* Es semana de Thanksgiving, y Miroslava da gracias: Por Jro91, que alineó a 2 en bye… y ganó. Por Ryomen Sukuna, que le perdió a ese lineup… Y por Zenitsu, que arrancó de pavo y hoy es el que trincha. / Buenos días, bola de pendejos hermosos." *(técnica nueva: lista de agradecimientos, estacional)* |
 | 2026-11-24 | Dinastía (jornada 11) | "🗂️ *CIERRE DE VENTANILLA:* La comisión abrió la ventanilla de trades hasta la semana 11 y pidió «ofertas que no se puedan rechazar». Trades cerrados desde la semana 2: 0. Ni el Bebé se mandó una a sí mismo. / Buenos días, mis amores." *(técnica nueva: cierre de trámite; callback al comunicado publicado)* |
+| 2026-12-01 | Gallamijos (jornada 12) | "🚨 *ALERTA SÍSMICA:* El lunes tembló de verdad: 6.8 en Chiapas. «Con este frío todavía se atreve a temblar.» Aquí tembló el domingo: magnitud 230.9, epicentro en el consultorio de Matasanos FC… Daños reportados: TDManiacs. / Buenos días, coaches." *(usa 'alerta sísmica' del banco; trae el viral de la semana)* |
+| 2026-12-01 | Dinastía (jornada 12) | "🧬 *PRUEBA DE PATERNIDAD — JORNADA 12:* Caso 1: Rul–Mijo, positivo. Caso 2: La Dona–Dave, negativo: el hijo le ganó al papá. *Laura en América*: que pase el desgraciado. / Buenos días, criaturas." *(técnica nueva: resultado de laboratorio)* |
 
 ## Bitácora de despedidas usadas (no repetir; anotar cada edición nueva)
 
@@ -523,6 +528,8 @@ existe solo para re-revisar algo ya enviado.
 | 2026-11-17 | Dinastía (jornada 10) | "A Dave, 0.4 de beso, que fue lo que alcanzó. A Gallagher, mi pésame con sal. A Rul, la banca por correo certificado. Y a quien tenga una oferta guardada: se manda hoy o calla para siempre. / Miroslava, que redacta lo que la comisión no se atreve a firmar" |
 | 2026-11-24 | Gallamijos (jornada 11) | "La jornada arranca el miércoles con Packers en Los Ángeles: el lineup va antes del pavo. Brindo por Zenitsu, que se queda con la pierna. Por el Bebé, que se queda con el hueso de la suerte. Y por Jebus, que esta semana alinee al quarterback bueno. / Miroslava, que ya trinchó el pavo" *(molde nuevo: brindis)* |
 | 2026-11-24 | Dinastía (jornada 11) | "Que La Dona y Dave se midan en la cancha, y que gane el que alinee completo. Que Fer se siga presentando. Y que el Bebé abra su lineup: la ventanilla cerró; la banca, no. / Miroslava, con la ventanilla cerrada y la libreta abierta" *(molde nuevo: deseos con 'Que…')* |
+| 2026-12-01 | Gallamijos (jornada 12) | "Ya es diciembre, ya se puede poner el árbol. Debajo: para el Chapo, Bijan en el lineup. Para Tommy, un quarterback que juegue. Para La Dona, sus 40 puntos de vuelta. / Miroslava, que ya colgó las esferas" |
+| 2026-12-01 | Dinastía (jornada 12) | "Tarea para la jornada 13: Rorro, sentar a DeeJay Dallas. La Dona, revisar la banca antes de pedir revancha. Y Dave, alinear completo, que la suerte no se alinea sola. / Miroslava, con los resultados del laboratorio en la mano" *(molde nuevo: tarea)* |
 | 2026-10-13 | Dinastía (jornada 5) | "Lo que se alinea el domingo se sentencia el martes, y el juez soy yo. / Besos a La Dona, que no pierde. A Amarante, mi más sentido «ya era hora». / Miroslava, que esta semana sí tuvo noticia de última hora" |
 
 *Nota: la edición del draft 2026-08-30 reusó por error el cierre de la Edición
@@ -531,7 +538,7 @@ existe solo para re-revisar algo ya enviado.
 *Ideas sin usar (banco de arranques): entrar a media frase como si ya estuviera
 al aire · ~~abrir con un dato demoledor antes de saludar~~ (usado Dinastía 09-15) · ~~saludar solo a un
 bando y ningunear al otro~~ (usado Dinastía 09-29) · ~~fe de erratas~~ (usado Gallamijos 09-29) · ~~llegar "tarde"~~ (usado Dinastía 10-06) · ~~abrir con una pregunta directa al grupo~~ (usado Gallamijos 10-06) · ~~entrar citando un rumor
-sin contexto~~ (usado Gallamijos 10-13) · ~~flash de última hora~~ (usado Dinastía 10-13) · ~~esquela~~ (usado Gallamijos 10-13) · ~~abrir con un 'en exclusiva' falso~~ (usado Gallamijos 10-20) · ~~pronóstico del clima~~ (usado Dinastía 10-20) · ~~abrir con un parte médico~~ (usado Gallamijos 10-27) · ~~abrir con una carta de lector~~ (usado Dinastía 10-27) · ~~dictado de un VAR~~ (usado Dinastía 11-03) · ~~receta de cocina~~ (usado Gallamijos 11-03) · ~~acta~~ (usado Dinastía 11-10) · ~~ticket/recibo~~ (usado Gallamijos 11-17) · ~~comunicado~~ (usado Dinastía 11-17) · ~~acción de gracias~~ (usado Gallamijos 11-24, estacional) · ~~cierre de ventanilla~~ (usado Dinastía 11-24) · ~~aviso de Protección Civil~~ (usado Gallamijos 11-10) · banco por rellenar: alerta sísmica de la liga.*
+sin contexto~~ (usado Gallamijos 10-13) · ~~flash de última hora~~ (usado Dinastía 10-13) · ~~esquela~~ (usado Gallamijos 10-13) · ~~abrir con un 'en exclusiva' falso~~ (usado Gallamijos 10-20) · ~~pronóstico del clima~~ (usado Dinastía 10-20) · ~~abrir con un parte médico~~ (usado Gallamijos 10-27) · ~~abrir con una carta de lector~~ (usado Dinastía 10-27) · ~~dictado de un VAR~~ (usado Dinastía 11-03) · ~~receta de cocina~~ (usado Gallamijos 11-03) · ~~acta~~ (usado Dinastía 11-10) · ~~ticket/recibo~~ (usado Gallamijos 11-17) · ~~comunicado~~ (usado Dinastía 11-17) · ~~acción de gracias~~ (usado Gallamijos 11-24, estacional) · ~~cierre de ventanilla~~ (usado Dinastía 11-24) · ~~aviso de Protección Civil~~ (usado Gallamijos 11-10) · ~~alerta sísmica~~ (usado Gallamijos 12-01) · ~~prueba de paternidad~~ (usado Dinastía 12-01) · banco por rellenar: carta a Santa de un EQUIPO, posada/pastorela (estacional diciembre).*
 
 ## Lecciones editoriales acumuladas (el user corrige, aquí se aprende)
 
@@ -907,7 +914,7 @@ cambios suyos sobre mi borrador, cada uno una regla:
    ("pálpito" = corazonada/pronóstico; el doble sentido con el escote es
    intencional y NO se explica jamás, regla 4). Frases de la casa: "el
    escote nunca falla", "me lo dictó el pálpito", llevar marcador de
-   aciertos ("el Palpitote va 3 de 4"). **Marcador real: 28 de 40** tras la jornada 11 (25 de 36 tras la 10) (21 de 32 tras la 9) (18 de 28 tras la 8) (16 de 24 tras la 7) (14 de 20 tras la 6) (12 de 16 tras la 5; 9 de 12 tras la 4; 6 de 8 tras la 3)
+   aciertos ("el Palpitote va 3 de 4"). **Marcador real: 31 de 44** tras la jornada 12 (28 de 40 tras la 11) (25 de 36 tras la 10) (21 de 32 tras la 9) (18 de 28 tras la 8) (16 de 24 tras la 7) (14 de 20 tras la 6) (12 de 16 tras la 5; 9 de 12 tras la 4; 6 de 8 tras la 3)
    (09-22: Tommy > Zenitsu ✓, Gallagher > Charly ✗, Rul > Amarante ✓, Faraón > Buz ✗ —
    el Faraón sentó a Burrow y con él habría ganado por 0.4). Antes: 4 de 4 tras la jornada 2
    (09-09: Charly > Chapo ✓, Rorro > Buz ✓ · 09-15: La Dona > Dave ✓ por 1.2,
@@ -925,7 +932,8 @@ cambios suyos sobre mi borrador, cada uno una regla:
    Jornada 9 (11-10): Gallamijos — Frijol > Charly ✓ (152.0-148.6), Doctor > Cano ✗ (Cano por 0.2); Dinastía — Rul > Gallagher ✓, La Dona > Buz ✓ → **21 de 32**.
    Jornada 10 (11-17): Gallamijos — Doctor > Frijol ✓, Chapo > Dave ✓; Dinastía — Rorro > Fer ✓, Dave > Gallagher ✓ (por 0.4) → **25 de 36**.
    Jornada 11 (11-24): Gallamijos — Alacrán > Rorro ✓ (108.7-107.3), Zenitsu > Pulpo Power ✓ (173.2-137.1); Dinastía — La Dona > Rul ✗ (Rul 144.5-138.6), Dave > Jro91 ✓ → **28 de 40**.
-   Pendientes del 11-24 (jornada 12): Gallamijos — Doctor > TDManiacs, El General > Nenes consentidos; Dinastía — La Dona > Dave, Rul > Pitones.
+   Jornada 12 (11-24): Gallamijos — Doctor > TDManiacs ✓ (230.9-100.5), El General > Nenes ✓ (129.6-107.4); Dinastía — La Dona > Dave ✗ (Dave 148.5-107.2, remontada del lunes), Rul > Pitones ✓ (151.2-107.1) → **31 de 44**.
+   Pendientes del 12-01 (jornada 13): Gallamijos — Doctor > Scorpions 2.0, Frijol > My Son Charly; Dinastía — Dave > Rul, Charly (LaviboradeLamar) > House RW.
    Actualizar cada martes.
 5b. ⚔️ **MARCADOR DE LA GUERRA — como TABLA** (user, 2026-09-22): se pega
    el bloque monoespaciado que `roast_facts.py` deja listo en la hoja
@@ -1399,3 +1407,11 @@ y sin pudor*, dice el himno, y tú lo cantas más fuerte que nadie").
   · **"lo que el apellido no pudo"** era ilegible (La Dona y Dave no comparten apellido).
   · Discrepé en 1: el editor propuso "Pobre Dona/Pobre Bebé" en los Salados; "Pobre X" ya salió en la J9 y la J10, así que se dejó sin él.
   · No se encontró viral mexicano fechado de la semana (solo memes de GOTY del 19-nov, ilegibles para el grupo): se usó Thanksgiving en una sola nota.
+- 2026-12-01 · **Pase del editor a la J12**:
+  · **Tiempo y causa se verifican con el timestamp de la transacción**: "para olvidar el lunes, firmó a Aiyuk" (claim del sábado 28) y "firmó a Ridley en diciembre" (claim del domingo 29) eran falsos. La hoja lista transacciones sin fecha: antes de "después de / para olvidar / en diciembre", leer `status_updated` en el API.
+  · **Cruces entre las 2 notas, otra vez**: Allgeier salió con 16.6 en las dos con veredictos OPUESTOS (MALA SUERTE en una, 🤡 en la otra); también Fields, Goedert y Nix. La lista de cruces se hace ANTES de escribir e incluye a los de la banca, no solo a los titulares.
+  · **El castigo del nombre no se "gana"**: "ni el empate le alcanzó para cambiarse el nombre" invertía el canon (Pan Ocha Cruz es castigo que Pancho se niega a completar).
+  · **El renderer no aceptaba récords con empate** (7-4-1): `destape_visual.py` RANK ahora acepta W-L-T.
+  · **Retrovisor disfrazado**: "Goedert hizo 1.9 y ni se notó" — se fue en la primera serie lastimado; es mala suerte, se dice como tal.
+  · Discrepé en 2: no usé *Tonto y Retonto* para Purdy (la cita no cuadra con un titular Fuera) y en Cano no repetí "remontando 40.0" (el número ya está en el Salado: un dato, una vez). Y el Palpitote de la Dinastía pasó de "Gana el Bebé" a "Gana Charly" para no burlarme del Bebé y pronosticar su triunfo en la misma nota (regla 6).
+  · Viral de la semana: sismo 6.8 en Chiapas del 30-nov (memes «Con este frío todavía se atreve a temblar») — usado solo en la Gallamijos.

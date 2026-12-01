@@ -51,7 +51,7 @@ FUENTES = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
 # ───────────────────────────── parseo ─────────────────────────────
 
 ENCABEZADO = re.compile(r"^(?!—)(\S+)\s+\*([^*:]+)\*\s*(\(.*\))?\s*$")  # "— *firma*" no es sección
-RANK = re.compile(r"^\s*(\d+)\.\s+\*(.+?)\*\s+(\d+-\d+),\s*([\d.]+)\s*\((\d+)º\)\s*—\s*(.*)$")
+RANK = re.compile(r"^\s*(\d+)\.\s+\*(.+?)\*\s+(\d+-\d+(?:-\d+)?),\s*([\d.]+)\s*\((\d+)º\)\s*—\s*(.*)$")
 MEDALLA = re.compile(r"^(\S+)\s+\*([^*]+?):\*\s*(.*)$")
 MARCADOR = re.compile(r"^\*(.+?)\s+([\d.]+)\s+—\s+(.+?)\s+([\d.]+)\.\*\s*(.*)$")
 DUELO = re.compile(r"^\*(.+?)\s+vs\s+(.+?)\.\*\s*(.*)$")
