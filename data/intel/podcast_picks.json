@@ -178,7 +178,8 @@
         "side": "DET",
         "line": 2.5,
         "conf": 1,
-        "why": "🚩 SRS +4.0 / FPI +4.1 vs market; line flipped from DET -2.5 (opener likely pre-Hutchinson); DET weighted 5th yds/att, 4th ypc vs CHI 8th/20th; home dome. Against: Campbell 2-5-1 ATS on short rest"
+        "why": "🚩 SRS +4.0 / FPI +4.1 vs market; line flipped from DET -2.5 (opener likely pre-Hutchinson); DET weighted 5th yds/att, 4th ypc vs CHI 8th/20th; home dome. Against: Campbell 2-5-1 ATS on short rest",
+        "result": "L"
       },
       {
         "game": "CHI@DET",
@@ -186,7 +187,8 @@
         "side": "under",
         "line": 55.5,
         "conf": 1,
-        "why": "Naive total 48.4 vs 55.5; both top-5 in sacks (DET 36, CHI 32); DET last 5 games averaged 39 total points"
+        "why": "Naive total 48.4 vs 55.5; both top-5 in sacks (DET 36, CHI 32); DET last 5 games averaged 39 total points",
+        "result": "L"
       },
       {
         "game": "KC@BUF",
@@ -194,7 +196,8 @@
         "side": "under",
         "line": 47.5,
         "conf": 1,
-        "why": "Forecast 2C, snow 96%, gusts 48 km/h; BUF allowed 9.2 ppg and KC 15.0 over last 4 (both top 5); some books at 50.5"
+        "why": "Forecast 2C, snow 96%, gusts 48 km/h; BUF allowed 9.2 ppg and KC 15.0 over last 4 (both top 5); some books at 50.5",
+        "result": "W"
       },
       {
         "game": "BAL@HOU",
@@ -202,7 +205,8 @@
         "side": "HOU",
         "line": -6.5,
         "conf": 1,
-        "why": "FPI HOU 83% vs 74% market; BAL -1.1 TO/game (32nd, weighted), 6 straight losses, Henry back in concussion protocol, Flowers limited, Madubuike DNP; HOU 3.3 sacks/game (4th) and 1-5 in one-score games. Against: Hunter DNP"
+        "why": "FPI HOU 83% vs 74% market; BAL -1.1 TO/game (32nd, weighted), 6 straight losses, Henry back in concussion protocol, Flowers limited, Madubuike DNP; HOU 3.3 sacks/game (4th) and 1-5 in one-score games. Against: Hunter DNP",
+        "result": "L"
       },
       {
         "game": "CAR@TB",
@@ -218,7 +222,8 @@
         "side": "under",
         "line": 41.5,
         "conf": 1,
-        "why": "MIN weighted 1st in points allowed (15.0) and sacks (3.8/g); MIN 31st and ATL 26th in plays; MIN last 5 games averaged 35 total points; MIN 1-9 to the under (color)"
+        "why": "MIN weighted 1st in points allowed (15.0) and sacks (3.8/g); MIN 31st and ATL 26th in plays; MIN last 5 games averaged 35 total points; MIN 1-9 to the under (color)",
+        "result": "L"
       }
     ]
   }

@@ -339,6 +339,14 @@ tells the user to re-check news once before accepting.
   - **Falta:** anotar en `survivor.json` las semanas 6-11, y correr de nuevo
     la hoja el viernes con los estatus finales (Purdy, Henry, Herbert,
     Tuten, Beck, Murray).
+  **Recap semana 12 (lun 30 nov):** 1-4 con TB -3 pendiente en el MNF;
+  temporada 8-15. Survivor CIN ganó.
+  - Error de la semana: las Bajas de CHI/DET usaron las capturas de
+    temporada de DET con Hutchinson incluido.
+  - Waivers de la semana 13: Shipley 13%, Fields 11%, C. Rodriguez 11%,
+    Mumpfield 9% (juega el jueves), Milton 9%, Roush 5%.
+  - La hoja de la semana 13 está generada, pero falta escribir su
+    `rundown.md` (TNF KC@LAR).
 - **Capa gráfica del Destape** (todo con SVG→`sips`+ffmpeg; el ffmpeg de brew
   NO trae drawtext): `destape_guion.py` (WhatsApp→guion hablado),
   `destape_montaje.py` (video 1080x1920 con escudo, escaleta de cintillos y
