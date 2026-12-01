@@ -31,7 +31,7 @@
 ## Partido por partido
 
 ### GB @ LAR
-- **El dato:** Blake Corum corrió 32 veces para 184 yardas, la mayor cantidad de un Carnero desde Gurley en 2018, el día de su cumpleaños.
+- **El dato:** Blake Corum corrió 32 veces para 184 yardas el día que cumplió 26 años (nació el 25 de noviembre de 2000). Según los Rams, son las yardas más altas de un Carnero en un partido desde Todd Gurley en 2018.
   - **Contra el casino:** cerró Carneros -2.5, y **cubrió Los Ángeles por 10.5**. El total de cierre era 43.5 y salieron 39 puntos: **bajas** por 4.5.
   - **Qué pasó:** Corum tuvo el 68% del backfield (antes 37%) y el 74% de los snaps. Kyren jugó con el dedo del pie lastimado. Mumpfield jugó el 90% de los snaps con el 24% de los targets. Green Bay perdió 3 balones y tuvo la pelota 19 minutos.
   - **Qué significa:** los Rams (7-4) ganaron cinco seguidos y reciben a Kansas City el jueves. McVay le da los acarreos al que está produciendo, y en las últimas semanas ese es Corum. Green Bay (6-5) está fuera de los playoffs por ahora.
