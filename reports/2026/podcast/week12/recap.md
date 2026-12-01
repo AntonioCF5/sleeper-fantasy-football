@@ -4,7 +4,7 @@
 
 ## Lo que pasó
 
-- **El Thanksgiving más loco en años.** Chicago le ganó 39-35 a Detroit con un pase de Caleb Williams a Odunze a 9 segundos del final, y Gibbs corrió para 205 yardas y 3 touchdowns. Filadelfia, con Joe Milton (331 yardas), remontó un 31-0 y le ganó 39-38 a Dallas. DeVonta Smith atrapó 11 pases para 200 yardas.
+- **El Thanksgiving más loco en años.** Chicago le ganó 39-35 a Detroit con un pase de Caleb Williams a Odunze a 9 segundos del final, y Gibbs corrió para 205 yardas y 3 touchdowns. Filadelfia, con Joe Milton (331 yardas), remontó una desventaja de 21 puntos (perdía 31-10 en el tercer cuarto) y le ganó 39-38 a Dallas con un gol de campo de 59 yardas a 2 segundos del final. DeVonta Smith atrapó 11 pases para 200 yardas.
 - **Los mariscales suplentes ganaron.** Rudolph le ganó 27-5 a Denver el día después de que Pittsburgh cortara a Rodgers. DeVito le ganó 35-10 a los Cargadores, con 4 touchdowns de Stevenson. Mac Jones le ganó 20-17 a Seattle sin Purdy, y San Francisco capturó 9 veces a Darnold.
 - **Cleveland perdió a Watson por la temporada.** Se fracturó la meseta tibial de la rodilla a 1:15 del final, en la derrota 16-13 con Las Vegas. Lo operaron el lunes. **Shedeur Sanders arranca** el domingo contra Cincinnati.
 
@@ -43,9 +43,9 @@
   - **Qué significa:** Chicago (9-2) es segundo de la NFC y Detroit (8-3) quinto. Loveland va semana a semana y probablemente se pierde la 13.
 
 ### PHI @ DAL
-- **El dato:** Filadelfia remontó un 31-0 y le ganó 39-38 a Dallas. Milton tiró para 331 yardas y 3 touchdowns, y DeVonta Smith atrapó 11 pases para 200 yardas y 2 touchdowns.
+- **El dato:** Filadelfia perdía 31-10 en el tercer cuarto y le ganó 39-38 a Dallas, con un gol de campo de 59 yardas de Jake Elliott a 2 segundos del final. Milton tiró para 331 yardas y 3 touchdowns, y DeVonta Smith atrapó 11 pases para 200 yardas y 2 touchdowns.
   - **Contra el casino:** cerró Vaqueros -8.5, y **ganó Filadelfia, que cubrió por 9.5**. El total de cierre era 47.5 y salieron 77 puntos: **altas** por 29.5.
-  - **Qué pasó:** **Barkley salió con otro stinger**, el segundo de la temporada, después de 10 snaps, y Will Shipley se quedó con el 67% del backfield (83% de los snaps). Goedert salió en la primera serie con el hombro y terminó con el brazo en cabestrillo. Smith tuvo el 47% de los targets y se lastimó el coxis al final.
+  - **Qué pasó:** **Barkley salió con otro stinger**, el segundo de la temporada, después de 10 snaps, y Will Shipley se quedó con el 67% del backfield (83% de los snaps). Goedert salió en la primera serie con el hombro y terminó con el brazo en cabestrillo. En el remonte también hubo un despeje bloqueado que Kenny Moore regresó para touchdown. Smith tuvo el 47% de los targets y se lastimó el coxis al final.
   - **Qué significa:** Milton sigue de titular, y le tocan Arizona e Indianápolis. Barkley, Smith y Goedert están en duda. Dallas (5-7) se cae del mapa.
 
 ### KC @ BUF
