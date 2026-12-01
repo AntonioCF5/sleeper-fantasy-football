@@ -1,8 +1,8 @@
 # Preparación del podcast — Semana 13, 2026
 
-*Generado lun 30 nov, 9:28 pm CDMX · líneas de DraftKings vía ESPN · horarios en CDMX (ET entre paréntesis) · descansan: BAL, IND, LV, NYJ*
+*Generado lun 30 nov, 10:18 pm CDMX · líneas de DraftKings vía ESPN · horarios en CDMX (ET entre paréntesis) · descansan: BAL, IND, LV, NYJ*
 
-**Nuestro récord de picks** — Semana pasada: **1-4** · Temporada: **8-15**
+**Nuestro récord de picks** — Semana pasada: **1-5** · Temporada: **8-16**
 
 ## Cartelera
 
@@ -15,20 +15,20 @@
 | WSH @ TEN | dom 12:00 pm | WSH -5.5 (abrió WSH -1.5) | 48.5 (abrió 46.5) | TEN 21.5 / WSH 27.0 | 30% | 36% | TEN +5 |  |
 | GB @ NO | dom 12:00 pm | GB -7 (abrió GB -4.5) | 44.5 (abrió 45.5) | NO 18.8 / GB 25.8 | 26% | 36% | NO +2.5 | 🚩 |
 | SF @ NYG | dom 12:00 pm | SF -6 (abrió SF -3) | 45.5 (abrió 47.5) | NYG 19.8 / SF 25.8 | 29% | 26% | NYG +6.5 |  |
-| LAC @ TB | dom 12:00 pm | — | — | — | — | 78% | TB -10.5 |  |
+| LAC @ TB | dom 12:00 pm | — | — | — | — | 78% | TB -9 |  |
 | MIA @ DEN | dom 3:05 pm | DEN -14.5 (abrió DEN -9.5) | 35.5 (abrió 42.5) | DEN 25.0 / MIA 10.5 | 90% | 93% | DEN -9 |  |
 | PHI @ ARI | dom 3:05 pm | PHI -4.5 (abrió PHI -8.5) | 38.5 (abrió 43.5) | ARI 17.0 / PHI 21.5 | 34% | 32% | ARI -0.5 |  |
-| CAR @ MIN | dom 3:25 pm | — | — | — | — | 71% | MIN -7 |  |
-| BUF @ NE | dom 3:25 pm | BUF -9.5 (abrió BUF +1.5) | 42.5 (abrió 48.5) | NE 16.5 / BUF 26.0 | 19% | 17% | NE +4 |  |
+| CAR @ MIN | dom 3:25 pm | — | — | — | — | 71% | MIN -5.5 |  |
+| BUF @ NE | dom 3:25 pm | BUF -9.5 (abrió BUF +1.5) | 42.5 (abrió 48.5) | NE 16.5 / BUF 26.0 | 19% | 17% | NE +4.5 |  |
 | HOU @ PIT | dom 7:20 pm | HOU -3 (abrió HOU -1.5) | 40.5 (abrió 41.5) | PIT 18.8 / HOU 21.8 | 42% | 54% | PIT -2.5 | 🚩 |
 | DAL @ SEA | lun 7:15 pm | SEA -6.5 (abrió SEA -4.5) | 51.5 (abrió 48.5) | SEA 29.0 / DAL 22.5 | 72% | 58% | SEA -5.5 |  |
 
 ### 🚩 Alertas de línea (los dos modelos lejos del mercado)
 
-- **HOU @ PIT** → inclinación por **PIT** · SRS +5.7 / FPI +4.2 pts vs mercado
+- **HOU @ PIT** → inclinación por **PIT** · SRS +5.6 / FPI +4.2 pts vs mercado
 - **JAX @ CHI** → inclinación por **JAX** · SRS -3.2 / FPI -4.4 pts vs mercado
 - **KC @ LAR** → inclinación por **LAR** · SRS +2.2 / FPI +3.9 pts vs mercado
-- **GB @ NO** → inclinación por **NO** · SRS +4.5 / FPI +2.2 pts vs mercado
+- **GB @ NO** → inclinación por **NO** · SRS +4.6 / FPI +2.2 pts vs mercado
 
 ### Notas históricas que vale la pena mencionar
 
@@ -54,7 +54,7 @@ Abajo: MIA 10.5 · NE 16.5 · ARI 17.0 · CLE 17.8 · NO 18.8 · PIT 18.8
 ### Enfrentamientos más blandos de la semana (PPR permitido por partido, lugar de 32)
 
 - **QB:** vs DAL (1º, 21.8) → SEA · vs DET (2º, 21.7) → ATL · vs TEN (3º, 21.4) → WAS · vs ARI (4º, 20.4) → PHI
-- **RB:** vs CAR (1º, 27.6) → MIN · vs GB (2º, 26.4) → NO · vs NO (3º, 26.1) → GB · vs DAL (4º, 26.0) → SEA
+- **RB:** vs CAR (1º, 29.1) → MIN · vs GB (2º, 26.4) → NO · vs NO (3º, 26.1) → GB · vs DAL (4º, 26.0) → SEA
 - **WR:** vs TEN (1º, 43.1) → WAS · vs DAL (2º, 40.0) → SEA · vs PHI (3º, 38.2) → ARI · vs NE (4º, 37.7) → BUF
 - **TE:** vs WAS (1º, 20.2) → TEN · vs DET (2º, 20.1) → ATL · vs DEN (3º, 16.8) → MIA · vs ARI (4º, 16.5) → PHI
 
@@ -97,8 +97,8 @@ Darren Waller (TE, CAR) +522,009 · Michael Mayer (TE, LV) +451,953 · Chris Rod
 | ATS (de favorito / de no favorito) | 6-4-1 (6-2 / 0-2-1) | 6-5 (6-4 / 0-1) |
 | Altas/Bajas | 5-6 | 5-6 |
 | Margen prom. · cobertura prom. | +9.5 · +5.2 | +6.7 · +1.6 |
-| Rating SRS | +5.4 (4º) | +3.7 (9º) |
-| Puntos a favor / en contra | 25.5 (9º) / 16.0 (2º) | 24.9 (11º) / 18.2 (5º) |
+| Rating SRS | +5.5 (4º) | +3.7 (9º) |
+| Puntos a favor / en contra | 25.5 (10º) / 16.0 (2º) | 24.9 (11º) / 18.2 (5º) |
 | Yds netas/intento de pase | 7.3 (5º) | 6.4 (15º) |
 | Yds/acarreo | 4.8 (4º) | 4.7 (5º) |
 | % en 3ª oportunidad | 40% (12º) | 43% (7º) |
@@ -115,28 +115,28 @@ Darren Waller (TE, CAR) +522,009 · Michael Mayer (TE, LV) +451,953 · Chris Rod
 |---|---|---|
 | Récord (local / visita) | 3-1 | 4-0 |
 | Margen prom. · cobertura prom. | +17.2 | +15.8 |
-| Puntos a favor / en contra | 28.5 (7º) / 11.2 (3º) | 26.0 (10º) / 10.2 (2º) |
-| Yds netas/intento de pase | 7.5 (6º) | 6.0 (16º) |
-| Yds/acarreo | 4.3 (12º) | 4.7 (7º) |
-| % en 3ª oportunidad | 40% (13º) | 40% (12º) |
-| % de TD en zona roja | 73% (7º) | 60% (12º) |
+| Puntos a favor / en contra | 28.5 (8º) / 11.2 (3º) | 26.0 (11º) / 10.2 (2º) |
+| Yds netas/intento de pase | 7.5 (6º) | 6.0 (17º) |
+| Yds/acarreo | 4.3 (13º) | 4.7 (8º) |
+| % en 3ª oportunidad | 40% (12º) | 40% (11º) |
+| % de TD en zona roja | 73% (7º) | 60% (13º) |
 | Diferencial de balones | +3 (7º) | +4 (5º) |
 | Capturas recibidas | 5 (5º) | 5 (1º) |
 | Capturas (defensiva) | 13 (12º) | 12 (14º) |
-| Jugadas/partido | 62.5 (14º) | 67.8 (3º) |
+| Jugadas/partido | 62.5 (15º) | 67.8 (3º) |
 
 **Con peso y ajustado por rival** (últimos 4 y temporada, cada partido contra lo que ese rival suele permitir; el peso de los últimos 4 depende de qué tan estable es el stat)
 
 | | **KC** | **LAR** |
 |---|---|---|
-| Puntos a favor / en contra | 25.3 (9º) / 15.7 (1º) | 23.5 (15º) / 16.7 (4º) |
-| Yds netas/intento de pase | 7.5 (4º) | 6.2 (18º) |
-| Yds/acarreo | 4.5 (8º) | 4.7 (3º) |
-| % en 3ª oportunidad | 39% (13º) | 39% (12º) |
+| Puntos a favor / en contra | 25.4 (10º) / 15.7 (1º) | 23.6 (14º) / 16.8 (4º) |
+| Yds netas/intento de pase | 7.5 (4º) | 6.2 (19º) |
+| Yds/acarreo | 4.5 (9º) | 4.8 (3º) |
+| % en 3ª oportunidad | 39% (12º) | 39% (11º) |
 | % de TD en zona roja | 63% (11º) | 58% (17º) |
 | Diferencial de balones | +0.5/partido (7º) | +0.2/partido (14º) |
-| Capturas recibidas | 1.3/partido (1º) | 1.6/partido (5º) |
-| Capturas (defensiva) | 2.4/partido (17º) | 2.2/partido (22º) |
+| Capturas recibidas | 1.3/partido (1º) | 1.6/partido (6º) |
+| Capturas (defensiva) | 2.4/partido (17º) | 2.2/partido (23º) |
 | Jugadas/partido | 61.4 (16º) | 67.0 (3º) |
 
 **KC últimos 5:** P 10-13 @ BUF (+3 P, B) · G 34-7 vs ARI (-14.5 ✓, A) · G 35-13 @ ATL (-3 ✓, A) · G 35-12 vs NYJ (-8.5 ✓, B) · P 24-28 @ DEN (+1.5 ✗, A)
@@ -178,23 +178,23 @@ Darren Waller (TE, CAR) +522,009 · Michael Mayer (TE, LV) +451,953 · Chris Rod
 
 | Jugador | Proy. PPR (half) | % targets últ. 3 (temp.) · QB: pases/partido | Yds/pase (QB) · yds/target últ. 3 (temp.) | % acarreos últ. 3 (temp.) | % snaps últ. 3 | Enfrentamiento |
 |---|---|---|---|---|---|---|
-| Kenneth Walker III (RB, KC) **Fuera** *(se perdió 3 de los últimos 3)* | 19.5 (17.8) | — (15%) | — (4.8) | — (74%) | — | 🔴 LAR es 32º que más permite a RB (17.1); últ. 4: 32º (11.0); **con peso: 31º** |
+| Kenneth Walker III (RB, KC) **Fuera** *(se perdió 3 de los últimos 3)* | 19.5 (17.8) | — (15%) | — (4.8) | — (74%) | — | 🔴 LAR es 32º que más permite a RB (17.1); últ. 4: 32º (11.0); **con peso: 32º** |
 | Patrick Mahomes (QB, KC) | 17.9 (17.9) | 34.3 pases (33.3) | 8.2 (7.9) | 6% (10%) | 93% | 🔴 LAR es 25º que más permite a QB (14.8); últ. 4: 30º (9.3); **con peso: 29º** |
 | Rashee Rice (WR, KC) | 13.7 (11.2) | 17% (17%) | 9.1 (9.1) | — (—) | 53% | 🔴 LAR es 30º que más permite a WR (26.2); últ. 4: 26º (25.0); **con peso: 24º** |
-| Travis Kelce (TE, KC) | 11.8 (9.7) | 16% (19%) | 10.9 (10.3) | — (0%) | 60% | 🔴 LAR es 27º que más permite a TE (10.1); últ. 4: 19º (10.1); **con peso: 29º** |
+| Travis Kelce (TE, KC) | 11.8 (9.7) | 16% (19%) | 10.9 (10.3) | — (0%) | 60% | 🔴 LAR es 27º que más permite a TE (10.1); últ. 4: 20º (10.1); **con peso: 29º** |
 | Josh Downs (WR, KC) | 8.1 (6.6) | 14% (18%) | 8.9 (6.7) | — (0%) | 23% | 🔴 LAR es 30º que más permite a WR (26.2); últ. 4: 26º (25.0); **con peso: 24º** |
-| Emmett Johnson (RB, KC) ⬆️ | 6.5 (5.6) | 15% (9%) | 8.8 (11.9) | 79% (30%) | 88% | 🔴 LAR es 32º que más permite a RB (17.1); últ. 4: 32º (11.0); **con peso: 31º** |
+| Emmett Johnson (RB, KC) ⬆️ | 6.5 (5.6) | 15% (9%) | 8.8 (11.9) | 79% (30%) | 88% | 🔴 LAR es 32º que más permite a RB (17.1); últ. 4: 32º (11.0); **con peso: 32º** |
 | Xavier Worthy (WR, KC) ⬇️ | 5.7 (4.5) | 10% (17%) | 3.8 (5.5) | — (—) | 77% | 🔴 LAR es 30º que más permite a WR (26.2); últ. 4: 26º (25.0); **con peso: 24º** |
-| Noah Gray (TE, KC) | 3.7 (2.9) | 11% (8%) | 4.5 (8.4) | — (—) | 70% | 🔴 LAR es 27º que más permite a TE (10.1); últ. 4: 19º (10.1); **con peso: 29º** |
+| Noah Gray (TE, KC) | 3.7 (2.9) | 11% (8%) | 4.5 (8.4) | — (—) | 70% | 🔴 LAR es 27º que más permite a TE (10.1); últ. 4: 20º (10.1); **con peso: 29º** |
 | Matthew Stafford (QB, LAR) | 13.8 (13.8) | 30.7 pases (35.9) | 6.7 (7.0) | 3% (5%) | 100% | 🔴 KC es 30º que más permite a QB (12.2); últ. 4: 31º (9.2); **con peso: 28º** |
-| Kyren Williams (RB, LAR) **Cuestionable** ⬇️ | 13.7 (12.3) | 16% (15%) | 3.1 (5.1) | 32% (45%) | 55% | 🔴 KC es 29º que más permite a RB (18.8); últ. 4: 29º (17.1); **con peso: 27º** |
-| Blake Corum (RB, LAR) | 10.1 (9.5) | 10% (6%) | 4.4 (5.8) | 49% (40%) | 54% | 🔴 KC es 29º que más permite a RB (18.8); últ. 4: 29º (17.1); **con peso: 27º** |
+| Kyren Williams (RB, LAR) **Cuestionable** ⬇️ | 13.7 (12.3) | 16% (15%) | 3.1 (5.1) | 32% (45%) | 55% | 🔴 KC es 30º que más permite a RB (18.8); últ. 4: 29º (17.1); **con peso: 27º** |
+| Blake Corum (RB, LAR) | 10.1 (9.5) | 10% (6%) | 4.4 (5.8) | 49% (40%) | 54% | 🔴 KC es 30º que más permite a RB (18.8); últ. 4: 29º (17.1); **con peso: 27º** |
 | Konata Mumpfield (WR, LAR) 📈 | 8.4 (7.1) | 12% (8%) | 15.5 (9.8) | — (—) | 66% | 🔴 KC es 31º que más permite a WR (22.9); últ. 4: 31º (19.5); **con peso: 30º** |
-| Tyler Higbee (TE, LAR) **Fuera** | 7.6 (6.0) | 14% (12%) | 3.7 (6.9) | — (—) | 66% | 🟢 KC es 7º que más permite a TE (15.1); últ. 4: 18º (10.3); **con peso: 21º** |
+| Tyler Higbee (TE, LAR) **Fuera** | 7.6 (6.0) | 14% (12%) | 3.7 (6.9) | — (—) | 66% | 🟢 KC es 7º que más permite a TE (15.1); últ. 4: 19º (10.3); **con peso: 21º** |
 | Xavier Smith (WR, LAR) *(se perdió 1 de los últimos 3)* | 7.0 (5.7) | 6% (3%) | — (—) | 2% (1%) | 18% | 🔴 KC es 31º que más permite a WR (22.9); últ. 4: 31º (19.5); **con peso: 30º** |
 | CJ Daniels (WR, LAR) | 6.3 (5.1) | 2% (1%) | — (—) | — (—) | 28% | 🔴 KC es 31º que más permite a WR (22.9); últ. 4: 31º (19.5); **con peso: 30º** |
 | Tutu Atwell (WR, LAR) | 5.4 (4.5) | 8% (5%) | 6.7 (8.7) | — (—) | 25% | 🔴 KC es 31º que más permite a WR (22.9); últ. 4: 31º (19.5); **con peso: 30º** |
-| Colby Parkinson (TE, LAR) | 5.2 (3.9) | 9% (9%) | 2.9 (4.7) | — (—) | 76% | 🟢 KC es 7º que más permite a TE (15.1); últ. 4: 18º (10.3); **con peso: 21º** |
+| Colby Parkinson (TE, LAR) | 5.2 (3.9) | 9% (9%) | 2.9 (4.7) | — (—) | 76% | 🟢 KC es 7º que más permite a TE (15.1); últ. 4: 19º (10.3); **con peso: 21º** |
 
 **Uso por equipo** (últimos 3 del equipo · temporada entre paréntesis)
 
@@ -244,7 +244,7 @@ _backfield: comité (Blake Corum 51% de los toques) · top-2 de targets: 60% del
 | Josh Downs (WR)<br>*WR37 en PPR · WR56 PPR/partido · WR58 ½ PPR/partido* | 23% (67%) | 4.7 (5.9) · 3.0 (3.5) · 41.7 (39.9) | — | 3.0 (3.6) | 2 (0 carrera, 2 recepción) | 9.2 (8.5) | S12 vs BUF: 1-13 en 4 tgt · 30% snaps · 2.3 PPR<br>S11 vs ARI: 4-59 en 5 tgt · 24% snaps · 9.9 PPR<br>S10 vs ATL: 4-53-1 en 5 tgt · 17% snaps · 15.3 PPR |
 | Noah Gray (TE)<br>*TE36 en PPR · TE36 PPR/partido · TE36 ½ PPR/partido* | 70% (61%) | 3.7 (2.5) · 2.3 (2.0) · 16.7 (21.3) | — | 2.3 (2.0) | 1 (0 carrera, 1 recepción) | 4.0 (4.7) | S12 vs BUF: 3-23 en 3 tgt · 58% snaps · 5.3 PPR<br>S11 vs ARI: 3-21 en 5 tgt · 65% snaps · 5.1 PPR<br>S10 vs ATL: 1-6 en 3 tgt · 85% snaps · 1.6 PPR |
 
-*Calendario del resto de KC* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 23º difícil (23º) · RB 28º muy difícil (15º) · WR 6º muy fácil (1º) · TE 29º muy difícil (25º)
+*Calendario del resto de KC* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 24º difícil (23º) · RB 28º muy difícil (17º) · WR 7º fácil (1º) · TE 29º muy difícil (25º)
 
 *LAR*
 
@@ -256,7 +256,7 @@ _backfield: comité (Blake Corum 51% de los toques) · top-2 de targets: 60% del
 | Tyler Higbee (TE) · Fuera<br>*TE26 en PPR · TE28 PPR/partido · TE31 ½ PPR/partido* | 66% (63%) | 4.0 (4.2) · 1.7 (2.9) · 14.7 (28.9) | — | 1.7 (2.9) | 2 (0 carrera, 2 recepción) | 5.1 (6.5) | S12 vs GB: 1-14 en 3 tgt · 51% snaps · 2.4 PPR<br>S10 vs ARI: 3-17-1 en 4 tgt · 67% snaps · 10.7 PPR<br>S9 vs WAS: 1-13 en 5 tgt · 80% snaps · 2.3 PPR |
 | Konata Mumpfield (WR)<br>*WR78 en PPR · WR87 PPR/partido · WR87 ½ PPR/partido* | 66% (49%) | 3.7 (2.9) · 3.0 (1.6) · 56.7 (28.4) | — | 3.0 (1.6) | 1 (0 carrera, 1 recepción) | 8.7 (5.0) | S12 vs GB: 4-69 en 5 tgt · 90% snaps · 10.9 PPR<br>S10 vs ARI: 3-81 en 4 tgt · 63% snaps · 11.1 PPR<br>S9 vs WAS: 2-20 en 2 tgt · 44% snaps · 4.0 PPR |
 
-*Calendario del resto de LAR* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 29º muy difícil (26º) · RB 30º muy difícil (25º) · WR 21º difícil (19º) · TE 14º neutral (19º)
+*Calendario del resto de LAR* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 28º muy difícil (26º) · RB 29º muy difícil (21º) · WR 21º difícil (20º) · TE 15º neutral (19º)
 
 
 *DST KC:* 2.0 capturas, 1.3 balones recuperados, 16.0 pts permitidos por partido · ofensiva de LAR: 16 capturas recibidas, 16 balones perdidos, total implícito 20.5
@@ -298,28 +298,28 @@ _backfield: comité (Blake Corum 51% de los toques) · top-2 de targets: 60% del
 |---|---|---|
 | Récord (local / visita) | 3-1 | 0-4 |
 | Margen prom. · cobertura prom. | +10.2 | -17.2 |
-| Puntos a favor / en contra | 30.0 (5º) / 19.8 (11º) | 11.0 (31º) / 28.2 (28º) |
-| Yds netas/intento de pase | 8.1 (3º) | 5.7 (20º) |
-| Yds/acarreo | 5.3 (1º) | 5.0 (3º) |
+| Puntos a favor / en contra | 30.0 (5º) / 19.8 (10º) | 11.0 (31º) / 28.2 (28º) |
+| Yds netas/intento de pase | 8.1 (3º) | 5.7 (21º) |
+| Yds/acarreo | 5.3 (2º) | 5.0 (3º) |
 | % en 3ª oportunidad | 44% (6º) | 29% (29º) |
-| % de TD en zona roja | 64% (11º) | 42% (27º) |
+| % de TD en zona roja | 64% (12º) | 42% (27º) |
 | Diferencial de balones | -1 (18º) | -9 (32º) |
 | Capturas recibidas | 7 (8º) | 6 (6º) |
-| Capturas (defensiva) | 16 (2º) | 5 (31º) |
-| Jugadas/partido | 62.8 (12º) | 58.8 (22º) |
+| Capturas (defensiva) | 16 (2º) | 5 (30º) |
+| Jugadas/partido | 62.8 (13º) | 58.8 (22º) |
 
 **Con peso y ajustado por rival** (últimos 4 y temporada, cada partido contra lo que ese rival suele permitir; el peso de los últimos 4 depende de qué tan estable es el stat)
 
 | | **DET** | **ATL** |
 |---|---|---|
-| Puntos a favor / en contra | 30.5 (3º) / 23.2 (21º) | 19.8 (23º) / 26.0 (24º) |
-| Yds netas/intento de pase | 7.5 (2º) | 6.4 (14º) |
-| Yds/acarreo | 4.8 (2º) | 5.0 (1º) |
+| Puntos a favor / en contra | 30.3 (3º) / 23.2 (21º) | 19.8 (23º) / 26.0 (25º) |
+| Yds netas/intento de pase | 7.5 (3º) | 6.4 (16º) |
+| Yds/acarreo | 4.7 (5º) | 5.0 (1º) |
 | % en 3ª oportunidad | 43% (8º) | 35% (18º) |
-| % de TD en zona roja | 69% (4º) | 63% (10º) |
+| % de TD en zona roja | 69% (4º) | 63% (12º) |
 | Diferencial de balones | +0.0/partido (17º) | -1.1/partido (32º) |
-| Capturas recibidas | 2.0/partido (10º) | 1.6/partido (4º) |
-| Capturas (defensiva) | 3.6/partido (2º) | 1.8/partido (28º) |
+| Capturas recibidas | 2.0/partido (9º) | 1.6/partido (5º) |
+| Capturas (defensiva) | 3.6/partido (2º) | 1.8/partido (29º) |
 | Jugadas/partido | 66.5 (6º) | 59.9 (22º) |
 
 **DET últimos 5:** P 35-39 vs CHI (+1.5 ✗, A) · G 31-21 vs TB (-4.5 ✓, A) · G 35-10 vs NE (-2.5 ✓, B) · G 19-9 @ MIA (-6.5 ✓, B) · G 19-15 vs MIN (-3.5 ✓, B)
@@ -361,20 +361,20 @@ _backfield: comité (Blake Corum 51% de los toques) · top-2 de targets: 60% del
 
 | Jugador | Proy. PPR (half) | % targets últ. 3 (temp.) · QB: pases/partido | Yds/pase (QB) · yds/target últ. 3 (temp.) | % acarreos últ. 3 (temp.) | % snaps últ. 3 | Enfrentamiento |
 |---|---|---|---|---|---|---|
-| Jahmyr Gibbs (RB, DET) | 27.4 (24.7) | 19% (17%) | 9.2 (7.2) | 70% (75%) | 72% | 🟢 ATL es 5º que más permite a RB (25.8); últ. 4: 5º (28.2); **con peso: 3º** |
-| Amon-Ra St. Brown (WR, DET) ⬇️ | 20.4 (16.8) | 22% (29%) | 13.4 (8.8) | — (1%) | 77% | 🟢 ATL es 7º que más permite a WR (33.9); últ. 4: 9º (33.0); **con peso: 5º** |
-| Jared Goff (QB, DET) | 19.1 (19.1) | 31.7 pases (33.5) | 9.4 (8.2) | 10% (9%) | 95% |  ATL es 9º que más permite a QB (18.4); últ. 4: 7º (19.1); **con peso: 10º** |
-| Jameson Williams (WR, DET) | 13.3 (11.4) | 21% (18%) | 10.6 (10.3) | 1% (1%) | 84% | 🟢 ATL es 7º que más permite a WR (33.9); últ. 4: 9º (33.0); **con peso: 5º** |
-| Sam LaPorta (TE, DET) | 12.6 (10.1) | 16% (18%) | 8.1 (8.1) | — (0%) | 88% |  ATL es 14º que más permite a TE (13.2); últ. 4: 25º (8.7); **con peso: 26º** |
-| Sione Vaki (RB, DET) | 4.3 (3.8) | 5% (4%) | 4.0 (6.5) | 14% (13%) | 24% | 🟢 ATL es 5º que más permite a RB (25.8); últ. 4: 5º (28.2); **con peso: 3º** |
-| Isaac TeSlaa (WR, DET) | 4.0 (3.3) | 9% (9%) | 2.1 (7.0) | — (—) | 56% | 🟢 ATL es 7º que más permite a WR (33.9); últ. 4: 9º (33.0); **con peso: 5º** |
-| Bijan Robinson (RB, ATL) | 20.1 (18.4) | 16% (15%) | 6.1 (6.1) | 76% (67%) | 78% |  DET es 17º que más permite a RB (21.8); últ. 4: 6º (28.2); **con peso: 12º** |
+| Jahmyr Gibbs (RB, DET) | 27.4 (24.7) | 19% (17%) | 9.2 (7.2) | 70% (75%) | 72% | 🟢 ATL es 5º que más permite a RB (25.8); últ. 4: 6º (28.2); **con peso: 5º** |
+| Amon-Ra St. Brown (WR, DET) ⬇️ | 20.4 (16.8) | 22% (29%) | 13.4 (8.8) | — (1%) | 77% | 🟢 ATL es 7º que más permite a WR (33.9); últ. 4: 10º (33.0); **con peso: 6º** |
+| Jared Goff (QB, DET) | 19.1 (19.1) | 31.7 pases (33.5) | 9.4 (8.2) | 10% (9%) | 95% |  ATL es 9º que más permite a QB (18.4); últ. 4: 7º (19.1); **con peso: 11º** |
+| Jameson Williams (WR, DET) | 13.3 (11.4) | 21% (18%) | 10.6 (10.3) | 1% (1%) | 84% | 🟢 ATL es 7º que más permite a WR (33.9); últ. 4: 10º (33.0); **con peso: 6º** |
+| Sam LaPorta (TE, DET) | 12.6 (10.1) | 16% (18%) | 8.1 (8.1) | — (0%) | 88% |  ATL es 14º que más permite a TE (13.2); últ. 4: 26º (8.7); **con peso: 26º** |
+| Sione Vaki (RB, DET) | 4.3 (3.8) | 5% (4%) | 4.0 (6.5) | 14% (13%) | 24% | 🟢 ATL es 5º que más permite a RB (25.8); últ. 4: 6º (28.2); **con peso: 5º** |
+| Isaac TeSlaa (WR, DET) | 4.0 (3.3) | 9% (9%) | 2.1 (7.0) | — (—) | 56% | 🟢 ATL es 7º que más permite a WR (33.9); últ. 4: 10º (33.0); **con peso: 6º** |
+| Bijan Robinson (RB, ATL) | 20.1 (18.4) | 16% (15%) | 6.1 (6.1) | 76% (67%) | 78% |  DET es 17º que más permite a RB (21.8); últ. 4: 7º (28.2); **con peso: 13º** |
 | Drake London (WR, ATL) | 17.9 (14.9) | 30% (29%) | 10.6 (10.1) | — (1%) | 89% | 🟢 DET es 8º que más permite a WR (33.7); últ. 4: 23º (27.1); **con peso: 13º** |
 | Michael Penix Jr. (QB, ATL) | 16.7 (16.7) | 31.7 pases (29.2) | 6.6 (7.2) | 16% (12%) | 100% | 🟢 DET es 2º que más permite a QB (21.7); últ. 4: 18º (15.1); **con peso: 3º** |
-| Kyle Pitts Sr. (TE, ATL) 📈 | 9.8 (8.0) | 17% (15%) | 6.1 (6.1) | — (—) | 76% | 🟢 DET es 2º que más permite a TE (20.1); últ. 4: 31º (6.3); **con peso: 8º** |
+| Kyle Pitts Sr. (TE, ATL) 📈 | 9.8 (8.0) | 17% (15%) | 6.1 (6.1) | — (—) | 76% | 🟢 DET es 2º que más permite a TE (20.1); últ. 4: 31º (6.3); **con peso: 9º** |
 | Jahan Dotson (WR, ATL) **Fuera** *(se perdió 1 de los últimos 3)* | 8.0 (6.9) | 12% (14%) | 9.9 (10.7) | — (—) | 78% | 🟢 DET es 8º que más permite a WR (33.7); últ. 4: 23º (27.1); **con peso: 13º** |
-| Khalil Herbert (RB, ATL) | 4.9 (4.6) | 7% (6%) | 1.5 (3.9) | 1% (5%) | 19% |  DET es 17º que más permite a RB (21.8); últ. 4: 6º (28.2); **con peso: 12º** |
-| Austin Hooper (TE, ATL) | 3.3 (2.7) | 1% (4%) | — (7.0) | — (—) | 20% | 🟢 DET es 2º que más permite a TE (20.1); últ. 4: 31º (6.3); **con peso: 8º** |
+| Khalil Herbert (RB, ATL) | 4.9 (4.6) | 7% (6%) | 1.5 (3.9) | 1% (5%) | 19% |  DET es 17º que más permite a RB (21.8); últ. 4: 7º (28.2); **con peso: 13º** |
+| Austin Hooper (TE, ATL) | 3.3 (2.7) | 1% (4%) | — (7.0) | — (—) | 20% | 🟢 DET es 2º que más permite a TE (20.1); últ. 4: 31º (6.3); **con peso: 9º** |
 | Zachariah Branch (WR, ATL) **Fuera** *(se perdió 3 de los últimos 3)* | 3.2 (2.5) | — (6%) | — (5.3) | — (0%) | — | 🟢 DET es 8º que más permite a WR (33.7); últ. 4: 23º (27.1); **con peso: 13º** |
 
 **Uso por equipo** (últimos 3 del equipo · temporada entre paréntesis)
@@ -420,7 +420,7 @@ _backfield: comité (Bijan Robinson 89% de los toques) · top-2 de targets: 47% 
 | Jameson Williams (WR)<br>*WR16 en PPR · WR22 PPR/partido · WR21 ½ PPR/partido* | 84% (87%) | 6.7 (6.0) · 4.7 (3.8) · 70.3 (61.7) | — | 5.0 (4.0) | 6 (0 carrera, 6 recepción) | 14.1 (13.5) | S12 vs CHI: 6-68 en 9 tgt · 93% snaps · 14.0 PPR<br>S11 vs TB: 4-93-1 en 4 tgt · 78% snaps · 19.3 PPR<br>S10 vs NE: 4-50 en 7 tgt · 79% snaps · 9.0 PPR |
 | Sam LaPorta (TE)<br>*TE7 en PPR · TE8 PPR/partido · TE8 ½ PPR/partido* | 88% (89%) | 5.0 (5.8) · 2.7 (3.9) · 40.7 (47.4) | — | 2.7 (4.0) | 4 (0 carrera, 4 recepción) | 8.7 (10.8) | S12 vs CHI: 4-44-1 en 5 tgt · 94% snaps · 14.4 PPR<br>S11 vs TB: 3-62 en 6 tgt · 91% snaps · 9.2 PPR<br>S10 vs NE: 1-16 en 4 tgt · 79% snaps · 2.6 PPR |
 
-*Calendario del resto de DET* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 7º fácil (17º) · RB 13º neutral (30º) · WR 13º neutral (29º) · TE 26º difícil (30º)
+*Calendario del resto de DET* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 8º fácil (17º) · RB 13º neutral (30º) · WR 16º neutral (29º) · TE 26º difícil (31º)
 
 *ATL*
 
@@ -432,7 +432,7 @@ _backfield: comité (Bijan Robinson 89% de los toques) · top-2 de targets: 47% 
 | Kyle Pitts Sr. (TE)<br>*TE21 en PPR · TE23 PPR/partido · TE22 ½ PPR/partido* | 76% (63%) | 5.0 (4.3) · 3.3 (2.9) · 30.7 (26.3) | — | 3.3 (2.9) | 4 (0 carrera, 4 recepción) | 5.7 (7.5) | S12 vs MIN: 3-19 en 5 tgt · 84% snaps · 4.9 PPR<br>S10 vs KC: 4-50 en 5 tgt · 76% snaps · 7.0 PPR<br>S9 vs CIN: 3-23 en 5 tgt · 68% snaps · 5.3 PPR |
 | Jahan Dotson (WR) · Fuera *(se perdió 1)*<br>*WR62 en PPR · WR66 PPR/partido · WR63 ½ PPR/partido* | 78% (70%) | 4.0 (3.9) · 2.5 (1.9) · 39.5 (41.6) | — | 2.5 (1.9) | 2 (0 carrera, 2 recepción) | 6.5 (7.3) | S12 no jugó<br>S10 vs KC: 3-63 en 6 tgt · 72% snaps · 9.3 PPR<br>S9 vs CIN: 2-16 en 2 tgt · 84% snaps · 3.6 PPR |
 
-*Calendario del resto de ATL* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 10º fácil (14º) · RB 21º difícil (18º) · WR 25º difícil (23º) · TE 1º muy fácil (2º)
+*Calendario del resto de ATL* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 10º fácil (14º) · RB 19º neutral (16º) · WR 25º difícil (23º) · TE 1º muy fácil (2º)
 
 
 *DST DET:* 3.6 capturas, 0.9 balones recuperados, 23.5 pts permitidos por partido · ofensiva de ATL: 22 capturas recibidas, 23 balones perdidos, total implícito 23.5
@@ -457,7 +457,7 @@ _backfield: comité (Bijan Robinson 89% de los toques) · top-2 de targets: 47% 
 | Altas/Bajas | 6-5 | 6-5 |
 | Margen prom. · cobertura prom. | +12.5 · +6.3 | +6.3 · +3.4 |
 | Rating SRS | +6.0 (3º) | +4.7 (6º) |
-| Puntos a favor / en contra | 29.5 (4º) / 17.0 (3º) | 27.4 (7º) / 21.1 (11º) |
+| Puntos a favor / en contra | 29.5 (4º) / 17.0 (3º) | 27.4 (7º) / 21.1 (10º) |
 | Yds netas/intento de pase | 7.5 (2º) | 6.5 (12º) |
 | Yds/acarreo | 4.0 (22º) | 4.4 (11º) |
 | % en 3ª oportunidad | 44% (6º) | 45% (4º) |
@@ -474,29 +474,29 @@ _backfield: comité (Bijan Robinson 89% de los toques) · top-2 de targets: 47% 
 |---|---|---|
 | Récord (local / visita) | 3-1 | 4-0 |
 | Margen prom. · cobertura prom. | +13.0 | +8.0 |
-| Puntos a favor / en contra | 32.0 (3º) / 19.0 (9º) | 30.2 (4º) / 22.2 (16º) |
-| Yds netas/intento de pase | 7.7 (5º) | 6.8 (9º) |
-| Yds/acarreo | 3.4 (29º) | 4.3 (13º) |
+| Puntos a favor / en contra | 32.0 (3º) / 19.0 (8º) | 30.2 (4º) / 22.2 (15º) |
+| Yds netas/intento de pase | 7.7 (5º) | 6.8 (10º) |
+| Yds/acarreo | 3.4 (29º) | 4.3 (14º) |
 | % en 3ª oportunidad | 36% (21º) | 48% (2º) |
-| % de TD en zona roja | 48% (22º) | 67% (9º) |
+| % de TD en zona roja | 48% (22º) | 67% (10º) |
 | Diferencial de balones | +1 (12º) | -3 (28º) |
 | Capturas recibidas | 5 (4º) | 8 (13º) |
-| Capturas (defensiva) | 6 (27º) | 14 (7º) |
-| Jugadas/partido | 63.0 (11º) | 65.0 (8º) |
+| Capturas (defensiva) | 6 (26º) | 14 (7º) |
+| Jugadas/partido | 63.0 (12º) | 65.0 (7º) |
 
 **Con peso y ajustado por rival** (últimos 4 y temporada, cada partido contra lo que ese rival suele permitir; el peso de los últimos 4 depende de qué tan estable es el stat)
 
 | | **JAX** | **CHI** |
 |---|---|---|
-| Puntos a favor / en contra | 28.5 (7º) / 18.6 (7º) | 28.7 (5º) / 22.0 (16º) |
-| Yds netas/intento de pase | 7.5 (3º) | 7.1 (8º) |
-| Yds/acarreo | 3.7 (25º) | 4.4 (10º) |
-| % en 3ª oportunidad | 39% (11º) | 45% (5º) |
-| % de TD en zona roja | 58% (16º) | 57% (19º) |
+| Puntos a favor / en contra | 28.5 (6º) / 18.7 (6º) | 28.5 (7º) / 21.9 (16º) |
+| Yds netas/intento de pase | 7.5 (2º) | 7.1 (8º) |
+| Yds/acarreo | 3.7 (25º) | 4.4 (11º) |
+| % en 3ª oportunidad | 39% (10º) | 45% (4º) |
+| % de TD en zona roja | 59% (16º) | 57% (19º) |
 | Diferencial de balones | +0.5/partido (9º) | -0.4/partido (25º) |
-| Capturas recibidas | 1.5/partido (3º) | 2.0/partido (11º) |
-| Capturas (defensiva) | 1.7/partido (29º) | 2.9/partido (7º) |
-| Jugadas/partido | 60.2 (20º) | 67.2 (2º) |
+| Capturas recibidas | 1.5/partido (3º) | 2.0/partido (12º) |
+| Capturas (defensiva) | 1.7/partido (30º) | 2.9/partido (10º) |
+| Jugadas/partido | 60.2 (20º) | 67.1 (2º) |
 
 **JAX últimos 5:** G 37-20 vs TEN (-14.5 ✓, A) · P 18-23 @ NYG (-6 ✗, B) · G 40-23 @ TEN (-10.5 ✓, A) · G 33-10 @ BAL (-9.5 ✓, A) · G 42-7 vs IND (-10.5 ✓, A)
 **CHI últimos 5:** G 39-35 @ DET (-1.5 ✓, A) · G 21-13 vs NO (-12.5 ✗, B) · G 27-24 vs TB (-6.5 ✗, A) · G 34-17 @ SEA (+3 ✓, A) · G 30-24 vs NE (-3 ✓, A)
@@ -535,19 +535,19 @@ _backfield: comité (Bijan Robinson 89% de los toques) · top-2 de targets: 47% 
 
 | Jugador | Proy. PPR (half) | % targets últ. 3 (temp.) · QB: pases/partido | Yds/pase (QB) · yds/target últ. 3 (temp.) | % acarreos últ. 3 (temp.) | % snaps últ. 3 | Enfrentamiento |
 |---|---|---|---|---|---|---|
-| Trevor Lawrence (QB, JAX) | 18.5 (18.5) | 37.7 pases (30.6) | 8.1 (8.4) | 12% (10%) | 100% |  CHI es 12º que más permite a QB (18.1); últ. 4: 19º (15.1); **con peso: 15º** |
-| Bhayshul Tuten (RB, JAX) **Fuera** ⬆️ *(se perdió 1 de los últimos 3)* | 14.7 (13.6) | 9% (8%) | 6.4 (9.8) | 69% (56%) | 57% |  CHI es 13º que más permite a RB (22.9); últ. 4: 1º (30.4); **con peso: 4º** |
-| Parker Washington (WR, JAX) **Fuera** ⬆️ *(se perdió 1 de los últimos 3)* | 13.6 (11.7) | 34% (28%) | 9.8 (9.2) | — (1%) | 79% |  CHI es 19º que más permite a WR (30.6); últ. 4: 10º (33.0); **con peso: 19º** |
-| Brenton Strange (TE, JAX) **Fuera** 📈 | 9.3 (7.5) | 10% (15%) | 7.5 (9.1) | — (—) | 74% |  CHI es 24º que más permite a TE (11.3); últ. 4: 27º (8.2); **con peso: 16º** |
-| Jakobi Meyers (WR, JAX) 📈 | 8.7 (7.2) | 23% (19%) | 7.5 (9.1) | 1% (1%) | 84% |  CHI es 19º que más permite a WR (30.6); últ. 4: 10º (33.0); **con peso: 19º** |
-| Josh Cameron (WR, JAX) 📈 ⬆️ | 5.5 (4.7) | 15% (9%) | 10.6 (9.7) | — (—) | 45% |  CHI es 19º que más permite a WR (30.6); últ. 4: 10º (33.0); **con peso: 19º** |
-| Chris Rodriguez Jr. (RB, JAX) 📈 | 5.5 (5.3) | 2% (2%) | — (7.0) | 27% (25%) | 31% |  CHI es 13º que más permite a RB (22.9); últ. 4: 1º (30.4); **con peso: 4º** |
-| Brian Thomas Jr. (WR, JAX) 📈 | 3.9 (3.3) | 9% (10%) | 6.0 (5.5) | — (—) | 55% |  CHI es 19º que más permite a WR (30.6); últ. 4: 10º (33.0); **con peso: 19º** |
-| Caleb Williams (QB, CHI) **Cuestionable** | 18.2 (18.2) | 34.7 pases (32.8) | 7.7 (7.9) | 15% (15%) | 100% |  JAX es 22º que más permite a QB (16.0); últ. 4: 14º (16.7); **con peso: 19º** |
+| Trevor Lawrence (QB, JAX) | 18.5 (18.5) | 37.7 pases (30.6) | 8.1 (8.4) | 12% (10%) | 100% |  CHI es 12º que más permite a QB (18.1); últ. 4: 19º (15.1); **con peso: 16º** |
+| Bhayshul Tuten (RB, JAX) **Fuera** ⬆️ *(se perdió 1 de los últimos 3)* | 14.7 (13.6) | 9% (8%) | 6.4 (9.8) | 69% (56%) | 57% |  CHI es 13º que más permite a RB (22.9); últ. 4: 1º (30.4); **con peso: 6º** |
+| Parker Washington (WR, JAX) **Fuera** ⬆️ *(se perdió 1 de los últimos 3)* | 13.6 (11.7) | 34% (28%) | 9.8 (9.2) | — (1%) | 79% |  CHI es 20º que más permite a WR (30.6); últ. 4: 11º (33.0); **con peso: 19º** |
+| Brenton Strange (TE, JAX) **Fuera** 📈 | 9.3 (7.5) | 10% (15%) | 7.5 (9.1) | — (—) | 74% |  CHI es 24º que más permite a TE (11.3); últ. 4: 28º (8.2); **con peso: 18º** |
+| Jakobi Meyers (WR, JAX) 📈 | 8.7 (7.2) | 23% (19%) | 7.5 (9.1) | 1% (1%) | 84% |  CHI es 20º que más permite a WR (30.6); últ. 4: 11º (33.0); **con peso: 19º** |
+| Josh Cameron (WR, JAX) 📈 ⬆️ | 5.5 (4.7) | 15% (9%) | 10.6 (9.7) | — (—) | 45% |  CHI es 20º que más permite a WR (30.6); últ. 4: 11º (33.0); **con peso: 19º** |
+| Chris Rodriguez Jr. (RB, JAX) 📈 | 5.5 (5.3) | 2% (2%) | — (7.0) | 27% (25%) | 31% |  CHI es 13º que más permite a RB (22.9); últ. 4: 1º (30.4); **con peso: 6º** |
+| Brian Thomas Jr. (WR, JAX) 📈 | 3.9 (3.3) | 9% (10%) | 6.0 (5.5) | — (—) | 55% |  CHI es 20º que más permite a WR (30.6); últ. 4: 11º (33.0); **con peso: 19º** |
+| Caleb Williams (QB, CHI) **Cuestionable** | 18.2 (18.2) | 34.7 pases (32.8) | 7.7 (7.9) | 15% (15%) | 100% |  JAX es 23º que más permite a QB (16.0); últ. 4: 14º (16.7); **con peso: 20º** |
 | Luther Burden III (WR, CHI) | 15.2 (12.6) | 20% (21%) | 7.5 (9.2) | 3% (3%) | 66% |  JAX es 13º que más permite a WR (33.1); últ. 4: 24º (26.5); **con peso: 17º** |
 | D'Andre Swift (RB, CHI) | 15.1 (13.8) | 11% (11%) | 9.5 (6.7) | 43% (49%) | 55% | 🔴 JAX es 31º que más permite a RB (17.4); últ. 4: 28º (18.4); **con peso: 25º** |
 | Rome Odunze (WR, CHI) | 12.5 (10.5) | 20% (18%) | 9.6 (10.3) | — (—) | 92% |  JAX es 13º que más permite a WR (33.1); últ. 4: 24º (26.5); **con peso: 17º** |
-| Sam Roush (TE, CHI) 📈 | 7.9 (6.2) | 8% (4%) | 9.1 (8.2) | — (—) | 65% | 🔴 JAX es 26º que más permite a TE (10.3); últ. 4: 24º (9.0); **con peso: 24º** |
+| Sam Roush (TE, CHI) 📈 | 7.9 (6.2) | 8% (4%) | 9.1 (8.2) | — (—) | 65% | 🔴 JAX es 26º que más permite a TE (10.3); últ. 4: 25º (9.0); **con peso: 23º** |
 | Kyle Monangai (RB, CHI) *(se perdió 1 de los últimos 3)* | 7.2 (6.8) | 5% (4%) | — (6.6) | 28% (35%) | 37% | 🔴 JAX es 31º que más permite a RB (17.4); últ. 4: 28º (18.4); **con peso: 25º** |
 | Kalif Raymond (WR, CHI) | 7.2 (5.7) | 16% (14%) | 4.1 (6.5) | — (1%) | 64% |  JAX es 13º que más permite a WR (33.1); últ. 4: 24º (26.5); **con peso: 17º** |
 | Zavion Thomas (WR, CHI) | 3.1 (2.6) | 5% (4%) | 13.8 (8.5) | 1% (1%) | 13% |  JAX es 13º que más permite a WR (33.1); últ. 4: 24º (26.5); **con peso: 17º** |
@@ -599,7 +599,7 @@ _backfield: reparto claro (D'Andre Swift 57% de los toques) · top-2 de targets:
 | Josh Cameron (WR)<br>*WR66 en PPR · WR78 PPR/partido · WR77 ½ PPR/partido* | 45% (40%) | 5.3 (2.7) · 3.7 (1.8) · 56.3 (26.5) | — | 3.7 (1.8) | 3 (0 carrera, 3 recepción) | 11.3 (6.1) | S12 vs TEN: 5-58 en 6 tgt · 68% snaps · 10.8 PPR<br>S11 vs NYG: 3-44 en 7 tgt · 39% snaps · 7.4 PPR<br>S10 vs TEN: 3-67-1 en 3 tgt · 33% snaps · 15.7 PPR |
 | Brenton Strange (TE) · Fuera<br>*TE15 en PPR · TE17 PPR/partido · TE16 ½ PPR/partido* | 74% (75%) | 3.7 (4.4) · 3.3 (3.6) · 27.7 (39.9) | — | 3.3 (3.6) | 2 (0 carrera, 2 recepción) | 8.1 (8.7) | S12 vs TEN: 5-58 en 5 tgt · 58% snaps · 10.8 PPR<br>S11 vs NYG: 3-16 en 3 tgt · 82% snaps · 4.6 PPR<br>S10 vs TEN: 2-9-1 en 3 tgt · 78% snaps · 8.9 PPR |
 
-*Calendario del resto de JAX* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 9º fácil (3º) · RB 12º fácil (12º) · WR 9º fácil (3º) · TE 21º difícil (17º)
+*Calendario del resto de JAX* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 9º fácil (3º) · RB 12º fácil (12º) · WR 11º fácil (4º) · TE 24º difícil (17º)
 
 *CHI*
 
@@ -613,7 +613,7 @@ _backfield: reparto claro (D'Andre Swift 57% de los toques) · top-2 de targets:
 | Kalif Raymond (WR)<br>*WR56 en PPR · WR68 PPR/partido · WR73 ½ PPR/partido* | 64% (63%) | 5.3 (4.5) · 2.7 (3.3) · 22.0 (29.5) | — | 2.7 (3.5) | 1 (0 carrera, 1 recepción) | 4.9 (7.1) | S12 vs DET: 3-20 en 5 tgt · 56% snaps · 5.0 PPR<br>S11 vs NO: 1-14 en 4 tgt · 69% snaps · 2.4 PPR<br>S9 vs TB: 4-32 en 7 tgt · 70% snaps · 7.2 PPR |
 | Colston Loveland (TE) · Fuera<br>*TE16 en PPR · TE18 PPR/partido · TE19 ½ PPR/partido* | 59% (80%) | 3.3 (5.5) · 2.7 (3.7) · 29.3 (36.1) | — | 2.7 (3.7) | 3 (0 carrera, 3 recepción) | 6.9 (8.6) | S12 vs DET: 1-5 en 1 tgt · 9% snaps · -0.5 PPR<br>S11 vs NO: 3-29-1 en 3 tgt · 93% snaps · 11.9 PPR<br>S9 vs TB: 4-54 en 6 tgt · 87% snaps · 9.4 PPR |
 
-*Calendario del resto de CHI* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 25º difícil (22º) · RB 11º fácil (5º) · WR 15º neutral (6º) · TE 17º neutral (18º)
+*Calendario del resto de CHI* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 25º difícil (21º) · RB 11º fácil (5º) · WR 15º neutral (6º) · TE 17º neutral (18º)
 
 
 *DST JAX:* 1.9 capturas, 1.5 balones recuperados, 17.0 pts permitidos por partido · ofensiva de CHI: 26 capturas recibidas, 20 balones perdidos, total implícito 25.5
@@ -627,7 +627,7 @@ _backfield: reparto claro (D'Andre Swift 57% de los toques) · top-2 de targets:
 
 **Línea:** CIN -7 (abrió CIN -4.5) · total 42.5 (abrió 45.5) · ML CLE +276 / CIN -343
 **Totales implícitos:** CLE 17.8 · CIN 24.8
-**Chequeo de línea (margen del local):** mercado CLE -7.0 · SRS CLE -7.1 · FPI CLE -15.3 — leve inclinación por CIN (SRS -0.1, FPI -8.3 vs mercado) — debajo del umbral de alerta
+**Chequeo de línea (margen del local):** mercado CLE -7.0 · SRS CLE -6.9 · FPI CLE -15.3 — modelos divididos (SRS +0.1, FPI -8.3 vs mercado) — sin señal
 **Prob. de victoria:** mercado CLE 26% · FPI CLE 13%
 **Chequeo del total:** modelo PF/PA 44.5 vs 42.5 (inclinación a altas por 2.0 — ruido)
 
@@ -637,8 +637,8 @@ _backfield: reparto claro (D'Andre Swift 57% de los toques) · top-2 de targets:
 | ATS (de favorito / de no favorito) | 5-5-1 (4-5-1 / 1-0) | 7-4 (1-1 / 6-3) |
 | Altas/Bajas | 6-5 | 6-5 |
 | Margen prom. · cobertura prom. | +8.5 · +3.5 | -3.2 · -0.2 |
-| Rating SRS | +5.4 (5º) | -3.2 (24º) |
-| Puntos a favor / en contra | 28.8 (6º) / 20.4 (9º) | 18.3 (29º) / 21.5 (12º) |
+| Rating SRS | +5.3 (5º) | -3.2 (24º) |
+| Puntos a favor / en contra | 28.8 (6º) / 20.4 (9º) | 18.3 (29º) / 21.5 (11º) |
 | Yds netas/intento de pase | 7.4 (3º) | 6.0 (21º) |
 | Yds/acarreo | 3.8 (25º) | 3.8 (26º) |
 | % en 3ª oportunidad | 50% (2º) | 35% (24º) |
@@ -655,27 +655,27 @@ _backfield: reparto claro (D'Andre Swift 57% de los toques) · top-2 de targets:
 |---|---|---|
 | Récord (local / visita) | 3-1 | 1-3 |
 | Margen prom. · cobertura prom. | +11.2 | -5.5 |
-| Puntos a favor / en contra | 27.8 (8º) / 16.5 (4º) | 17.0 (28º) / 22.5 (17º) |
-| Yds netas/intento de pase | 7.8 (4º) | 6.3 (12º) |
-| Yds/acarreo | 3.9 (20º) | 3.3 (31º) |
-| % en 3ª oportunidad | 44% (7º) | 39% (16º) |
+| Puntos a favor / en contra | 27.8 (9º) / 16.5 (4º) | 17.0 (28º) / 22.5 (16º) |
+| Yds netas/intento de pase | 7.8 (4º) | 6.3 (13º) |
+| Yds/acarreo | 3.9 (21º) | 3.3 (31º) |
+| % en 3ª oportunidad | 44% (7º) | 39% (15º) |
 | % de TD en zona roja | 73% (6º) | 33% (30º) |
 | Diferencial de balones | +2 (8º) | +0 (16º) |
 | Capturas recibidas | 8 (12º) | 20 (31º) |
-| Capturas (defensiva) | 8 (23º) | 13 (11º) |
-| Jugadas/partido | 58.0 (28º) | 65.8 (7º) |
+| Capturas (defensiva) | 8 (24º) | 13 (11º) |
+| Jugadas/partido | 58.0 (28º) | 65.8 (6º) |
 
 **Con peso y ajustado por rival** (últimos 4 y temporada, cada partido contra lo que ese rival suele permitir; el peso de los últimos 4 depende de qué tan estable es el stat)
 
 | | **CIN** | **CLE** |
 |---|---|---|
-| Puntos a favor / en contra | 28.7 (6º) / 20.4 (9º) | 16.8 (30º) / 21.7 (13º) |
+| Puntos a favor / en contra | 28.6 (5º) / 20.4 (8º) | 16.8 (30º) / 21.7 (13º) |
 | Yds netas/intento de pase | 7.4 (5º) | 5.9 (21º) |
-| Yds/acarreo | 3.9 (20º) | 3.6 (27º) |
+| Yds/acarreo | 3.9 (22º) | 3.6 (27º) |
 | % en 3ª oportunidad | 48% (2º) | 35% (19º) |
 | % de TD en zona roja | 77% (3º) | 36% (30º) |
-| Diferencial de balones | +0.5/partido (8º) | +0.3/partido (13º) |
-| Capturas recibidas | 1.9/partido (9º) | 4.0/partido (32º) |
+| Diferencial de balones | +0.5/partido (8º) | +0.2/partido (13º) |
+| Capturas recibidas | 2.0/partido (10º) | 4.0/partido (32º) |
 | Capturas (defensiva) | 2.5/partido (16º) | 2.9/partido (11º) |
 | Jugadas/partido | 58.4 (30º) | 63.7 (9º) |
 
@@ -717,21 +717,21 @@ _backfield: reparto claro (D'Andre Swift 57% de los toques) · top-2 de targets:
 
 | Jugador | Proy. PPR (half) | % targets últ. 3 (temp.) · QB: pases/partido | Yds/pase (QB) · yds/target últ. 3 (temp.) | % acarreos últ. 3 (temp.) | % snaps últ. 3 | Enfrentamiento |
 |---|---|---|---|---|---|---|
-| Joe Burrow (QB, CIN) **Cuestionable** | 20.4 (20.4) | 34.3 pases (36.3) | 8.3 (8.1) | 16% (14%) | 98% |  CLE es 24º que más permite a QB (15.2); últ. 4: 21º (14.7); **con peso: 23º** |
+| Joe Burrow (QB, CIN) **Cuestionable** | 20.4 (20.4) | 34.3 pases (36.3) | 8.3 (8.1) | 16% (14%) | 98% |  CLE es 24º que más permite a QB (15.2); últ. 4: 23º (14.7); **con peso: 23º** |
 | Ja'Marr Chase (WR, CIN) | 17.6 (14.7) | 28% (26%) | 9.9 (9.1) | — (—) | 89% |  CLE es 24º que más permite a WR (28.5); últ. 4: 30º (22.8); **con peso: 31º** |
 | Tee Higgins (WR, CIN) **Fuera** ⬇️ *(se perdió 1 de los últimos 3)* | 15.7 (13.2) | 11% (20%) | 12.1 (11.4) | — (—) | 86% |  CLE es 24º que más permite a WR (28.5); últ. 4: 30º (22.8); **con peso: 31º** |
-| Chase Brown (RB, CIN) ⬇️ | 12.4 (10.7) | 19% (16%) | 3.8 (4.4) | 41% (53%) | 64% |  CLE es 24º que más permite a RB (20.2); últ. 4: 19º (21.6); **con peso: 17º** |
-| Samaje Perine (RB, CIN) 📈 | 8.7 (7.9) | 8% (5%) | 12.0 (8.7) | 38% (29%) | 43% |  CLE es 24º que más permite a RB (20.2); últ. 4: 19º (21.6); **con peso: 17º** |
-| Mike Gesicki (TE, CIN) 📈 | 7.6 (6.4) | 10% (9%) | 9.7 (9.7) | — (—) | 39% |  CLE es 10º que más permite a TE (14.5); últ. 4: 5º (16.0); **con peso: 9º** |
+| Chase Brown (RB, CIN) ⬇️ | 12.4 (10.7) | 19% (16%) | 3.8 (4.4) | 41% (53%) | 64% |  CLE es 24º que más permite a RB (20.2); últ. 4: 20º (21.6); **con peso: 17º** |
+| Samaje Perine (RB, CIN) 📈 | 8.7 (7.9) | 8% (5%) | 12.0 (8.7) | 38% (29%) | 43% |  CLE es 24º que más permite a RB (20.2); últ. 4: 20º (21.6); **con peso: 17º** |
+| Mike Gesicki (TE, CIN) 📈 | 7.6 (6.4) | 10% (9%) | 9.7 (9.7) | — (—) | 39% |  CLE es 10º que más permite a TE (14.5); últ. 4: 5º (16.0); **con peso: 10º** |
 | Andrei Iosivas (WR, CIN) 📈 *(se perdió 2 de los últimos 3)* | 4.4 (3.6) | 17% (8%) | — (10.0) | — (—) | 61% |  CLE es 24º que más permite a WR (28.5); últ. 4: 30º (22.8); **con peso: 31º** |
-| Drew Sample (TE, CIN) | 4.0 (3.1) | 5% (3%) | 5.2 (5.7) | — (—) | 56% |  CLE es 10º que más permite a TE (14.5); últ. 4: 5º (16.0); **con peso: 9º** |
+| Drew Sample (TE, CIN) | 4.0 (3.1) | 5% (3%) | 5.2 (5.7) | — (—) | 56% |  CLE es 10º que más permite a TE (14.5); últ. 4: 5º (16.0); **con peso: 10º** |
 | Shedeur Sanders (QB, CLE) 📈 *(se perdió 1 de los últimos 3)* | 13.7 (13.7) | 16.0 pases (8.8) | 9.3 (8.5) | 18% (10%) | 53% |  CIN es 15º que más permite a QB (17.4); últ. 4: 17º (15.6); **con peso: 13º** |
-| Quinshon Judkins (RB, CLE) | 11.4 (10.6) | 8% (9%) | 7.4 (6.2) | 47% (56%) | 41% |  CIN es 23º que más permite a RB (20.4); últ. 4: 18º (22.0); **con peso: 18º** |
-| Harold Fannin Jr. (TE, CLE) | 11.1 (9.2) | 17% (20%) | 10.3 (8.6) | 1% (0%) | 85% |  CIN es 13º que más permite a TE (13.9); últ. 4: 21º (9.5); **con peso: 10º** |
-| KC Concepcion Jr. (WR, CLE) 📈 | 10.5 (8.7) | 21% (20%) | 7.6 (7.3) | 4% (4%) | 86% |  CIN es 16º que más permite a WR (31.0); últ. 4: 21º (27.8); **con peso: 16º** |
-| Denzel Boston (WR, CLE) **Fuera** ⬇️ *(se perdió 1 de los últimos 3)* | 10.3 (9.0) | 13% (20%) | 12.7 (8.3) | — (—) | 89% |  CIN es 16º que más permite a WR (31.0); últ. 4: 21º (27.8); **con peso: 16º** |
-| Dylan Sampson (RB, CLE) 📈 | 8.2 (7.2) | 16% (15%) | 4.6 (6.4) | 19% (18%) | 58% |  CIN es 23º que más permite a RB (20.4); últ. 4: 18º (22.0); **con peso: 18º** |
-| Jerry Jeudy (WR, CLE) 📈 | 3.9 (3.2) | 15% (11%) | 11.3 (8.8) | — (—) | 63% |  CIN es 16º que más permite a WR (31.0); últ. 4: 21º (27.8); **con peso: 16º** |
+| Quinshon Judkins (RB, CLE) | 11.4 (10.6) | 8% (9%) | 7.4 (6.2) | 47% (56%) | 41% |  CIN es 23º que más permite a RB (20.4); últ. 4: 18º (22.0); **con peso: 19º** |
+| Harold Fannin Jr. (TE, CLE) | 11.1 (9.2) | 17% (20%) | 10.3 (8.6) | 1% (0%) | 85% |  CIN es 13º que más permite a TE (13.9); últ. 4: 22º (9.5); **con peso: 11º** |
+| KC Concepcion Jr. (WR, CLE) 📈 | 10.5 (8.7) | 21% (20%) | 7.6 (7.3) | 4% (4%) | 86% |  CIN es 18º que más permite a WR (31.0); últ. 4: 21º (27.8); **con peso: 16º** |
+| Denzel Boston (WR, CLE) **Fuera** ⬇️ *(se perdió 1 de los últimos 3)* | 10.3 (9.0) | 13% (20%) | 12.7 (8.3) | — (—) | 89% |  CIN es 18º que más permite a WR (31.0); últ. 4: 21º (27.8); **con peso: 16º** |
+| Dylan Sampson (RB, CLE) 📈 | 8.2 (7.2) | 16% (15%) | 4.6 (6.4) | 19% (18%) | 58% |  CIN es 23º que más permite a RB (20.4); últ. 4: 18º (22.0); **con peso: 19º** |
+| Jerry Jeudy (WR, CLE) 📈 | 3.9 (3.2) | 15% (11%) | 11.3 (8.8) | — (—) | 63% |  CIN es 18º que más permite a WR (31.0); últ. 4: 21º (27.8); **con peso: 16º** |
 
 **Uso por equipo** (últimos 3 del equipo · temporada entre paréntesis)
 
@@ -779,7 +779,7 @@ _backfield: comité (Quinshon Judkins 63% de los toques) · top-2 de targets: 38
 | Tee Higgins (WR) · Fuera *(se perdió 1)*<br>*WR7 en PPR · WR7 PPR/partido · WR7 ½ PPR/partido* | 86% (80%) | 4.5 (7.6) · 3.5 (5.5) · 54.5 (86.7) | — | 3.5 (5.5) | 7 (0 carrera, 7 recepción) | 11.9 (18.4) | S12 no jugó<br>S11 vs WAS: 2-43-1 en 3 tgt · 97% snaps · 12.3 PPR<br>S10 vs PIT: 5-66 en 6 tgt · 77% snaps · 11.6 PPR |
 | Mike Gesicki (TE)<br>*TE12 en PPR · TE14 PPR/partido · TE12 ½ PPR/partido* | 39% (46%) | 3.3 (3.3) · 2.3 (2.4) · 32.3 (31.7) | — | 2.3 (2.4) | 6 (0 carrera, 6 recepción) | 5.6 (8.8) | S12 vs NO: 1-11 en 2 tgt · 31% snaps · 2.1 PPR<br>S11 vs WAS: 5-77 en 6 tgt · 47% snaps · 12.7 PPR<br>S10 vs PIT: 1-9 en 2 tgt · 41% snaps · 1.9 PPR |
 
-*Calendario del resto de CIN* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 24º difícil (10º) · RB 16º neutral (4º) · WR 28º muy difícil (15º) · TE 6º muy fácil (16º)
+*Calendario del resto de CIN* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 23º difícil (10º) · RB 17º neutral (4º) · WR 27º muy difícil (11º) · TE 5º muy fácil (12º)
 
 *CLE*
 
@@ -793,7 +793,7 @@ _backfield: comité (Quinshon Judkins 63% de los toques) · top-2 de targets: 38
 | Jerry Jeudy (WR)<br>*WR68 en PPR · WR79 PPR/partido · WR79 ½ PPR/partido* | 63% (61%) | 5.3 (3.6) · 3.0 (2.3) · 60.3 (32.0) | — | 3.0 (2.3) | 1 (0 carrera, 1 recepción) | 11.0 (6.0) | S12 vs LV: 5-70-1 en 8 tgt · 67% snaps · 18.0 PPR<br>S10 vs HOU: 2-74 en 4 tgt · 54% snaps · 9.4 PPR<br>S9 vs NO: 2-37 en 4 tgt · 68% snaps · 5.7 PPR |
 | Denzel Boston (WR) · Fuera *(se perdió 1)*<br>*WR35 en PPR · WR32 PPR/partido · WR30 ½ PPR/partido* | 89% (90%) | 4.5 (6.3) · 3.5 (3.3) · 57.0 (52.3) | — | 3.5 (3.3) | 3 (0 carrera, 3 recepción) | 9.2 (10.5) | S12 no jugó<br>S10 vs HOU: 1-16 en 2 tgt · 85% snaps · 2.6 PPR<br>S9 vs NO: 6-98 en 7 tgt · 93% snaps · 15.8 PPR |
 
-*Calendario del resto de CLE* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 2º muy fácil (5º) · RB 17º neutral (22º) · WR 8º fácil (13º) · TE 9º fácil (13º)
+*Calendario del resto de CLE* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 2º muy fácil (5º) · RB 16º neutral (23º) · WR 9º fácil (15º) · TE 9º fácil (15º)
 
 
 *DST CIN:* 2.8 capturas, 1.2 balones recuperados, 19.8 pts permitidos por partido · ofensiva de CLE: 45 capturas recibidas, 13 balones perdidos, total implícito 17.8
@@ -817,8 +817,8 @@ _backfield: comité (Quinshon Judkins 63% de los toques) · top-2 de targets: 38
 | ATS (de favorito / de no favorito) | 7-4 (2-1 / 5-3) | 4-7 (0-1 / 4-6) |
 | Altas/Bajas | 6-5 | 8-3 |
 | Margen prom. · cobertura prom. | -1.4 · +1.1 | -10.0 · -2.6 |
-| Rating SRS | -1.4 (19º) | -7.9 (32º) |
-| Puntos a favor / en contra | 22.3 (16º) / 23.6 (19º) | 19.7 (25º) / 29.7 (32º) |
+| Rating SRS | -1.4 (20º) | -7.9 (32º) |
+| Puntos a favor / en contra | 22.3 (15º) / 23.6 (19º) | 19.7 (25º) / 29.7 (32º) |
 | Yds netas/intento de pase | 6.0 (20º) | 5.5 (22º) |
 | Yds/acarreo | 4.3 (13º) | 4.4 (10º) |
 | % en 3ª oportunidad | 34% (31º) | 35% (27º) |
@@ -835,29 +835,29 @@ _backfield: comité (Quinshon Judkins 63% de los toques) · top-2 de targets: 38
 |---|---|---|
 | Récord (local / visita) | 3-1 | 0-4 |
 | Margen prom. · cobertura prom. | +2.0 | -15.5 |
-| Puntos a favor / en contra | 21.5 (20º) / 19.5 (10º) | 27.2 (9º) / 42.8 (32º) |
-| Yds netas/intento de pase | 6.5 (11º) | 6.2 (15º) |
+| Puntos a favor / en contra | 21.5 (19º) / 19.5 (9º) | 27.2 (10º) / 42.8 (32º) |
+| Yds netas/intento de pase | 6.5 (12º) | 6.2 (16º) |
 | Yds/acarreo | 3.7 (26º) | 5.0 (4º) |
 | % en 3ª oportunidad | 37% (19º) | 33% (23º) |
-| % de TD en zona roja | 45% (25º) | 67% (8º) |
+| % de TD en zona roja | 45% (25º) | 67% (9º) |
 | Diferencial de balones | +5 (4º) | +1 (11º) |
-| Capturas recibidas | 9 (15º) | 11 (18º) |
-| Capturas (defensiva) | 6 (28º) | 5 (30º) |
-| Jugadas/partido | 62.5 (13º) | 64.5 (10º) |
+| Capturas recibidas | 9 (14º) | 11 (17º) |
+| Capturas (defensiva) | 6 (27º) | 5 (29º) |
+| Jugadas/partido | 62.5 (14º) | 64.5 (10º) |
 
 **Con peso y ajustado por rival** (últimos 4 y temporada, cada partido contra lo que ese rival suele permitir; el peso de los últimos 4 depende de qué tan estable es el stat)
 
 | | **WSH** | **TEN** |
 |---|---|---|
-| Puntos a favor / en contra | 21.9 (20º) / 21.5 (12º) | 23.3 (16º) / 31.6 (31º) |
-| Yds netas/intento de pase | 6.2 (17º) | 5.6 (22º) |
-| Yds/acarreo | 3.9 (23º) | 4.5 (9º) |
-| % en 3ª oportunidad | 33% (26º) | 34% (23º) |
-| % de TD en zona roja | 50% (25º) | 64% (9º) |
+| Puntos a favor / en contra | 22.0 (19º) / 21.5 (12º) | 23.3 (15º) / 31.6 (31º) |
+| Yds netas/intento de pase | 6.2 (18º) | 5.6 (22º) |
+| Yds/acarreo | 3.9 (23º) | 4.5 (8º) |
+| % en 3ª oportunidad | 33% (26º) | 34% (24º) |
+| % de TD en zona roja | 50% (25º) | 64% (10º) |
 | Diferencial de balones | +0.7/partido (3º) | -0.1/partido (21º) |
-| Capturas recibidas | 2.5/partido (19º) | 2.3/partido (15º) |
-| Capturas (defensiva) | 1.8/partido (27º) | 1.9/partido (26º) |
-| Jugadas/partido | 63.5 (10º) | 61.6 (15º) |
+| Capturas recibidas | 2.5/partido (18º) | 2.3/partido (15º) |
+| Capturas (defensiva) | 1.8/partido (28º) | 1.9/partido (27º) |
+| Jugadas/partido | 63.5 (11º) | 61.6 (15º) |
 
 **WSH últimos 5:** G 27-17 @ ARI (-7 ✓, A) · G 22-20 vs CIN (+6 ✓, B) · G 24-21 @ NYG (+1.5 ✓, A) · P 13-20 vs LAR (+4.5 ✗, B) · G 27-10 vs PHI (-5.5 ✓, B)
 **TEN últimos 5:** P 20-37 @ JAX (+14.5 ✗, A) · P 30-51 @ DAL (+7.5 ✗, A) · P 23-40 vs JAX (+10.5 ✗, A) · P 36-43 @ CIN (+13.5 ✓, A) · P 24-27 vs CLE (+2.5 ✗, A)
@@ -899,18 +899,18 @@ _backfield: comité (Quinshon Judkins 63% de los toques) · top-2 de targets: 38
 | Jayden Daniels (QB, WSH) | 22.5 (22.5) | 32.7 pases (30.9) | 7.1 (7.0) | 25% (22%) | 98% | 🟢 TEN es 3º que más permite a QB (21.4); últ. 4: 1º (30.6); **con peso: 2º** |
 | Stefon Diggs (WR, WSH) | 14.6 (12.1) | 24% (23%) | 8.4 (6.9) | — (—) | 62% | 🟢 TEN es 1º que más permite a WR (43.1); últ. 4: 1º (56.0); **con peso: 2º** |
 | Chig Okonkwo (TE, WSH) | 10.7 (8.5) | 21% (18%) | 5.9 (7.0) | — (—) | 68% |  TEN es 15º que más permite a TE (12.9); últ. 4: 4º (16.5); **con peso: 4º** |
-| Jacory Croskey-Merritt (RB, WSH) 📈 *(se perdió 1 de los últimos 3)* | 9.6 (9.1) | 11% (7%) | 3.7 (4.7) | 45% (45%) | 42% |  TEN es 11º que más permite a RB (23.3); últ. 4: 10º (25.5); **con peso: 6º** |
+| Jacory Croskey-Merritt (RB, WSH) 📈 *(se perdió 1 de los últimos 3)* | 9.6 (9.1) | 11% (7%) | 3.7 (4.7) | 45% (45%) | 42% |  TEN es 11º que más permite a RB (23.3); últ. 4: 10º (25.5); **con peso: 7º** |
 | Treylon Burks (WR, WSH) **Cuestionable** | 9.0 (7.6) | 8% (11%) | 9.4 (10.3) | — (—) | 64% | 🟢 TEN es 1º que más permite a WR (43.1); últ. 4: 1º (56.0); **con peso: 2º** |
-| Austin Ekeler (RB, WSH) | 7.3 (6.5) | 12% (8%) | 3.5 (4.5) | 25% (23%) | 37% |  TEN es 11º que más permite a RB (23.3); últ. 4: 10º (25.5); **con peso: 6º** |
-| Rachaad White (RB, WSH) | 5.5 (4.6) | 4% (8%) | — (5.5) | 17% (25%) | 34% |  TEN es 11º que más permite a RB (23.3); últ. 4: 10º (25.5); **con peso: 6º** |
+| Austin Ekeler (RB, WSH) | 7.3 (6.5) | 12% (8%) | 3.5 (4.5) | 25% (23%) | 37% |  TEN es 11º que más permite a RB (23.3); últ. 4: 10º (25.5); **con peso: 7º** |
+| Rachaad White (RB, WSH) | 5.5 (4.6) | 4% (8%) | — (5.5) | 17% (25%) | 34% |  TEN es 11º que más permite a RB (23.3); últ. 4: 10º (25.5); **con peso: 7º** |
 | Van Jefferson (WR, WSH) | 5.4 (4.5) | 1% (5%) | — (6.4) | — (—) | 32% | 🟢 TEN es 1º que más permite a WR (43.1); últ. 4: 1º (56.0); **con peso: 2º** |
 | Cam Ward (QB, TEN) | 16.5 (16.5) | 35.0 pases (32.1) | 7.0 (6.3) | 16% (14%) | 100% | 🟢 WSH es 8º que más permite a QB (18.6); últ. 4: 20º (15.0); **con peso: 21º** |
-| Tony Pollard (RB, TEN) | 14.8 (13.3) | 15% (11%) | 5.5 (4.2) | 68% (70%) | 83% |  WSH es 20º que más permite a RB (20.8); últ. 4: 15º (23.2); **con peso: 13º** |
-| Carnell Tate (WR, TEN) *(se perdió 1 de los últimos 3)* | 13.3 (10.8) | 22% (25%) | 14.2 (9.4) | — (—) | 75% |  WSH es 18º que más permite a WR (30.9); últ. 4: 25º (26.4); **con peso: 26º** |
-| Chimere Dike (WR, TEN) 📈 ⬆️ | 8.9 (7.2) | 18% (10%) | 6.2 (7.4) | 4% (1%) | 89% |  WSH es 18º que más permite a WR (30.9); últ. 4: 25º (26.4); **con peso: 26º** |
-| Elic Ayomanor (WR, TEN) | 7.9 (6.7) | 17% (13%) | 7.9 (8.0) | — (—) | 62% |  WSH es 18º que más permite a WR (30.9); últ. 4: 25º (26.4); **con peso: 26º** |
+| Tony Pollard (RB, TEN) | 14.8 (13.3) | 15% (11%) | 5.5 (4.2) | 68% (70%) | 83% |  WSH es 20º que más permite a RB (20.8); últ. 4: 15º (23.2); **con peso: 12º** |
+| Carnell Tate (WR, TEN) *(se perdió 1 de los últimos 3)* | 13.3 (10.8) | 22% (25%) | 14.2 (9.4) | — (—) | 75% |  WSH es 19º que más permite a WR (30.9); últ. 4: 25º (26.4); **con peso: 26º** |
+| Chimere Dike (WR, TEN) 📈 ⬆️ | 8.9 (7.2) | 18% (10%) | 6.2 (7.4) | 4% (1%) | 89% |  WSH es 19º que más permite a WR (30.9); últ. 4: 25º (26.4); **con peso: 26º** |
+| Elic Ayomanor (WR, TEN) | 7.9 (6.7) | 17% (13%) | 7.9 (8.0) | — (—) | 62% |  WSH es 19º que más permite a WR (30.9); últ. 4: 25º (26.4); **con peso: 26º** |
 | Gunnar Helm (TE, TEN) | 5.5 (4.2) | 11% (11%) | 5.6 (6.0) | — (—) | 80% | 🟢 WSH es 1º que más permite a TE (20.2); últ. 4: 1º (19.4); **con peso: 2º** |
-| Calvin Ridley (WR, TEN) | 4.5 (3.7) | 7% (7%) | 11.0 (8.4) | — (—) | 27% |  WSH es 18º que más permite a WR (30.9); últ. 4: 25º (26.4); **con peso: 26º** |
+| Calvin Ridley (WR, TEN) | 4.5 (3.7) | 7% (7%) | 11.0 (8.4) | — (—) | 27% |  WSH es 19º que más permite a WR (30.9); últ. 4: 25º (26.4); **con peso: 26º** |
 
 **Uso por equipo** (últimos 3 del equipo · temporada entre paréntesis)
 
@@ -958,7 +958,7 @@ _backfield: un solo hombre (Tony Pollard 85% de los toques) · top-2 de targets:
 | Chig Okonkwo (TE)<br>*TE28 en PPR · TE22 PPR/partido · TE23 ½ PPR/partido* | 68% (68%) | 6.7 (5.7) · 4.0 (3.9) · 39.3 (39.7) | — | 4.0 (3.9) | 0 | 7.9 (7.6) | S12 vs ARI: 4-28 en 7 tgt · 74% snaps · 6.8 PPR<br>S11 vs CIN: 4-66 en 5 tgt · 72% snaps · 10.6 PPR<br>S10 vs NYG: 4-24 en 8 tgt · 59% snaps · 6.4 PPR |
 | Antonio Williams (WR) · Cuestionable<br>*WR42 en PPR · WR50 PPR/partido · WR50 ½ PPR/partido* | 80% (67%) | 5.7 (5.1) · 5.0 (3.7) · 65.3 (43.6) | — | 5.0 (3.7) | 2 (0 carrera, 2 recepción) | 13.5 (9.2) | S12 vs ARI: 4-32 en 4 tgt · 70% snaps · 7.2 PPR<br>S11 vs CIN: 9-122 en 11 tgt · 84% snaps · 21.2 PPR<br>S10 vs NYG: 2-42-1 en 2 tgt · 86% snaps · 12.2 PPR |
 
-*Calendario del resto de WSH* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 17º neutral (27º) · RB 22º difícil (27º) · WR 3º muy fácil (18º) · TE 30º muy difícil (29º)
+*Calendario del resto de WSH* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 17º neutral (27º) · RB 22º difícil (27º) · WR 3º muy fácil (19º) · TE 31º muy difícil (28º)
 
 *TEN*
 
@@ -972,7 +972,7 @@ _backfield: un solo hombre (Tony Pollard 85% de los toques) · top-2 de targets:
 | Elic Ayomanor (WR)<br>*WR64 en PPR · WR75 PPR/partido · WR75 ½ PPR/partido* | 62% (64%) | 5.7 (3.9) · 3.3 (2.1) · 44.7 (31.4) | — | 3.3 (2.1) | 2 (0 carrera, 2 recepción) | 9.8 (6.3) | S12 vs JAX: 2-28-1 en 4 tgt · 44% snaps · 10.8 PPR<br>S11 vs DAL: 3-27 en 3 tgt · 54% snaps · 5.7 PPR<br>S10 vs JAX: 5-79 en 10 tgt · 95% snaps · 12.9 PPR |
 | Gunnar Helm (TE)<br>*TE35 en PPR · TE35 PPR/partido · TE37 ½ PPR/partido* | 80% (77%) | 3.7 (3.4) · 3.0 (2.4) · 20.7 (20.2) | — | 3.0 (2.4) | 0 | 5.1 (4.7) | S12 vs JAX: 3-25 en 4 tgt · 86% snaps · 5.5 PPR<br>S11 vs DAL: 2-14 en 3 tgt · 71% snaps · 3.4 PPR<br>S10 vs JAX: 4-23 en 4 tgt · 82% snaps · 6.3 PPR |
 
-*Calendario del resto de TEN* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 4º muy fácil (11º) · RB 10º fácil (7º) · WR 11º fácil (16º) · TE 3º muy fácil (11º)
+*Calendario del resto de TEN* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 4º muy fácil (11º) · RB 10º fácil (7º) · WR 13º neutral (16º) · TE 3º muy fácil (13º)
 
 
 *DST WSH:* 2.0 capturas, 1.7 balones recuperados, 23.6 pts permitidos por partido · ofensiva de TEN: 22 capturas recibidas, 14 balones perdidos, total implícito 21.5
@@ -986,7 +986,7 @@ _backfield: un solo hombre (Tony Pollard 85% de los toques) · top-2 de targets:
 
 **Línea:** GB -7 (abrió GB -4.5) · total 44.5 (abrió 45.5) · ML NO +266 / GB -329
 **Totales implícitos:** NO 18.8 · GB 25.8
-**Chequeo de línea (margen del local):** mercado NO -7.0 · SRS NO -2.5 · FPI NO -4.8 — 🚩 los dos modelos se inclinan por **NO** (SRS +4.5, FPI +2.2 vs mercado, pts de margen del local)
+**Chequeo de línea (margen del local):** mercado NO -7.0 · SRS NO -2.4 · FPI NO -4.8 — 🚩 los dos modelos se inclinan por **NO** (SRS +4.6, FPI +2.2 vs mercado, pts de margen del local)
 **Prob. de victoria:** mercado NO 26% · FPI NO 36%
 **Chequeo del total:** modelo PF/PA 44.8 vs 44.5 (inclinación a altas por 0.3 — ruido)
 
@@ -996,7 +996,7 @@ _backfield: un solo hombre (Tony Pollard 85% de los toques) · top-2 de targets:
 | ATS (de favorito / de no favorito) | 6-5 (2-3 / 4-2) | 4-6-1 (1-3 / 3-3-1) |
 | Altas/Bajas | 3-8 | 5-6 |
 | Margen prom. · cobertura prom. | -0.7 · -0.9 | -4.7 · -1.6 |
-| Rating SRS | +1.0 (15º) | -3.0 (23º) |
+| Rating SRS | +0.9 (14º) | -2.9 (23º) |
 | Puntos a favor / en contra | 21.7 (21º) / 22.5 (16º) | 20.4 (22º) / 25.1 (23º) |
 | Yds netas/intento de pase | 6.8 (10º) | 5.3 (25º) |
 | Yds/acarreo | 3.1 (31º) | 3.7 (27º) |
@@ -1014,10 +1014,10 @@ _backfield: un solo hombre (Tony Pollard 85% de los toques) · top-2 de targets:
 |---|---|---|
 | Récord (local / visita) | 2-2 | 1-3 |
 | Margen prom. · cobertura prom. | -1.8 | -5.0 |
-| Puntos a favor / en contra | 23.8 (16º) / 25.5 (22º) | 15.5 (29º) / 20.5 (12º) |
+| Puntos a favor / en contra | 23.8 (15º) / 25.5 (23º) | 15.5 (29º) / 20.5 (11º) |
 | Yds netas/intento de pase | 7.1 (7º) | 4.9 (28º) |
-| Yds/acarreo | 3.4 (28º) | 4.0 (17º) |
-| % en 3ª oportunidad | 39% (15º) | 42% (9º) |
+| Yds/acarreo | 3.4 (28º) | 4.0 (18º) |
+| % en 3ª oportunidad | 39% (14º) | 42% (9º) |
 | % de TD en zona roja | 80% (3º) | 46% (23º) |
 | Diferencial de balones | -2 (25º) | -5 (29º) |
 | Capturas recibidas | 12 (21º) | 16 (28º) |
@@ -1028,15 +1028,15 @@ _backfield: un solo hombre (Tony Pollard 85% de los toques) · top-2 de targets:
 
 | | **GB** | **NO** |
 |---|---|---|
-| Puntos a favor / en contra | 23.1 (17º) / 23.0 (20º) | 18.6 (27º) / 21.9 (15º) |
-| Yds netas/intento de pase | 7.2 (7º) | 5.2 (26º) |
-| Yds/acarreo | 3.1 (31º) | 3.4 (30º) |
+| Puntos a favor / en contra | 23.1 (16º) / 22.9 (20º) | 18.8 (27º) / 21.7 (14º) |
+| Yds netas/intento de pase | 7.2 (7º) | 5.3 (26º) |
+| Yds/acarreo | 3.1 (32º) | 3.4 (30º) |
 | % en 3ª oportunidad | 36% (16º) | 42% (9º) |
-| % de TD en zona roja | 60% (13º) | 67% (6º) |
+| % de TD en zona roja | 60% (13º) | 68% (6º) |
 | Diferencial de balones | +0.1/partido (15º) | -0.9/partido (30º) |
-| Capturas recibidas | 2.2/partido (14º) | 3.1/partido (26º) |
+| Capturas recibidas | 2.1/partido (14º) | 3.0/partido (26º) |
 | Capturas (defensiva) | 3.1/partido (4º) | 2.6/partido (13º) |
-| Jugadas/partido | 59.8 (23º) | 67.8 (1º) |
+| Jugadas/partido | 59.7 (23º) | 67.7 (1º) |
 
 **GB últimos 5:** P 13-26 @ LAR (+2.5 ✗, B) · P 10-30 vs MIN (-2.5 ✗, B) · G 45-27 @ NE (+3.5 ✓, A) · G 27-19 vs CAR (-3.5 ✓, B) · P 17-20 @ DET (+3.5 ✓, B)
 **NO últimos 5:** P 9-19 @ CIN (+10 P, B) · P 13-21 @ CHI (+12.5 ✓, B) · P 17-20 vs CAR (+1.5 ✗, B) · G 23-22 vs CLE (-4.5 ✗, A) · P 10-16 vs PIT (+3 ✗, B)
@@ -1078,17 +1078,17 @@ _backfield: un solo hombre (Tony Pollard 85% de los toques) · top-2 de targets:
 | Jordan Love (QB, GB) | 20.5 (20.5) | 28.3 pases (36.1) | 9.3 (7.6) | 5% (6%) | 93% |  NO es 16º que más permite a QB (17.2); últ. 4: 16º (16.3); **con peso: 22º** |
 | Christian Watson (WR, GB) **Fuera** | 17.3 (15.0) | 20% (21%) | 16.1 (11.8) | — (—) | 74% | 🔴 NO es 26º que más permite a WR (27.4); últ. 4: 28º (23.5); **con peso: 32º** |
 | Matthew Golden (WR, GB) | 17.1 (14.5) | 28% (27%) | 11.4 (8.4) | — (0%) | 80% | 🔴 NO es 26º que más permite a WR (27.4); últ. 4: 28º (23.5); **con peso: 32º** |
-| Josh Jacobs (RB, GB) **Fuera** *(se perdió 2 de los últimos 3)* | 14.3 (13.0) | — (12%) | — (5.2) | 12% (47%) | 15% | 🟢 NO es 3º que más permite a RB (26.1); últ. 4: 24º (19.5); **con peso: 21º** |
-| Tucker Kraft (TE, GB) | 11.6 (9.4) | 14% (16%) | 3.7 (6.5) | 3% (2%) | 90% | 🟢 NO es 6º que más permite a TE (15.4); últ. 4: 12º (12.8); **con peso: 19º** |
+| Josh Jacobs (RB, GB) **Fuera** *(se perdió 2 de los últimos 3)* | 14.3 (13.0) | — (12%) | — (5.2) | 12% (47%) | 15% | 🟢 NO es 3º que más permite a RB (26.1); últ. 4: 25º (19.5); **con peso: 22º** |
+| Tucker Kraft (TE, GB) | 11.6 (9.4) | 14% (16%) | 3.7 (6.5) | 3% (2%) | 90% | 🟢 NO es 6º que más permite a TE (15.4); últ. 4: 13º (12.8); **con peso: 20º** |
 | Savion Williams (WR, GB) | 4.3 (3.5) | 11% (9%) | 6.1 (7.7) | 8% (7%) | 52% | 🔴 NO es 26º que más permite a WR (27.4); últ. 4: 28º (23.5); **con peso: 32º** |
-| MarShawn Lloyd (RB, GB) ⬇️ *(se perdió 1 de los últimos 3)* | 3.4 (3.0) | 7% (6%) | — (5.3) | 16% (31%) | 17% | 🟢 NO es 3º que más permite a RB (26.1); últ. 4: 24º (19.5); **con peso: 21º** |
-| Tyler Shough (QB, NO) **Cuestionable** | 14.4 (14.4) | 38.3 pases (38.5) | 5.6 (6.2) | 18% (17%) | 97% | 🔴 GB es 28º que más permite a QB (14.0); últ. 4: 25º (13.6); **con peso: 24º** |
+| MarShawn Lloyd (RB, GB) ⬇️ *(se perdió 1 de los últimos 3)* | 3.4 (3.0) | 7% (6%) | — (5.3) | 16% (31%) | 17% | 🟢 NO es 3º que más permite a RB (26.1); últ. 4: 25º (19.5); **con peso: 22º** |
+| Tyler Shough (QB, NO) **Cuestionable** | 14.4 (14.4) | 38.3 pases (38.5) | 5.6 (6.2) | 18% (17%) | 97% | 🔴 GB es 28º que más permite a QB (14.0); últ. 4: 26º (13.6); **con peso: 25º** |
 | Chris Olave (WR, NO) | 14.4 (11.7) | 27% (28%) | 8.7 (8.8) | — (—) | 88% | 🟢 GB es 6º que más permite a WR (34.0); últ. 4: 13º (30.9); **con peso: 11º** |
 | Jordyn Tyson (WR, NO) | 10.5 (8.1) | 20% (19%) | 5.6 (5.7) | 1% (1%) | 67% | 🟢 GB es 6º que más permite a WR (34.0); últ. 4: 13º (30.9); **con peso: 11º** |
-| Travis Etienne Jr. (RB, NO) | 9.7 (8.8) | 10% (10%) | 3.8 (3.9) | 52% (44%) | 39% | 🟢 GB es 2º que más permite a RB (26.4); últ. 4: 2º (28.8); **con peso: 2º** |
+| Travis Etienne Jr. (RB, NO) | 9.7 (8.8) | 10% (10%) | 3.8 (3.9) | 52% (44%) | 39% | 🟢 GB es 2º que más permite a RB (26.4); últ. 4: 3º (28.8); **con peso: 4º** |
 | Juwan Johnson (TE, NO) **Fuera** ⬇️ *(se perdió 1 de los últimos 3)* | 8.5 (6.9) | 6% (12%) | — (7.4) | — (—) | 52% | 🔴 GB es 30º que más permite a TE (9.9); últ. 4: 17º (11.5); **con peso: 30º** |
 | Devaughn Vele (WR, NO) 📈 | 5.4 (4.3) | 15% (17%) | 6.9 (7.0) | — (—) | 89% | 🟢 GB es 6º que más permite a WR (34.0); últ. 4: 13º (30.9); **con peso: 11º** |
-| Alvin Kamara (RB, NO) ⬇️ | 4.6 (3.9) | 7% (11%) | 3.0 (4.5) | 4% (20%) | 18% | 🟢 GB es 2º que más permite a RB (26.4); últ. 4: 2º (28.8); **con peso: 2º** |
+| Alvin Kamara (RB, NO) ⬇️ | 4.6 (3.9) | 7% (11%) | 3.0 (4.5) | 4% (20%) | 18% | 🟢 GB es 2º que más permite a RB (26.4); últ. 4: 3º (28.8); **con peso: 4º** |
 | Noah Fant (TE, NO) | 3.6 (2.9) | 9% (8%) | 2.8 (4.4) | — (—) | 66% | 🔴 GB es 30º que más permite a TE (9.9); últ. 4: 17º (11.5); **con peso: 30º** |
 
 **Uso por equipo** (últimos 3 del equipo · temporada entre paréntesis)
@@ -1138,7 +1138,7 @@ _backfield: reparto claro (Travis Etienne Jr. 62% de los toques) · top-2 de tar
 | Tucker Kraft (TE)<br>*TE13 en PPR · TE15 PPR/partido · TE15 ½ PPR/partido* | 90% (84%) | 4.0 (5.5) · 1.7 (3.6) · 14.7 (35.8) | — | 2.3 (4.0) | 3 (0 carrera, 3 recepción) | 2.7 (8.8) | S12 vs LAR: 3-24 en 5 tgt · 98% snaps · 3.4 PPR<br>S10 vs MIN: 1-19 en 4 tgt · 95% snaps · 2.9 PPR<br>S9 vs NE: 1-1 en 3 tgt · 82% snaps · 1.9 PPR |
 | Savion Williams (WR)<br>*WR98 en PPR · WR71 PPR/partido · WR71 ½ PPR/partido* | 52% (54%) | 3.0 (3.0) · 2.0 (2.3) · 18.3 (23.2) | 1.7 (1.7) · 10.3 (10.3) · 6.2 (6.2) | 3.7 (4.0) | 1 (0 carrera, 1 recepción) | 6.9 (6.7) | S12 vs LAR: 2-18 carrera, 1-3 en 3 tgt · 76% snaps · 3.1 PPR<br>S10 vs MIN: 2-27 en 2 tgt · 36% snaps · 4.7 PPR<br>S9 vs NE: 3-25-1 en 4 tgt · 48% snaps · 12.8 PPR |
 
-*Calendario del resto de GB* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 21º difícil (15º) · RB 7º fácil (10º) · WR 29º muy difícil (22º) · TE 18º neutral (23º)
+*Calendario del resto de GB* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 21º difícil (15º) · RB 7º fácil (10º) · WR 29º muy difícil (22º) · TE 18º neutral (22º)
 
 *NO*
 
@@ -1151,7 +1151,7 @@ _backfield: reparto claro (Travis Etienne Jr. 62% de los toques) · top-2 de tar
 | Jordyn Tyson (WR)<br>*WR107 en PPR · pocos partidos PPR/partido · pocos partidos ½ PPR/partido* | 67% (56%) | 7.3 (6.8) · 5.0 (4.8) · 41.3 (38.5) | — | 5.3 (5.0) | 0 | 9.3 (8.2) | S12 vs CIN: 3-38 en 7 tgt · 82% snaps · 6.8 PPR<br>S11 vs CHI: 1-6 en 2 tgt · 50% snaps · 2.0 PPR<br>S10 vs CAR: 11-80 en 13 tgt · 71% snaps · 19.0 PPR |
 | Devaughn Vele (WR)<br>*WR26 en PPR · WR30 PPR/partido · WR33 ½ PPR/partido* | 89% (91%) | 5.7 (6.3) · 4.0 (4.3) · 39.0 (43.8) | — | 4.0 (4.3) | 4 (0 carrera, 4 recepción) | 9.9 (10.8) | S12 vs CIN: 3-27-1 en 8 tgt · 90% snaps · 11.7 PPR<br>S11 vs CHI: 7-76 en 7 tgt · 89% snaps · 14.6 PPR<br>S10 vs CAR: 2-14 en 2 tgt · 87% snaps · 3.4 PPR |
 
-*Calendario del resto de NO* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 19º neutral (8º) · RB 4º muy fácil (16º) · WR 7º fácil (9º) · TE 15º neutral (6º)
+*Calendario del resto de NO* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 18º neutral (8º) · RB 2º muy fácil (15º) · WR 4º muy fácil (9º) · TE 11º fácil (6º)
 
 
 *DST GB:* 2.7 capturas, 1.9 balones recuperados, 22.5 pts permitidos por partido · ofensiva de NO: 31 capturas recibidas, 20 balones perdidos, total implícito 18.8
@@ -1175,8 +1175,8 @@ _backfield: reparto claro (Travis Etienne Jr. 62% de los toques) · top-2 de tar
 | ATS (de favorito / de no favorito) | 8-3 (6-3 / 2-0) | 7-4 (2-2 / 5-2) |
 | Altas/Bajas | 5-6 | 7-4 |
 | Margen prom. · cobertura prom. | +10.3 · +6.2 | +1.5 · +3.3 |
-| Rating SRS | +7.3 (1º) | -0.8 (18º) |
-| Puntos a favor / en contra | 30.5 (2º) / 20.3 (8º) | 23.6 (13º) / 22.2 (14º) |
+| Rating SRS | +7.3 (1º) | -0.8 (19º) |
+| Puntos a favor / en contra | 30.5 (2º) / 20.3 (8º) | 23.6 (13º) / 22.2 (13º) |
 | Yds netas/intento de pase | 8.1 (1º) | 6.2 (18º) |
 | Yds/acarreo | 4.7 (6º) | 3.9 (24º) |
 | % en 3ª oportunidad | 50% (1º) | 37% (19º) |
@@ -1193,29 +1193,29 @@ _backfield: reparto claro (Travis Etienne Jr. 62% de los toques) · top-2 de tar
 |---|---|---|
 | Récord (local / visita) | 4-0 | 3-1 |
 | Margen prom. · cobertura prom. | +13.8 | +3.5 |
-| Puntos a favor / en contra | 34.8 (2º) / 21.0 (15º) | 24.2 (12º) / 20.8 (14º) |
-| Yds netas/intento de pase | 8.7 (1º) | 6.3 (13º) |
+| Puntos a favor / en contra | 34.8 (2º) / 21.0 (14º) | 24.2 (12º) / 20.8 (13º) |
+| Yds netas/intento de pase | 8.7 (1º) | 6.3 (14º) |
 | Yds/acarreo | 4.8 (5º) | 3.7 (25º) |
 | % en 3ª oportunidad | 51% (1º) | 28% (30º) |
 | % de TD en zona roja | 73% (5º) | 55% (17º) |
-| Diferencial de balones | +9 (2º) | +1 (15º) |
+| Diferencial de balones | +9 (1º) | +1 (15º) |
 | Capturas recibidas | 8 (11º) | 12 (23º) |
-| Capturas (defensiva) | 11 (17º) | 11 (19º) |
+| Capturas (defensiva) | 11 (18º) | 11 (20º) |
 | Jugadas/partido | 61.8 (17º) | 61.8 (18º) |
 
 **Con peso y ajustado por rival** (últimos 4 y temporada, cada partido contra lo que ese rival suele permitir; el peso de los últimos 4 depende de qué tan estable es el stat)
 
 | | **SF** | **NYG** |
 |---|---|---|
-| Puntos a favor / en contra | 32.9 (1º) / 20.7 (10º) | 22.7 (18º) / 21.8 (14º) |
+| Puntos a favor / en contra | 32.9 (1º) / 20.8 (9º) | 22.8 (17º) / 21.8 (15º) |
 | Yds netas/intento de pase | 8.6 (1º) | 6.0 (20º) |
 | Yds/acarreo | 4.7 (4º) | 3.8 (24º) |
 | % en 3ª oportunidad | 52% (1º) | 33% (27º) |
 | % de TD en zona roja | 77% (2º) | 57% (18º) |
-| Diferencial de balones | +0.8/partido (2º) | +0.1/partido (16º) |
+| Diferencial de balones | +0.8/partido (1º) | +0.1/partido (16º) |
 | Capturas recibidas | 1.4/partido (2º) | 3.2/partido (28º) |
-| Capturas (defensiva) | 2.2/partido (19º) | 2.2/partido (20º) |
-| Jugadas/partido | 61.3 (17º) | 62.6 (11º) |
+| Capturas (defensiva) | 2.2/partido (20º) | 2.2/partido (21º) |
+| Jugadas/partido | 61.3 (17º) | 62.6 (12º) |
 
 **SF últimos 5:** G 20-17 vs SEA (-2.5 ✓, B) · G 35-10 vs MIN (-3.5 ✓, B) · G 46-40 @ DAL (-3.5 ✓, A) · G 38-17 vs LV (-8.5 ✓, A) · P 20-29 @ ATL (-2.5 ✗, B)
 **NYG últimos 5:** G 34-30 @ IND (-6 ✗, A) · G 23-18 vs JAX (+6 ✓, B) · P 21-24 vs WSH (-1.5 ✗, A) · G 19-11 @ PHI (-3 ✓, B) · G 27-21 @ HOU (+10 ✓, A)
@@ -1254,18 +1254,18 @@ _backfield: reparto claro (Travis Etienne Jr. 62% de los toques) · top-2 de tar
 
 | Jugador | Proy. PPR (half) | % targets últ. 3 (temp.) · QB: pases/partido | Yds/pase (QB) · yds/target últ. 3 (temp.) | % acarreos últ. 3 (temp.) | % snaps últ. 3 | Enfrentamiento |
 |---|---|---|---|---|---|---|
-| Christian McCaffrey (RB, SF) | 20.3 (18.4) | 15% (19%) | 15.4 (8.1) | 47% (45%) | 70% | 🔴 NYG es 26º que más permite a RB (19.8); últ. 4: 23º (19.7); **con peso: 19º** |
+| Christian McCaffrey (RB, SF) | 20.3 (18.4) | 15% (19%) | 15.4 (8.1) | 47% (45%) | 70% | 🔴 NYG es 26º que más permite a RB (19.8); últ. 4: 24º (19.7); **con peso: 18º** |
 | Brock Purdy (QB, SF) **Fuera** ⬇️ *(se perdió 1 de los últimos 3)* | 19.9 (19.9) | 27.0 pases (29.0) | 11.9 (9.0) | 4% (14%) | 95% | 🟢 NYG es 7º que más permite a QB (19.3); últ. 4: 13º (17.3); **con peso: 4º** |
-| Mike Evans (WR, SF) *(se perdió 1 de los últimos 3)* | 14.7 (12.7) | 25% (25%) | 9.9 (10.5) | — (—) | 56% |  NYG es 20º que más permite a WR (30.5); últ. 4: 16º (29.0); **con peso: 23º** |
-| George Kittle (TE, SF) | 13.2 (11.0) | 23% (24%) | 8.2 (8.8) | — (—) | 87% |  NYG es 18º que más permite a TE (12.2); últ. 4: 15º (11.9); **con peso: 7º** |
-| Deebo Samuel Sr. (WR, SF) **Cuestionable** | 8.8 (7.4) | 17% (16%) | 9.2 (9.8) | 12% (9%) | 62% |  NYG es 20º que más permite a WR (30.5); últ. 4: 16º (29.0); **con peso: 23º** |
-| Keenan Allen (WR, SF) | 6.1 (4.9) | 16% (21%) | 8.0 (6.4) | — (—) | 52% |  NYG es 20º que más permite a WR (30.5); últ. 4: 16º (29.0); **con peso: 23º** |
-| Kaelon Black (RB, SF) | 5.3 (5.0) | 3% (3%) | — (2.7) | 25% (28%) | 28% | 🔴 NYG es 26º que más permite a RB (19.8); últ. 4: 23º (19.7); **con peso: 19º** |
+| Mike Evans (WR, SF) *(se perdió 1 de los últimos 3)* | 14.7 (12.7) | 25% (25%) | 9.9 (10.5) | — (—) | 56% |  NYG es 21º que más permite a WR (30.5); últ. 4: 16º (29.0); **con peso: 23º** |
+| George Kittle (TE, SF) | 13.2 (11.0) | 23% (24%) | 8.2 (8.8) | — (—) | 87% |  NYG es 19º que más permite a TE (12.2); últ. 4: 15º (11.9); **con peso: 8º** |
+| Deebo Samuel Sr. (WR, SF) **Cuestionable** | 8.8 (7.4) | 17% (16%) | 9.2 (9.8) | 12% (9%) | 62% |  NYG es 21º que más permite a WR (30.5); últ. 4: 16º (29.0); **con peso: 23º** |
+| Keenan Allen (WR, SF) | 6.1 (4.9) | 16% (21%) | 8.0 (6.4) | — (—) | 52% |  NYG es 21º que más permite a WR (30.5); últ. 4: 16º (29.0); **con peso: 23º** |
+| Kaelon Black (RB, SF) | 5.3 (5.0) | 3% (3%) | — (2.7) | 25% (28%) | 28% | 🔴 NYG es 26º que más permite a RB (19.8); últ. 4: 24º (19.7); **con peso: 18º** |
 | Malik Nabers (WR, NYG) | 15.3 (12.3) | 27% (29%) | 7.0 (8.0) | — (—) | 77% | 🟢 SF es 5º que más permite a WR (34.4); últ. 4: 4º (44.0); **con peso: 4º** |
 | J.J. McCarthy (QB, NYG) 📈 | 14.7 (14.7) | 32.0 pases (23.4) | 7.6 (8.3) | 20% (13%) | 94% |  SF es 19º que más permite a QB (17.0); últ. 4: 6º (19.4); **con peso: 6º** |
-| Isaiah Likely (TE, NYG) ⬇️ | 13.9 (11.3) | 17% (24%) | 12.0 (7.5) | — (—) | 81% |  SF es 17º que más permite a TE (12.2); últ. 4: 11º (12.8); **con peso: 13º** |
-| Cam Skattebo (RB, NYG) **Cuestionable** | 9.3 (8.5) | 12% (7%) | 6.2 (6.0) | 56% (51%) | 77% | 🔴 SF es 27º que más permite a RB (19.1); últ. 4: 31º (12.2); **con peso: 30º** |
-| Tyrone Tracy Jr. (RB, NYG) **Reserva** *(se perdió 3 de los últimos 3)* | 7.0 (6.4) | — (3%) | — (7.7) | — (9%) | — | 🔴 SF es 27º que más permite a RB (19.1); últ. 4: 31º (12.2); **con peso: 30º** |
+| Isaiah Likely (TE, NYG) ⬇️ | 13.9 (11.3) | 17% (24%) | 12.0 (7.5) | — (—) | 81% |  SF es 18º que más permite a TE (12.2); últ. 4: 11º (12.8); **con peso: 15º** |
+| Cam Skattebo (RB, NYG) **Cuestionable** | 9.3 (8.5) | 12% (7%) | 6.2 (6.0) | 56% (51%) | 77% | 🔴 SF es 28º que más permite a RB (19.1); últ. 4: 31º (12.2); **con peso: 30º** |
+| Tyrone Tracy Jr. (RB, NYG) **Reserva** *(se perdió 3 de los últimos 3)* | 7.0 (6.4) | — (3%) | — (7.7) | — (9%) | — | 🔴 SF es 28º que más permite a RB (19.1); últ. 4: 31º (12.2); **con peso: 30º** |
 | Malachi Fields (WR, NYG) 📈 | 6.1 (5.1) | 19% (15%) | 12.6 (9.7) | — (—) | 88% | 🟢 SF es 5º que más permite a WR (34.4); últ. 4: 4º (44.0); **con peso: 4º** |
 
 **Uso por equipo** (últimos 3 del equipo · temporada entre paréntesis)
@@ -1314,7 +1314,7 @@ _backfield: un solo hombre (Cam Skattebo 83% de los toques) · top-2 de targets:
 | Deebo Samuel Sr. (WR) · Cuestionable<br>*WR30 en PPR · WR21 PPR/partido · WR18 ½ PPR/partido* | 62% (59%) | 5.0 (4.4) · 4.0 (3.5) · 46.0 (43.0) | 3.3 (2.4) · 42.3 (25.6) · 12.7 (10.8) | 7.3 (5.9) | 5 (1 carrera, 4 recepción) | 16.8 (13.9) | S12 vs SEA: 5-22 carrera, 6-87 en 8 tgt · 66% snaps · 16.9 PPR<br>S11 vs MIN: 2-27 carrera, 3-20 en 4 tgt · 52% snaps · 7.7 PPR<br>S10 vs DAL: 3-78-1 carrera, 3-31-1 en 3 tgt · 68% snaps · 25.9 PPR |
 | Keenan Allen (WR)<br>*WR38 en PPR · WR47 PPR/partido · WR55 ½ PPR/partido* | 52% (57%) | 4.7 (6.5) · 3.3 (4.5) · 37.3 (42.1) | — | 3.3 (4.5) | 1 (0 carrera, 1 recepción) | 7.1 (9.3) | S12 vs SEA: 2-13 en 3 tgt · 53% snaps · 3.3 PPR<br>S11 vs MIN: 3-38 en 4 tgt · 57% snaps · 6.8 PPR<br>S10 vs DAL: 5-61 en 7 tgt · 48% snaps · 11.1 PPR |
 
-*Calendario del resto de SF* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 18º neutral (25º) · RB 29º muy difícil (21º) · WR 26º difícil (12º) · TE 25º difícil (21º)
+*Calendario del resto de SF* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 19º neutral (25º) · RB 31º muy difícil (22º) · WR 26º difícil (13º) · TE 27º muy difícil (21º)
 
 *NYG*
 
@@ -1328,7 +1328,7 @@ _backfield: un solo hombre (Cam Skattebo 83% de los toques) · top-2 de targets:
 | Isaiah Likely (TE)<br>*TE2 en PPR · TE3 PPR/partido · TE3 ½ PPR/partido* | 81% (77%) | 5.3 (7.7) · 3.7 (5.2) · 64.0 (58.2) | — | 3.7 (5.2) | 7 (0 carrera, 7 recepción) | 12.1 (15.0) | S12 vs IND: 1-30 en 2 tgt · 79% snaps · 4.0 PPR<br>S11 vs JAX: 1-35 en 3 tgt · 76% snaps · 4.5 PPR<br>S10 vs WAS: 9-127-1 en 11 tgt · 88% snaps · 27.7 PPR |
 | Darnell Mooney (WR)<br>*WR104 en PPR · WR105 PPR/partido · WR105 ½ PPR/partido* | 64% (57%) | 3.7 (3.3) · 1.0 (1.4) · 2.0 (15.7) | — | 1.3 (1.8) | 0 | 1.3 (3.2) | S12 vs IND: 1--2 en 1 tgt · 50% snaps · 1.2 PPR<br>S11 vs JAX: 0-0 en 5 tgt · 69% snaps · 0.0 PPR<br>S10 vs WAS: 2-8 en 5 tgt · 71% snaps · 2.8 PPR |
 
-*Calendario del resto de NYG* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 12º fácil (4º) · RB 25º difícil (13º) · WR 10º fácil (4º) · TE 11º fácil (8º)
+*Calendario del resto de NYG* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 12º fácil (4º) · RB 25º difícil (13º) · WR 8º fácil (5º) · TE 13º neutral (8º)
 
 
 *DST SF:* 2.4 capturas, 1.5 balones recuperados, 20.3 pts permitidos por partido · ofensiva de NYG: 33 capturas recibidas, 16 balones perdidos, total implícito 19.8
@@ -1341,17 +1341,17 @@ _backfield: un solo hombre (Cam Skattebo 83% de los toques) · top-2 de targets:
 *Raymond James Stadium · pasto · 29°C · despejado · viento 16 km/h*
 
 **Línea:** — · total —
-**Chequeo de línea (margen del local):** SRS TB +10.7 · FPI TB +10.5
+**Chequeo de línea (margen del local):** SRS TB +9.2 · FPI TB +10.5
 **Prob. de victoria:** FPI TB 78%
 
 | | **LAC** | **TB** |
 |---|---|---|
-| Récord (local / visita) | 1-10 (0-6 / 1-4) | 3-7 (1-4 / 2-3) |
-| ATS (de favorito / de no favorito) | 1-9-1 (0-3 / 1-6-1) | 4-6 (1-2 / 3-4) |
-| Altas/Bajas | 5-6 | 6-4 |
-| Margen prom. · cobertura prom. | -11.2 · -9.0 | +1.4 · +3.2 |
-| Rating SRS | -7.6 (31º) | +1.6 (13º) |
-| Puntos a favor / en contra | 16.2 (31º) / 27.4 (27º) | 22.3 (15º) / 20.9 (10º) |
+| Récord (local / visita) | 1-10 (0-6 / 1-4) | 3-8 (1-4 / 2-3) |
+| ATS (de favorito / de no favorito) | 1-9-1 (0-3 / 1-6-1) | 4-7 (1-3 / 3-4) |
+| Altas/Bajas | 5-6 | 7-4 |
+| Margen prom. · cobertura prom. | -11.2 · -9.0 | -0.4 · +1.0 |
+| Rating SRS | -7.6 (31º) | +0.2 (16º) |
+| Puntos a favor / en contra | 16.2 (31º) / 27.4 (27º) | 22.1 (16º) / 22.5 (15º) |
 | Yds netas/intento de pase | 5.1 (28º) | 4.7 (32º) |
 | Yds/acarreo | 4.3 (14º) | 5.0 (1º) |
 | % en 3ª oportunidad | 34% (29º) | 38% (15º) |
@@ -1366,34 +1366,34 @@ _backfield: un solo hombre (Cam Skattebo 83% de los toques) · top-2 de targets:
 
 | | **LAC** | **TB** |
 |---|---|---|
-| Récord (local / visita) | 1-3 | 2-2 |
-| Margen prom. · cobertura prom. | -11.8 | +8.2 |
-| Puntos a favor / en contra | 19.8 (23º) / 31.5 (30º) | 26.0 (11º) / 17.8 (7º) |
-| Yds netas/intento de pase | 4.8 (29º) | 5.0 (27º) |
-| Yds/acarreo | 4.7 (6º) | 5.1 (2º) |
-| % en 3ª oportunidad | 33% (25º) | 41% (11º) |
-| % de TD en zona roja | 55% (16º) | 53% (18º) |
-| Diferencial de balones | -1 (22º) | +10 (1º) |
-| Capturas recibidas | 18 (30º) | 9 (14º) |
-| Capturas (defensiva) | 6 (29º) | 7 (25º) |
-| Jugadas/partido | 62.0 (16º) | 62.2 (15º) |
+| Récord (local / visita) | 1-3 | 1-3 |
+| Margen prom. · cobertura prom. | -11.8 | -3.8 |
+| Puntos a favor / en contra | 19.8 (23º) / 31.5 (30º) | 20.2 (20º) / 24.0 (18º) |
+| Yds netas/intento de pase | 4.8 (29º) | 5.1 (27º) |
+| Yds/acarreo | 4.7 (6º) | 5.7 (1º) |
+| % en 3ª oportunidad | 33% (25º) | 39% (16º) |
+| % de TD en zona roja | 55% (16º) | 50% (19º) |
+| Diferencial de balones | -1 (22º) | +5 (2º) |
+| Capturas recibidas | 18 (30º) | 15 (27º) |
+| Capturas (defensiva) | 6 (28º) | 4 (31º) |
+| Jugadas/partido | 62.0 (16º) | 64.5 (9º) |
 
 **Con peso y ajustado por rival** (últimos 4 y temporada, cada partido contra lo que ese rival suele permitir; el peso de los últimos 4 depende de qué tan estable es el stat)
 
 | | **LAC** | **TB** |
 |---|---|---|
-| Puntos a favor / en contra | 17.0 (29º) / 29.2 (30º) | 23.5 (14º) / 17.9 (6º) |
+| Puntos a favor / en contra | 17.0 (29º) / 29.2 (30º) | 21.0 (20º) / 21.2 (11º) |
 | Yds netas/intento de pase | 4.9 (29º) | 4.9 (31º) |
-| Yds/acarreo | 4.5 (6º) | 4.7 (5º) |
-| % en 3ª oportunidad | 35% (20º) | 39% (10º) |
+| Yds/acarreo | 4.6 (6º) | 4.9 (2º) |
+| % en 3ª oportunidad | 35% (20º) | 38% (13º) |
 | % de TD en zona roja | 54% (21º) | 49% (26º) |
-| Diferencial de balones | -0.7/partido (29º) | +1.0/partido (1º) |
-| Capturas recibidas | 3.7/partido (30º) | 2.5/partido (18º) |
-| Capturas (defensiva) | 1.7/partido (31º) | 1.7/partido (30º) |
-| Jugadas/partido | 61.8 (14º) | 62.3 (13º) |
+| Diferencial de balones | -0.7/partido (29º) | +0.7/partido (2º) |
+| Capturas recibidas | 3.7/partido (30º) | 3.1/partido (27º) |
+| Capturas (defensiva) | 1.7/partido (31º) | 1.4/partido (32º) |
+| Jugadas/partido | 61.8 (14º) | 63.7 (10º) |
 
 **LAC últimos 5:** P 10-35 vs NE (+1.5 ✗, A) · P 24-27 vs NYJ (-3 ✗, A) · G 23-20 @ BAL (+3.5 ✓, A) · P 22-44 vs HOU (+5.5 ✗, A) · P 9-24 @ LAR (+6.5 ✗, B)
-**TB últimos 5:** P 21-31 @ DET (+4.5 ✗, A) · P 24-27 @ CHI (+6.5 ✓, A) · G 16-0 vs ATL (-2.5 ✓, B) · G 43-13 @ CAR (+3 ✓, A) · P 19-26 vs PIT (+2.5 ✗, A)
+**TB últimos 5:** P 20-38 vs CAR (-3 ✗, A) · P 21-31 @ DET (+4.5 ✗, A) · P 24-27 @ CHI (+6.5 ✓, A) · G 16-0 vs ATL (-2.5 ✓, B) · G 43-13 @ CAR (+3 ✓, A)
 
 **Coaches e historia** *(nflverse, desde 1999, incluye playoffs; ATS con líneas de cierre)*
 
@@ -1429,21 +1429,21 @@ _backfield: un solo hombre (Cam Skattebo 83% de los toques) · top-2 de targets:
 
 | Jugador | Proy. PPR (half) | % targets últ. 3 (temp.) · QB: pases/partido | Yds/pase (QB) · yds/target últ. 3 (temp.) | % acarreos últ. 3 (temp.) | % snaps últ. 3 | Enfrentamiento |
 |---|---|---|---|---|---|---|
-| Justin Herbert (QB, LAC) **Fuera** *(se perdió 1 de los últimos 3)* | 13.3 (13.3) | 19.5 pases (27.4) | 6.7 (6.8) | 23% (17%) | 100% | 🔴 TB es 26º que más permite a QB (14.7); últ. 4: 22º (14.7); **con peso: 25º** |
-| Ladd McConkey (WR, LAC) ⬆️ *(se perdió 1 de los últimos 3)* | 11.1 (9.3) | 27% (17%) | 5.4 (9.5) | — (—) | 77% |  TB es 17º que más permite a WR (30.9); últ. 4: 8º (34.3); **con peso: 15º** |
-| Omarion Hampton (RB, LAC) | 9.0 (8.2) | 7% (6%) | 4.6 (4.8) | 60% (50%) | 63% | 🔴 TB es 30º que más permite a RB (18.2); últ. 4: 26º (18.9); **con peso: 32º** |
-| Quentin Johnston (WR, LAC) | 7.2 (6.1) | 9% (13%) | 6.2 (8.2) | 1% (1%) | 74% |  TB es 17º que más permite a WR (30.9); últ. 4: 8º (34.3); **con peso: 15º** |
-| Kimani Vidal (RB, LAC) **Cuestionable** 📈 | 5.6 (4.9) | 12% (8%) | 6.5 (4.3) | 14% (16%) | 34% | 🔴 TB es 30º que más permite a RB (18.2); últ. 4: 26º (18.9); **con peso: 32º** |
-| Keaton Mitchell (RB, LAC) **Fuera** ⬇️ *(se perdió 1 de los últimos 3)* | 5.1 (4.3) | 5% (9%) | — (4.5) | 5% (17%) | 13% | 🔴 TB es 30º que más permite a RB (18.2); últ. 4: 26º (18.9); **con peso: 32º** |
-| Tre' Harris (WR, LAC) | 4.9 (3.9) | 22% (19%) | 11.4 (8.7) | — (—) | 76% |  TB es 17º que más permite a WR (30.9); últ. 4: 8º (34.3); **con peso: 15º** |
-| Oronde Gadsden (TE, LAC) ⬇️ | 4.6 (3.7) | 3% (10%) | — (5.8) | — (0%) | 31% |  TB es 9º que más permite a TE (14.7); últ. 4: 14º (12.0); **con peso: 15º** |
-| David Njoku (TE, LAC) | 4.0 (3.2) | 9% (12%) | 3.5 (6.3) | — (—) | 38% |  TB es 9º que más permite a TE (14.7); últ. 4: 14º (12.0); **con peso: 15º** |
-| Bucky Irving (RB, TB) ⬆️ *(se perdió 1 de los últimos 3)* | 19.5 (18.0) | 15% (12%) | 6.7 (4.3) | 68% (57%) | 69% | 🟢 LAC es 6º que más permite a RB (25.6); últ. 4: 3º (28.6); **con peso: 1º** |
+| Justin Herbert (QB, LAC) **Fuera** *(se perdió 1 de los últimos 3)* | 13.3 (13.3) | 19.5 pases (27.4) | 6.7 (6.8) | 23% (17%) | 100% | 🔴 TB es 26º que más permite a QB (14.7); últ. 4: 21º (14.8); **con peso: 24º** |
+| Ladd McConkey (WR, LAC) ⬆️ *(se perdió 1 de los últimos 3)* | 11.1 (9.3) | 27% (17%) | 5.4 (9.5) | — (—) | 77% |  TB es 17º que más permite a WR (31.1); últ. 4: 9º (34.6); **con peso: 15º** |
+| Omarion Hampton (RB, LAC) | 9.0 (8.2) | 7% (6%) | 4.6 (4.8) | 60% (50%) | 63% | 🔴 TB es 27º que más permite a RB (19.2); últ. 4: 19º (21.7); **con peso: 31º** |
+| Quentin Johnston (WR, LAC) | 7.2 (6.1) | 9% (13%) | 6.2 (8.2) | 1% (1%) | 74% |  TB es 17º que más permite a WR (31.1); últ. 4: 9º (34.6); **con peso: 15º** |
+| Kimani Vidal (RB, LAC) **Cuestionable** 📈 | 5.6 (4.9) | 12% (8%) | 6.5 (4.3) | 14% (16%) | 34% | 🔴 TB es 27º que más permite a RB (19.2); últ. 4: 19º (21.7); **con peso: 31º** |
+| Keaton Mitchell (RB, LAC) **Fuera** ⬇️ *(se perdió 1 de los últimos 3)* | 5.1 (4.3) | 5% (9%) | — (4.5) | 5% (17%) | 13% | 🔴 TB es 27º que más permite a RB (19.2); últ. 4: 19º (21.7); **con peso: 31º** |
+| Tre' Harris (WR, LAC) | 4.9 (3.9) | 22% (19%) | 11.4 (8.7) | — (—) | 76% |  TB es 17º que más permite a WR (31.1); últ. 4: 9º (34.6); **con peso: 15º** |
+| Oronde Gadsden (TE, LAC) ⬇️ | 4.6 (3.7) | 3% (10%) | — (5.8) | — (0%) | 31% |  TB es 9º que más permite a TE (15.0); últ. 4: 12º (12.8); **con peso: 14º** |
+| David Njoku (TE, LAC) | 4.0 (3.2) | 9% (12%) | 3.5 (6.3) | — (—) | 38% |  TB es 9º que más permite a TE (15.0); últ. 4: 12º (12.8); **con peso: 14º** |
+| Bucky Irving (RB, TB) ⬆️ *(se perdió 1 de los últimos 3)* | 19.5 (18.0) | 15% (12%) | 6.7 (4.3) | 68% (57%) | 69% | 🟢 LAC es 6º que más permite a RB (25.6); últ. 4: 4º (28.6); **con peso: 2º** |
 | Baker Mayfield (QB, TB) *(se perdió 1 de los últimos 3)* | 16.7 (16.7) | 32.5 pases (25.0) | 6.6 (6.3) | 12% (10%) | 100% |  LAC es 21º que más permite a QB (16.8); últ. 4: 3º (21.0); **con peso: 9º** |
 | Emeka Egbuka (WR, TB) ⬇️ *(se perdió 1 de los últimos 3)* | 10.4 (8.6) | 16% (24%) | 5.6 (5.0) | 2% (1%) | 74% |  LAC es 11º que más permite a WR (33.3); últ. 4: 6º (38.5); **con peso: 9º** |
 | Chris Godwin Jr. (WR, TB) ⬇️ *(se perdió 1 de los últimos 3)* | 8.5 (6.7) | 10% (16%) | 4.8 (6.6) | 2% (1%) | 89% |  LAC es 11º que más permite a WR (33.3); últ. 4: 6º (38.5); **con peso: 9º** |
-| Cade Otton (TE, TB) 📈 *(se perdió 1 de los últimos 3)* | 6.8 (5.3) | 18% (16%) | 3.0 (5.3) | — (—) | 99% |  LAC es 20º que más permite a TE (11.8); últ. 4: 7º (14.6); **con peso: 18º** |
-| Kenny Gainwell (RB, TB) 📈 *(se perdió 1 de los últimos 3)* | 6.0 (5.2) | 13% (10%) | 12.9 (6.3) | 16% (21%) | 39% | 🟢 LAC es 6º que más permite a RB (25.6); últ. 4: 3º (28.6); **con peso: 1º** |
+| Cade Otton (TE, TB) 📈 *(se perdió 1 de los últimos 3)* | 6.8 (5.3) | 18% (16%) | 3.0 (5.3) | — (—) | 99% |  LAC es 21º que más permite a TE (11.8); últ. 4: 7º (14.6); **con peso: 17º** |
+| Kenny Gainwell (RB, TB) 📈 *(se perdió 1 de los últimos 3)* | 6.0 (5.2) | 13% (10%) | 12.9 (6.3) | 16% (21%) | 39% | 🟢 LAC es 6º que más permite a RB (25.6); últ. 4: 4º (28.6); **con peso: 2º** |
 | Ted Hurst III (WR, TB) *(se perdió 1 de los últimos 3)* | 6.0 (5.1) | 13% (12%) | 7.0 (7.0) | — (—) | 33% |  LAC es 11º que más permite a WR (33.3); últ. 4: 6º (38.5); **con peso: 9º** |
 | Jalen McMillan (WR, TB) **Reserva** *(se perdió 3 de los últimos 3)* | 3.1 (2.5) | — (1%) | — (—) | — (—) | — |  LAC es 11º que más permite a WR (33.3); últ. 4: 6º (38.5); **con peso: 9º** |
 
@@ -1493,7 +1493,7 @@ _backfield: un solo hombre (Bucky Irving 74% de los toques) · top-2 de targets:
 | Ladd McConkey (WR) *(se perdió 1)*<br>*WR55 en PPR · WR40 PPR/partido · WR38 ½ PPR/partido* | 77% (59%) | 7.0 (4.8) · 3.5 (3.0) · 37.5 (45.1) | — | 3.5 (3.0) | 3 (0 carrera, 3 recepción) | 13.2 (9.8) | S12 vs NE: 2-38 en 6 tgt · 77% snaps · 5.8 PPR<br>S11 vs NYJ: 5-37-2 en 8 tgt · 78% snaps · 20.7 PPR<br>S10 no jugó |
 | Tre' Harris (WR)<br>*WR58 en PPR · WR61 PPR/partido · WR65 ½ PPR/partido* | 76% (72%) | 5.0 (5.0) · 4.3 (3.4) · 57.0 (43.3) | — | 4.3 (3.4) | 0 | 10.0 (7.7) | S12 vs NE: 6-57 en 8 tgt · 66% snaps · 11.7 PPR<br>S11 vs NYJ: 2-28 en 2 tgt · 68% snaps · 4.8 PPR<br>S10 vs BAL: 5-86 en 5 tgt · 98% snaps · 13.6 PPR |
 
-*Calendario del resto de LAC* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 26º difícil (30º) · RB 27º muy difícil (26º) · WR 23º difícil (28º) · TE 2º muy fácil (7º)
+*Calendario del resto de LAC* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 26º difícil (30º) · RB 27º muy difícil (29º) · WR 23º difícil (27º) · TE 2º muy fácil (7º)
 
 *TB*
 
@@ -1507,12 +1507,12 @@ _backfield: un solo hombre (Bucky Irving 74% de los toques) · top-2 de targets:
 | Ted Hurst III (WR) *(se perdió 1)*<br>*WR76 en PPR · WR82 PPR/partido · WR80 ½ PPR/partido* | 33% (52%) | 4.0 (3.2) · 2.5 (1.6) · 28.0 (22.4) | — | 2.5 (1.6) | 3 (0 carrera, 3 recepción) | 11.3 (5.6) | S12 no jugó<br>S11 vs DET: 5-56-2 en 7 tgt · 64% snaps · 22.6 PPR<br>S9 vs CHI: 0-0 en 1 tgt · 1% snaps · 0.0 PPR |
 | Tez Johnson (WR) *(se perdió 1)*<br>*WR90 en PPR · WR89 PPR/partido · WR88 ½ PPR/partido* | 54% (42%) | 4.0 (2.3) · 2.0 (1.3) · 46.5 (27.1) | — | 2.0 (1.6) | 1 (0 carrera, 1 recepción) | 6.7 (4.8) | S12 no jugó<br>S11 vs DET: 2-17 en 3 tgt · 29% snaps · 3.7 PPR<br>S9 vs CHI: 2-76 en 5 tgt · 79% snaps · 9.6 PPR |
 
-*Calendario del resto de TB* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 13º neutral (16º) · RB 9º fácil (11º) · WR 20º neutral (27º) · TE 13º neutral (14º)
+*Calendario del resto de TB* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 13º neutral (16º) · RB 9º fácil (11º) · WR 20º neutral (25º) · TE 14º neutral (16º)
 
 
 *DST LAC:* 1.6 capturas, 1.3 balones recuperados, 27.2 pts permitidos por partido · ofensiva de TB: 31 capturas recibidas, 14 balones perdidos
 
-*DST TB:* 1.8 capturas, 1.7 balones recuperados, 20.7 pts permitidos por partido · ofensiva de LAC: 41 capturas recibidas, 22 balones perdidos
+*DST TB:* 1.8 capturas, 1.7 balones recuperados, 21.4 pts permitidos por partido · ofensiva de LAC: 41 capturas recibidas, 22 balones perdidos
 
 ---
 
@@ -1521,7 +1521,7 @@ _backfield: un solo hombre (Bucky Irving 74% de los toques) · top-2 de targets:
 
 **Línea:** DEN -14.5 (abrió DEN -9.5) · total 35.5 (abrió 42.5) · ML DEN -1380 / MIA +820
 **Totales implícitos:** DEN 25.0 · MIA 10.5
-**Chequeo de línea (margen del local):** mercado DEN +14.5 · SRS DEN +8.9 · FPI DEN +20.1 — modelos divididos (SRS -5.6, FPI +5.6 vs mercado) — sin señal
+**Chequeo de línea (margen del local):** mercado DEN +14.5 · SRS DEN +9.0 · FPI DEN +20.1 — modelos divididos (SRS -5.5, FPI +5.6 vs mercado) — sin señal
 **Prob. de victoria:** mercado DEN 90% · FPI DEN 93%
 **Chequeo del total:** modelo PF/PA 41.8 vs 35.5 (inclinación a altas por 6.3)
 
@@ -1531,8 +1531,8 @@ _backfield: un solo hombre (Bucky Irving 74% de los toques) · top-2 de targets:
 | ATS (de favorito / de no favorito) | 5-6 (0-0 / 5-6) | 8-3 (7-1 / 1-2) |
 | Altas/Bajas | 5-6 | 5-6 |
 | Margen prom. · cobertura prom. | -9.5 · -1.6 | +0.4 · -1.7 |
-| Rating SRS | -5.5 (29º) | +1.9 (12º) |
-| Puntos a favor / en contra | 15.4 (32º) / 24.8 (21º) | 21.9 (19º) / 21.5 (13º) |
+| Rating SRS | -5.5 (29º) | +2.0 (11º) |
+| Puntos a favor / en contra | 15.4 (32º) / 24.8 (21º) | 21.9 (19º) / 21.5 (12º) |
 | Yds netas/intento de pase | 5.2 (26º) | 5.4 (23º) |
 | Yds/acarreo | 4.2 (16º) | 3.6 (30º) |
 | % en 3ª oportunidad | 35% (28º) | 33% (32º) |
@@ -1549,29 +1549,29 @@ _backfield: un solo hombre (Bucky Irving 74% de los toques) · top-2 de targets:
 |---|---|---|
 | Récord (local / visita) | 0-4 | 3-1 |
 | Margen prom. · cobertura prom. | -10.0 | +0.2 |
-| Puntos a favor / en contra | 13.0 (30º) / 23.0 (18º) | 24.2 (13º) / 24.0 (19º) |
+| Puntos a favor / en contra | 13.0 (30º) / 23.0 (17º) | 24.2 (13º) / 24.0 (20º) |
 | Yds netas/intento de pase | 4.4 (32º) | 5.3 (23º) |
 | Yds/acarreo | 3.8 (23º) | 3.3 (30º) |
 | % en 3ª oportunidad | 20% (32º) | 37% (18º) |
 | % de TD en zona roja | 25% (32º) | 75% (4º) |
 | Diferencial de balones | +1 (14º) | -1 (24º) |
 | Capturas recibidas | 13 (24º) | 6 (7º) |
-| Capturas (defensiva) | 9 (22º) | 11 (20º) |
-| Jugadas/partido | 58.2 (25º) | 65.0 (9º) |
+| Capturas (defensiva) | 9 (23º) | 11 (21º) |
+| Jugadas/partido | 58.2 (25º) | 65.0 (8º) |
 
 **Con peso y ajustado por rival** (últimos 4 y temporada, cada partido contra lo que ese rival suele permitir; el peso de los últimos 4 depende de qué tan estable es el stat)
 
 | | **MIA** | **DEN** |
 |---|---|---|
-| Puntos a favor / en contra | 14.1 (32º) / 22.4 (18º) | 24.1 (11º) / 21.3 (11º) |
+| Puntos a favor / en contra | 14.2 (32º) / 22.5 (18º) | 24.2 (11º) / 21.1 (10º) |
 | Yds netas/intento de pase | 5.0 (28º) | 5.6 (23º) |
-| Yds/acarreo | 3.9 (22º) | 3.7 (26º) |
+| Yds/acarreo | 4.0 (20º) | 3.6 (26º) |
 | % en 3ª oportunidad | 29% (31º) | 35% (22º) |
-| % de TD en zona roja | 40% (28º) | 67% (5º) |
+| % de TD en zona roja | 40% (28º) | 68% (5º) |
 | Diferencial de balones | -0.0/partido (19º) | +0.5/partido (6º) |
-| Capturas recibidas | 2.9/partido (23º) | 1.6/partido (6º) |
-| Capturas (defensiva) | 2.0/partido (24º) | 3.0/partido (6º) |
-| Jugadas/partido | 57.7 (31º) | 62.5 (12º) |
+| Capturas recibidas | 2.9/partido (23º) | 1.6/partido (4º) |
+| Capturas (defensiva) | 2.0/partido (25º) | 3.0/partido (5º) |
+| Jugadas/partido | 57.7 (31º) | 62.4 (13º) |
 
 **MIA últimos 5:** P 12-23 vs NYJ (+4.5 ✗, B) · P 9-26 @ BUF (+16.5 ✗, B) · P 22-24 @ IND (+5.5 ✓, A) · P 9-19 vs DET (+6.5 ✗, B) · P 19-24 vs NE (+7 ✓, A)
 **DEN últimos 5:** P 5-27 @ PIT (-3.5 ✗, B) · G 38-24 vs LV (-11.5 ✓, A) · G 26-21 @ CAR (-3 ✓, A) · G 28-24 vs KC (-1.5 ✓, A) · G 30-16 @ ARI (-4.5 ✓, A)
@@ -1613,7 +1613,7 @@ _backfield: un solo hombre (Bucky Irving 74% de los toques) · top-2 de targets:
 | Ollie Gordon II (RB, MIA) **Cuestionable** ⬆️ | 8.6 (7.8) | 14% (8%) | 5.7 (4.3) | 70% (55%) | 76% |  DEN es 12º que más permite a RB (23.0); últ. 4: 13º (24.0); **con peso: 23º** |
 | Kyle McCord (QB, MIA) | 7.7 (7.7) | 35.0 pases (35.0) | 5.0 (5.0) | 7% (7%) | 100% |  DEN es 14º que más permite a QB (17.6); últ. 4: 4º (20.1); **con peso: 8º** |
 | Caleb Douglas (WR, MIA) 📈 | 7.6 (6.1) | 26% (24%) | 5.6 (8.3) | — (—) | 82% | 🔴 DEN es 25º que más permite a WR (28.1); últ. 4: 19º (28.6); **con peso: 14º** |
-| Greg Dulcich (TE, MIA) | 5.2 (3.9) | 16% (16%) | 3.5 (6.7) | — (—) | 63% | 🟢 DEN es 3º que más permite a TE (16.8); últ. 4: 3º (18.4); **con peso: 14º** |
+| Greg Dulcich (TE, MIA) | 5.2 (3.9) | 16% (16%) | 3.5 (6.7) | — (—) | 63% | 🟢 DEN es 3º que más permite a TE (16.8); últ. 4: 3º (18.4); **con peso: 16º** |
 | Chris Bell (WR, MIA) *(se perdió 1 de los últimos 3)* | 4.5 (3.5) | 12% (13%) | 3.6 (5.0) | — (1%) | 68% | 🔴 DEN es 25º que más permite a WR (28.1); últ. 4: 19º (28.6); **con peso: 14º** |
 | Kevin Coleman Jr. (WR, MIA) | 3.4 (2.7) | 10% (10%) | 0.5 (2.8) | 3% (1%) | 47% | 🔴 DEN es 25º que más permite a WR (28.1); últ. 4: 19º (28.6); **con peso: 14º** |
 | Bo Nix (QB, DEN) | 16.7 (16.7) | 37.3 pases (32.9) | 5.6 (5.9) | 14% (16%) | 100% |  MIA es 20º que más permite a QB (16.8); últ. 4: 29º (10.3); **con peso: 27º** |
@@ -1622,7 +1622,7 @@ _backfield: un solo hombre (Bucky Irving 74% de los toques) · top-2 de targets:
 | Pat Bryant (WR, DEN) | 8.4 (7.0) | 15% (12%) | 8.1 (9.4) | — (1%) | 61% | 🔴 MIA es 28º que más permite a WR (26.8); últ. 4: 15º (29.4); **con peso: 20º** |
 | RJ Harvey (RB, DEN) **Reserva** *(se perdió 3 de los últimos 3)* | 8.3 (7.1) | — (17%) | — (7.8) | — (17%) | — | 🟢 MIA es 8º que más permite a RB (24.3); últ. 4: 16º (23.1); **con peso: 20º** |
 | Courtland Sutton (WR, DEN) | 6.2 (5.2) | 18% (17%) | 2.6 (4.8) | — (—) | 74% | 🔴 MIA es 28º que más permite a WR (26.8); últ. 4: 15º (29.4); **con peso: 20º** |
-| Evan Engram (TE, DEN) | 5.8 (4.7) | 14% (12%) | 7.1 (6.1) | — (—) | 50% | 🟢 MIA es 8º que más permite a TE (15.0); últ. 4: 28º (7.8); **con peso: 25º** |
+| Evan Engram (TE, DEN) | 5.8 (4.7) | 14% (12%) | 7.1 (6.1) | — (—) | 50% | 🟢 MIA es 8º que más permite a TE (15.0); últ. 4: 29º (7.8); **con peso: 25º** |
 | Marvin Mims Jr. (WR, DEN) | 4.1 (3.3) | 4% (7%) | — (7.1) | 4% (3%) | 21% | 🔴 MIA es 28º que más permite a WR (26.8); últ. 4: 15º (29.4); **con peso: 20º** |
 
 **Uso por equipo** (últimos 3 del equipo · temporada entre paréntesis)
@@ -1671,7 +1671,7 @@ _backfield: comité (Jonah Coleman 83% de los toques) · top-2 de targets: 33% d
 | Chris Bell (WR) *(se perdió 1)*<br>*WR102 en PPR · WR99 PPR/partido · WR102 ½ PPR/partido* | 68% (63%) | 4.5 (3.6) · 2.0 (1.6) · 16.0 (18.0) | — | 2.0 (1.8) | 0 | 3.6 (3.6) | S12 vs NYJ: 3-24 en 5 tgt · 71% snaps · 5.4 PPR<br>S11 vs BUF: 1-8 en 4 tgt · 63% snaps · 1.8 PPR<br>S10 no jugó |
 | Kevin Coleman Jr. (WR)<br>*WR108 en PPR · WR107 PPR/partido · WR108 ½ PPR/partido* | 47% (41%) | 3.7 (2.9) · 0.7 (0.9) · 2.0 (8.0) | — | 1.3 (1.2) | 2 (0 carrera, 2 recepción) | 0.9 (3.0) | S12 vs NYJ: 1-0 en 4 tgt · 64% snaps · 1.1 PPR<br>S11 vs BUF: 0-0 en 1 tgt · 21% snaps · 0.0 PPR<br>S10 vs IND: 1-6 en 6 tgt · 49% snaps · 1.6 PPR |
 
-*Calendario del resto de MIA* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 27º muy difícil (32º) · RB 1º muy fácil (2º) · WR 19º neutral (8º) · TE 22º difícil (26º)
+*Calendario del resto de MIA* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 27º muy difícil (32º) · RB 1º muy fácil (2º) · WR 19º neutral (8º) · TE 25º difícil (26º)
 
 *DEN*
 
@@ -1698,7 +1698,7 @@ _backfield: comité (Jonah Coleman 83% de los toques) · top-2 de targets: 33% d
 
 **Línea:** PHI -4.5 (abrió PHI -8.5) · total 38.5 (abrió 43.5) · ML ARI +185 / PHI -222
 **Totales implícitos:** ARI 17.0 · PHI 21.5
-**Chequeo de línea (margen del local):** mercado ARI -4.5 · SRS ARI +0.5 · FPI ARI -6.3 — modelos divididos (SRS +5.0, FPI -1.8 vs mercado) — sin señal
+**Chequeo de línea (margen del local):** mercado ARI -4.5 · SRS ARI +0.4 · FPI ARI -6.3 — modelos divididos (SRS +4.9, FPI -1.8 vs mercado) — sin señal
 **Prob. de victoria:** mercado ARI 34% · FPI ARI 32%
 **Chequeo del total:** modelo PF/PA 45.1 vs 38.5 (inclinación a altas por 6.6)
 
@@ -1708,7 +1708,7 @@ _backfield: comité (Jonah Coleman 83% de los toques) · top-2 de targets: 33% d
 | ATS (de favorito / de no favorito) | 4-7 (0-3 / 4-4) | 4-8 (0-1 / 4-7) |
 | Altas/Bajas | 5-6 | 8-4 |
 | Margen prom. · cobertura prom. | -6.3 · -4.1 | -11.8 · -4.7 |
-| Rating SRS | -4.9 (27º) | -5.9 (30º) |
+| Rating SRS | -4.8 (27º) | -5.9 (30º) |
 | Puntos a favor / en contra | 18.7 (28º) / 25.0 (22º) | 17.3 (30º) / 29.2 (30º) |
 | Yds netas/intento de pase | 5.0 (29º) | 5.0 (30º) |
 | Yds/acarreo | 3.7 (28º) | 4.1 (18º) |
@@ -1726,7 +1726,7 @@ _backfield: comité (Jonah Coleman 83% de los toques) · top-2 de targets: 33% d
 |---|---|---|
 | Récord (local / visita) | 2-2 | 0-4 |
 | Margen prom. · cobertura prom. | -5.2 | -19.8 |
-| Puntos a favor / en contra | 19.8 (22º) / 25.0 (20º) | 8.2 (32º) / 28.0 (27º) |
+| Puntos a favor / en contra | 19.8 (22º) / 25.0 (21º) | 8.2 (32º) / 28.0 (27º) |
 | Yds netas/intento de pase | 5.2 (25º) | 4.5 (31º) |
 | Yds/acarreo | 3.5 (27º) | 3.7 (24º) |
 | % en 3ª oportunidad | 30% (28º) | 33% (24º) |
@@ -1740,14 +1740,14 @@ _backfield: comité (Jonah Coleman 83% de los toques) · top-2 de targets: 33% d
 
 | | **PHI** | **ARI** |
 |---|---|---|
-| Puntos a favor / en contra | 18.1 (28º) / 22.9 (19º) | 16.1 (31º) / 28.1 (28º) |
+| Puntos a favor / en contra | 18.2 (28º) / 22.8 (19º) | 16.2 (31º) / 28.1 (28º) |
 | Yds netas/intento de pase | 4.9 (30º) | 5.2 (27º) |
-| Yds/acarreo | 3.5 (28º) | 4.0 (18º) |
+| Yds/acarreo | 3.5 (28º) | 4.1 (18º) |
 | % en 3ª oportunidad | 32% (28º) | 35% (21º) |
-| % de TD en zona roja | 66% (8º) | 51% (23º) |
+| % de TD en zona roja | 66% (9º) | 51% (23º) |
 | Diferencial de balones | -0.2/partido (22º) | -0.4/partido (24º) |
 | Capturas recibidas | 4.0/partido (31º) | 3.0/partido (25º) |
-| Capturas (defensiva) | 3.0/partido (5º) | 1.9/partido (25º) |
+| Capturas (defensiva) | 3.0/partido (6º) | 1.9/partido (26º) |
 | Jugadas/partido | 59.0 (25º) | 58.7 (28º) |
 
 **PHI últimos 5:** G 39-38 @ DAL (+8.5 ✓, A) · G 19-16 vs PIT (+3.5 ✓, B) · P 11-19 vs NYG (+3 ✗, B) · P 10-27 @ WSH (+5.5 ✗, B) · P 21-38 vs DAL (+4.5 ✗, A)
@@ -1786,17 +1786,17 @@ _backfield: comité (Jonah Coleman 83% de los toques) · top-2 de targets: 33% d
 |---|---|---|---|---|---|---|
 | Joe Milton (QB, PHI) 📈 | 15.3 (15.3) | 28.7 pases (28.7) | 7.5 (7.5) | 25% (25%) | 100% | 🟢 ARI es 4º que más permite a QB (20.4); últ. 4: 15º (16.5); **con peso: 12º** |
 | DeVonta Smith (WR, PHI) **Cuestionable** ⬆️ *(se perdió 1 de los últimos 3)* | 13.6 (11.5) | 51% (38%) | 9.3 (8.2) | — (—) | 77% |  ARI es 15º que más permite a WR (31.9); últ. 4: 17º (28.9); **con peso: 25º** |
-| Saquon Barkley (RB, PHI) **Cuestionable** ⬆️ | 11.3 (10.7) | 1% (4%) | — (3.7) | 51% (40%) | 46% |  ARI es 14º que más permite a RB (22.6); últ. 4: 7º (26.4); **con peso: 16º** |
+| Saquon Barkley (RB, PHI) **Cuestionable** ⬆️ | 11.3 (10.7) | 1% (4%) | — (3.7) | 51% (40%) | 46% |  ARI es 14º que más permite a RB (22.6); últ. 4: 8º (26.4); **con peso: 15º** |
 | Dallas Goedert (TE, PHI) **Fuera** | 10.1 (8.2) | 11% (16%) | 10.8 (7.9) | — (0%) | 62% | 🟢 ARI es 4º que más permite a TE (16.5); últ. 4: 2º (18.8); **con peso: 1º** |
 | Makai Lemon (WR, PHI) 📈 | 7.9 (6.3) | 21% (19%) | 6.4 (5.8) | — (0%) | 88% |  ARI es 15º que más permite a WR (31.9); últ. 4: 17º (28.9); **con peso: 25º** |
-| Will Shipley (RB, PHI) ⬆️ *(se perdió 1 de los últimos 3)* | 6.3 (5.7) | 2% (5%) | — (3.4) | 32% (21%) | 61% |  ARI es 14º que más permite a RB (22.6); últ. 4: 7º (26.4); **con peso: 16º** |
-| Trey McBride (TE, ARI) ⬆️ | 16.5 (13.2) | 37% (29%) | 5.6 (6.2) | 2% (0%) | 88% | 🔴 PHI es 29º que más permite a TE (9.9); últ. 4: 23º (9.1); **con peso: 27º** |
-| Carson Beck (QB, ARI) **Fuera** *(se perdió 2 de los últimos 3)* | 13.7 (13.7) | 18.0 pases (18.0) | 6.0 (6.0) | 9% (9%) | 100% | 🟢 PHI es 6º que más permite a QB (19.3); últ. 4: 9º (18.2); **con peso: 18º** |
-| Tyler Allgeier (RB, ARI) 📈 | 11.9 (10.6) | 3% (6%) | — (5.2) | 50% (42%) | 62% |  PHI es 21º que más permite a RB (20.6); últ. 4: 22º (19.8); **con peso: 22º** |
-| Elijah Higgins (TE, ARI) | 6.8 (5.4) | 5% (6%) | — (6.9) | — (—) | 64% | 🔴 PHI es 29º que más permite a TE (9.9); últ. 4: 23º (9.1); **con peso: 27º** |
-| Reggie Virgil (WR, ARI) | 5.0 (4.2) | — (4%) | — (4.9) | — (—) | 12% | 🟢 PHI es 3º que más permite a WR (38.2); últ. 4: 7º (34.8); **con peso: 12º** |
-| Simi Fehoko (WR, ARI) ⬆️ | 4.9 (4.0) | 19% (5%) | 5.1 (5.6) | 5% (1%) | 89% | 🟢 PHI es 3º que más permite a WR (38.2); últ. 4: 7º (34.8); **con peso: 12º** |
-| Devin Duvernay (WR, ARI) | 3.5 (2.8) | 4% (5%) | — (8.1) | — (—) | 11% | 🟢 PHI es 3º que más permite a WR (38.2); últ. 4: 7º (34.8); **con peso: 12º** |
+| Will Shipley (RB, PHI) ⬆️ *(se perdió 1 de los últimos 3)* | 6.3 (5.7) | 2% (5%) | — (3.4) | 32% (21%) | 61% |  ARI es 14º que más permite a RB (22.6); últ. 4: 8º (26.4); **con peso: 15º** |
+| Trey McBride (TE, ARI) ⬆️ | 16.5 (13.2) | 37% (29%) | 5.6 (6.2) | 2% (0%) | 88% | 🔴 PHI es 29º que más permite a TE (9.9); últ. 4: 24º (9.1); **con peso: 27º** |
+| Carson Beck (QB, ARI) **Fuera** *(se perdió 2 de los últimos 3)* | 13.7 (13.7) | 18.0 pases (18.0) | 6.0 (6.0) | 9% (9%) | 100% | 🟢 PHI es 6º que más permite a QB (19.3); últ. 4: 9º (18.2); **con peso: 19º** |
+| Tyler Allgeier (RB, ARI) 📈 | 11.9 (10.6) | 3% (6%) | — (5.2) | 50% (42%) | 62% |  PHI es 21º que más permite a RB (20.6); últ. 4: 23º (19.8); **con peso: 21º** |
+| Elijah Higgins (TE, ARI) | 6.8 (5.4) | 5% (6%) | — (6.9) | — (—) | 64% | 🔴 PHI es 29º que más permite a TE (9.9); últ. 4: 24º (9.1); **con peso: 27º** |
+| Reggie Virgil (WR, ARI) | 5.0 (4.2) | — (4%) | — (4.9) | — (—) | 12% | 🟢 PHI es 3º que más permite a WR (38.2); últ. 4: 8º (34.8); **con peso: 12º** |
+| Simi Fehoko (WR, ARI) ⬆️ | 4.9 (4.0) | 19% (5%) | 5.1 (5.6) | 5% (1%) | 89% | 🟢 PHI es 3º que más permite a WR (38.2); últ. 4: 8º (34.8); **con peso: 12º** |
+| Devin Duvernay (WR, ARI) | 3.5 (2.8) | 4% (5%) | — (8.1) | — (—) | 11% | 🟢 PHI es 3º que más permite a WR (38.2); últ. 4: 8º (34.8); **con peso: 12º** |
 
 **Uso por equipo** (últimos 3 del equipo · temporada entre paréntesis)
 
@@ -1846,7 +1846,7 @@ _backfield: comité (Tyler Allgeier 60% de los toques) · top-2 de targets: 56% 
 | Darius Cooper (WR)<br>*WR65 en PPR · WR76 PPR/partido · WR72 ½ PPR/partido* | 90% (70%) | 5.0 (3.5) · 2.3 (1.6) · 32.7 (24.8) | — | 2.3 (1.6) | 4 (0 carrera, 4 recepción) | 5.6 (6.3) | S12 vs DAL: 1-14 en 2 tgt · 83% snaps · 2.4 PPR<br>S11 vs PIT: 4-59 en 5 tgt · 92% snaps · 9.9 PPR<br>S9 vs NYG: 2-25 en 8 tgt · 93% snaps · 4.5 PPR |
 | Dallas Goedert (TE) · Fuera<br>*TE23 en PPR · TE12 PPR/partido · TE14 ½ PPR/partido* | 62% (66%) | 3.0 (5.0) · 2.3 (3.7) · 32.3 (39.4) | — | 2.3 (3.8) | 2 (0 carrera, 2 recepción) | 5.6 (9.0) | S12 vs DAL: 1-9 en 2 tgt · 15% snaps · 1.9 PPR<br>S11 vs PIT: 1-38 en 1 tgt · 89% snaps · 4.8 PPR<br>S9 vs NYG: 5-50 en 6 tgt · 81% snaps · 10.0 PPR |
 
-*Calendario del resto de PHI* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 15º neutral (29º) · RB 23º difícil (31º) · WR 12º fácil (14º) · TE 20º neutral (27º)
+*Calendario del resto de PHI* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 15º neutral (29º) · RB 23º difícil (31º) · WR 14º neutral (14º) · TE 20º neutral (27º)
 
 *ARI*
 
@@ -1859,7 +1859,7 @@ _backfield: comité (Tyler Allgeier 60% de los toques) · top-2 de targets: 56% 
 | Simi Fehoko (WR)<br>*WR121 en PPR · WR119 PPR/partido · WR116 ½ PPR/partido* | 89% (36%) | 4.7 (1.6) · 2.0 (0.7) · 24.0 (8.9) | — | 3.0 (1.0) | 1 (0 carrera, 1 recepción) | 6.6 (2.3) | S12 vs WAS: 4-49 en 7 tgt · 92% snaps · 8.9 PPR<br>S11 vs KC: 1-2-1 en 5 tgt · 96% snaps · 7.9 PPR<br>S10 vs LAR: 1-21 en 2 tgt · 74% snaps · 3.1 PPR |
 | Harrison Wallace III (WR) · Cuestionable<br>*WR132 en PPR · pocos partidos PPR/partido · pocos partidos ½ PPR/partido* | 41% (31%) | 4.3 (3.2) · 2.7 (2.0) · 31.7 (23.8) | — | 2.7 (2.0) | 0 | 5.8 (4.4) | S12 vs WAS: 3-29 en 5 tgt · 33% snaps · 5.9 PPR<br>S11 vs KC: 4-57 en 7 tgt · 67% snaps · 9.7 PPR<br>S10 vs LAR: 1-9 en 1 tgt · 14% snaps · 1.9 PPR |
 
-*Calendario del resto de ARI* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 1º muy fácil (6º) · RB 2º muy fácil (1º) · WR 18º neutral (24º) · TE 5º muy fácil (5º)
+*Calendario del resto de ARI* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 1º muy fácil (6º) · RB 3º muy fácil (1º) · WR 17º neutral (24º) · TE 7º fácil (5º)
 
 
 *DST PHI:* 2.2 capturas, 0.5 balones recuperados, 25.0 pts permitidos por partido · ofensiva de ARI: 32 capturas recibidas, 16 balones perdidos, total implícito 17.0
@@ -1872,17 +1872,17 @@ _backfield: comité (Tyler Allgeier 60% de los toques) · top-2 de targets: 56% 
 *U.S. Bank Stadium · sintético · techado*
 
 **Línea:** — · total —
-**Chequeo de línea (margen del local):** SRS MIN +6.9 · FPI MIN +7.4
+**Chequeo de línea (margen del local):** SRS MIN +5.4 · FPI MIN +7.4
 **Prob. de victoria:** FPI MIN 71%
 
 | | **CAR** | **MIN** |
 |---|---|---|
-| Récord (local / visita) | 5-5 (2-3 / 3-2) | 8-3 (4-1 / 4-2) |
-| ATS (de favorito / de no favorito) | 4-6 (3-3 / 1-3) | 6-5 (3-2 / 3-3) |
-| Altas/Bajas | 5-5 | 2-9 |
-| Margen prom. · cobertura prom. | -1.5 · -1.7 | +3.5 · +2.7 |
-| Rating SRS | -1.5 (20º) | +4.0 (7º) |
-| Puntos a favor / en contra | 25.4 (10º) / 26.9 (26º) | 19.5 (27º) / 15.9 (1º) |
+| Récord (local / visita) | 6-5 (2-3 / 3-2) | 8-3 (4-1 / 4-2) |
+| ATS (de favorito / de no favorito) | 5-6 (3-3 / 2-3) | 6-5 (3-2 / 3-3) |
+| Altas/Bajas | 6-5 | 2-9 |
+| Margen prom. · cobertura prom. | +0.3 · +0.4 | +3.5 · +2.7 |
+| Rating SRS | -0.0 (17º) | +3.8 (7º) |
+| Puntos a favor / en contra | 26.5 (8º) / 26.3 (25º) | 19.5 (27º) / 15.9 (1º) |
 | Yds netas/intento de pase | 6.2 (17º) | 5.4 (24º) |
 | Yds/acarreo | 4.1 (17º) | 4.0 (23º) |
 | % en 3ª oportunidad | 37% (18º) | 36% (23º) |
@@ -1897,33 +1897,33 @@ _backfield: comité (Tyler Allgeier 60% de los toques) · top-2 de targets: 56% 
 
 | | **CAR** | **MIN** |
 |---|---|---|
-| Récord (local / visita) | 2-2 | 2-2 |
-| Margen prom. · cobertura prom. | -2.0 | -2.0 |
-| Puntos a favor / en contra | 23.8 (15º) / 25.8 (23º) | 18.5 (25º) / 20.5 (13º) |
-| Yds netas/intento de pase | 5.5 (21º) | 5.3 (24º) |
-| Yds/acarreo | 3.8 (21º) | 3.9 (19º) |
-| % en 3ª oportunidad | 31% (27º) | 36% (20º) |
-| % de TD en zona roja | 60% (13º) | 42% (28º) |
+| Récord (local / visita) | 3-1 | 2-2 |
+| Margen prom. · cobertura prom. | +4.5 | -2.0 |
+| Puntos a favor / en contra | 28.5 (7º) / 24.0 (19º) | 18.5 (25º) / 20.5 (12º) |
+| Yds netas/intento de pase | 7.0 (8º) | 5.3 (24º) |
+| Yds/acarreo | 4.7 (7º) | 3.9 (20º) |
+| % en 3ª oportunidad | 33% (26º) | 36% (20º) |
+| % de TD en zona roja | 68% (8º) | 42% (28º) |
 | Diferencial de balones | +5 (3º) | +2 (10º) |
-| Capturas recibidas | 15 (27º) | 7 (9º) |
-| Capturas (defensiva) | 6 (26º) | 16 (3º) |
-| Jugadas/partido | 66.2 (6º) | 58.2 (26º) |
+| Capturas recibidas | 11 (18º) | 7 (9º) |
+| Capturas (defensiva) | 12 (16º) | 16 (3º) |
+| Jugadas/partido | 63.2 (11º) | 58.2 (26º) |
 
 **Con peso y ajustado por rival** (últimos 4 y temporada, cada partido contra lo que ese rival suele permitir; el peso de los últimos 4 depende de qué tan estable es el stat)
 
 | | **CAR** | **MIN** |
 |---|---|---|
-| Puntos a favor / en contra | 24.4 (10º) / 26.9 (25º) | 19.1 (26º) / 16.2 (2º) |
-| Yds netas/intento de pase | 6.1 (19º) | 5.5 (24º) |
-| Yds/acarreo | 4.0 (19º) | 4.0 (17º) |
-| % en 3ª oportunidad | 33% (25º) | 32% (30º) |
-| % de TD en zona roja | 62% (12º) | 39% (29º) |
-| Diferencial de balones | +0.3/partido (12º) | +0.6/partido (5º) |
-| Capturas recibidas | 3.2/partido (27º) | 2.3/partido (16º) |
-| Capturas (defensiva) | 1.5/partido (32º) | 3.8/partido (1º) |
-| Jugadas/partido | 64.6 (8º) | 57.5 (32º) |
+| Puntos a favor / en contra | 27.1 (8º) / 25.9 (23º) | 19.0 (26º) / 16.3 (2º) |
+| Yds netas/intento de pase | 6.7 (11º) | 5.5 (24º) |
+| Yds/acarreo | 4.4 (10º) | 4.0 (19º) |
+| % en 3ª oportunidad | 34% (23º) | 32% (30º) |
+| % de TD en zona roja | 67% (7º) | 39% (29º) |
+| Diferencial de balones | +0.4/partido (10º) | +0.6/partido (5º) |
+| Capturas recibidas | 2.9/partido (22º) | 2.3/partido (16º) |
+| Capturas (defensiva) | 2.2/partido (19º) | 3.8/partido (1º) |
+| Jugadas/partido | 63.9 (8º) | 57.5 (32º) |
 
-**CAR últimos 5:** G 35-33 vs BAL (-2.5 ✗, A) · G 20-17 @ NO (-1.5 ✓, B) · P 21-26 vs DEN (+3 ✗, A) · P 19-27 @ GB (+3.5 ✗, B) · P 13-43 vs TB (-3 ✗, A)
+**CAR últimos 5:** G 38-20 @ TB (+3 ✓, A) · G 35-33 vs BAL (-2.5 ✗, A) · G 20-17 @ NO (-1.5 ✓, B) · P 21-26 vs DEN (+3 ✗, A) · P 19-27 @ GB (+3.5 ✗, B)
 **MIN últimos 5:** G 28-14 vs ATL (-7 ✓, A) · P 10-35 @ SF (+3.5 ✗, B) · G 30-10 @ GB (+2.5 ✓, B) · P 6-23 vs BUF (+3.5 ✗, B) · P 15-19 @ DET (+3.5 ✗, B)
 
 **Coaches e historia** *(nflverse, desde 1999, incluye playoffs; ATS con líneas de cierre)*
@@ -1958,19 +1958,19 @@ _backfield: comité (Tyler Allgeier 60% de los toques) · top-2 de targets: 56% 
 
 | Jugador | Proy. PPR (half) | % targets últ. 3 (temp.) · QB: pases/partido | Yds/pase (QB) · yds/target últ. 3 (temp.) | % acarreos últ. 3 (temp.) | % snaps últ. 3 | Enfrentamiento |
 |---|---|---|---|---|---|---|
-| Chuba Hubbard (RB, CAR) *(se perdió 1 de los últimos 3)* | 15.1 (13.7) | 8% (11%) | 16.0 (6.9) | 81% (73%) | 83% | 🔴 MIN es 28º que más permite a RB (19.0); últ. 4: 21º (20.1); **con peso: 29º** |
-| Bryce Young (QB, CAR) *(se perdió 1 de los últimos 3)* | 14.1 (14.1) | 30.0 pases (36.8) | 7.6 (7.2) | 4% (5%) | 100% | 🔴 MIN es 32º que más permite a QB (10.9); últ. 4: 24º (14.4); **con peso: 31º** |
+| Chuba Hubbard (RB, CAR) *(se perdió 1 de los últimos 3)* | 15.1 (13.7) | 8% (11%) | 16.0 (6.9) | 81% (73%) | 83% | 🔴 MIN es 29º que más permite a RB (19.0); últ. 4: 22º (20.1); **con peso: 29º** |
+| Bryce Young (QB, CAR) *(se perdió 1 de los últimos 3)* | 14.1 (14.1) | 30.0 pases (36.8) | 7.6 (7.2) | 4% (5%) | 100% | 🔴 MIN es 32º que más permite a QB (10.9); últ. 4: 25º (14.4); **con peso: 31º** |
 | Tetairoa McMillan (WR, CAR) *(se perdió 1 de los últimos 3)* | 13.1 (10.7) | 27% (25%) | 6.6 (8.4) | — (—) | 82% | 🔴 MIN es 29º que más permite a WR (26.7); últ. 4: 20º (28.2); **con peso: 27º** |
 | Jalen Coker (WR, CAR) *(se perdió 1 de los últimos 3)* | 11.3 (9.3) | 19% (20%) | 4.3 (7.3) | 1% (1%) | 82% | 🔴 MIN es 29º que más permite a WR (26.7); últ. 4: 20º (28.2); **con peso: 27º** |
-| Darren Waller (TE, CAR) 📈 *(se perdió 1 de los últimos 3)* | 7.9 (6.5) | 12% (12%) | 9.4 (8.7) | — (—) | 54% | 🔴 MIN es 31º que más permite a TE (9.6); últ. 4: 9º (14.1); **con peso: 11º** |
-| Tommy Tremble (TE, CAR) *(se perdió 1 de los últimos 3)* | 5.1 (4.0) | 10% (11%) | 11.0 (6.8) | — (—) | 75% | 🔴 MIN es 31º que más permite a TE (9.6); últ. 4: 9º (14.1); **con peso: 11º** |
-| Jonathon Brooks (RB, CAR) **Reserva** *(se perdió 3 de los últimos 3)* | 5.0 (4.4) | — (5%) | — (—) | — (20%) | — | 🔴 MIN es 28º que más permite a RB (19.0); últ. 4: 21º (20.1); **con peso: 29º** |
-| Justin Jefferson (WR, MIN) | 17.1 (14.1) | 35% (31%) | 6.7 (7.3) | 1% (1%) | 87% |  CAR es 21º que más permite a WR (30.4); últ. 4: 12º (31.8); **con peso: 8º** |
-| Kirk Cousins (QB, MIN) | 17.0 (17.0) | 32.7 pases (34.4) | 6.4 (7.2) | 11% (10%) | 96% |  CAR es 23º que más permite a QB (15.9); últ. 4: 27º (13.2); **con peso: 20º** |
-| Aaron Jones Sr. (RB, MIN) ⬇️ | 11.6 (10.4) | 5% (9%) | 6.2 (4.7) | 35% (49%) | 41% | 🟢 CAR es 1º que más permite a RB (27.6); últ. 4: 8º (26.3); **con peso: 7º** |
-| Jordan Mason (RB, MIN) | 11.4 (10.8) | 3% (4%) | — (1.6) | 49% (48%) | 49% | 🟢 CAR es 1º que más permite a RB (27.6); últ. 4: 8º (26.3); **con peso: 7º** |
-| T.J. Hockenson (TE, MIN) *(se perdió 1 de los últimos 3)* | 10.5 (8.3) | 18% (20%) | 9.8 (8.0) | — (—) | 57% |  CAR es 23º que más permite a TE (11.3); últ. 4: 30º (6.9); **con peso: 17º** |
-| Jordan Addison (WR, MIN) **Fuera** *(se perdió 3 de los últimos 3)* | 8.9 (7.5) | — (20%) | — (7.7) | — (1%) | — |  CAR es 21º que más permite a WR (30.4); últ. 4: 12º (31.8); **con peso: 8º** |
+| Darren Waller (TE, CAR) 📈 *(se perdió 1 de los últimos 3)* | 7.9 (6.5) | 12% (12%) | 9.4 (8.7) | — (—) | 54% | 🔴 MIN es 31º que más permite a TE (9.6); últ. 4: 9º (14.1); **con peso: 12º** |
+| Tommy Tremble (TE, CAR) *(se perdió 1 de los últimos 3)* | 5.1 (4.0) | 10% (11%) | 11.0 (6.8) | — (—) | 75% | 🔴 MIN es 31º que más permite a TE (9.6); últ. 4: 9º (14.1); **con peso: 12º** |
+| Jonathon Brooks (RB, CAR) **Reserva** *(se perdió 3 de los últimos 3)* | 5.0 (4.4) | — (5%) | — (—) | — (20%) | — | 🔴 MIN es 29º que más permite a RB (19.0); últ. 4: 22º (20.1); **con peso: 29º** |
+| Justin Jefferson (WR, MIN) | 17.1 (14.1) | 35% (31%) | 6.7 (7.3) | 1% (1%) | 87% |  CAR es 16º que más permite a WR (31.9); últ. 4: 7º (36.0); **con peso: 5º** |
+| Kirk Cousins (QB, MIN) | 17.0 (17.0) | 32.7 pases (34.4) | 6.4 (7.2) | 11% (10%) | 96% |  CAR es 22º que más permite a QB (16.5); últ. 4: 22º (14.8); **con peso: 15º** |
+| Aaron Jones Sr. (RB, MIN) ⬇️ | 11.6 (10.4) | 5% (9%) | 6.2 (4.7) | 35% (49%) | 41% | 🟢 CAR es 1º que más permite a RB (29.1); últ. 4: 2º (30.4); **con peso: 1º** |
+| Jordan Mason (RB, MIN) | 11.4 (10.8) | 3% (4%) | — (1.6) | 49% (48%) | 49% | 🟢 CAR es 1º que más permite a RB (29.1); últ. 4: 2º (30.4); **con peso: 1º** |
+| T.J. Hockenson (TE, MIN) *(se perdió 1 de los últimos 3)* | 10.5 (8.3) | 18% (20%) | 9.8 (8.0) | — (—) | 57% |  CAR es 17º que más permite a TE (12.6); últ. 4: 18º (10.4); **con peso: 7º** |
+| Jordan Addison (WR, MIN) **Fuera** *(se perdió 3 de los últimos 3)* | 8.9 (7.5) | — (20%) | — (7.7) | — (1%) | — |  CAR es 16º que más permite a WR (31.9); últ. 4: 7º (36.0); **con peso: 5º** |
 
 **Uso por equipo** (últimos 3 del equipo · temporada entre paréntesis)
 
@@ -2019,7 +2019,7 @@ _backfield: comité (Jordan Mason 55% de los toques) · top-2 de targets: 53% de
 | Darren Waller (TE) *(se perdió 1)*<br>*TE19 en PPR · TE13 PPR/partido · TE13 ½ PPR/partido* | 54% (50%) | 3.5 (4.2) · 2.5 (2.8) · 33.0 (36.5) | — | 2.5 (2.8) | 4 (0 carrera, 4 recepción) | 5.8 (8.9) | S12 no jugó<br>S11 vs BAL: 3-42 en 3 tgt · 46% snaps · 7.2 PPR<br>S10 vs NO: 2-24 en 4 tgt · 61% snaps · 4.4 PPR |
 | Tommy Tremble (TE) *(se perdió 1)*<br>*TE29 en PPR · TE25 PPR/partido · TE24 ½ PPR/partido* | 75% (61%) | 3.0 (3.6) · 2.5 (2.6) · 33.0 (24.5) | — | 2.5 (2.6) | 3 (0 carrera, 3 recepción) | 5.8 (6.8) | S12 no jugó<br>S11 vs BAL: 1-18 en 1 tgt · 83% snaps · 2.8 PPR<br>S10 vs NO: 4-48 en 5 tgt · 67% snaps · 8.8 PPR |
 
-*Calendario del resto de CAR* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 32º muy difícil (31º) · RB 24º difícil (29º) · WR 31º muy difícil (30º) · TE 24º difícil (22º)
+*Calendario del resto de CAR* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 32º muy difícil (31º) · RB 24º difícil (28º) · WR 31º muy difícil (31º) · TE 23º difícil (23º)
 
 *MIN*
 
@@ -2033,10 +2033,10 @@ _backfield: comité (Jordan Mason 55% de los toques) · top-2 de targets: 53% de
 | T.J. Hockenson (TE) *(se perdió 1)*<br>*TE8 en PPR · TE7 PPR/partido · TE7 ½ PPR/partido* | 57% (65%) | 6.5 (5.7) · 5.5 (4.6) · 64.0 (45.6) | — | 5.5 (4.6) | 4 (0 carrera, 4 recepción) | 14.9 (11.6) | S12 vs ATL: 5-73-1 en 6 tgt · 64% snaps · 18.3 PPR<br>S11 vs SF: 6-55 en 7 tgt · 51% snaps · 11.5 PPR<br>S10 no jugó |
 | Tai Felton (WR)<br>*WR116 en PPR · WR115 PPR/partido · WR118 ½ PPR/partido* | 68% (44%) | 6.0 (2.5) · 3.0 (1.2) · 25.0 (11.6) | — | 3.3 (1.3) | 0 | 5.9 (2.5) | S12 vs ATL: 0-0 en 1 tgt · 45% snaps · 1.1 PPR<br>S11 vs SF: 6-42 en 12 tgt · 72% snaps · 10.2 PPR<br>S10 vs GB: 3-33 en 5 tgt · 86% snaps · 6.3 PPR |
 
-*Calendario del resto de MIN* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 8º fácil (2º) · RB 8º fácil (14º) · WR 16º neutral (20º) · TE 8º fácil (1º)
+*Calendario del resto de MIN* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 7º fácil (2º) · RB 8º fácil (14º) · WR 12º fácil (21º) · TE 6º muy fácil (1º)
 
 
-*DST CAR:* 1.7 capturas, 1.3 balones recuperados, 25.0 pts permitidos por partido · ofensiva de MIN: 28 capturas recibidas, 12 balones perdidos
+*DST CAR:* 2.0 capturas, 1.4 balones recuperados, 25.5 pts permitidos por partido · ofensiva de MIN: 28 capturas recibidas, 12 balones perdidos
 
 *DST MIN:* 3.7 capturas, 1.7 balones recuperados, 14.8 pts permitidos por partido · ofensiva de CAR: 32 capturas recibidas, 13 balones perdidos
 
@@ -2047,7 +2047,7 @@ _backfield: comité (Jordan Mason 55% de los toques) · top-2 de targets: 53% de
 
 **Línea:** BUF -9.5 (abrió BUF +1.5) · total 42.5 (abrió 48.5) · ML NE +394 / BUF -516
 **Totales implícitos:** NE 16.5 · BUF 26.0
-**Chequeo de línea (margen del local):** mercado NE -9.5 · SRS NE -4.2 · FPI NE -12.7 — modelos divididos (SRS +5.3, FPI -3.2 vs mercado) — sin señal
+**Chequeo de línea (margen del local):** mercado NE -9.5 · SRS NE -4.3 · FPI NE -12.7 — modelos divididos (SRS +5.2, FPI -3.2 vs mercado) — sin señal
 **Prob. de victoria:** mercado NE 19% · FPI NE 17%
 **Chequeo del total:** modelo PF/PA 47.8 vs 42.5 (inclinación a altas por 5.3)
 
@@ -2057,7 +2057,7 @@ _backfield: comité (Jordan Mason 55% de los toques) · top-2 de targets: 53% de
 | ATS (de favorito / de no favorito) | 8-2-1 (7-2-1 / 1-0) | 4-6-1 (3-3 / 1-3-1) |
 | Altas/Bajas | 5-6 | 7-4 |
 | Margen prom. · cobertura prom. | +9.8 · +4.6 | +0.4 · -0.5 |
-| Rating SRS | +7.0 (2º) | +1.3 (14º) |
+| Rating SRS | +7.0 (2º) | +1.3 (13º) |
 | Puntos a favor / en contra | 29.6 (3º) / 19.8 (7º) | 23.3 (14º) / 22.9 (17º) |
 | Yds netas/intento de pase | 7.1 (6º) | 7.0 (7º) |
 | Yds/acarreo | 4.5 (9º) | 4.2 (15º) |
@@ -2075,28 +2075,28 @@ _backfield: comité (Jordan Mason 55% de los toques) · top-2 de targets: 53% de
 |---|---|---|
 | Récord (local / visita) | 4-0 | 2-2 |
 | Margen prom. · cobertura prom. | +14.0 | -3.2 |
-| Puntos a favor / en contra | 23.2 (17º) / 9.2 (1º) | 24.0 (14º) / 27.2 (24º) |
-| Yds netas/intento de pase | 5.9 (17º) | 5.9 (19º) |
-| Yds/acarreo | 4.1 (16º) | 4.1 (15º) |
-| % en 3ª oportunidad | 44% (4º) | 39% (14º) |
+| Puntos a favor / en contra | 23.2 (16º) / 9.2 (1º) | 24.0 (14º) / 27.2 (24º) |
+| Yds netas/intento de pase | 5.9 (18º) | 5.9 (20º) |
+| Yds/acarreo | 4.1 (17º) | 4.1 (16º) |
+| % en 3ª oportunidad | 44% (4º) | 39% (13º) |
 | % de TD en zona roja | 43% (26º) | 82% (2º) |
 | Diferencial de balones | -1 (20º) | -1 (17º) |
-| Capturas recibidas | 10 (17º) | 14 (25º) |
-| Capturas (defensiva) | 9 (21º) | 12 (13º) |
+| Capturas recibidas | 10 (16º) | 14 (25º) |
+| Capturas (defensiva) | 9 (22º) | 12 (13º) |
 | Jugadas/partido | 68.8 (2º) | 58.0 (27º) |
 
 **Con peso y ajustado por rival** (últimos 4 y temporada, cada partido contra lo que ese rival suele permitir; el peso de los últimos 4 depende de qué tan estable es el stat)
 
 | | **BUF** | **NE** |
 |---|---|---|
-| Puntos a favor / en contra | 29.1 (4º) / 17.0 (5º) | 23.6 (13º) / 24.5 (22º) |
-| Yds netas/intento de pase | 6.7 (10º) | 6.7 (9º) |
+| Puntos a favor / en contra | 29.1 (4º) / 17.1 (5º) | 23.6 (13º) / 24.5 (22º) |
+| Yds netas/intento de pase | 6.7 (10º) | 6.8 (9º) |
 | Yds/acarreo | 4.5 (7º) | 4.3 (13º) |
 | % en 3ª oportunidad | 43% (7º) | 38% (14º) |
 | % de TD en zona roja | 59% (15º) | 59% (14º) |
 | Diferencial de balones | -0.0/partido (20º) | -0.7/partido (27º) |
-| Capturas recibidas | 2.1/partido (13º) | 2.8/partido (22º) |
-| Capturas (defensiva) | 2.2/partido (21º) | 2.5/partido (14º) |
+| Capturas recibidas | 2.1/partido (13º) | 2.8/partido (21º) |
+| Capturas (defensiva) | 2.2/partido (22º) | 2.5/partido (14º) |
 | Jugadas/partido | 66.8 (4º) | 59.1 (24º) |
 
 **BUF últimos 5:** G 13-10 vs KC (-3 P, B) · G 26-9 vs MIA (-16.5 ✓, B) · G 31-12 @ NYJ (-8.5 ✓, B) · G 23-6 @ MIN (-3.5 ✓, B) · G 36-10 vs BAL (-3 ✓, B)
@@ -2148,11 +2148,11 @@ _backfield: comité (Jordan Mason 55% de los toques) · top-2 de targets: 53% de
 | Dawson Knox (TE, BUF) | 3.2 (2.6) | 8% (8%) | 5.4 (4.9) | — (0%) | 67% | 🔴 NE es 32º que más permite a TE (9.3); últ. 4: 32º (4.0); **con peso: 31º** |
 | Rhamondre Stevenson (RB, NE) | 13.0 (11.6) | 12% (12%) | 7.8 (7.8) | 42% (41%) | 59% |  BUF es 15º que más permite a RB (22.5); últ. 4: 30º (15.5); **con peso: 26º** |
 | Tommy DeVito (QB, NE) | 12.5 (12.5) | 16.3 pases (13.5) | 5.9 (5.9) | 8% (7%) | 64% | 🔴 BUF es 27º que más permite a QB (14.4); últ. 4: 32º (6.4); **con peso: 30º** |
-| Hunter Henry (TE, NE) 📈 | 7.4 (5.9) | 13% (15%) | 8.6 (9.4) | — (—) | 56% |  BUF es 19º que más permite a TE (12.1); últ. 4: 26º (8.6); **con peso: 28º** |
+| Hunter Henry (TE, NE) 📈 | 7.4 (5.9) | 13% (15%) | 8.6 (9.4) | — (—) | 56% |  BUF es 20º que más permite a TE (12.1); últ. 4: 27º (8.6); **con peso: 28º** |
 | DeMario Douglas (WR, NE) | 6.5 (5.4) | 18% (17%) | 8.3 (8.8) | 1% (0%) | 63% |  BUF es 22º que más permite a WR (30.2); últ. 4: 32º (18.3); **con peso: 28º** |
 | Romeo Doubs (WR, NE) **Reserva** *(se perdió 3 de los últimos 3)* | 6.4 (5.4) | — (13%) | — (10.9) | — (—) | — |  BUF es 22º que más permite a WR (30.2); últ. 4: 32º (18.3); **con peso: 28º** |
 | Corey Kiner (RB, NE) ⬆️ | 5.9 (5.5) | — (1%) | — (—) | 35% (22%) | 28% |  BUF es 15º que más permite a RB (22.5); últ. 4: 30º (15.5); **con peso: 26º** |
-| Eli Raridon (TE, NE) | 3.9 (3.2) | 12% (11%) | 12.7 (10.0) | — (—) | 60% |  BUF es 19º que más permite a TE (12.1); últ. 4: 26º (8.6); **con peso: 28º** |
+| Eli Raridon (TE, NE) | 3.9 (3.2) | 12% (11%) | 12.7 (10.0) | — (—) | 60% |  BUF es 20º que más permite a TE (12.1); últ. 4: 27º (8.6); **con peso: 28º** |
 | Mack Hollins (WR, NE) **Cuestionable** 📈 | 3.8 (3.1) | 18% (18%) | 7.7 (9.3) | — (—) | 79% |  BUF es 22º que más permite a WR (30.2); últ. 4: 32º (18.3); **con peso: 28º** |
 
 **Uso por equipo** (últimos 3 del equipo · temporada entre paréntesis)
@@ -2200,7 +2200,7 @@ _backfield: comité (Rhamondre Stevenson 54% de los toques) · top-2 de targets:
 | Khalil Shakir (WR)<br>*WR34 en PPR · WR45 PPR/partido · WR46 ½ PPR/partido* | 70% (64%) | 6.0 (5.5) · 3.3 (3.7) · 53.3 (52.0) | — | 5.0 (4.2) | 1 (0 carrera, 1 recepción) | 9.7 (9.6) | S12 vs KC: 3-33 en 6 tgt · 64% snaps · 6.3 PPR<br>S11 vs MIA: 5-101 en 9 tgt · 81% snaps · 15.3 PPR<br>S10 vs NYJ: 3-29 carrera, 2-26 en 3 tgt · 63% snaps · 7.5 PPR |
 | Dalton Kincaid (TE) *(se perdió 1)*<br>*TE14 en PPR · TE10 PPR/partido · TE9 ½ PPR/partido* | 41% (60%) | 2.5 (4.3) · 2.0 (3.4) · 35.5 (50.0) | — | 2.0 (3.4) | 2 (0 carrera, 2 recepción) | 5.5 (9.6) | S12 vs KC: 2-13 en 2 tgt · 38% snaps · 3.3 PPR<br>S11 no jugó<br>S10 vs NYJ: 2-58 en 3 tgt · 46% snaps · 7.8 PPR |
 
-*Calendario del resto de BUF* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 20º neutral (12º) · RB 3º muy fácil (3º) · WR 17º neutral (31º) · TE 23º difícil (9º)
+*Calendario del resto de BUF* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 20º neutral (12º) · RB 4º muy fácil (3º) · WR 18º neutral (30º) · TE 21º difícil (9º)
 
 *NE*
 
@@ -2214,7 +2214,7 @@ _backfield: comité (Rhamondre Stevenson 54% de los toques) · top-2 de targets:
 | Hunter Henry (TE)<br>*TE18 en PPR · TE20 PPR/partido · TE20 ½ PPR/partido* | 56% (64%) | 3.7 (4.1) · 3.3 (3.5) · 31.7 (38.3) | — | 3.3 (3.5) | 2 (0 carrera, 2 recepción) | 6.5 (8.5) | S12 vs LAC: 5-38 en 5 tgt · 63% snaps · 8.8 PPR<br>S10 vs DET: 2-22 en 3 tgt · 56% snaps · 4.2 PPR<br>S9 vs GB: 3-35 en 3 tgt · 49% snaps · 6.5 PPR |
 | Eli Raridon (TE)<br>*TE32 en PPR · TE31 PPR/partido · TE28 ½ PPR/partido* | 60% (58%) | 3.3 (3.0) · 2.3 (2.0) · 42.3 (30.0) | — | 2.3 (2.0) | 2 (0 carrera, 2 recepción) | 6.6 (6.2) | S12 vs LAC: 3-69 en 3 tgt · 61% snaps · 9.9 PPR<br>S10 vs DET: 1-6 en 1 tgt · 63% snaps · 1.6 PPR<br>S9 vs GB: 3-52 en 6 tgt · 57% snaps · 8.2 PPR |
 
-*Calendario del resto de NE* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 30º muy difícil (24º) · RB 20º neutral (17º) · WR 32º muy difícil (32º) · TE 10º fácil (4º)
+*Calendario del resto de NE* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 30º muy difícil (24º) · RB 21º difícil (18º) · WR 32º muy difícil (32º) · TE 10º fácil (4º)
 
 
 *DST BUF:* 2.2 capturas, 1.4 balones recuperados, 19.8 pts permitidos por partido · ofensiva de NE: 27 capturas recibidas, 21 balones perdidos, total implícito 16.5
@@ -2228,7 +2228,7 @@ _backfield: comité (Rhamondre Stevenson 54% de los toques) · top-2 de targets:
 
 **Línea:** HOU -3 (abrió HOU -1.5) · total 40.5 (abrió 41.5) · ML PIT +128 / HOU -151
 **Totales implícitos:** PIT 18.8 · HOU 21.8
-**Chequeo de línea (margen del local):** mercado PIT -3.0 · SRS PIT +2.7 · FPI PIT +1.2 — 🚩 los dos modelos se inclinan por **PIT** (SRS +5.7, FPI +4.2 vs mercado, pts de margen del local)
+**Chequeo de línea (margen del local):** mercado PIT -3.0 · SRS PIT +2.6 · FPI PIT +1.2 — 🚩 los dos modelos se inclinan por **PIT** (SRS +5.6, FPI +4.2 vs mercado, pts de margen del local)
 **Prob. de victoria:** mercado PIT 42% · FPI PIT 54%
 **Chequeo del total:** modelo PF/PA 44.4 vs 40.5 (inclinación a altas por 3.9)
 
@@ -2238,8 +2238,8 @@ _backfield: comité (Rhamondre Stevenson 54% de los toques) · top-2 de targets:
 | ATS (de favorito / de no favorito) | 4-7 (3-6 / 1-1) | 7-4 (5-2 / 2-2) |
 | Altas/Bajas | 7-4 | 5-6 |
 | Margen prom. · cobertura prom. | +3.6 · -0.8 | +3.2 · +2.4 |
-| Rating SRS | +0.7 (16º) | +1.9 (11º) |
-| Puntos a favor / en contra | 25.9 (8º) / 22.3 (15º) | 21.9 (18º) / 18.7 (6º) |
+| Rating SRS | +0.7 (15º) | +1.8 (12º) |
+| Puntos a favor / en contra | 25.9 (9º) / 22.3 (14º) | 21.9 (18º) / 18.7 (6º) |
 | Yds netas/intento de pase | 6.8 (9º) | 5.1 (27º) |
 | Yds/acarreo | 3.6 (29º) | 4.6 (8º) |
 | % en 3ª oportunidad | 41% (11º) | 38% (16º) |
@@ -2256,13 +2256,13 @@ _backfield: comité (Rhamondre Stevenson 54% de los toques) · top-2 de targets:
 |---|---|---|
 | Récord (local / visita) | 3-1 | 2-2 |
 | Margen prom. · cobertura prom. | +11.2 | +5.0 |
-| Puntos a favor / en contra | 30.0 (6º) / 18.8 (8º) | 22.0 (18º) / 17.0 (5º) |
-| Yds netas/intento de pase | 7.0 (8º) | 4.7 (30º) |
-| Yds/acarreo | 3.8 (22º) | 4.6 (10º) |
+| Puntos a favor / en contra | 30.0 (6º) / 18.8 (7º) | 22.0 (17º) / 17.0 (5º) |
+| Yds netas/intento de pase | 7.0 (9º) | 4.7 (30º) |
+| Yds/acarreo | 3.8 (22º) | 4.6 (11º) |
 | % en 3ª oportunidad | 47% (3º) | 37% (17º) |
-| % de TD en zona roja | 67% (10º) | 30% (31º) |
+| % de TD en zona roja | 67% (11º) | 30% (31º) |
 | Diferencial de balones | +1 (13º) | +4 (6º) |
-| Capturas recibidas | 11 (19º) | 10 (16º) |
+| Capturas recibidas | 11 (19º) | 10 (15º) |
 | Capturas (defensiva) | 14 (8º) | 15 (5º) |
 | Jugadas/partido | 67.5 (5º) | 58.2 (24º) |
 
@@ -2270,14 +2270,14 @@ _backfield: comité (Rhamondre Stevenson 54% de los toques) · top-2 de targets:
 
 | | **HOU** | **PIT** |
 |---|---|---|
-| Puntos a favor / en contra | 25.8 (8º) / 22.0 (17º) | 22.4 (19º) / 18.9 (8º) |
-| Yds netas/intento de pase | 6.6 (11º) | 5.4 (25º) |
-| Yds/acarreo | 3.4 (29º) | 4.3 (15º) |
+| Puntos a favor / en contra | 25.8 (9º) / 22.0 (17º) | 22.3 (18º) / 19.0 (7º) |
+| Yds netas/intento de pase | 6.6 (12º) | 5.4 (25º) |
+| Yds/acarreo | 3.4 (29º) | 4.3 (16º) |
 | % en 3ª oportunidad | 44% (6º) | 36% (17º) |
-| % de TD en zona roja | 66% (7º) | 35% (31º) |
-| Diferencial de balones | +0.0/partido (18º) | +0.7/partido (4º) |
-| Capturas recibidas | 2.3/partido (17º) | 2.6/partido (20º) |
-| Capturas (defensiva) | 2.9/partido (9º) | 2.9/partido (8º) |
+| % de TD en zona roja | 66% (8º) | 35% (31º) |
+| Diferencial de balones | +0.0/partido (18º) | +0.6/partido (4º) |
+| Capturas recibidas | 2.3/partido (17º) | 2.6/partido (19º) |
+| Capturas (defensiva) | 2.9/partido (7º) | 2.9/partido (9º) |
 | Jugadas/partido | 66.5 (7º) | 59.0 (26º) |
 
 **HOU últimos 5:** G 26-23 vs BAL (-6.5 ✗, A) · G 26-3 vs IND (-12.5 ✓, B) · P 24-27 @ CLE (-4.5 ✗, A) · G 44-22 @ LAC (-5.5 ✓, A) · P 21-27 vs NYG (-10 ✗, A)
@@ -2317,22 +2317,22 @@ _backfield: comité (Rhamondre Stevenson 54% de los toques) · top-2 de targets:
 
 | Jugador | Proy. PPR (half) | % targets últ. 3 (temp.) · QB: pases/partido | Yds/pase (QB) · yds/target últ. 3 (temp.) | % acarreos últ. 3 (temp.) | % snaps últ. 3 | Enfrentamiento |
 |---|---|---|---|---|---|---|
-| C.J. Stroud (QB, HOU) | 18.6 (18.6) | 35.7 pases (35.4) | 7.0 (7.7) | 16% (12%) | 100% | 🔴 PIT es 29º que más permite a QB (13.3); últ. 4: 26º (13.5); **con peso: 26º** |
+| C.J. Stroud (QB, HOU) | 18.6 (18.6) | 35.7 pases (35.4) | 7.0 (7.7) | 16% (12%) | 100% | 🔴 PIT es 29º que más permite a QB (13.3); últ. 4: 27º (13.5); **con peso: 26º** |
 | Nico Collins (WR, HOU) ⬆️ | 15.5 (13.2) | 29% (23%) | 8.8 (9.4) | — (1%) | 89% |  PIT es 23º que más permite a WR (29.7); últ. 4: 18º (28.6); **con peso: 22º** |
 | David Montgomery (RB, HOU) ⬆️ *(se perdió 1 de los últimos 3)* | 9.2 (8.2) | 11% (6%) | 4.4 (7.0) | 62% (51%) | 64% |  PIT es 18º que más permite a RB (21.5); últ. 4: 14º (23.7); **con peso: 14º** |
-| Dalton Schultz (TE, HOU) ⬇️ | 8.1 (6.3) | 8% (15%) | 6.0 (7.5) | — (—) | 63% |  PIT es 22º que más permite a TE (11.4); últ. 4: 13º (12.3); **con peso: 12º** |
+| Dalton Schultz (TE, HOU) ⬇️ | 8.1 (6.3) | 8% (15%) | 6.0 (7.5) | — (—) | 63% |  PIT es 23º que más permite a TE (11.4); últ. 4: 14º (12.3); **con peso: 13º** |
 | Woody Marks (RB, HOU) *(se perdió 1 de los últimos 3)* | 7.6 (6.8) | 11% (8%) | 6.2 (5.1) | 38% (47%) | 44% |  PIT es 18º que más permite a RB (21.5); últ. 4: 14º (23.7); **con peso: 14º** |
 | Xavier Hutchinson (WR, HOU) | 6.6 (5.4) | 15% (16%) | 5.5 (6.2) | — (1%) | 79% |  PIT es 23º que más permite a WR (29.7); últ. 4: 18º (28.6); **con peso: 22º** |
 | Tank Dell (WR, HOU) | 6.3 (5.1) | 14% (15%) | 8.0 (10.8) | 2% (2%) | 47% |  PIT es 23º que más permite a WR (29.7); últ. 4: 18º (28.6); **con peso: 22º** |
 | Kayshon Boutte (WR, HOU) **Fuera** *(se perdió 1 de los últimos 3)* | 4.6 (3.9) | 5% (9%) | — (11.6) | — (—) | 61% |  PIT es 23º que más permite a WR (29.7); últ. 4: 18º (28.6); **con peso: 22º** |
-| Mason Rudolph (QB, PIT) *(se perdió 1 de los últimos 3)* | 13.0 (13.0) | 9.0 pases (3.8) | 8.0 (7.6) | 2% (3%) | 54% |  HOU es 18º que más permite a QB (17.1); últ. 4: 23º (14.6); **con peso: 14º** |
-| Jaylen Warren (RB, PIT) | 12.7 (11.6) | 13% (13%) | 2.5 (6.8) | 49% (58%) | 57% |  HOU es 19º que más permite a RB (21.2); últ. 4: 25º (19.3); **con peso: 24º** |
-| DK Metcalf (WR, PIT) ⬇️ | 9.3 (7.8) | 16% (22%) | 6.6 (6.0) | — (0%) | 73% |  HOU es 9º que más permite a WR (33.6); últ. 4: 22º (27.2); **con peso: 7º** |
-| Rico Dowdle (RB, PIT) | 8.9 (8.0) | 9% (10%) | 3.8 (4.5) | 28% (33%) | 39% |  HOU es 19º que más permite a RB (21.2); últ. 4: 25º (19.3); **con peso: 24º** |
-| Germie Bernard (WR, PIT) | 8.0 (6.3) | 18% (16%) | 6.5 (6.7) | 1% (1%) | 90% |  HOU es 9º que más permite a WR (33.6); últ. 4: 22º (27.2); **con peso: 7º** |
-| Pat Freiermuth (TE, PIT) | 8.0 (6.5) | 11% (12%) | 8.3 (7.0) | 1% (2%) | 61% | 🔴 HOU es 28º que más permite a TE (10.0); últ. 4: 20º (9.8); **con peso: 22º** |
-| Michael Pittman Jr. (WR, PIT) *(se perdió 2 de los últimos 3)* | 5.9 (4.7) | 15% (12%) | — (6.9) | — (—) | 38% |  HOU es 9º que más permite a WR (33.6); últ. 4: 22º (27.2); **con peso: 7º** |
-| Darnell Washington (TE, PIT) | 5.4 (4.4) | 7% (10%) | 4.5 (8.3) | — (—) | 60% | 🔴 HOU es 28º que más permite a TE (10.0); últ. 4: 20º (9.8); **con peso: 22º** |
+| Mason Rudolph (QB, PIT) *(se perdió 1 de los últimos 3)* | 13.0 (13.0) | 9.0 pases (3.8) | 8.0 (7.6) | 2% (3%) | 54% |  HOU es 18º que más permite a QB (17.1); últ. 4: 24º (14.6); **con peso: 14º** |
+| Jaylen Warren (RB, PIT) | 12.7 (11.6) | 13% (13%) | 2.5 (6.8) | 49% (58%) | 57% |  HOU es 19º que más permite a RB (21.2); últ. 4: 26º (19.3); **con peso: 24º** |
+| DK Metcalf (WR, PIT) ⬇️ | 9.3 (7.8) | 16% (22%) | 6.6 (6.0) | — (0%) | 73% |  HOU es 9º que más permite a WR (33.6); últ. 4: 22º (27.2); **con peso: 8º** |
+| Rico Dowdle (RB, PIT) | 8.9 (8.0) | 9% (10%) | 3.8 (4.5) | 28% (33%) | 39% |  HOU es 19º que más permite a RB (21.2); últ. 4: 26º (19.3); **con peso: 24º** |
+| Germie Bernard (WR, PIT) | 8.0 (6.3) | 18% (16%) | 6.5 (6.7) | 1% (1%) | 90% |  HOU es 9º que más permite a WR (33.6); últ. 4: 22º (27.2); **con peso: 8º** |
+| Pat Freiermuth (TE, PIT) | 8.0 (6.5) | 11% (12%) | 8.3 (7.0) | 1% (2%) | 61% | 🔴 HOU es 28º que más permite a TE (10.0); últ. 4: 21º (9.8); **con peso: 22º** |
+| Michael Pittman Jr. (WR, PIT) *(se perdió 2 de los últimos 3)* | 5.9 (4.7) | 15% (12%) | — (6.9) | — (—) | 38% |  HOU es 9º que más permite a WR (33.6); últ. 4: 22º (27.2); **con peso: 8º** |
+| Darnell Washington (TE, PIT) | 5.4 (4.4) | 7% (10%) | 4.5 (8.3) | — (—) | 60% | 🔴 HOU es 28º que más permite a TE (10.0); últ. 4: 21º (9.8); **con peso: 22º** |
 
 **Uso por equipo** (últimos 3 del equipo · temporada entre paréntesis)
 
@@ -2383,7 +2383,7 @@ _backfield: comité (Jaylen Warren 55% de los toques) · top-2 de targets: 34% d
 | Tank Dell (WR)<br>*WR91 en PPR · pocos partidos PPR/partido · pocos partidos ½ PPR/partido* | 47% (43%) | 4.7 (4.8) · 3.3 (3.0) · 37.3 (52.0) | — | 4.0 (3.6) | 1 (0 carrera, 1 recepción) | 7.1 (9.4) | S12 vs BAL: 4-64 en 6 tgt · 47% snaps · 10.4 PPR<br>S11 vs IND: 3-27 en 4 tgt · 44% snaps · 5.7 PPR<br>S10 vs CLE: 3-21 en 4 tgt · 49% snaps · 5.1 PPR |
 | Marvin Harrison Jr. (WR) *(se perdió 2)*<br>*WR80 en PPR · WR70 PPR/partido · WR68 ½ PPR/partido* | 68% (57%) | 4.0 (3.5) · 4.0 (1.9) · 63.0 (26.0) | — | 4.0 (1.9) | 3 (0 carrera, 3 recepción) | 16.3 (6.7) | S12 vs BAL: 4-63-1 en 4 tgt · 68% snaps · 16.3 PPR<br>S11 no jugó<br>S10 no jugó |
 
-*Calendario del resto de HOU* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 22º difícil (21º) · RB 19º neutral (19º) · WR 4º muy fácil (2º) · TE 28º muy difícil (32º)
+*Calendario del resto de HOU* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 22º difícil (22º) · RB 20º neutral (19º) · WR 5º muy fácil (2º) · TE 28º muy difícil (32º)
 
 *PIT*
 
@@ -2397,7 +2397,7 @@ _backfield: comité (Jaylen Warren 55% de los toques) · top-2 de targets: 34% d
 | Max Hurleman (WR) *(se perdió 2)*<br>*WR130 en PPR · pocos partidos PPR/partido · pocos partidos ½ PPR/partido* | 31% (31%) | 7.0 (7.0) · 6.0 (6.0) · 61.0 (61.0) | — | 6.0 (6.0) | 1 (0 carrera, 1 recepción) | 18.1 (18.1) | S12 no jugó<br>S11 vs PHI: 6-61-1 en 7 tgt · 31% snaps · 18.1 PPR<br>S10 no jugó |
 | Michael Pittman Jr. (WR) *(se perdió 2)*<br>*WR131 en PPR · pocos partidos PPR/partido · pocos partidos ½ PPR/partido* | 38% (70%) | 2.0 (3.5) · 1.0 (2.0) · 7.0 (24.0) | — | 1.0 (2.0) | 0 | 1.7 (4.4) | S12 vs DEN: 1-7 en 2 tgt · 38% snaps · 1.7 PPR<br>S11 no jugó<br>S10 no jugó |
 
-*Calendario del resto de PIT* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 11º fácil (7º) · RB 14º neutral (6º) · WR 2º muy fácil (5º) · TE 27º muy difícil (15º)
+*Calendario del resto de PIT* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 11º fácil (7º) · RB 14º neutral (6º) · WR 1º muy fácil (3º) · TE 22º difícil (11º)
 
 
 *DST HOU:* 3.2 capturas, 0.9 balones recuperados, 22.3 pts permitidos por partido · ofensiva de PIT: 32 capturas recibidas, 9 balones perdidos, total implícito 18.8
@@ -2411,7 +2411,7 @@ _backfield: comité (Jaylen Warren 55% de los toques) · top-2 de targets: 34% d
 
 **Línea:** SEA -6.5 (abrió SEA -4.5) · total 51.5 (abrió 48.5) · ML SEA -301 / DAL +245
 **Totales implícitos:** SEA 29.0 · DAL 22.5
-**Chequeo de línea (margen del local):** mercado SEA +6.5 · SRS SEA +5.3 · FPI SEA +2.9 — leve inclinación por DAL (SRS -1.2, FPI -3.6 vs mercado) — debajo del umbral de alerta
+**Chequeo de línea (margen del local):** mercado SEA +6.5 · SRS SEA +5.4 · FPI SEA +2.9 — leve inclinación por DAL (SRS -1.1, FPI -3.6 vs mercado) — debajo del umbral de alerta
 **Prob. de victoria:** mercado SEA 72% · FPI SEA 58%
 **Chequeo del total:** modelo PF/PA 50.0 vs 51.5 (inclinación a bajas por 1.5 — ruido)
 
@@ -2421,7 +2421,7 @@ _backfield: comité (Jaylen Warren 55% de los toques) · top-2 de targets: 34% d
 | ATS (de favorito / de no favorito) | 4-7-1 (3-6 / 1-1-1) | 4-5-2 (4-4-2 / 0-1) |
 | Altas/Bajas | 9-3 | 4-7 |
 | Margen prom. · cobertura prom. | +2.0 · -1.3 | +4.1 · -0.2 |
-| Rating SRS | -0.6 (17º) | +3.3 (10º) |
+| Rating SRS | -0.6 (18º) | +3.3 (10º) |
 | Puntos a favor / en contra | 31.2 (1º) / 29.2 (31º) | 21.8 (20º) / 17.7 (4º) |
 | Yds netas/intento de pase | 7.0 (8º) | 6.4 (16º) |
 | Yds/acarreo | 4.1 (19º) | 4.0 (20º) |
@@ -2440,26 +2440,26 @@ _backfield: comité (Jaylen Warren 55% de los toques) · top-2 de targets: 34% d
 | Récord (local / visita) | 2-2 | 2-2 |
 | Margen prom. · cobertura prom. | +4.5 | +0.5 |
 | Puntos a favor / en contra | 39.0 (1º) / 34.5 (31º) | 18.0 (26º) / 17.5 (6º) |
-| Yds netas/intento de pase | 8.2 (2º) | 5.9 (18º) |
-| Yds/acarreo | 4.6 (8º) | 4.1 (14º) |
+| Yds netas/intento de pase | 8.2 (2º) | 5.9 (19º) |
+| Yds/acarreo | 4.6 (9º) | 4.1 (15º) |
 | % en 3ª oportunidad | 44% (5º) | 41% (10º) |
-| % de TD en zona roja | 94% (1º) | 50% (19º) |
+| % de TD en zona roja | 94% (1º) | 50% (18º) |
 | Diferencial de balones | -1 (23º) | -3 (27º) |
 | Capturas recibidas | 7 (10º) | 15 (26º) |
-| Capturas (defensiva) | 17 (1º) | 11 (16º) |
+| Capturas (defensiva) | 17 (1º) | 11 (17º) |
 | Jugadas/partido | 69.5 (1º) | 58.5 (23º) |
 
 **Con peso y ajustado por rival** (últimos 4 y temporada, cada partido contra lo que ese rival suele permitir; el peso de los últimos 4 depende de qué tan estable es el stat)
 
 | | **DAL** | **SEA** |
 |---|---|---|
-| Puntos a favor / en contra | 32.2 (2º) / 32.6 (32º) | 19.2 (25º) / 16.6 (3º) |
-| Yds netas/intento de pase | 7.4 (6º) | 6.3 (16º) |
-| Yds/acarreo | 4.3 (12º) | 3.9 (21º) |
+| Puntos a favor / en contra | 32.1 (2º) / 32.7 (32º) | 19.3 (25º) / 16.6 (3º) |
+| Yds netas/intento de pase | 7.4 (6º) | 6.3 (17º) |
+| Yds/acarreo | 4.3 (14º) | 4.0 (21º) |
 | % en 3ª oportunidad | 48% (3º) | 38% (15º) |
 | % de TD en zona roja | 82% (1º) | 48% (27º) |
 | Diferencial de balones | -0.3/partido (23º) | -0.4/partido (26º) |
-| Capturas recibidas | 1.7/partido (7º) | 2.8/partido (21º) |
+| Capturas recibidas | 1.7/partido (7º) | 2.8/partido (20º) |
 | Capturas (defensiva) | 3.2/partido (3º) | 2.8/partido (12º) |
 | Jugadas/partido | 66.8 (5º) | 60.7 (18º) |
 
@@ -2511,7 +2511,7 @@ _backfield: comité (Jaylen Warren 55% de los toques) · top-2 de targets: 34% d
 | Jaxon Smith-Njigba (WR, SEA) | 29.1 (25.2) | 41% (37%) | 12.9 (11.5) | — (1%) | 84% | 🟢 DAL es 2º que más permite a WR (40.0); últ. 4: 2º (48.6); **con peso: 1º** |
 | Sam Darnold (QB, SEA) 📈 *(se perdió 2 de los últimos 3)* | 21.2 (21.2) | 27.0 pases (29.8) | 7.8 (7.1) | 8% (6%) | 100% | 🟢 DAL es 1º que más permite a QB (21.8); últ. 4: 2º (24.2); **con peso: 1º** |
 | Zach Charbonnet (RB, SEA) **Cuestionable** | 13.9 (12.9) | 7% (9%) | 4.2 (3.0) | 55% (51%) | 63% | 🟢 DAL es 4º que más permite a RB (26.0); últ. 4: 12º (25.0); **con peso: 10º** |
-| AJ Barner (TE, SEA) 📈 | 9.0 (7.3) | 19% (15%) | 3.2 (5.2) | 3% (2%) | 85% |  DAL es 21º que más permite a TE (11.5); últ. 4: 29º (7.2); **con peso: 23º** |
+| AJ Barner (TE, SEA) 📈 | 9.0 (7.3) | 19% (15%) | 3.2 (5.2) | 3% (2%) | 85% |  DAL es 22º que más permite a TE (11.5); últ. 4: 30º (7.2); **con peso: 24º** |
 | Jadarian Price (RB, SEA) | 8.0 (7.4) | 9% (9%) | 11.5 (5.8) | 28% (33%) | 32% | 🟢 DAL es 4º que más permite a RB (26.0); últ. 4: 12º (25.0); **con peso: 10º** |
 | Cooper Kupp (WR, SEA) | 7.7 (6.5) | 14% (13%) | 10.4 (7.8) | — (—) | 72% | 🟢 DAL es 2º que más permite a WR (40.0); últ. 4: 2º (48.6); **con peso: 1º** |
 | Rashid Shaheed (WR, SEA) ⬇️ *(se perdió 1 de los últimos 3)* | 7.1 (6.0) | 7% (13%) | — (5.2) | — (2%) | 57% | 🟢 DAL es 2º que más permite a WR (40.0); últ. 4: 2º (48.6); **con peso: 1º** |
@@ -2560,7 +2560,7 @@ _backfield: comité (Zach Charbonnet 63% de los toques) · top-2 de targets: 59%
 | George Pickens (WR)<br>*WR8 en PPR · WR11 PPR/partido · WR10 ½ PPR/partido* | 81% (79%) | 12.3 (9.0) · 7.7 (5.6) · 104.7 (77.0) | — | 8.0 (5.7) | 6 (0 carrera, 6 recepción) | 26.3 (16.7) | S12 vs PHI: 5-67 en 9 tgt · 77% snaps · 11.7 PPR<br>S11 vs TEN: 7-102-1 en 10 tgt · 75% snaps · 23.8 PPR<br>S10 vs SF: 11-145-3 en 18 tgt · 89% snaps · 43.5 PPR |
 | CeeDee Lamb (WR)<br>*WR2 en PPR · WR3 PPR/partido · WR3 ½ PPR/partido* | 87% (82%) | 11.7 (11.9) · 8.3 (7.9) · 112.7 (103.5) | — | 8.3 (8.1) | 9 (0 carrera, 9 recepción) | 23.6 (22.7) | S12 vs PHI: 7-134 en 10 tgt · 88% snaps · 20.4 PPR<br>S11 vs TEN: 11-132-1 en 12 tgt · 86% snaps · 30.2 PPR<br>S10 vs SF: 7-72-1 en 13 tgt · 87% snaps · 20.2 PPR |
 
-*Calendario del resto de DAL* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 28º muy difícil (19º) · RB 32º muy difícil (32º) · WR 30º muy difícil (26º) · TE 32º muy difícil (28º)
+*Calendario del resto de DAL* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 29º muy difícil (20º) · RB 32º muy difícil (32º) · WR 30º muy difícil (26º) · TE 32º muy difícil (29º)
 
 *SEA*
 
@@ -2573,7 +2573,7 @@ _backfield: comité (Zach Charbonnet 63% de los toques) · top-2 de targets: 59%
 | AJ Barner (TE)<br>*TE25 en PPR · TE27 PPR/partido · TE25 ½ PPR/partido* | 85% (88%) | 4.3 (4.3) · 3.0 (2.7) · 14.0 (22.3) | — | 4.0 (3.4) | 3 (2 carrera, 1 recepción) | 8.5 (6.7) | S12 vs SF: 4-16 en 6 tgt · 100% snaps · 5.6 PPR<br>S10 vs LV: 3-19 en 3 tgt · 84% snaps · 4.9 PPR<br>S9 vs ARI: 3-3-1 carrera, 2-7-1 en 4 tgt · 72% snaps · 15.0 PPR |
 | Cooper Kupp (WR)<br>*WR51 en PPR · WR65 PPR/partido · WR64 ½ PPR/partido* | 72% (71%) | 3.3 (3.6) · 2.7 (2.5) · 34.7 (28.2) | — | 2.7 (2.5) | 4 (0 carrera, 4 recepción) | 10.1 (7.5) | S12 vs SF: 4-38-1 en 5 tgt · 81% snaps · 13.8 PPR<br>S10 vs LV: 1-34-1 en 1 tgt · 61% snaps · 10.4 PPR<br>S9 vs ARI: 3-32 en 4 tgt · 73% snaps · 6.2 PPR |
 
-*Calendario del resto de SEA* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 6º muy fácil (20º) · RB 15º neutral (20º) · WR 14º neutral (21º) · TE 31º muy difícil (31º)
+*Calendario del resto de SEA* (lugar entre los 32 calendarios de la posición, 1º = el más fácil, por los puntos PPR que permiten sus rivales; entre paréntesis, el de las semanas 15-17): QB 6º muy fácil (19º) · RB 15º neutral (20º) · WR 10º fácil (18º) · TE 30º muy difícil (30º)
 
 
 *DST DAL:* 2.7 capturas, 0.8 balones recuperados, 29.2 pts permitidos por partido · ofensiva de SEA: 31 capturas recibidas, 18 balones perdidos, total implícito 29.0

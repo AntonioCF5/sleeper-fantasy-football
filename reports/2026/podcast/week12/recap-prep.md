@@ -1,14 +1,14 @@
 # Recap del podcast — Semana 12, 2026
 
-*Generado lun 30 nov, 9:27 pm CDMX · 15 partidos terminados · pendientes: CAR @ TB (lun 30 nov 7:15 pm) (vuelve a correr después)*
+*Generado lun 30 nov, 10:17 pm CDMX · 16 partidos terminados*
 
-**Nuestro récord de picks** — Semana 12: **1-4** · Temporada: **8-15**
+**Nuestro récord de picks** — Semana 12: **1-5** · Temporada: **8-16**
 
 - CHI@DET: DET +2.5 ★ → ❌ perdido
 - CHI@DET: bajas 55.5 ★ → ❌ perdido
 - KC@BUF: bajas 47.5 ★ → ✅ ganado
 - BAL@HOU: HOU -6.5 ★ → ❌ perdido
-- CAR@TB: TB -3 ★ → ⏳ pendiente
+- CAR@TB: TB -3 ★ → ❌ perdido
 - ATL@MIN: bajas 41.5 ★ → ❌ perdido
 
 ## Resultados
@@ -30,11 +30,12 @@
 | WSH @ ARI | WSH 27 - 17 ARI | WSH -7 | WSH por 3 | 44 (41.5) | altas |
 | SEA @ SF | SEA 17 - 20 SF | SF -2.5 | SF por 0.5 | 37 (44.5) | bajas |
 | LV @ CLE | LV 16 - 13 CLE | CLE -4.5 | LV por 7.5 | 29 (39.5) | bajas |
+| CAR @ TB | CAR 38 - 20 TB | TB -3 | CAR por 21 | 58 (43.5) | altas |
 
 ## La semana en números
 
-- Favoritos contra la línea: **8-5-2** · locales: **6-7-2** · altas/bajas: **8-7**
-- Donde más falló el mercado: DEN @ PIT (PIT cubrió por 25.5); NE @ LAC (NE cubrió por 23.5); GB @ LAR (LAR cubrió por 10.5)
+- Favoritos contra la línea: **8-6-2** · locales: **6-8-2** · altas/bajas: **9-7**
+- Donde más falló el mercado: DEN @ PIT (PIT cubrió por 25.5); NE @ LAC (NE cubrió por 23.5); CAR @ TB (CAR cubrió por 21)
 
 ## Lesiones que mueven el fantasy
 
@@ -232,22 +233,30 @@ Otras: Tyler Higbee (TE, LAR, cuestionable); Roschon Johnson (RB, CHI, fuera); J
 - **Uso:** Tylan Wallace (WR, CLE): 16% de los targets (antes 2%), 79% de los snaps (antes 18%); Ian Thomas (TE, LV): 64% de los snaps (antes 35%); Fernando Mendoza (QB, LV): 100% de los snaps (antes 74%); Michael Mayer (TE, LV): 36% de los targets (antes 14%); Jerry Jeudy (WR, CLE): 22% de los targets (antes 10%)
 - **Lesiones:** Deshaun Watson (QB, CLE) Rodilla - LCA — Fuera; Denzel Boston (WR, CLE) Cuádriceps — Fuera; Malachi Corley (WR, CLE) Muslo — Cuestionable
 
+### CAR @ TB: CAR 38, TB 20
+
+- **La línea:** cerró TB -3, total 43.5 → CAR cubrió por 21; 58 puntos (altas)
+- **Nuestro pick:** TB -3 → perdido
+- **CAR:** 494 yds (8.5 por jugada; 9.6 por pase, 7.2 por acarreo) · balones perdidos 1 · 3ª 3-9 · capturas recibidas 2 · zona roja 5-6 · posesión 32:49
+- **TB:** 439 yds (6.4 por jugada; 5.3 por pase, 9.6 por acarreo) · balones perdidos 2 · 3ª 7-15 · capturas recibidas 6 · zona roja 2-3 · posesión 27:11
+- **Fantasy (PPR):** Chuba Hubbard (RB, CAR) 44.0 — tierra 25-198, 3 TD · recepción 4/5, 22 yds; Bucky Irving (RB, TB) 29.7 — tierra 15-144, 2 TD · recepción 2/2, 13 yds; Jalen Coker (WR, CAR) 28.2 — 6/7, 162 yds, 1 TD; Emeka Egbuka (WR, TB) 20.3 — 7/9, 73 yds, 1 TD; Bryce Young (QB, CAR) 20.2 — 22/29, 304 yds, 2 TD, 0 INT
+
 ## Para comprar, vender y vigilar
 
 **Rachas** (partidos seguidos; calendario = lugar del rival en puntos que permite a la posición, 1º = el más blando):
 - James Cook III (RB, BUF, 99% en ligas): 7 seguidos con 17+ acarreos — próximos: NE 16º, GB 2º, CHI 13º, DEN 12º (promedio 11º)
-- Jaxon Smith-Njigba (WR, SEA, 99% en ligas): 7 seguidos con 8+ targets — próximos: DAL 2º, NYG 20º, PHI 3º, LAR 30º (promedio 14º)
+- Jaxon Smith-Njigba (WR, SEA, 99% en ligas): 7 seguidos con 8+ targets — próximos: DAL 2º, NYG 21º, PHI 3º, LAR 30º (promedio 14º)
 - CeeDee Lamb (WR, DAL, 99% en ligas): 7 seguidos con 8+ targets — próximos: SEA 32º, LAR 30º, JAX 13º (promedio 25º)
 - Bucky Irving (RB, TB, 98% en ligas): 5 seguidos con 100+ yardas totales — próximos: LAC 6º, BAL 22º, NO 3º, ATL 5º (promedio 9º)
 - DeVonta Smith (WR, PHI, 94% en ligas): 5 seguidos con 8+ targets — próximos: ARI 15º, IND 14º, SEA 32º, HOU 9º (promedio 18º)
-- Justin Jefferson (WR, MIN, 99% en ligas): 5 seguidos con 8+ targets — próximos: CAR 21º, NE 4º, DET 8º, WAS 18º (promedio 13º)
-- C.J. Stroud (QB, HOU, 90% en ligas): 4 seguidos con 20+ puntos — próximos: PIT 29º, WAS 8º, JAX 22º, PHI 6º (promedio 16º)
+- Justin Jefferson (WR, MIN, 99% en ligas): 5 seguidos con 8+ targets — próximos: CAR 16º, NE 4º, DET 8º, WAS 19º (promedio 12º)
+- C.J. Stroud (QB, HOU, 90% en ligas): 4 seguidos con 20+ puntos — próximos: PIT 29º, WAS 8º, JAX 23º, PHI 6º (promedio 16º)
 - Cam Ward (QB, TEN, 34% en ligas): 4 seguidos con 20+ puntos — próximos: WAS 8º, DET 2º, IND 11º, LV 5º (promedio 6º)
-- Caleb Douglas (WR, MIA, 58% en ligas): 4 seguidos con 8+ targets — próximos: DEN 25º, CHI 19º, GB 6º, LAC 11º (promedio 15º)
-- Dak Prescott (QB, DAL, 95% en ligas): 3 seguidos con 20+ puntos — próximos: SEA 31º, LAR 25º, JAX 22º (promedio 26º)
-- Chuba Hubbard (RB, CAR, 97% en ligas): 3 seguidos con 100+ yardas totales y 17+ acarreos — próximos: MIN 28º, NO 3º, CIN 23º, PIT 18º (promedio 18º)
-- Jahmyr Gibbs (RB, DET, 99% en ligas): 3 seguidos con 100+ yardas totales y 7 con 17+ acarreos — próximos: ATL 5º, TEN 11º, MIN 28º, NYG 26º (promedio 18º)
-- Emmett Johnson (RB, KC, 93% en ligas): 3 seguidos con 17+ acarreos — próximos: LAR 32º, CIN 23º, NE 16º, SF 27º (promedio 24º)
+- Caleb Douglas (WR, MIA, 58% en ligas): 4 seguidos con 8+ targets — próximos: DEN 25º, CHI 20º, GB 6º, LAC 11º (promedio 16º)
+- Dak Prescott (QB, DAL, 95% en ligas): 3 seguidos con 20+ puntos — próximos: SEA 31º, LAR 25º, JAX 23º (promedio 26º)
+- Chuba Hubbard (RB, CAR, 97% en ligas): 3 seguidos con 100+ yardas totales y 17+ acarreos — próximos: MIN 29º, NO 3º, CIN 23º, PIT 18º (promedio 18º)
+- Jahmyr Gibbs (RB, DET, 99% en ligas): 3 seguidos con 100+ yardas totales y 7 con 17+ acarreos — próximos: ATL 5º, TEN 11º, MIN 29º, NYG 26º (promedio 18º)
+- Emmett Johnson (RB, KC, 93% en ligas): 3 seguidos con 17+ acarreos — próximos: LAR 32º, CIN 23º, NE 16º, SF 28º (promedio 25º)
 - George Pickens (WR, DAL, 98% en ligas): 3 seguidos con 8+ targets — próximos: SEA 32º, LAR 30º, JAX 13º (promedio 25º)
 
 **Perdieron el rol sin estar lesionados:**
@@ -256,16 +265,16 @@ Otras: Tyler Higbee (TE, LAR, cuestionable); Roschon Johnson (RB, CHI, fuera); J
 
 **Titulares que fallaron** (menos de la mitad de su promedio):
 - Josh Allen (QB, BUF): 5.5 contra 24.4 de promedio — 10/21, 81 yds, 0 TD, 2 INT · por tierra 7-43; 100% de snaps (antes 98%): uso intacto: candidato a comprar barato. próximos: NE 17º, GB 28º, CHI 12º, DEN 14º (promedio 18º)
-- Ja'Marr Chase (WR, CIN): 2.5 contra 20.2 de promedio — 1/5, 15 yds; 28% de targets (antes 26%): uso intacto: candidato a comprar barato. próximos: CLE 24º, KC 31º, CAR 21º, IND 14º (promedio 22º)
+- Ja'Marr Chase (WR, CIN): 2.5 contra 20.2 de promedio — 1/5, 15 yds; 28% de targets (antes 26%): uso intacto: candidato a comprar barato. próximos: CLE 24º, KC 31º, CAR 16º, IND 14º (promedio 21º)
 - Patrick Mahomes (QB, KC): 7.2 contra 20.6 de promedio — 16/29, 174 yds, 0 TD, 0 INT; 100% de snaps (antes 97%): uso intacto: candidato a comprar barato. próximos: LAR 25º, CIN 15º, NE 17º, SF 19º (promedio 19º)
-- Matthew Golden (WR, GB): 4.9 contra 17.6 de promedio — 1/5, 39 yds; 17% de targets (antes 28%): el uso también bajó: cuidado. próximos: NO 26º, BUF 22º, MIA 28º, CHI 19º (promedio 24º)
+- Matthew Golden (WR, GB): 4.9 contra 17.6 de promedio — 1/5, 39 yds; 17% de targets (antes 28%): el uso también bajó: cuidado. próximos: NO 26º, BUF 22º, MIA 28º, CHI 20º (promedio 24º)
 - Breece Hall (RB, NYJ): 2.3 contra 14.7 de promedio — tierra 11-23 · recepción 0/2, 0 yds; 41% de toques del backfield (antes 66%): el uso también bajó: cuidado. próximos: DEN 12º, ARI 14º, NE 16º (promedio 14º)
-- Isaiah Likely (TE, NYG): 4.0 contra 16.1 de promedio — 1/2, 30 yds; 10% de targets (antes 25%): el uso también bajó: cuidado. próximos: SF 17º, SEA 25º, CLE 10º, DET 2º (promedio 14º)
+- Isaiah Likely (TE, NYG): 4.0 contra 16.1 de promedio — 1/2, 30 yds; 10% de targets (antes 25%): el uso también bajó: cuidado. próximos: SF 18º, SEA 25º, CLE 10º, DET 2º (promedio 14º)
 - Jayden Daniels (QB, WAS): 8.1 contra 19.4 de promedio — 21/30, 160 yds, 0 TD, 1 INT · por tierra 5-27; 95% de snaps (antes 94%): uso intacto: candidato a comprar barato. próximos: TEN 3º, HOU 18º, ATL 9º, MIN 32º (promedio 16º)
-- Mike Evans (WR, SF): 5.9 contra 16.0 de promedio — 2/8, 39 yds; 23% de targets (antes 25%): uso intacto: candidato a comprar barato. próximos: NYG 20º, LAR 30º, LAC 11º, KC 31º (promedio 23º)
+- Mike Evans (WR, SF): 5.9 contra 16.0 de promedio — 2/8, 39 yds; 23% de targets (antes 25%): uso intacto: candidato a comprar barato. próximos: NYG 21º, LAR 30º, LAC 11º, KC 31º (promedio 23º)
 - Jaylen Warren (RB, PIT): 5.6 contra 15.5 de promedio — tierra 20-46 · recepción 1/2, 0 yds; 64% de toques del backfield (antes 65%): uso intacto: candidato a comprar barato. próximos: HOU 19º, JAX 31º, BAL 22º, CAR 1º (promedio 18º)
-- Chase Brown (RB, CIN): 4.0 contra 13.8 de promedio — tierra 12-27 · recepción 1/2, 3 yds; 48% de toques del backfield (antes 68%): el uso también bajó: cuidado. próximos: CLE 24º, KC 29º, CAR 1º, IND 10º (promedio 16º)
-- Pat Freiermuth (TE, PIT): 1.1 contra 9.9 de promedio — 1/1, 1 yds; 8% de targets (antes 13%): el uso también bajó: cuidado. próximos: HOU 28º, JAX 26º, BAL 11º, CAR 23º (promedio 22º)
+- Chase Brown (RB, CIN): 4.0 contra 13.8 de promedio — tierra 12-27 · recepción 1/2, 3 yds; 48% de toques del backfield (antes 68%): el uso también bajó: cuidado. próximos: CLE 24º, KC 30º, CAR 1º, IND 10º (promedio 16º)
+- Pat Freiermuth (TE, PIT): 1.1 contra 9.9 de promedio — 1/1, 1 yds; 8% de targets (antes 13%): el uso también bajó: cuidado. próximos: HOU 28º, JAX 26º, BAL 11º, CAR 17º (promedio 20º)
 - Dalton Kincaid (TE, BUF): 3.3 contra 10.3 de promedio — 2/2, 13 yds; 10% de targets (antes 17%): el uso también bajó: cuidado. próximos: NE 32º, GB 30º, CHI 24º, DEN 3º (promedio 22º)
 
 **Mariscales en duda** (alguien más jugó):
@@ -293,7 +302,7 @@ Otras: Tyler Higbee (TE, LAR, cuestionable); Roschon Johnson (RB, CHI, fuera); J
 | 5 | Jacoby Brissett (BAL) | 18% | 14.4 — 13/27, 251 yds, 1 TD, 0 INT | 100% (95%) snaps<br>12% (13%) acarreos | descansa | 0 / — | hereda el rol de Lamar Jackson (injured reserve, pulgar; tenía 73% de los snaps) | **B** 15-25% |
 | 6 | DJ Uiagalelei (LAC) 📈10,017 | 2% | 4.7 — 15/34, 180 yds, 0 TD, 1 INT · por tierra 5-25 | 100% (21%) snaps<br>15% (0%) acarreos | @ TB (26º que más permite) | 0 / — | hereda el rol de Justin Herbert (fuera, conmoción; tenía 98% de los snaps) | **B** 15-25% |
 | 7 | Michael Penix Jr. (ATL) | 16% | 9.7 — 14/21, 175 yds, 0 TD, 3 INT · por tierra 6-17, 1 TD | 100% (99%) snaps<br>16% (11%) acarreos | vs DET (2º que más permite) | 16.7 / — | — | **C** 1-5% |
-| 8 | Baker Mayfield (TB) | 27% | 10.4 — 11/18, 134 yds, 1 TD, 1 INT · por tierra 2-20 | — | vs LAC (21º que más permite) | 16.7 / — | — | **C** 1-5% |
+| 8 | Baker Mayfield (TB) | 27% | 16.9 — 31/46, 322 yds, 1 TD, 2 INT · por tierra 2-20 | — | vs LAC (21º que más permite) | 16.7 / — | — | **C** 1-5% |
 
 ### Corredores
 
@@ -307,22 +316,22 @@ Otras: Tyler Higbee (TE, LAR, cuestionable); Roschon Johnson (RB, CHI, fuera); J
 | 6 | Dylan Sampson (CLE) 📈9,305 | 36% | 6.1 — tierra 3-11 · recepción 3/5, 20 yds | 58% (54%) snaps<br>30% (37%) backfield<br>14% (19%) acarreos<br>14% (15%) targets | vs CIN (23º que más permite) | 8.2 / 5.8 | — | **C** 1-5% |
 | 7 | Austin Ekeler (WAS) 📈5,620 | 12% | 5.9 — tierra 6-30 · recepción 2/4, 9 yds | 31% (29%) snaps<br>30% (32%) backfield<br>20% (23%) acarreos<br>13% (7%) targets | @ TEN (11º que más permite) | 7.3 / 5.6 | — | **C** 1-5% |
 | 8 | Sione Vaki (DET) | 4% | 3.5 — tierra 6-19 · recepción 2/3, -4 yds | 25% (25%) snaps<br>24% (15%) backfield<br>19% (13%) acarreos<br>9% (3%) targets | @ ATL (5º que más permite) | 4.3 / 7.9 | la proyección de Sleeper (4.3) todavía no refleja el uso (7.9) | **C** 1-5% |
-| 9 | Kenny Gainwell (TB) 📈22,208 | 49% | 3.3 — tierra 0-0 · recepción 2/2, 13 yds | — | vs LAC (6º que más permite) | 6.0 / — | — | **C** 1-5% |
+| 9 | Kenny Gainwell (TB) 📈22,208 | 49% | 6.3 — tierra 0-0 · recepción 4/4, 23 yds | — | vs LAC (6º que más permite) | 6.0 / — | — | **C** 1-5% |
 | 10 | Corey Kiner (NE) | 26% | 2.8 — tierra 7-28 | 25% (16%) snaps<br>23% (23%) backfield<br>21% (22%) acarreos<br>0% (1%) targets | vs BUF (15º que más permite) | 5.9 / 5.0 | — | **C** 1-5% |
-| 11 | Kimani Vidal (LAC) **Cuestionable** | 15% | 6.9 — tierra 5-19 · recepción 3/4, 20 yds | 33% (31%) snaps<br>25% (21%) backfield<br>15% (16%) acarreos<br>13% (8%) targets | @ TB (30º que más permite) | 5.6 / 5.2 | — | **C** 1-5% |
+| 11 | Kimani Vidal (LAC) **Cuestionable** | 15% | 6.9 — tierra 5-19 · recepción 3/4, 20 yds | 33% (31%) snaps<br>25% (21%) backfield<br>15% (16%) acarreos<br>13% (8%) targets | @ TB (27º que más permite) | 5.6 / 5.2 | — | **C** 1-5% |
 | 12 | Ameer Abdullah (JAX) 📈6,645 | 0% | 8.5 — tierra 8-43 · recepción 2/2, 22 yds | 32% (9%) snaps<br>40% (13%) backfield<br>35% (11%) acarreos<br>7% (2%) targets | @ CHI (13º que más permite) | 0.8 / 9.6 | uso al alza: 40% de los toques del backfield (antes 13%); ojo: su partido se decidió por 17 — confirmar que no fue uso de paliza; la proyección de Sleeper (0.8) todavía no refleja el uso (9.6) | **C** 1-5% |
 
 ### Receptores
 
 | # | Jugador | % ligas | Semana 12 | Uso sem. 12 (antes) | Semana 13: rival | Proy. Sleeper / por uso | Por qué | FAAB |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Malachi Fields (NYG) 📈224,135 | 12% | 24.0 — 4/8, 140 yds, 1 TD | 88% (79%) snaps<br>38% (14%) targets | vs SF (5º que más permite) | 6.1 / 21.1 | uso al alza: 38% de los targets (antes 14%); la proyección de Sleeper (6.1) todavía no refleja el uso (21.1) | **B** 15-25% |
-| 2 | Jakobi Meyers (JAX) 📈22,260 | 74% (libre en 26%) | 12.0 — 6/8, 60 yds | 88% (77%) snaps<br>29% (18%) targets | @ CHI (19º que más permite) | 8.7 / 14.4 | hereda el rol de Parker Washington (fuera, hombro; tenía 28% de los targets); uso al alza: 29% de los targets (antes 18%); ojo: su partido se decidió por 17 — confirmar que no fue uso de paliza; la proyección de Sleeper (8.7) todavía no refleja el uso (14.4) | **B** 15-25% |
+| 1 | Malachi Fields (NYG) 📈224,135 | 12% | 24.0 — 4/8, 140 yds, 1 TD | 88% (79%) snaps<br>38% (14%) targets | vs SF (5º que más permite) | 6.1 / 21.0 | uso al alza: 38% de los targets (antes 14%); la proyección de Sleeper (6.1) todavía no refleja el uso (21.0) | **B** 15-25% |
+| 2 | Jakobi Meyers (JAX) 📈22,260 | 74% (libre en 26%) | 12.0 — 6/8, 60 yds | 88% (77%) snaps<br>29% (18%) targets | @ CHI (20º que más permite) | 8.7 / 14.4 | hereda el rol de Parker Washington (fuera, hombro; tenía 28% de los targets); uso al alza: 29% de los targets (antes 18%); ojo: su partido se decidió por 17 — confirmar que no fue uso de paliza; la proyección de Sleeper (8.7) todavía no refleja el uso (14.4) | **B** 15-25% |
 | 3 | Caleb Douglas (MIA) 📈20,680 | 58% (libre en 42%) | 7.9 — 3/9, 49 yds | 86% (81%) snaps<br>22% (24%) targets | @ DEN (25º que más permite) | 7.6 / 10.9 | hereda el rol de Malik Washington (fuera, rodilla - lca; tenía 21% de los targets); la proyección de Sleeper (7.6) todavía no refleja el uso (10.9) | **B** 15-25% |
 | 4 | Khalil Shakir (BUF) 📈5,967 | 69% (libre en 31%) | 6.3 — 3/6, 33 yds | 64% (64%) snaps<br>30% (19%) targets | @ NE (4º que más permite) | 9.4 / 14.5 | uso al alza: 30% de los targets (antes 19%); la proyección de Sleeper (9.4) todavía no refleja el uso (14.5) | **C** 1-5% |
 | 5 | Konata Mumpfield (LAR) 📈64,620 | 41% | 10.9 — 4/5, 69 yds | 90% (45%) snaps<br>24% (7%) targets | vs KC (31º que más permite) | 8.4 / 14.4 | uso al alza: 24% de los targets (antes 7%); la proyección de Sleeper (8.4) todavía no refleja el uso (14.4) | **C** 1-5% |
-| 6 | Chimere Dike (TEN) 📈23,121 | 39% | 8.9 — 6/8, 27 yds | 94% (37%) snaps<br>23% (8%) targets | vs WAS (18º que más permite) | 8.9 / 12.1 | uso al alza: 23% de los targets (antes 8%); ojo: su partido se decidió por 17 — confirmar que no fue uso de paliza; la proyección de Sleeper (8.9) todavía no refleja el uso (12.1) | **C** 1-5% |
-| 7 | Simi Fehoko (ARI) 📈7,192 | 0% | 8.9 — 4/7, 49 yds | 92% (30%) snaps<br>26% (3%) targets | vs PHI (3º que más permite) | 4.9 / 15.7 | uso al alza: 26% de los targets (antes 3%); la proyección de Sleeper (4.9) todavía no refleja el uso (15.7) | **C** 1-5% |
+| 6 | Chimere Dike (TEN) 📈23,121 | 39% | 8.9 — 6/8, 27 yds | 94% (37%) snaps<br>23% (8%) targets | vs WAS (19º que más permite) | 8.9 / 12.1 | uso al alza: 23% de los targets (antes 8%); ojo: su partido se decidió por 17 — confirmar que no fue uso de paliza; la proyección de Sleeper (8.9) todavía no refleja el uso (12.1) | **C** 1-5% |
+| 7 | Simi Fehoko (ARI) 📈7,192 | 0% | 8.9 — 4/7, 49 yds | 92% (30%) snaps<br>26% (3%) targets | vs PHI (3º que más permite) | 4.9 / 15.6 | uso al alza: 26% de los targets (antes 3%); la proyección de Sleeper (4.9) todavía no refleja el uso (15.6) | **C** 1-5% |
 | 8 | Devaughn Vele (NO) 📈25,774 | 35% | 11.7 — 3/8, 27 yds, 1 TD | 90% (91%) snaps<br>21% (17%) targets | vs GB (6º que más permite) | 5.4 / 13.5 | la proyección de Sleeper (5.4) todavía no refleja el uso (13.5) | **C** 1-5% |
 | 9 | Makai Lemon (PHI) 📈41,852 | 49% | 16.1 — 5/6, 51 yds, 1 TD | 87% (80%) snaps<br>20% (19%) targets | @ ARI (15º que más permite) | 7.9 / 10.6 | — | **C** 1-5% |
 | 10 | Cooper Kupp (SEA) 📈16,092 | 14% | 13.8 — 4/5, 38 yds, 1 TD | 81% (70%) snaps<br>21% (12%) targets | vs DAL (2º que más permite) | 7.7 / 10.5 | — | **C** 1-5% |
@@ -333,14 +342,14 @@ Otras: Tyler Higbee (TE, LAR, cuestionable); Roschon Johnson (RB, CHI, fuera); J
 
 | # | Jugador | % ligas | Semana 12 | Uso sem. 12 (antes) | Semana 13: rival | Proy. Sleeper / por uso | Por qué | FAAB |
 |---|---|---|---|---|---|---|---|---|
-| 1 | AJ Barner (SEA) 📈20,034 | 16% | 5.6 — 4/6, 16 yds | 100% (87%) snaps<br>25% (14%) targets | vs DAL (21º que más permite) | 9.0 / 13.0 | uso al alza: 25% de los targets (antes 14%); la proyección de Sleeper (9.0) todavía no refleja el uso (13.0) | **B** 15-25% |
-| 2 | Hunter Henry (NE) 📈14,754 | 50% | 8.8 — 5/5, 38 yds | 63% (64%) snaps<br>25% (14%) targets | vs BUF (19º que más permite) | 7.4 / 12.6 | uso al alza: 25% de los targets (antes 14%); ojo: su partido se decidió por 25 — confirmar que no fue uso de paliza; la proyección de Sleeper (7.4) todavía no refleja el uso (12.6) | **B** 15-25% |
+| 1 | AJ Barner (SEA) 📈20,034 | 16% | 5.6 — 4/6, 16 yds | 100% (87%) snaps<br>25% (14%) targets | vs DAL (22º que más permite) | 9.0 / 13.0 | uso al alza: 25% de los targets (antes 14%); la proyección de Sleeper (9.0) todavía no refleja el uso (13.0) | **B** 15-25% |
+| 2 | Hunter Henry (NE) 📈14,754 | 50% | 8.8 — 5/5, 38 yds | 63% (64%) snaps<br>25% (14%) targets | vs BUF (20º que más permite) | 7.4 / 12.6 | uso al alza: 25% de los targets (antes 14%); ojo: su partido se decidió por 25 — confirmar que no fue uso de paliza; la proyección de Sleeper (7.4) todavía no refleja el uso (12.6) | **B** 15-25% |
 | 3 | Sam Roush (CHI) 📈242,697 | 0% | 8.1 — 5/5, 31 yds | 91% (29%) snaps<br>11% (3%) targets | vs JAX (26º que más permite) | 7.9 / 6.7 | hereda el rol de Colston Loveland (fuera, rodilla; tenía 19% de los targets) | **B** 15-25% |
-| 4 | Dalton Schultz (HOU) | 29% | 11.6 — 3/5, 26 yds, 1 TD | 68% (57%) snaps<br>13% (15%) targets | @ PIT (22º que más permite) | 8.1 / 7.9 | — | **C** 1-5% |
+| 4 | Dalton Schultz (HOU) | 29% | 11.6 — 3/5, 26 yds, 1 TD | 68% (57%) snaps<br>13% (15%) targets | @ PIT (23º que más permite) | 8.1 / 7.9 | — | **C** 1-5% |
 | 5 | Darren Waller (CAR) 📈61,245 | 45% | 2.4 — 1/3, 14 yds | — | @ MIN (31º que más permite) | 7.9 / — | — | **C** 1-5% |
 | 6 | Pat Freiermuth (PIT) | 41% | 1.1 — 1/1, 1 yds | 75% (64%) snaps<br>8% (13%) targets | vs HOU (28º que más permite) | 8.0 / 7.3 | — | **C** 1-5% |
 | 7 | Greg Dulcich (MIA) 📈8,728 | 5% | 17.8 — 7/8, 48 yds, 1 TD | 68% (66%) snaps<br>20% (15%) targets | @ DEN (3º que más permite) | 5.2 / 10.0 | la proyección de Sleeper (5.2) todavía no refleja el uso (10.0) | **C** 1-5% |
-| 8 | Cade Otton (TB) 📈7,284 | 8% | 3.6 — 1/2, 26 yds | — | vs LAC (20º que más permite) | 6.8 / — | — | **C** 1-5% |
+| 8 | Cade Otton (TB) 📈7,284 | 8% | 11.0 — 5/8, 60 yds | — | vs LAC (21º que más permite) | 6.8 / — | — | **C** 1-5% |
 
 ### Defensivas (streaming)
 

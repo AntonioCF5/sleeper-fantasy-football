@@ -339,8 +339,8 @@ tells the user to re-check news once before accepting.
   - **Falta:** anotar en `survivor.json` las semanas 6-11, y correr de nuevo
     la hoja el viernes con los estatus finales (Purdy, Henry, Herbert,
     Tuten, Beck, Murray).
-  **Recap semana 12 (lun 30 nov):** 1-4 con TB -3 pendiente en el MNF;
-  temporada 8-15. Survivor CIN ganó.
+  **Recap semana 12 (lun 30 nov):** 1-5 (TB -3 perdió 38-20 vs CAR en el MNF);
+  temporada 8-16. Survivor CIN ganó.
   - Error de la semana: las Bajas de CHI/DET usaron las capturas de
     temporada de DET con Hutchinson incluido.
   - Waivers de la semana 13: Shipley 13%, Fields 11%, C. Rodriguez 11%,

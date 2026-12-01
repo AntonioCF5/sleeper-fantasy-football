@@ -1,6 +1,6 @@
 # Recap semana 12
 
-*Escrito el lunes 30 de noviembre, con el Monday Night (Panteras @ Bucaneros) todavía en juego. Lesiones y declaraciones de los coaches del lunes. Ojo con los waivers: el jueves juegan Jefes y Carneros. En la semana 13 descansan Baltimore, Indianápolis, Las Vegas y los Jets.*
+*Escrito el lunes 30 de noviembre; el Monday Night (Carolina 38, Tampa 20) se agregó al terminar. Lesiones y declaraciones de los coaches del lunes. Ojo con los waivers: el jueves juegan Jefes y Carneros. En la semana 13 descansan Baltimore, Indianápolis, Las Vegas y los Jets.*
 
 ## Lo que pasó
 
@@ -10,23 +10,24 @@
 
 ## Nuestros picks
 
-**1-4 en la semana, con Bucaneros -3 pendiente esta noche, y 8-15 en la temporada.** Dos semanas seguidas de 1-4: hay que decirlo al aire sin rodeos.
+**1-5 en la semana y 8-16 en la temporada.** Dos semanas seguidas con un solo pick ganado: hay que decirlo al aire sin rodeos.
 
 - **Bajas 47.5 Jefes-Bills:** salieron 23. No fue nieve, como dijimos, sino lluvia y viento, pero el mecanismo era el mismo: Allen completó 10 de 21 para 81 yardas.
 - **Leones +2.5:** perdieron por 4, y Chicago cubrió por 2.5. Le atinamos a la lectura del ataque de Detroit (549 yardas, 8.1 por jugada). Lo que fallamos fue la defensiva, que permitió 39.
 - **Bajas 55.5 Osos-Leones:** salieron 74. Dijimos "dos defensivas top 5 en capturas", pero sin Hutchinson Detroit capturó una sola vez a Caleb Williams. **Ese es el error de la semana:** el número de temporada de Detroit incluía a un jugador que ya no está.
 - **Texanos -6.5:** ganaron por 3. Stroud recibió 8 capturas y Houston sacó 2.9 yardas por acarreo.
 - **Bajas 41.5 Halcones-Vikingos:** salieron 42. Perdimos por medio punto: Atlanta perdió 4 balones y Minnesota anotó con un campo corto.
+- **Bucaneros -3:** perdieron 38-20 en casa. Apostamos a que Tampa era mejor que su récord; Carolina sacó 8.5 yardas por jugada, Hubbard corrió para 198 y Mayfield recibió 6 capturas.
 - **Los que no apostamos y salieron:** pasamos en San Francisco -3 porque Purdy no practicó. Jugó Mac Jones, y los 49ers cubrieron -2.5 por medio punto.
 - **Survivor:** Cincinnati ganó 19-9. Seguimos vivos.
 
 ## Contra la línea
 
-- Los favoritos se fueron **8-5-2** (dos empates exactos: Búfalo -3 y Cincinnati -10), los locales **6-7-2** y las altas **8-7**, sin contar el Monday Night.
+- Los favoritos se fueron **8-6-2** (dos empates exactos: Búfalo -3 y Cincinnati -10), los locales **6-8-2** y las altas **9-7**.
 - **Donde más falló el mercado:**
   - **Pittsburgh cubrió por 25.5** con Rudolph. Denver sacó 205 yardas (3.0 por jugada), perdió 3 balones, y Watt y Ramsey anotaron por la defensiva. Denver iba 6-0 en partidos de una posesión, y esta vez no hubo partido.
   - **Nueva Inglaterra cubrió por 23.5:** 5 de 5 en zona roja.
-  - **Los Rams cubrieron por 10.5:** tuvieron la pelota 40 minutos.
+  - **Carolina cubrió por 21 en Tampa:** 494 yardas y 5 de 6 en zona roja.
 
 ## Partido por partido
 
@@ -121,7 +122,10 @@
   - **Qué significa:** Cleveland (6-5) va con Shedeur Sanders y queda fuera de los playoffs por ahora. Las Vegas descansa en la 13.
 
 ### CAR @ TB
-- **El dato:** se juega esta noche.
+- **El dato:** Chuba Hubbard corrió 25 veces para 198 yardas y 3 touchdowns, y Carolina aplastó 38-20 a Tampa en su casa.
+  - **Contra el casino:** cerró Bucaneros -3, y **ganó Carolina, que cubrió por 21**. El total de cierre era 43.5 y salieron 58 puntos: **altas** por 14.5.
+  - **Qué pasó:** Bryce Young completó 22 de 29 para 304 yardas y 2 touchdowns, y Jalen Coker atrapó 6 pases para 162 yardas. Carolina sacó 8.5 yardas por jugada. Bucky Irving corrió 15 veces para 144 y 2 touchdowns, pero Mayfield recibió 6 capturas.
+  - **Qué significa:** Carolina (6-5) se afianza en el primer lugar del Sur de la NFC. Tampa (3-8) se queda sin temporada, con 1-6 en partidos de una posesión y ahora también perdiendo por paliza.
 
 ## Lesiones
 
