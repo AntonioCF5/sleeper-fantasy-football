@@ -23,708 +23,6 @@
  },
  "takes": [
   {
-   "player": "Tank Dell",
-   "player_id": "9502",
-   "team": "HOU",
-   "pos": "WR",
-   "source": "sal-vetri",
-   "direction": "target",
-   "conviction": "med",
-   "why": "Healthy again: 24.3% target share and 9 targets in the first game since Jaylen Noel went on IR; available in 95%+ of leagues.",
-   "mechanism": "Jaylen Noel to IR opens the WR2 role; outscored Nico Collins in 3 of last 7 shared games; 9 targets on 22 routes.",
-   "videos": [
-    "08CccDQ4W-E"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Tank Dell",
-   "player_id": "9502",
-   "team": "HOU",
-   "pos": "WR",
-   "source": "fantasy-footballers",
-   "direction": "target",
-   "conviction": "low",
-   "why": "Third-highest target-per-route rate of the week (behind Puka, CeeDee) but Footballers split on banking it.",
-   "mechanism": "Hosts: 9 targets encouraging, but Houston has many weapons and it will get spread around (Nico, Higgins/Booty/Hutchinson).",
-   "videos": [
-    "v2ePmfcDvgI",
-    "KkRmxSUVkBw"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Corey Kiner",
-   "player_id": "12491",
-   "team": "NE",
-   "pos": "RB",
-   "source": "sal-vetri",
-   "direction": "sleeper",
-   "conviction": "med",
-   "why": "Contingent starter if Rhamondre Stevenson (knee) misses time with TreVeyon Henderson out indefinitely (neurological).",
-   "mechanism": "Stevenson left late with knee injury and was not seen in the locker room; Kinder 8 carries/55 yds/TD but 7 of 8 in garbage time vs backups; Lan Larson only other option.",
-   "videos": [
-    "08CccDQ4W-E"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Rhamondre Stevenson",
-   "player_id": "7611",
-   "team": "NE",
-   "pos": "RB",
-   "source": "fantasy-footballers",
-   "direction": "target",
-   "conviction": "low",
-   "why": "Mike Wright ranks him over Jonah Coleman/Ollie Gordon for week 9 as lead back in high-powered Drake Maye offense.",
-   "mechanism": "Lead back with Henderson out; Maye offense scoring; Kinder will still be involved (knee status pending).",
-   "videos": [
-    "aHWoi7-_-GI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Zonovan Knight",
-   "player_id": "8122",
-   "team": "ARI",
-   "pos": "RB",
-   "source": "sal-vetri",
-   "direction": "target",
-   "conviction": "high",
-   "why": "87% available; concussion only, likely back week 10 and retakes the Cardinals backfield with Jeremiah Love out ~6 weeks.",
-   "mechanism": "Love on IR (return window at/after bye, likely 6 wks); Knight ahead of Tyler Allgeier in weeks 6-7, ~6 yds/touch, 2nd in NFL RB efficiency; Allgeier 17-46 on 51 of 53 snaps.",
-   "videos": [
-    "08CccDQ4W-E"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Audric Estime",
-   "player_id": "11579",
-   "team": "NO",
-   "pos": "RB",
-   "source": "sal-vetri",
-   "direction": "target",
-   "conviction": "med",
-   "why": "One-week/bridge early-down back: 68% carry share, only carry inside the 5 and all 3 inside the 20; preferred over GB/NE backs.",
-   "mechanism": "Saints cut Kendre Miller and claimed Estime Nov 3; Travis Etienne (hamstring re-injury, 5 wks missed) likely out wk 10; Kamara gets 3rd downs.",
-   "videos": [
-    "08CccDQ4W-E"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Audric Estime",
-   "player_id": "11579",
-   "team": "NO",
-   "pos": "RB",
-   "source": "fantasy-footballers",
-   "direction": "target",
-   "conviction": "low",
-   "why": "Mike Wright prefers Rashad White over him in a PPR start/sit question but notes he should get the carries.",
-   "mechanism": "Beat reporter Nick Underhill picked him up in fantasy; Kamara still part of the split.",
-   "videos": [
-    "aHWoi7-_-GI",
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Josh Jacobs",
-   "player_id": "5850",
-   "team": "GB",
-   "pos": "RB",
-   "source": "sal-vetri",
-   "direction": "fade",
-   "conviction": "med",
-   "why": "Fractured finger; Sal not optimistic he plays week 10 and GB has a bye in a couple of weeks.",
-   "mechanism": "Playing through broken finger (see Adonai Mitchell cast); footballers say team hopes he plays through it.",
-   "videos": [
-    "08CccDQ4W-E",
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "DeMario Douglas",
-   "player_id": "9501",
-   "team": "NE",
-   "pos": "WR",
-   "source": "sal-vetri",
-   "direction": "target",
-   "conviction": "high",
-   "why": "55% available; legit WR1 on NE with AJ Brown out through the week 11 bye (102 yds on 5 catches).",
-   "mechanism": "AJ Brown ankle/knee: miss wk 10, hope to return after wk 11 bye; Douglas leads usage over last 4-5 weeks.",
-   "videos": [
-    "08CccDQ4W-E"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Mack Hollins",
-   "player_id": "4177",
-   "team": "NE",
-   "pos": "WR",
-   "source": "sal-vetri",
-   "direction": "target",
-   "conviction": "med",
-   "why": "Returned from IR with 6 targets and a TD; will separate from Efton Chism as the WR2/3.",
-   "mechanism": "Played more snaps and ran more routes than Chism in his first game back; Chism is WR3 until Brown returns.",
-   "videos": [
-    "08CccDQ4W-E"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Caleb Douglas",
-   "player_id": "13296",
-   "team": "MIA",
-   "pos": "WR",
-   "source": "sal-vetri",
-   "direction": "target",
-   "conviction": "high",
-   "why": "Priority add: 8 targets, first Dolphins WR with 30%+ target share, 2.2 yds/route run (top 24 among all WRs), rookie 3rd-rounder back from high-ankle sprain.",
-   "mechanism": "Routes ramping up after injury; elite per-route efficiency; capped only by Malik Willis throwing 22-25 times in games MIA trails.",
-   "videos": [
-    "08CccDQ4W-E"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Caleb Douglas",
-   "player_id": "13296",
-   "team": "MIA",
-   "pos": "WR",
-   "source": "fantasy-footballers",
-   "direction": "target",
-   "conviction": "med",
-   "why": "Wright ranks him over Antonio Williams in week 9 and expects a juicy matchup vs Detroit with Willis improving.",
-   "mechanism": "Detroit defense not stopping anyone; Willis played better last two weeks; implied totals higher for Miami.",
-   "videos": [
-    "aHWoi7-_-GI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Devin Singletary",
-   "player_id": "6130",
-   "team": "NYG",
-   "pos": "RB",
-   "source": "sal-vetri",
-   "direction": "sleeper",
-   "conviction": "low",
-   "why": "Only add if Cam Skattebo (hamstring) stays out: got 62/67 snaps, 21 carries but 1.5 YPC.",
-   "mechanism": "Skattebo missed wk 9, hoped back wk 10; Singletary is RB4 by talent; Giants not winning in the run game.",
-   "videos": [
-    "08CccDQ4W-E"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Devin Singletary",
-   "player_id": "6130",
-   "team": "NYG",
-   "pos": "RB",
-   "source": "fantasy-footballers",
-   "direction": "bust-risk",
-   "conviction": "med",
-   "why": "24 opportunities for 5 fantasy points; named in Monday Punday duds. Wright still preferred him over Tyler Allgeier vs Philly.",
-   "mechanism": "Volume without efficiency; Wright liked him as a three-down back in the week-9 matchup before the dud.",
-   "videos": [
-    "v2ePmfcDvgI",
-    "aHWoi7-_-GI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Darren Waller",
-   "player_id": "2505",
-   "team": "CAR",
-   "pos": "TE",
-   "source": "sal-vetri",
-   "direction": "fade",
-   "conviction": "med",
-   "why": "Routes rose to 29 and he went 8-for-90 and a TD but Sal will not chase it.",
-   "mechanism": "Production has been sporadic (disappears for 3 weeks), body durability questionable; highest routes among CAR pass catchers outside top 2 WRs.",
-   "videos": [
-    "08CccDQ4W-E"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Darren Waller",
-   "player_id": "2505",
-   "team": "CAR",
-   "pos": "TE",
-   "source": "fantasy-footballers",
-   "direction": "fade",
-   "conviction": "med",
-   "why": "Do not bank on it: Carolina swings between competent and incompetent and the game plan was matchup-specific against Denver.",
-   "mechanism": "Gooses unless he scores early; Coker 4-for-29 and McMillan was saved by a TD, so the whole offense is volatile.",
-   "videos": [
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Tyler Goodson",
-   "player_id": "8207",
-   "team": "DAL",
-   "pos": "RB",
-   "source": "sal-vetri",
-   "direction": "sleeper",
-   "conviction": "med",
-   "why": "Top 5-7 handcuff: 12 carries/77 yds, season-high 37.5% carry share, better than Javonte Williams recently.",
-   "mechanism": "Dallas shifting to a run-heavy offense; Goodson has size/speed/power; sits one injury from Javonte Williams role.",
-   "videos": [
-    "08CccDQ4W-E"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Puka Nacua",
-   "player_id": "9493",
-   "team": "LAR",
-   "pos": "WR",
-   "source": "sal-vetri",
-   "direction": "bust-risk",
-   "conviction": "med",
-   "why": "Knee injury on last offensive snap (hyperextension, not ACL per reports); MRI Monday; if out the LAR passing game collapses.",
-   "mechanism": "Davante Adams out a month, Terrance Ferguson hamstring; WR depth is Higbee 274 yds, Konata Mumpfield 142, no one else above 100.",
-   "videos": [
-    "08CccDQ4W-E",
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Konata Mumpfield",
-   "player_id": "12718",
-   "team": "LAR",
-   "pos": "WR",
-   "source": "sal-vetri",
-   "direction": "sleeper",
-   "conviction": "low",
-   "why": "Next-man-up add only if Puka is out; Sal would not make him a top-20 WR.",
-   "mechanism": "WR depth chart is empty behind Puka/Adams; Stafford is also playing through injuries.",
-   "videos": [
-    "08CccDQ4W-E"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Jonathan Taylor",
-   "player_id": "6813",
-   "team": "IND",
-   "pos": "RB",
-   "source": "fantasy-footballers",
-   "direction": "bust-risk",
-   "conviction": "med",
-   "why": "Colts mismanaging him (13 and 8 carries, fumble) while shopping him; giants 2nd+5th offer was rejected, deadline Tuesday.",
-   "mechanism": "Interim GM and no plan: usage dropped to 13 carries in a competitive game; Seth McGowan getting looks; if traded, new team context unknown.",
-   "videos": [
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Derrick Henry",
-   "player_id": "3198",
-   "team": "BAL",
-   "pos": "RB",
-   "source": "fantasy-footballers",
-   "direction": "bust-risk",
-   "conviction": "med",
-   "why": "Hosts question whether his RB1 days are over; ground-only usage (no receiving work) and low ceiling.",
-   "mechanism": "Bottomed out on the ground with no receiving work; BAL turning to Jacoby Brissett with Lamar out (surgery pending, ~6 weeks short-term).",
-   "videos": [
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Ashton Jeanty",
-   "player_id": "12527",
-   "team": "LV",
-   "pos": "RB",
-   "source": "fantasy-footballers",
-   "direction": "bust-risk",
-   "conviction": "med",
-   "why": "Week 9 dud: 5 catches for -5 yards; 25 opportunities but no production.",
-   "mechanism": "Efficiency collapse behind poor line; Mike Washington had 6 for -3 on a different game.",
-   "videos": [
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Jadarian Price",
-   "player_id": "13286",
-   "team": "SEA",
-   "pos": "RB",
-   "source": "fantasy-footballers",
-   "direction": "bust-risk",
-   "conviction": "low",
-   "why": "Unappetizing production; Wright still leans Braelon Allen over him on the day.",
-   "mechanism": "Time share; Seattle has the better implied total (24 vs 19) vs Arizona so garbage time possible.",
-   "videos": [
-    "aHWoi7-_-GI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Braelon Allen",
-   "player_id": "11576",
-   "team": "NYJ",
-   "pos": "RB",
-   "source": "fantasy-footballers",
-   "direction": "target",
-   "conviction": "low",
-   "why": "Still start him despite Breece Hall return; likely 50/50 split, Allen holds goal-line work.",
-   "mechanism": "Allen on a four-five game heater; Hall is the better pass catcher; high-value touches split.",
-   "videos": [
-    "aHWoi7-_-GI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Breece Hall",
-   "player_id": "8155",
-   "team": "NYJ",
-   "pos": "RB",
-   "source": "fantasy-footballers",
-   "direction": "sleeper",
-   "conviction": "low",
-   "why": "Back from injury; role ambiguous vs Braelon Allen (check back later).",
-   "mechanism": "Pass-catching/lightning back; only wks 1-2 sample.",
-   "videos": [
-    "aHWoi7-_-GI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Jonah Coleman",
-   "player_id": "13345",
-   "team": "DEN",
-   "pos": "RB",
-   "source": "fantasy-footballers",
-   "direction": "target",
-   "conviction": "med",
-   "why": "Wright starts him over Ashton Jeanty and Rhamondre Stevenson in week 9 vs Carolina; young back about to break out.",
-   "mechanism": "Best possible matchup (Carolina), same pace/total as alternatives.",
-   "videos": [
-    "aHWoi7-_-GI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Antonio Williams",
-   "player_id": "13301",
-   "team": "WAS",
-   "pos": "WR",
-   "source": "fantasy-footballers",
-   "direction": "target",
-   "conviction": "med",
-   "why": "Led WAS in snaps/routes/targets with Burks, Deebo-types out; Wright begged people to add him; WR3 range with safer floor than Omar Cooper.",
-   "mechanism": "Safer floor; 6-8 catch outlook; matchup vs Rams bad but target funnel.",
-   "videos": [
-    "aHWoi7-_-GI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Demarcus Robinson",
-   "player_id": "3286",
-   "team": "SF",
-   "pos": "WR",
-   "source": "fantasy-footballers",
-   "direction": "target",
-   "conviction": "med",
-   "why": "Should be picked up with Mike Evans and Deebo out; Brock Purdy to throw 2+ TDs; Christian Kirk also back.",
-   "mechanism": "Fits SF offense; vacated WR volume.",
-   "videos": [
-    "aHWoi7-_-GI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Jordyn Tyson",
-   "player_id": "13281",
-   "team": "NO",
-   "pos": "WR",
-   "source": "fantasy-footballers",
-   "direction": "sleeper",
-   "conviction": "low",
-   "why": "NFL debut; huge upside but may run only ~10 routes; Wright starts Antonio Williams over him.",
-   "mechanism": "No snap count info; never played regular-season snap; Kelvin Banks returning at OT.",
-   "videos": [
-    "aHWoi7-_-GI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Keenan Allen",
-   "player_id": "1479",
-   "team": "IND",
-   "pos": "WR",
-   "source": "fantasy-footballers",
-   "direction": "target",
-   "conviction": "low",
-   "why": "Wright starts him over Adonai Mitchell vs Dallas: steady floor, 51.5 total, implied 23.",
-   "mechanism": "Safer floor than Mitchell boom-bust; but Allen had 4-for-26 on 8 targets in the dud list the same day.",
-   "videos": [
-    "aHWoi7-_-GI",
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Omar Cooper Jr.",
-   "player_id": "13276",
-   "team": "NYJ",
-   "pos": "WR",
-   "source": "fantasy-footballers",
-   "direction": "bust-risk",
-   "conviction": "med",
-   "why": "Aggravated ankle injury (original week-one injury); will miss time.",
-   "mechanism": "Garrett Wilson also out; downfield role.",
-   "videos": [
-    "aHWoi7-_-GI",
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Adonai Mitchell",
-   "player_id": "11625",
-   "team": "NYJ",
-   "pos": "WR",
-   "source": "fantasy-footballers",
-   "direction": "sleeper",
-   "conviction": "low",
-   "why": "With Wilson out can see 5+ targets; but cast on hand affecting him (7 targets, 0 catches, drop).",
-   "mechanism": "Downfield role; Cooper injury raises targets.",
-   "videos": [
-    "aHWoi7-_-GI",
-    "08CccDQ4W-E"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Matthew Golden",
-   "player_id": "12501",
-   "team": "GB",
-   "pos": "WR",
-   "source": "fantasy-footballers",
-   "direction": "target",
-   "conviction": "high",
-   "why": "WR3 on the week; hosts call him probably the best pick in fantasy by draft position; GB offense (Love) elite.",
-   "mechanism": "Jordan Love deep ball plus weapons; Jordan Love week 1 QB.",
-   "videos": [
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Jordan Love",
-   "player_id": "6804",
-   "team": "GB",
-   "pos": "QB",
-   "source": "fantasy-footballers",
-   "direction": "target",
-   "conviction": "med",
-   "why": "QB1 on the week; plays Minnesota next, which tempers.",
-   "mechanism": "Deep ball and weapons; Minnesota defense a tough test.",
-   "videos": [
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "C.J. Stroud",
-   "player_id": "9758",
-   "team": "HOU",
-   "pos": "QB",
-   "source": "fantasy-footballers",
-   "direction": "target",
-   "conviction": "med",
-   "why": "Bank on it: schedule not intimidating, team cannot run the ball so it will lean on the pass.",
-   "mechanism": "Houston bank-on-it call: no run game even with David Montgomery back; QB2/QB1 weeks recently.",
-   "videos": [
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Caleb Williams",
-   "player_id": "11560",
-   "team": "CHI",
-   "pos": "QB",
-   "source": "fantasy-footballers",
-   "direction": "target",
-   "conviction": "low",
-   "why": "Wright still plays him (top-10 barely) vs Tampa; but Caleb threw four picks in week 9 per Monday Punday duds.",
-   "mechanism": "Completion percentage up; Tampa defense stout.",
-   "videos": [
-    "aHWoi7-_-GI",
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Tyler Shough",
-   "player_id": "12545",
-   "team": "NO",
-   "pos": "QB",
-   "source": "fantasy-footballers",
-   "direction": "target",
-   "conviction": "low",
-   "why": "Wright leans Malik Willis, heart says Shough; Kelvin Banks back and Jordyn Tyson debut make NO offense interesting.",
-   "mechanism": "OL upgrade and new weapon.",
-   "videos": [
-    "aHWoi7-_-GI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Malik Willis",
-   "player_id": "8161",
-   "team": "MIA",
-   "pos": "QB",
-   "source": "fantasy-footballers",
-   "direction": "bust-risk",
-   "conviction": "med",
-   "why": "Groin strain two weeks, left game, was a dud; weeks vs DET still juicy if he plays.",
-   "mechanism": "Groin; Detroit matchup.",
-   "videos": [
-    "aHWoi7-_-GI",
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Ollie Gordon II",
-   "player_id": "12495",
-   "team": "MIA",
-   "pos": "RB",
-   "source": "fantasy-footballers",
-   "direction": "target",
-   "conviction": "low",
-   "why": "Wright starts him over Singletary; Jaylen Wright out so more work, but efficiency 3.4 ypc.",
-   "mechanism": "Vacated Jaylen Wright carries.",
-   "videos": [
-    "aHWoi7-_-GI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Luther Burden III",
-   "player_id": "12519",
-   "team": "CHI",
-   "pos": "WR",
-   "source": "fantasy-footballers",
-   "direction": "target",
-   "conviction": "med",
-   "why": "9 targets, 7-97-TD on under 60% of snaps; concussion but the Bears have a bye, so likely no missed game.",
-   "mechanism": "Usage whenever on the field; concussion/protocol risk.",
-   "videos": [
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Brock Bowers",
-   "player_id": "11604",
-   "team": "LV",
-   "pos": "TE",
-   "source": "fantasy-footballers",
-   "direction": "target",
-   "conviction": "high",
-   "why": "TE1; 96 yards/game vs 65 for next TE; Jason had him above McBride.",
-   "mechanism": "Target volume.",
-   "videos": [
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Jaylen Waddle",
-   "player_id": "7526",
-   "team": "MIA",
-   "pos": "WR",
-   "source": "fantasy-footballers",
-   "direction": "bust-risk",
-   "conviction": "low",
-   "why": "Left with a concussion, did not return.",
-   "mechanism": "Concussion protocol.",
-   "videos": [
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Xavier Worthy",
-   "player_id": "11624",
-   "team": "KC",
-   "pos": "WR",
-   "source": "fantasy-footballers",
-   "direction": "bust-risk",
-   "conviction": "low",
-   "why": "Hamstring again; KC expected to trade for a WR before the deadline.",
-   "mechanism": "Recurring hamstring plus new acquisition possible.",
-   "videos": [
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Jake Ferguson",
-   "player_id": "8110",
-   "team": "DAL",
-   "pos": "TE",
-   "source": "fantasy-footballers",
-   "direction": "bust-risk",
-   "conviction": "med",
-   "why": "Bad knee injury after TD; George Pickens out earlier but Ferguson has been phased out.",
-   "mechanism": "Knee; target share shrinking.",
-   "videos": [
-    "aHWoi7-_-GI",
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Ryan Flournoy",
-   "player_id": "11783",
-   "team": "DAL",
-   "pos": "WR",
-   "source": "fantasy-footballers",
-   "direction": "target",
-   "conviction": "low",
-   "why": "Good spot with George Pickens out vs Indianapolis.",
-   "mechanism": "Pickens out opens targets; likes matchup.",
-   "videos": [
-    "aHWoi7-_-GI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "player": "Ladd McConkey",
-   "player_id": "11635",
-   "team": "LAC",
-   "pos": "WR",
-   "source": "fantasy-footballers",
-   "direction": "bust-risk",
-   "conviction": "low",
-   "why": "Active then back spasms in warm-ups; owners with 67% start rate got hosed; status unknown.",
-   "mechanism": "Warm-up injury with no report; LAC offense broken (37 drives without TD).",
-   "videos": [
-    "v2ePmfcDvgI",
-    "ltwyTbGQxJc"
-   ],
-   "date": "2026-11-09"
-  },
-  {
    "player": "Kyren Williams",
    "player_id": "8150",
    "team": "LAR",
@@ -11151,6 +10449,826 @@
    "date": "2026-11-30",
    "scope": "week",
    "faab": null
+  },
+  {
+   "player": "Tyrone Tracy Jr.",
+   "team": "NYG",
+   "pos": "RB",
+   "source": "Sal Vetri",
+   "direction": "league-winner",
+   "conviction": "high",
+   "why": "Stash now on IR/bench: possible activation this week, and if Skattebo misses time he takes over a backfield whose only other option is Singletary, right before the fantasy playoffs.",
+   "mechanism": "Skattebo calf strain (second injury to the same leg after a prior hamstring), Singletary was awful in his one start, Tracy is a former college WR who catches passes, and NYG are underdogs (+5.5 to 6.5 vs SF, then @SEA, @DET, @DAL) so negative game script means checkdown targets.",
+   "faab": null,
+   "videos": [
+    "Njb5I0FdVso"
+   ],
+   "player_id": "11655",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Tyrone Tracy Jr.",
+   "team": "NYG",
+   "pos": "RB",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "medium",
+   "why": "Top RB spend in the Giants backfield if Skattebo's calf is a multi-week injury; bid $0 on Singletary.",
+   "mechanism": "Tracy is better than Singletary, and any back getting all the work has fantasy value even though the schedule (SF, SEA, CLE) is bad.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "11655",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Devin Singletary",
+   "team": "NYG",
+   "pos": "RB",
+   "source": "Fantasy Footballers",
+   "direction": "fade",
+   "conviction": "high",
+   "why": "Don't spend on him even with Skattebo hurt; put in a $0 bid at most.",
+   "mechanism": "He played badly the last time he was the lead back, and Tracy may come back.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "6130",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Sam Roush",
+   "team": "CHI",
+   "pos": "TE",
+   "source": "Sal Vetri",
+   "direction": "target",
+   "conviction": "medium",
+   "why": "Rookie TE (3rd round) is now the Bears' starter with Kmet out for the season and Loveland on IR; a streaming TE with four high-total games coming.",
+   "mechanism": "After Loveland left early he ran 70% of routes and caught 5 of 5 (12% target share), he earned a 22% target share at Stanford, and CHI play JAX, BUF, GB, DET with projected team totals of 24-30 (9th-best ROS TE schedule).",
+   "faab": null,
+   "videos": [
+    "Njb5I0FdVso"
+   ],
+   "player_id": "13322",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Sam Roush",
+   "team": "CHI",
+   "pos": "TE",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "medium",
+   "why": "He'll be on the field and get targets in Ben Johnson's TE-friendly offense now that Kmet and Loveland are both out.",
+   "mechanism": "91% of snaps, 74% of routes and 5 targets; he's 6'5\" 267 and posts a 79th-percentile talent score in Mike's Felix model.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "13322",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "De'Zhaun Stribling",
+   "team": "SF",
+   "pos": "WR",
+   "source": "Sal Vetri",
+   "direction": "sleeper",
+   "conviction": "low",
+   "why": "Deep IR/bench stash in case he's relevant in weeks 15-17.",
+   "mechanism": "Return timeline is unclear (originally week 14). Evans (Achilles), Deebo and Keenan Allen are all banged up, and SF might rest vets once seeding is locked. He's a 2nd-round 4.36 freak who was set to be the outside WR2.",
+   "faab": null,
+   "videos": [
+    "Njb5I0FdVso"
+   ],
+   "player_id": "13417",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Cam Ward",
+   "team": "TEN",
+   "pos": "QB",
+   "source": "Sal Vetri",
+   "direction": "league-winner",
+   "conviction": "high",
+   "why": "Grab him off waivers (still out there in many leagues) as a top-12 QB for the playoff stretch, especially in 6-pt passing TD leagues.",
+   "mechanism": "25+ fantasy points in 4 straight games in 6-pt TD scoring, with a soft ROS schedule: WAS (bottom-5 secondary), @DET in a dome where he'll be trailing, IND, @LV (bottom-5 defense).",
+   "faab": null,
+   "videos": [
+    "Njb5I0FdVso"
+   ],
+   "player_id": "12522",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Cam Ward",
+   "team": "TEN",
+   "pos": "QB",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "high",
+   "why": "Mike's streamer of the week and now a weekly start consideration; playoff weeks are IND, LV, PIT.",
+   "mechanism": "Titans went from the slowest to the 2nd-fastest pace; Ward has ~40 rush yds in 3 of his last 4, leads the league in catchable-throw rate over the past month, and is QB5 since week 8.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk",
+    "HNgUArQjtbM"
+   ],
+   "player_id": "12522",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Anthony Richardson Sr.",
+   "team": "IND",
+   "pos": "QB",
+   "source": "Sal Vetri",
+   "direction": "sleeper",
+   "conviction": "medium",
+   "why": "QB stash if Ward is rostered: he's the starter again after Daniel Jones was cut.",
+   "mechanism": "His rushing is the cheat code (13 carries, 53 yds, TD in his first start; best fantasy points per dropback among QBs over his starts), plus the 6th-best playoff schedule (PHI, TEN, CIN, CLE).",
+   "faab": null,
+   "videos": [
+    "Njb5I0FdVso"
+   ],
+   "player_id": "9229",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Jordan Addison",
+   "team": "MIN",
+   "pos": "WR",
+   "source": "Sal Vetri",
+   "direction": "target",
+   "conviction": "medium",
+   "why": "Stash or buy low if he was dropped; don't cut him. He's a playoff flex once healthy.",
+   "mechanism": "Jauan Jennings was released, leaving only Felton and Price as competition behind Jefferson. Cousins under center beats Murray/Wentz, and MIN's ROS WR schedule ranks 9th (@NO/@NE, DET, WAS).",
+   "faab": null,
+   "videos": [
+    "Njb5I0FdVso"
+   ],
+   "player_id": "9756",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Samaje Perine",
+   "team": "CIN",
+   "pos": "RB",
+   "source": "Sal Vetri",
+   "direction": "target",
+   "conviction": "high",
+   "why": "Pick him up and he's startable as an RB2: he's surging in a split with Chase Brown in a top offense.",
+   "mechanism": "10+ touches in 3 straight; 4.6 YPC vs Brown's 2.3; snap share up to 43% (Brown 64%) with carries 44% vs 47%; trusted in pass pro and 2-min/4-min situations; CIN RB playoff schedule is 6th-best (CAR, @IND, BAL).",
+   "faab": null,
+   "videos": [
+    "Njb5I0FdVso"
+   ],
+   "player_id": "4147",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Samaje Perine",
+   "team": "CIN",
+   "pos": "RB",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "medium",
+   "why": "Perine is taking over or at least splitting the CIN backfield, possibly as the 1A.",
+   "mechanism": "He beats Chase Brown on YPC, RYOE/att, YAC/att, yds/target and yds/route. Cut-ups show the same blocking for both backs, but rain games favor the heavier back.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "4147",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Chase Brown",
+   "team": "CIN",
+   "pos": "RB",
+   "source": "Fantasy Footballers",
+   "direction": "bust-risk",
+   "conviction": "medium",
+   "why": "Losing work to Perine; the cause isn't clear even after film review.",
+   "mechanism": "Trails Perine in every efficiency metric; style mismatch with recent wet-weather games.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "9224",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Sione Vaki",
+   "team": "DET",
+   "pos": "RB",
+   "source": "Sal Vetri",
+   "direction": "league-winner",
+   "conviction": "medium",
+   "why": "One of the best handcuffs in fantasy, behind Gibbs, yet only 2% rostered.",
+   "mechanism": "Already used and productive per touch in possibly the league's best offense. Mike Washington is 26% rostered as a handcuff in a worse offense and line.",
+   "faab": null,
+   "videos": [
+    "Njb5I0FdVso"
+   ],
+   "player_id": "11729",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "DJ Giddens",
+   "team": "IND",
+   "pos": "RB",
+   "source": "Sal Vetri",
+   "direction": "sleeper",
+   "conviction": "low",
+   "why": "Deep-league handcuff to Jonathan Taylor, about 1% rostered.",
+   "mechanism": "Seth McGowan hurt his hamstring, which makes Giddens next man up; he has burst and has filled in before.",
+   "faab": null,
+   "videos": [
+    "Njb5I0FdVso"
+   ],
+   "player_id": "12471",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Kenny Gainwell",
+   "team": "TB",
+   "pos": "RB",
+   "source": "Sal Vetri",
+   "direction": "league-winner",
+   "conviction": "medium",
+   "why": "Stash if he's available (about 50% rostered) as Bucky Irving's handcuff.",
+   "mechanism": "TB is built to run behind a good line, so if Irving goes down Gainwell becomes a workhorse in a run-first offense.",
+   "faab": null,
+   "videos": [
+    "Njb5I0FdVso"
+   ],
+   "player_id": "7567",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Tyler Allgeier",
+   "team": "ARI",
+   "pos": "RB",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "medium",
+   "why": "Biggest RB pickup of the week if he's available: 15+ opportunities are close to certain.",
+   "mechanism": "The Cardinals have no other RBs (Bam Knight unlikely to play, Jeremiyah Love only maybe back at practice), and he had a big game.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "8132",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Will Shipley",
+   "team": "PHI",
+   "pos": "RB",
+   "source": "Fantasy Footballers",
+   "direction": "sleeper",
+   "conviction": "medium",
+   "why": "Only 4% rostered and worth adding in all leagues.",
+   "mechanism": "Saquon is playing through a stinger and hasn't been able to finish games. PHI should blow out ARI, which means Shipley handles the late work (10-46 last week).",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "11577",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Justice Hill",
+   "team": "BAL",
+   "pos": "RB",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "low",
+   "why": "Interesting stash but not plug-and-play: bye this week, then TB.",
+   "mechanism": "He's been more valuable than Derrick Henry the last couple of weeks under the new coaching and QB, and he's been explosive.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "5995",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Alvin Kamara",
+   "team": "NO",
+   "pos": "RB",
+   "source": "Fantasy Footballers",
+   "direction": "fade",
+   "conviction": "high",
+   "why": "Fine to cut; he's done.",
+   "mechanism": "2, 1 and 0 carries over the last three weeks.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "4035",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Ray Davis",
+   "team": "BUF",
+   "pos": "RB",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "medium",
+   "why": "He's James Cook's insurance back over Ty Johnson, but he'd be a 1A in a split, not a bell cow.",
+   "mechanism": "He got 23 opportunities in both games Cook missed (week 18 2025, week 6 2024); Buffalo is comfortable with committees and Ty Johnson has a carved-out role.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "11575",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Makai Lemon",
+   "team": "PHI",
+   "pos": "WR",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "medium",
+   "why": "One of the top three WR pickups and a start vs ARI.",
+   "mechanism": "5-51-1 last week and faces Arizona's defense.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "13294",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Caleb Douglas",
+   "team": "MIA",
+   "pos": "WR",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "medium",
+   "why": "Top-three WR pickup as a target hog whose volume should rise with Malik Washington gone.",
+   "mechanism": "8, 10 and 9 targets the last three weeks (but only 3, 2 and 3 catches with Kyle McCord), and Malik Washington's torn ACL could push him to 12-13 targets.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "13296",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Konata Mumpfield",
+   "team": "LAR",
+   "pos": "WR",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "medium",
+   "why": "Top-three WR pickup who has emerged as the Rams' primary WR; tough matchup at KC on TNF, better ones vs SF and DAL after.",
+   "mechanism": "92% routes, 90% snaps and the target lead last week (4-69 in a Corum-driven blowout), and the Rams just lost two more TEs.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk",
+    "ekjvh42ateo"
+   ],
+   "player_id": "12718",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Josh Cameron",
+   "team": "JAX",
+   "pos": "WR",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "low",
+   "why": "The Jags WR to add (Jakobi Meyers if somehow available), over Brian Thomas Jr.",
+   "mechanism": "25 routes, nearly level with Meyers' 31, and 6 targets vs BTJ's 2 on 24 routes; he barely missed a TD and had several near-miss big plays.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk",
+    "T3Pyx7NwNkA"
+   ],
+   "player_id": "13394",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Brian Thomas Jr.",
+   "team": "JAX",
+   "pos": "WR",
+   "source": "Fantasy Footballers",
+   "direction": "bust-risk",
+   "conviction": "low",
+   "why": "Ranked below Cameron among JAX receivers.",
+   "mechanism": "Only 2 targets on 24 routes.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk",
+    "T3Pyx7NwNkA"
+   ],
+   "player_id": "11631",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Brandon Aiyuk",
+   "team": "WAS",
+   "pos": "WR",
+   "source": "Fantasy Footballers",
+   "direction": "sleeper",
+   "conviction": "low",
+   "why": "Worth adding in deep (14-team) leagues; 24% rostered.",
+   "mechanism": "The return was targeted for week 14, but with the Antonio Williams injury the team won't rule out this week.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "6803",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Malachi Fields",
+   "team": "NYG",
+   "pos": "WR",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "medium",
+   "why": "Rated above Keenan Allen and the rest of that tier; a deep-ball fit with JJ McCarthy, though inconsistent.",
+   "mechanism": "4-83, 3-62 and 4-140 in three of four games with McCarthy, and 350 yds since week 7 (more than Nabers' 330); day-2 pick with a big frame.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "13285",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Chimere Dike",
+   "team": "TEN",
+   "pos": "WR",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "low",
+   "why": "A tier below the top WR adds, but riding the surging Titans offense.",
+   "mechanism": "8 targets this week (6-27); hurt during the game and returned; Cam Ward's offense is producing.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "12540",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Keenan Allen",
+   "team": "SF",
+   "pos": "WR",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "low",
+   "why": "PPR play only if Evans and Deebo miss; low ceiling.",
+   "mechanism": "Deebo is injured and Mike Evans' Achilles keeps flaring.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "1479",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Andrei Iosivas",
+   "team": "CIN",
+   "pos": "WR",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "low",
+   "why": "Strong play if Tee Higgins misses, especially if Burrow gets a neutral game script.",
+   "mechanism": "Back from his long absence and immediately the WR2 getting looks; Higgins' hamstring keeps him out of Wednesday practice.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "10226",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Tai Felton",
+   "team": "MIN",
+   "pos": "WR",
+   "source": "Fantasy Footballers",
+   "direction": "sleeper",
+   "conviction": "low",
+   "why": "Riskier add after the Jauan Jennings release.",
+   "mechanism": "Should move up the depth chart, but he drew only 1 target last week.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "12496",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Denzel Boston",
+   "team": "CLE",
+   "pos": "WR",
+   "source": "Fantasy Footballers",
+   "direction": "fade",
+   "conviction": "medium",
+   "why": "Droppable after Watson's season-ending injury.",
+   "mechanism": "Shedeur Sanders will throw short and intermediate more than Watson's deep balls, which hurts the deep-threat role.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "13346",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Harold Fannin Jr.",
+   "team": "CLE",
+   "pos": "TE",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "low",
+   "why": "Beneficiary of the Shedeur Sanders switch.",
+   "mechanism": "Shedeur targets closer to the line of scrimmage, so the TE and short targets gain value.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "12506",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "KC Concepcion Jr.",
+   "team": "CLE",
+   "pos": "WR",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "low",
+   "why": "Rookie who could break out down the stretch with Shedeur.",
+   "mechanism": "More short and intermediate targeting under the new QB.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "13298",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Jerry Jeudy",
+   "team": "CLE",
+   "pos": "WR",
+   "source": "Fantasy Footballers",
+   "direction": "bust-risk",
+   "conviction": "low",
+   "why": "The QB change is probably bad for him.",
+   "mechanism": "Shedeur's shorter target profile.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "6783",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "T.J. Hockenson",
+   "team": "MIN",
+   "pos": "TE",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "medium",
+   "why": "Top of the TE waiver list (Mike spent 15 FAAB).",
+   "mechanism": "The Jennings release concentrates targets.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "5844",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Hunter Henry",
+   "team": "NE",
+   "pos": "TE",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "medium",
+   "why": "Andy's favorite TE add; 50% rostered.",
+   "mechanism": "No specific mechanism given.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "3214",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Colby Parkinson",
+   "team": "LAR",
+   "pos": "TE",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "low",
+   "why": "Last healthy Rams TE and a TD bet; 4% rostered.",
+   "mechanism": "Ferguson, Higbee and Davis Allen are all hurt, and the Rams use him near the goal line.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "6865",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Mike Gesicki",
+   "team": "CIN",
+   "pos": "TE",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "low",
+   "why": "On the TE add list.",
+   "mechanism": "No mechanism given.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "4993",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Greg Dulcich",
+   "team": "MIA",
+   "pos": "TE",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "low",
+   "why": "Unrostered TE who gains with Malik Washington gone.",
+   "mechanism": "7-48-1 on 8 targets from McCord; catching his targets matters for PPR, unlike Douglas.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "8172",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Joe Milton",
+   "team": "PHI",
+   "pos": "QB",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "medium",
+   "why": "Andy's QB stream vs ARI after a QB1 week.",
+   "mechanism": "Eagles favored for the first time since week 3 against a hapless Arizona team, so a competent 200-yd, 2-TD floor with rushing upside.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "11557",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "Sam Darnold",
+   "team": "SEA",
+   "pos": "QB",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "medium",
+   "why": "Stream him vs DAL; he keeps the starting job.",
+   "mechanism": "51.5 total; SEA tied for the highest implied total and Dallas is the worst schedule-adjusted defense (Milton went off against them).",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "4943",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "PHI DST",
+   "team": "PHI",
+   "pos": "DEF",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "high",
+   "why": "No. 1 DST pickup by a wide margin, vs ARI.",
+   "mechanism": "Arizona has no weapons and may start Kedon Slovis; WAS just scored defensive TDs, 4 INTs and a fumble against them.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "PHI",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "SF DST",
+   "team": "SF",
+   "pos": "DEF",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "medium",
+   "why": "Streamable vs NYG even though the Giants may score.",
+   "mechanism": "Sack machine: 9 sacks vs SEA last week.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "SF",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "GB DST",
+   "team": "GB",
+   "pos": "DEF",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "medium",
+   "why": "Good down-the-stretch stream: NO this week, MIA after (BUF next week is less appealing).",
+   "mechanism": "Micah Parsons is back.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "GB",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "DET DST",
+   "team": "DET",
+   "pos": "DEF",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "low",
+   "why": "Playable vs ATL.",
+   "mechanism": "Michael Penix has had two games with 0 TDs and multiple INTs; DET's strength is stopping the run (Bijan).",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "DET",
+   "date": "2026-12-01",
+   "scope": "week"
+  },
+  {
+   "player": "WAS DST",
+   "team": "WAS",
+   "pos": "DEF",
+   "source": "Fantasy Footballers",
+   "direction": "fade",
+   "conviction": "medium",
+   "why": "Avoid at TEN despite good season totals.",
+   "mechanism": "The Titans offense has transformed (pace, Ward) and is scoring a lot.",
+   "faab": null,
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "player_id": "WAS",
+   "date": "2026-12-01",
+   "scope": "week"
   }
  ],
  "strategy_notes": [
@@ -11730,231 +11848,6 @@
   "Camp-buzz rookies confirmed by preseason usage: De'Zhaun Stribling (SF), Caleb Douglas (MIA), Pat Bryant (DEN)."
  ],
  "facts": [
-  {
-   "fact": "Texans first game since Jaylen Noel went on IR: Tank Dell led the team with a 24.3% target share (9 targets, 4-105-TD on 22 routes). Dell has outscored Nico Collins in 3 of last 7 active games together.",
-   "about": "Tank Dell",
-   "player_id": "9502",
-   "source": "sal-vetri",
-   "videos": [
-    "08CccDQ4W-E"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "fact": "Tank Dell was the third-highest target-per-route player of week 9 behind Puka Nacua and CeeDee Lamb.",
-   "about": "Tank Dell",
-   "player_id": "9502",
-   "source": "fantasy-footballers",
-   "videos": [
-    "v2ePmfcDvgI",
-    "KkRmxSUVkBw"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "fact": "Patriots: Rhamondre Stevenson 38 snaps, Cory Kinder 11 and 8 carries/55/TD, Lan Larson 14 snaps; 7 of Kinder's 8 carries were in garbage time vs Packers backups.",
-   "about": "NE backfield",
-   "player_id": null,
-   "source": "sal-vetri",
-   "videos": [
-    "08CccDQ4W-E"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "fact": "Cardinals: Tyler Allgeier 51 of 53 snaps, 17-46 (2.7 YPC); Bam Knight about 6 yds/touch, 2nd in NFL RB efficiency; Jeremiah Love on IR, out ~6 weeks.",
-   "about": "ARI backfield",
-   "player_id": null,
-   "source": "sal-vetri",
-   "videos": [
-    "08CccDQ4W-E"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "fact": "Packers after Josh Jacobs left: Caleb Johnson 64% carry share and the only inside-10 carry; 14-68-TD (4.9 YPC); Pierre Strong 30 snaps.",
-   "about": "GB backfield",
-   "player_id": null,
-   "source": "sal-vetri",
-   "videos": [
-    "08CccDQ4W-E"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "fact": "Saints: Audric Estime 68% carry share, only carry inside the 5 and all three inside the 20; 15-72-TD; Kamara 6-32 on 37 snaps vs Estime 35.",
-   "about": "NO backfield",
-   "player_id": null,
-   "source": "sal-vetri",
-   "videos": [
-    "08CccDQ4W-E",
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "fact": "Travis Etienne: re-injured hamstring, has missed ~5 weeks and did not practice after the bye; Sal estimates grade-2 tear, likely out week 10.",
-   "about": "Travis Etienne",
-   "player_id": null,
-   "source": "sal-vetri",
-   "videos": [
-    "08CccDQ4W-E"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "fact": "Puka Nacua was targeted 19 times in week 9; WR1 receiving-yards behind him: Higbee 274, Mumpfield 142, no other WR over 100.",
-   "about": "LAR WRs",
-   "player_id": null,
-   "source": "sal-vetri",
-   "videos": [
-    "08CccDQ4W-E",
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "fact": "Caleb Douglas: 8 targets, 6-70, 2.2 yds/route entering the game; first MIA WR with a 30%+ target share this year; Malik Willis threw only ~22-25 times.",
-   "about": "Caleb Douglas",
-   "player_id": "13296",
-   "source": "sal-vetri",
-   "videos": [
-    "08CccDQ4W-E"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "fact": "Darren Waller: 29 routes, 8 catches on 10 targets for 90 and a TD; 3rd-most routes on CAR.",
-   "about": "Darren Waller",
-   "player_id": "2505",
-   "source": "sal-vetri",
-   "videos": [
-    "08CccDQ4W-E",
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "fact": "Tyler Goodson hit a season-high 37.5% backfield carry share (12-77, 6.4 YPC) while Dallas shifts to a run-heavier offense.",
-   "about": "Tyler Goodson",
-   "player_id": "8207",
-   "source": "sal-vetri",
-   "videos": [
-    "08CccDQ4W-E"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "fact": "Joe Burrow: 4 TDs (rushing TD two weeks in a row), top-10 QB in six straight games, on pace for 49 pass TDs/5,000+ yards; Bengals scored 31/35/43/34 in a four-game win streak; Chase Brown has zero TDs in that span (RB20 week 9, 9-57).",
-   "about": "Joe Burrow",
-   "player_id": "6770",
-   "source": "fantasy-footballers",
-   "videos": [
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "fact": "Weekly top performers: CeeDee Lamb WR1 week 9, Puka WR2, Matthew Golden WR3, Christian Watson WR5; CeeDee leads NFL in targets, JSN 2nd, McBride 3rd; Brock Bowers 96 YPG vs 65 for next TE.",
-   "about": "WR/TE week 9",
-   "player_id": null,
-   "source": "fantasy-footballers",
-   "videos": [
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "fact": "Jordan Love QB1 week 9; Ken Walker 34.5 points; Bucky Irving 30/23/21/26 recent games; Javonte Williams 20 carries a week and a TD each week.",
-   "about": "week 9 studs",
-   "player_id": null,
-   "source": "fantasy-footballers",
-   "videos": [
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "fact": "Blake Corum scored a TD in week 9 and has been better over the last five weeks; next opponent Arizona.",
-   "about": "Blake Corum",
-   "player_id": "11586",
-   "source": "fantasy-footballers",
-   "videos": [
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "fact": "Jared Goff snapped a 30-game streak with a passing TD (170 yds, 0 TD vs MIA); Caleb Williams threw 4 INTs.",
-   "about": "QB duds",
-   "player_id": null,
-   "source": "fantasy-footballers",
-   "videos": [
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "fact": "Ashton Jeanty: 5 catches for -5 yards (week 9 dud); Mike Washington 6 for -3 on the other side; Derrick Henry and Ollie Gordon had no receiving work; Judkins 15-43 against worst run defense.",
-   "about": "RB duds",
-   "player_id": null,
-   "source": "fantasy-footballers",
-   "videos": [
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "fact": "Jonathan Taylor: Giants offered a 2nd and 5th, rejected; Colts gave him 13 and 8 carries the last two weeks while Seth McGowan got work; trade deadline is Tuesday Nov 10; interim GM after Ballard fired.",
-   "about": "Jonathan Taylor",
-   "player_id": "6813",
-   "source": "fantasy-footballers",
-   "videos": [
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "fact": "Luther Burden: 9 targets, 7-97-TD on under 60% of snaps, then suffered a concussion; CHI bye follows.",
-   "about": "Luther Burden",
-   "player_id": null,
-   "source": "fantasy-footballers",
-   "videos": [
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "fact": "Ladd McConkey was active (67% start rate) then scratched with back spasms in warm-ups with no report beforehand.",
-   "about": "Ladd McConkey",
-   "player_id": "11635",
-   "source": "fantasy-footballers",
-   "videos": [
-    "v2ePmfcDvgI",
-    "ltwyTbGQxJc"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "fact": "Chargers: 37 drives without a touchdown; Justin Herbert injured the middle finger on his left hand.",
-   "about": "LAC offense",
-   "player_id": null,
-   "source": "fantasy-footballers",
-   "videos": [
-    "v2ePmfcDvgI"
-   ],
-   "date": "2026-11-09"
-  },
-  {
-   "fact": "Week 9 lineup note: Sleeper auto-sub lets you swap a Monday-night player if you start someone on the earlier slate.",
-   "about": "Sleeper auto-sub",
-   "player_id": null,
-   "source": "fantasy-footballers",
-   "videos": [
-    "aHWoi7-_-GI"
-   ],
-   "date": "2026-11-09"
-  },
   {
    "fact": "Kyren Williams played 63% of snaps with 18 touches (15 carries at 3.0 YPC) in Week 9; over the last 5 weeks he has ~2/3 of snaps, most carries and >50% of routes.",
    "about": "Kyren Williams",
@@ -15487,7 +15380,231 @@
     "DyVQSGTkaMY"
    ],
    "date": "2026-11-30"
+  },
+  {
+   "fact": "Tyrone Tracy Jr.: 19 carries, 55 yds (2.9 YPC) this season; never got 10+ carries in a game, partly because he split work with Najee Harris before Harris was cut.",
+   "about": "Tyrone Tracy Jr. (NYG)",
+   "source": "Sal Vetri",
+   "videos": [
+    "Njb5I0FdVso"
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "fact": "NYG are home underdogs of 5.5-6.5 vs SF in week 13; the rest of the schedule is @SEA, CLE, @DET, @DAL.",
+   "about": "NYG schedule",
+   "source": "Sal Vetri",
+   "videos": [
+    "Njb5I0FdVso"
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "fact": "Sam Roush after Loveland's early exit: 5/5, 31 yds, 12% target share, 70% routes (Sal); 91% snaps, 74% routes, 5 targets (FF). Size 6'5\" 267. Stanford final year: 22% target share, 49-545. 79th-percentile Felix talent score.",
+   "about": "Sam Roush (CHI)",
+   "source": "Sal Vetri; Fantasy Footballers",
+   "videos": [
+    "Njb5I0FdVso",
+    "oY9J8e5ayNk"
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "fact": "Bears have the 9th-best ROS TE schedule including fantasy playoffs (JAX, BUF, GB, DET, MIA); their last game vs DET had a 56.5 total.",
+   "about": "CHI schedule",
+   "source": "Sal Vetri",
+   "videos": [
+    "Njb5I0FdVso"
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "fact": "Cam Ward: 25+ fantasy points in 4 straight games (6-pt passing TD scoring); QB4/QB12/QB5 the last three weeks; ~40 rush yds in 3 of the last 4; QB5 since week 8; highest catchable-throw rate and lowest off-target rate over the past month (Fantasy Points data). TEN went from the slowest to the 2nd-fastest pace.",
+   "about": "Cam Ward (TEN)",
+   "source": "Sal Vetri; Fantasy Footballers",
+   "videos": [
+    "Njb5I0FdVso",
+    "oY9J8e5ayNk",
+    "HNgUArQjtbM"
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "fact": "TEN remaining schedule: WAS, @DET, IND, @LV, then PIT (FF lists the fantasy playoffs as IND, LV, PIT).",
+   "about": "TEN schedule",
+   "source": "Sal Vetri; Fantasy Footballers",
+   "videos": [
+    "Njb5I0FdVso",
+    "HNgUArQjtbM"
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "fact": "Anthony Richardson's week-12 start: 198 pass yds on 25 attempts, 13 rushes for 53 yds and a TD (most QB rush attempts in any game this year). IND playoff schedule ranks 6th-best for QB: PHI, TEN, CIN, CLE.",
+   "about": "Anthony Richardson (IND)",
+   "source": "Sal Vetri",
+   "videos": [
+    "Njb5I0FdVso"
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "fact": "Jordan Addison: 5.3 targets/game, 20% target share. MIN WR ROS schedule ranks 9th (@NO/@NE, DET, WAS). TJ Hockenson had 73 yds and a TD as the No. 2 option last week.",
+   "about": "Jordan Addison (MIN)",
+   "source": "Sal Vetri",
+   "videos": [
+    "Njb5I0FdVso"
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "fact": "Samaje Perine: 14 touches last week, 10+ in 3 straight, 4.6 YPC vs Chase Brown's 2.3. Last 3 games: snaps Brown 64% / Perine 43%, carries 47% / 44%. Per Smola, Brown trails Perine in YPC, RYOE/att, YAC/att, yds/rec, yds/target and yds/route.",
+   "about": "CIN backfield",
+   "source": "Sal Vetri; Fantasy Footballers",
+   "videos": [
+    "Njb5I0FdVso",
+    "oY9J8e5ayNk"
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "fact": "CIN RB playoff schedule (weeks 15-17) ranks 6th-best: CAR, @IND, BAL.",
+   "about": "CIN schedule",
+   "source": "Sal Vetri",
+   "videos": [
+    "Njb5I0FdVso"
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "fact": "Sione Vaki is 2% rostered on Yahoo; Mike Washington (Jeanty's handcuff) is 26%.",
+   "about": "Sione Vaki (DET)",
+   "source": "Sal Vetri",
+   "videos": [
+    "Njb5I0FdVso"
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "fact": "Half-PPR points per game: Gibbs 27.7, Chuba Hubbard 21.2 (RB2, 12 rush TDs, 1,000+ yds), CMC 20.3, Bijan 18.7. Chuba had the most rushing yards vs TB since Barry Sanders in 1997.",
+   "about": "RB scoring leaders",
+   "source": "Fantasy Footballers",
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "fact": "Konata Mumpfield: 92% routes, 90% snaps, 4-69 last week. Next opponents: @KC (TNF), SF, DAL.",
+   "about": "Konata Mumpfield (LAR)",
+   "source": "Fantasy Footballers",
+   "videos": [
+    "oY9J8e5ayNk",
+    "ekjvh42ateo"
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "fact": "Caleb Douglas: 8, 10 and 9 targets but 3, 2 and 3 catches over the last three weeks (38%, 20%, 33% catch rate). Greg Dulcich: 7-48-1 on 8 targets.",
+   "about": "MIA pass catchers",
+   "source": "Fantasy Footballers",
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "fact": "JAX routes last week: Jakobi Meyers 31, Josh Cameron 25, Brian Thomas Jr. 24; targets Cameron 6, BTJ 2.",
+   "about": "JAX WRs",
+   "source": "Fantasy Footballers",
+   "videos": [
+    "oY9J8e5ayNk",
+    "T3Pyx7NwNkA"
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "fact": "Malachi Fields with JJ McCarthy: 4-83, 3-62 and 4-140 in three of four games; 350 yds since week 7 vs Malik Nabers' 330.",
+   "about": "Malachi Fields (NYG)",
+   "source": "Fantasy Footballers",
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "fact": "Rostership: Will Shipley 4%, Colby Parkinson 4%, Brandon Aiyuk 24%, Hunter Henry 50%, Kenneth Gainwell ~50%, DJ Giddens ~1%.",
+   "about": "Waiver rostership",
+   "source": "Fantasy Footballers; Sal Vetri",
+   "videos": [
+    "oY9J8e5ayNk",
+    "Njb5I0FdVso"
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "fact": "Will Shipley went 10-46 last week as Saquon played through a stinger.",
+   "about": "Will Shipley (PHI)",
+   "source": "Fantasy Footballers",
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "fact": "Alvin Kamara carries the last three weeks: 2, 1, 0.",
+   "about": "Alvin Kamara (NO)",
+   "source": "Fantasy Footballers",
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "fact": "Ray Davis had 23 opportunities in both games James Cook missed (week 18 2025, week 6 2024).",
+   "about": "Ray Davis (BUF)",
+   "source": "Fantasy Footballers",
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "fact": "SEA-DAL total is 51.5; SEA is tied for the highest implied total of the week and DAL is last in schedule-adjusted defense.",
+   "about": "SEA vs DAL",
+   "source": "Fantasy Footballers",
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "fact": "SF defense had 9 sacks vs SEA last week. Michael Penix is the only QB this year with 0-TD, multi-INT games, and he has two of them.",
+   "about": "DST streams",
+   "source": "Fantasy Footballers",
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "fact": "Shedeur Sanders has one start this year: 297 yds, 2 TDs.",
+   "about": "Shedeur Sanders (CLE)",
+   "source": "Fantasy Footballers",
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "fact": "Panthers beat the Buccaneers 38-20 on MNF: Jalen Coker strong, Tet McMillan 6-77, Xavier Legette 7-74-1 on 9 targets; Baker Mayfield threw 2 INTs (323 yds).",
+   "about": "CAR-TB MNF",
+   "source": "Fantasy Footballers",
+   "videos": [
+    "oY9J8e5ayNk"
+   ],
+   "date": "2026-12-01"
   }
  ],
- "updated": "2026-11-30"
+ "updated": "2026-12-01"
 }

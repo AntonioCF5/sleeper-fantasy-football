@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "note": "Curated waiver rulings — the single source of truth for claim recommendations. The daily newsletter task maintains this file (add/update/remove on every run, same commit as the edition); the dashboard's Moves tab overlays these on top of its automatic signals, and a newsletter ruling ALWAYS wins over an auto signal for that player. verdict: claim | optional | skip | protected-hold.",
  "claims": [
   {
@@ -98,12 +98,13 @@
   {
    "league_id": "1395839320077656064",
    "league": "Gallamijos League",
-   "player": "Brian Thomas Jr. / Marvin Harrison Jr. (WR)",
+   "player": "Brian Thomas Jr. (WR, JAX)",
    "verdict": "skip",
    "bid": null,
    "drop": null,
-   "date": "2026-11-11",
-   "why": "Both were dropped by rivals and show 186-195 ROS projections, but that number is a stale preseason line. Measured usage: BTJ ran 34% of snaps with 0 targets in Week 9 and 2-3 targets a game in Weeks 5-8 (JAX dc3); MHJ ran 46% of snaps with 3 targets and a new hamstring (limited Wed). Neither beats Atwell or Ekeler for a 17-man roster in 1QB redraft. Revisit only on a role change."
+   "date": "2026-12-01",
+   "why": "Dropped again (Tibu23, 21h ago). Measured usage is still dead: 2 targets on 24 routes in week 12, behind Josh Cameron (6 on 25). FF ranks him below Cameron. Skip. MHJ now has a separate claim.",
+   "player_id": "11631"
   },
   {
    "league_id": "1395839320077656064",
@@ -261,11 +262,11 @@
    "league": "League of Record",
    "player": "Elijah Higgins (TE, ARI)",
    "player_id": "10231",
-   "verdict": "optional",
+   "verdict": "claim",
    "bid": 1,
-   "drop": "Jameis Winston (QB, NYG, 32)",
-   "date": "2026-11-24",
-   "why": "Insurance for Bowers in a TE-premium league. Bowers' Sleeper 'Out' tag is left over from week 11; Kubiak said he's optimistic about the SNF game vs CLE, but Bowers plays last, so a late scratch would leave you only Tremble (4.8 proj). Higgins is the best free-agent TE at 6.4. The roster is at its 28/28 cap, so the claim has to pair with a drop: Winston, the 32-year-old QB4 on a one-QB roster with no trade market. $1 is in the speculative tier; $33 FAAB is left."
+   "drop": "Jauan Jennings (WR, FA, 29)",
+   "date": "2026-12-01",
+   "why": "Upgraded from optional. Bowers is Out and LV is on bye in week 13, and Tremble projects 4.0 in a TE-premium league. Higgins projects 5.8 as ARI's TE with no other weapons. Jennings (an NFL free agent) is now the clean drop, so Winston stays."
   },
   {
    "league_id": "1315407698006646784",
@@ -274,9 +275,9 @@
    "player_id": "11577",
    "verdict": "claim",
    "bid": 11,
-   "drop": "Buffalo Bills DEF (2nd DEF)",
-   "date": "2026-11-30",
-   "why": "Keep $11 (~19% of the $58 left) with the BUF DEF (2nd DEF) as the drop. Saquon left Thanksgiving with his THIRD stinger of 2026 (MRI pending, prior MRIs negative); FF 11/30 call him the most losable RB in football and Sal lists Shipley as the handcuff stash. Still unclaimed after a full waiver cycle, so no bidding war is visible; raise to $21+ only if PHI rules Saquon out for week 13."
+   "drop": "Washington Commanders DEF",
+   "date": "2026-12-01",
+   "why": "Keep $11 (~19% of $58). Drop changed from BUF to the WAS DEF: WAS plays at TEN, whose offense went from slowest to 2nd-fastest pace under Cam Ward, and FF names WAS the DST to avoid this week. BUF is also replaced by the PHI DEF claim, so both DEF slots turn over. Saquon is playing through his third stinger, and FF calls Shipley (4% rostered, 10-46 last week) an add in all leagues because PHI should blow out ARI."
   },
   {
    "league_id": "1338269686810300416",
@@ -305,11 +306,11 @@
    "league": "FANTASY MEXICA",
    "player": "Kimani Vidal (RB, LAC)",
    "player_id": "11647",
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "verdict": "hold",
    "bid": null,
    "drop": null,
-   "why": "MCL sprain, multiple weeks; MEXICA has no IR (reserve_slots=0). Kenneth Walker logged a full practice Monday, so the RB room is Corum/Walker/Jones and no add is needed. Hold Vidal as a week 15+ return: the bench spot isn't needed for a better add right now."
+   "why": "MCL sprain, out multiple weeks, and MEXICA has no IR. Hold him: Walker (Sleeper still shows a stale Out tag) practiced fully Tuesday and Reid says he plays Thursday, so Corum/Walker/A. Jones carry the RB room. Cyrus Allen goes before Vidal because Vidal could return for weeks 15-17."
   },
   {
    "league_id": "1338269686810300416",
@@ -327,11 +328,11 @@
    "league": "League of Record",
    "player": "Jauan Jennings (WR, MIN)",
    "player_id": "7049",
-   "date": "2026-11-30",
-   "verdict": "drop-candidate",
+   "date": "2026-12-01",
+   "verdict": "drop",
    "bid": null,
    "drop": null,
-   "why": "MIN waived him Monday. He's 29 with no NFL team right now, so his dynasty asset value is near zero. Hold him until NFL waivers process Tuesday: if a team claims him, reassess the role. If he goes unclaimed, he's the first drop for any LoR add (ahead of Winston)."
+   "why": "He cleared NFL waivers unclaimed and is a free agent (Rapoport, 12/1). He's 29 with no team, so his dynasty value is zero. Cut him now; he funds the E. Higgins claim."
   },
   {
    "league_id": "1315407698006646784",
@@ -343,6 +344,39 @@
    "bid": null,
    "drop": null,
    "why": "Skattebo strained his calf (same leg as his earlier hamstring) and likely misses week 13, and Harbaugh calls Tracy a 'possibility' to be designated to return. When NYG activates him, activate Tracy and move Keaton Mitchell (Out, knee, 24) into the IR slot Tracy frees: no drop needed. The beat writer expects at least an even split, so he's a FLEX option, not a lock."
+  },
+  {
+   "league_id": "1385473470141313024",
+   "league": "FANTASY MEXICA",
+   "player": "Sam Roush (TE, CHI)",
+   "player_id": "13322",
+   "verdict": "claim",
+   "bid": null,
+   "drop": "Cyrus Allen (WR, KC)",
+   "date": "2026-12-01",
+   "why": "COMPLIANCE-GRADE: MEXICA has no playable TE in week 13. Mason Taylor (NYJ) is on bye, and Bowers is Out with LV also on bye. Roush is now CHI's TE1 (Kmet is out for the season, Loveland on IR): 91% snaps and 74% routes after Loveland left, plus JAX/BUF/GB/DET games with 24-30 implied totals. Both experts list him. Projects 5.6. Rolling waivers, so put Elijah Higgins (5.1) behind him as the fallback with the same drop. Cyrus Allen (2.2 proj) is the lowest-value bench piece; Vidal stays because he could return for the playoffs."
+  },
+  {
+   "league_id": "1395839320077656064",
+   "league": "Gallamijos League",
+   "player": "Marvin Harrison Jr. (WR, HOU)",
+   "player_id": "11628",
+   "verdict": "claim",
+   "bid": null,
+   "drop": "Tyler Shough (QB, NO)",
+   "date": "2026-12-01",
+   "why": "Shough has a separated throwing shoulder (AC joint), about a 6-week timeline (Schefter), which is past week 17. This is redraft with allow_out=0, so he can't go to IR. Drop him. MHJ played 68% of snaps in week 12, his high since the trade, and went 4-4-63-1. He's the best available upside for WR depth over Lane (0 targets, BAL bye). Priority waivers. Mayfield keeps TB's starting job (Bowles, 12/1) and is your QB. Penix (17.2 vs DET) is the QB2 option if you'd rather cut Lane too, but it isn't needed."
+  },
+  {
+   "league_id": "1315407698006646784",
+   "league": "DYNASTY TRC",
+   "player": "Philadelphia Eagles DEF",
+   "player_id": "PHI",
+   "verdict": "claim",
+   "bid": 0,
+   "drop": "Buffalo Bills DEF",
+   "date": "2026-12-01",
+   "why": "Weekly stream in the 10-team league. FF's #1 DST by a wide margin, vs ARI (no weapons, possibly Kedon Slovis at QB). Projects 9.9. GB (10.1, vs NO, Parsons back) is the equal-value fallback. Pairs with Shipley dropping the WAS DEF."
   }
  ],
  "roster_compliance": {
