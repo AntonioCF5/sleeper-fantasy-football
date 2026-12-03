@@ -1794,3 +1794,10 @@ without testing it.
 - **QB change shifts value by target depth** (FF, 2026-12-01): a shorter-throwing replacement (Shedeur over Watson) lifts the TE and short/slot targets and taxes the deep-threat WR. Check aDOT profiles before moving receivers on a QB swap.
 - **Insurance backs: count opportunities in games the starter actually missed** (FF, 2026-12-01). Committee teams (BUF) make the backup a 1A, not a bell cow, so cap the contingent ceiling.
 - **PPR target hogs with inaccurate QBs: grade catches, not targets** (FF, 2026-12-01). Douglas caught 3 of 9 while Dulcich caught 7 of 8 from the same QB.
+
+## 2026-12-02 additions
+- **Target share needs routes behind it** (FF, Josh Downs): a new acquisition's 14% target share on ~10 routes a game isn't startable. Require route participation before trusting a share; the share rises in value only as routes climb.
+- **Skipping IR is a timeline tell** (FF, Loveland MCL): a team that doesn't put an injured player on IR expects fewer than 4 missed games. Use it to price a playoff-week stash, and check his week 15-17 matchups the way you'd pick a single-week defense.
+- **Schedule-adjust an "elite" defense rank before fading studs** (FF, LAR run D #1 padded by GB/ARI/WAS/LV). Pairs with the 11/24-11/25 opponent-quality rules.
+- **Returning-RB ramp timing** (FF, Walker): a week-13 committee return is better than a week-15 one; the ramp game should land before the fantasy playoffs.
+- **TNF tie-break**: with similar ranges, start the Thursday player for the information advantage on the rest of the lineup.
