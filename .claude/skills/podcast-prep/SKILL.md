@@ -477,6 +477,12 @@ Rules for the calls:
 - **Key numbers**: 3 and 7 (then 10, 6, 4) on spreads, 41/44/47 on totals.
   Say whether the current number sits on or off one, and the worst number you
   would still bet.
+- **A team that lost a star plays like its recent numbers** (wk 12 lesson).
+  The Bajas CHI/DET 55.5 leaned on Detroit's season sack total, which
+  included Hutchinson. Detroit, now without him, sacked Caleb Williams once,
+  and the game scored 74. When a defense or offense lost a key player in the
+  last few weeks, argue from the last-4 and "con peso" numbers, never from
+  the season.
 - **ATS/O-U trends are color, never the reason.** Seven games of cover margins
   are noise. On air: "they're 5-1 to the over, and here's why that's real or
   not". Reasons come from efficiency, matchups, injuries and the spot.

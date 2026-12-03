@@ -347,6 +347,17 @@ tells the user to re-check news once before accepting.
     Mumpfield 9% (juega el jueves), Milton 9%, Roush 5%.
   - La hoja de la semana 13 está generada, pero falta escribir su
     `rundown.md` (TNF KC@LAR).
+  **Previa semana 13 (mié 2 dic):** `week13/rundown.md`, 14 partidos (TNF
+  KC@LAR).
+  - Picks: ★ PIT +2.5, ★ TB -6.5, ★ Bajas WSH/TEN 44.5, ★ Bajas DET/ATL 54.5.
+  - Survivor: DEN vs MIA.
+  - `qb_start`:
+    - CLE Shedeur Sanders, NO Spencer Rattler, ARI Kedon Slovis.
+    - SF Brock Purdy, tentative: practiced limited; Mac Jones if he can't
+      go.
+    - SEA's override is gone (Darnold is back).
+  - Pendiente el viernes: Purdy, Herbert, Tuten, Parker Washington, Nabers,
+    Skattebo, Jacobs, Golden.
 - **Capa gráfica del Destape** (todo con SVG→`sips`+ffmpeg; el ffmpeg de brew
   NO trae drawtext): `destape_guion.py` (WhatsApp→guion hablado),
   `destape_montaje.py` (video 1080x1920 con escudo, escaleta de cintillos y

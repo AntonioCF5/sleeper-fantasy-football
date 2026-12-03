@@ -214,7 +214,8 @@
         "side": "TB",
         "line": -3,
         "conf": 1,
-        "why": "FPI TB 67% vs 59%; TB 1-6 in one-score games (-2.4 wins vs point diff), +1.1 TO/game weighted (1st); Irving vs CAR 3rd-most to RB weighted; McMillan foot. Against: Mayfield plantar fasciitis + thumb, TB CBs hurt"
+        "why": "FPI TB 67% vs 59%; TB 1-6 in one-score games (-2.4 wins vs point diff), +1.1 TO/game weighted (1st); Irving vs CAR 3rd-most to RB weighted; McMillan foot. Against: Mayfield plantar fasciitis + thumb, TB CBs hurt",
+        "result": "L"
       },
       {
         "game": "ATL@MIN",
@@ -224,6 +225,40 @@
         "conf": 1,
         "why": "MIN weighted 1st in points allowed (15.0) and sacks (3.8/g); MIN 31st and ATL 26th in plays; MIN last 5 games averaged 35 total points; MIN 1-9 to the under (color)",
         "result": "L"
+      }
+    ],
+    "13": [
+      {
+        "game": "HOU@PIT",
+        "bet": "spread",
+        "side": "PIT",
+        "line": 2.5,
+        "conf": 1,
+        "why": "🚩 SRS +5.1 / FPI +3.5 vs market; PIT 5-0 at home, +0.6 TO/g weighted (4th); HOU backup OL (8 sacks last week), Hunter DNP; rain 94% + 63 km/h gusts make points scarce"
+      },
+      {
+        "game": "LAC@TB",
+        "bet": "spread",
+        "side": "TB",
+        "line": -6.5,
+        "conf": 1,
+        "why": "🚩 SRS +2.7 / FPI +2.8 vs market (with Herbert in the data); Herbert still in protocol, Uiagalelei 4 fumbles; TB 1-6 in one-score games, +0.7 TO/g; LAC 3.7 sacks taken/g, west coast at 1pm ET. Against: TB short week, Winfield DNP"
+      },
+      {
+        "game": "WSH@TEN",
+        "bet": "total",
+        "side": "under",
+        "line": 44.5,
+        "conf": 1,
+        "why": "Heavy rain 96% + 59 km/h gusts; Antonio Williams out, Diggs rest, Tate/Dike hurt"
+      },
+      {
+        "game": "DET@ATL",
+        "bet": "total",
+        "side": "under",
+        "line": 54.5,
+        "conf": 1,
+        "why": "Naive total 49.2; market +7 after a 74-pt game; ATL offense 23rd weighted, scored 14/13/17/0/29 last 5, Penix 9 INT/1 TD last 4"
       }
     ]
   }

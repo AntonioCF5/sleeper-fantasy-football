@@ -12,7 +12,7 @@
   "vac_rush_pct": 50.4,
   "play_caller": "Mike LaFleur (HC)",
   "hc": "Mike LaFleur",
-  "qb_start": "Carson Beck"
+  "qb_start": "Kedon Slovis"
  },
  "ATL": {
   "win_total": 6.5,
@@ -108,7 +108,7 @@
   "vac_tgt_pct": 26.3,
   "vac_rush_pct": 8.1,
   "play_caller": "Todd Monken (HC)",
-  "qb_start": "Deshaun Watson"
+  "qb_start": "Shedeur Sanders"
  },
  "DAL": {
   "win_total": 9.5,
@@ -310,7 +310,8 @@
   "new_oc": false,
   "vac_tgt_pct": 10.9,
   "vac_rush_pct": 16.8,
-  "play_caller": "Kellen Moore (HC — Nussmeier non-calling)"
+  "play_caller": "Kellen Moore (HC — Nussmeier non-calling)",
+  "qb_start": "Spencer Rattler"
  },
  "NYG": {
   "win_total": 7.5,
@@ -376,7 +377,8 @@
   "vac_tgt_pct": 29.9,
   "vac_rush_pct": 19.5,
   "play_caller": "Kyle Shanahan (HC)",
-  "hc": "Kyle Shanahan"
+  "hc": "Kyle Shanahan",
+  "qb_start": "Brock Purdy"
  },
  "SEA": {
   "win_total": 10.5,
@@ -389,8 +391,7 @@
   "vac_tgt_pct": 7.7,
   "vac_rush_pct": 44.6,
   "play_caller": "Brian Fleury (OC, first-time caller ever)",
-  "hc": "Mike Macdonald",
-  "qb_start": "Drew Lock"
+  "hc": "Mike Macdonald"
  },
  "TB": {
   "win_total": 8.5,
