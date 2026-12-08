@@ -365,6 +365,14 @@ tells the user to re-check news once before accepting.
   1080x1080 del Marcador de la Guerra con Miroslava; corona y 💩 respetan
   empates). Personaje congelado en `data/intel/brand/` (cara, avatar, voz
   "Dani - Podcast Host" en Eleven v3, himno mp3).
+- **Escenarios de playoffs** (`scripts/playoff_scenarios.py`, 2026-12-08):
+  Monte Carlo (optimal lineup proyectado bajo la puntuación de la liga, SD 26)
+  + enumeración exacta de W/L con umbral adversarial de PF → % playoffs,
+  sembrado, "gana y amarra / pierde y muere", palanca por partido. Salida
+  `reports/<season>/roast/playoffs-<gallamijos|dynasty>-<fecha>.md`. Úsalo
+  para el Destape de diciembre y para cualquier pregunta de clasificación.
+  Gotcha: ESPN no sale desde el contenedor en la nube; los marcadores NFL se
+  derivan de `pts_allow` de las DEF en Sleeper.
 - **Comunicados oficiales** (`scripts/comunicado_pdf.py`, 2026-09-23): PDF
   carta membretado (escudo, franja #013369, filete rojo, pie con fecha) desde
   un .txt con marcas simples. Para avisos de comisionado, no para el Destape.

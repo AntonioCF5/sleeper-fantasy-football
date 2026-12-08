@@ -914,7 +914,7 @@ cambios suyos sobre mi borrador, cada uno una regla:
    ("pálpito" = corazonada/pronóstico; el doble sentido con el escote es
    intencional y NO se explica jamás, regla 4). Frases de la casa: "el
    escote nunca falla", "me lo dictó el pálpito", llevar marcador de
-   aciertos ("el Palpitote va 3 de 4"). **Marcador real: 31 de 44** tras la jornada 12 (28 de 40 tras la 11) (25 de 36 tras la 10) (21 de 32 tras la 9) (18 de 28 tras la 8) (16 de 24 tras la 7) (14 de 20 tras la 6) (12 de 16 tras la 5; 9 de 12 tras la 4; 6 de 8 tras la 3)
+   aciertos ("el Palpitote va 3 de 4"). **Marcador real: 33 de 48** tras la jornada 13 (31 de 44 tras la 12) (28 de 40 tras la 11) (25 de 36 tras la 10) (21 de 32 tras la 9) (18 de 28 tras la 8) (16 de 24 tras la 7) (14 de 20 tras la 6) (12 de 16 tras la 5; 9 de 12 tras la 4; 6 de 8 tras la 3)
    (09-22: Tommy > Zenitsu ✓, Gallagher > Charly ✗, Rul > Amarante ✓, Faraón > Buz ✗ —
    el Faraón sentó a Burrow y con él habría ganado por 0.4). Antes: 4 de 4 tras la jornada 2
    (09-09: Charly > Chapo ✓, Rorro > Buz ✓ · 09-15: La Dona > Dave ✓ por 1.2,
@@ -933,7 +933,8 @@ cambios suyos sobre mi borrador, cada uno una regla:
    Jornada 10 (11-17): Gallamijos — Doctor > Frijol ✓, Chapo > Dave ✓; Dinastía — Rorro > Fer ✓, Dave > Gallagher ✓ (por 0.4) → **25 de 36**.
    Jornada 11 (11-24): Gallamijos — Alacrán > Rorro ✓ (108.7-107.3), Zenitsu > Pulpo Power ✓ (173.2-137.1); Dinastía — La Dona > Rul ✗ (Rul 144.5-138.6), Dave > Jro91 ✓ → **28 de 40**.
    Jornada 12 (11-24): Gallamijos — Doctor > TDManiacs ✓ (230.9-100.5), El General > Nenes ✓ (129.6-107.4); Dinastía — La Dona > Dave ✗ (Dave 148.5-107.2, remontada del lunes), Rul > Pitones ✓ (151.2-107.1) → **31 de 44**.
-   Pendientes del 12-01 (jornada 13): Gallamijos — Doctor > Scorpions 2.0, Frijol > My Son Charly; Dinastía — Dave > Rul, Charly (LaviboradeLamar) > House RW.
+   Jornada 13 (12-01): Gallamijos — Doctor > Scorpions 2.0 ✓ (141.6-104.0), Frijol > My Son Charly ✗ (Charly 129.8-126.3… el Frijol dejó a Higgins de titular sin jugar); Dinastía — Dave > Rul ✓ (117.3-111.6), Charly > House RW ✗ (House RW 154.6-118.2) → **33 de 48**.
+   Pendientes del 12-08 (jornada 14): Gallamijos — Alacrán > Cano, Rul > Gallagher, Doctor > Zenitsu; Dinastía — Bebé (House RW) > Same Old Jets, La Dona > Los hijos de pooh.
    Actualizar cada martes.
 5b. ⚔️ **MARCADOR DE LA GUERRA — como TABLA** (user, 2026-09-22): se pega
    el bloque monoespaciado que `roast_facts.py` deja listo en la hoja
