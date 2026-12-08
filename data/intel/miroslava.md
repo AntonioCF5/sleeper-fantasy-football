@@ -328,6 +328,9 @@ comparar el borrador contra la edición anterior.
 | 2026-12-01 | Gallamijos J12: ALERTA SÍSMICA como apertura (sismo real 6.8 Chiapas 30-nov, meme «Con este frío todavía se atreve a temblar»; "magnitud 230.9… Daños reportados: TDManiacs"; callback "el lunes en la noche volvió a temblar, en Tampa") · *Ted Lasso* «Believe». Aquí, no. (Jebus/Bills) · *Survivor México* "se apagan 10 antorchas" (Termómetro) · *Moneyball* (Gallagher/Milton) · *El Chavo* «se me chispoteó» (Chapo/Bijan) · "El tragadagas se tragó la ventaja completa" · "Pooh se terminó el frasco" · "El autopick lo armó contendiente; el Chapo, velorio" · "Sufrir le sale rentable" (Cano) · árbol de Navidad con regalos por manager (cierre) | usados — descansar |
 | 2026-12-01 | Dinastía J12: PRUEBA DE PATERNIDAD como apertura (Rul–Mijo positivo, La Dona–Dave negativo) + *Laura en América* «que pase el desgraciado» · "ni el Santos pierde tan parejo" (Fer 0-12) · *Los Vengadores* completos en la cancha (inversión del 10-20) · *Hakuna matata* (Amarante campeón 5-7) · "empatarle al Bebé ya es ganarle una elección" · "Pedí mal" (autocita del cierre 11-24) · "Pinche Winnie" · cierre "Tarea para la jornada 13" | usados — descansar |
 | 2026-12-01 | Moldes a descansar (editor J12): "Gana X: la Nª seguida" en el Palpitote (2 ediciones) · casilla vacía de Dave (J11 y J12) · cierre en lista de deseos/regalos por persona · "con la proyección pidiéndolo" >2 por nota | descansar |
+| 2026-12-08 | Gallamijos J13 (edición de playoffs): LOTERÍA DE LA ÚLTIMA JORNADA como apertura (💀 La Muerte siriquisiaca = perdedor Alacrán–Cano · 🗡️ El Valiente = Zenitsu sin Dak ni Pickens · 😈 El Diablito = el Doctor) · *El Rey León* "Scar y Simba, con el reino de por medio" (Alacrán–Cano) · *Los juegos del hambre* "12 tributos, 8 boletos" · *Kill Bill* "la Novia salió del ataúd y va por el tío" (PepeSilvia: Resurrection) · *Highlander* (El General–Gallagher) · "Ya es superstición, y de las pendejas" (Gallagher/Milton) · "Alineó a un fantasma, ptm" (TDManiacs/Skattebo) · "La calculadora no cuenta márgenes" (Salado de Pulpo Power) · "ni un punto de herencia" (Palpitote tío–sobrino) · "entra de rodillas" · tío contra sobrino (Alacrán–Cano) | usados — descansar |
+| 2026-12-08 | Dinastía J13: CARTA A SANTA de un EQUIPO (Same Old Jets 0-13, "ni un puto empate") → "Eso lo trae el Grinch" · *La momia* (el Faraón, 59.1) · *House of Cards* (MVP House RW, "nadie pidió recuento") · "Se fue por una pinche patada" (Mayagoitias/Reichard) · "Aquiles sí tenía talón: se llama diciembre" · *Mi pobre angelito* "13 jornadas solo en casa" (Fer) · "el América no le pierde al Santos ni en crisis" · "El último boleto se lo pelean 2 Gallas, y lo reparte Fer" · cierre POSADA (Gallagher «En el nombre del cielo, os pido posada» / el Bebé «Aquí no es mesón» / Fer rompe la piñata) | usados — descansar |
+| 2026-12-08 | Moldes a descansar (editor J13): "sus Falcons perdieron y él ganó" (Cano, J12 y J13 seguidas — se cambió) · "nombre completo / #ReglasSonReglas" (12-01 y casi 12-08 — se cambió por *La momia*) · la misma idea 3 veces en una nota ("el Doctor decide quién entra") | descansar |
 
 **Apodos y términos de trato** — misma regla: el que se usó la edición
 pasada descansa la siguiente. El validador los lee de esta tabla, así que
@@ -335,13 +338,13 @@ hay que MOVER el estado a "libre" cuando ya pasó una edición.
 
 | Última vez | Término | Estado |
 |---|---|---|
-| 2026-11-10 | humanos promedio | libre |
-| 2026-11-10 | corazones | libre |
-| 2026-11-24 | mis amores | usado (Dinastía 11-24) — descansar |
-| 2026-12-01 | coaches | usado (Gallamijos 12-01) — descansar |
-| 2026-11-24 | bola de pendejos hermosos | usado (Gallamijos 11-24) — descansar |
+| 2026-12-08 | humanos promedio | usado (Gallamijos 12-08) — descansar |
+| 2026-12-08 | corazones | usado (Dinastía 12-08) — descansar |
+| 2026-11-24 | mis amores | libre |
+| 2026-12-01 | coaches | libre |
+| 2026-11-24 | bola de pendejos hermosos | libre |
 | — | cabrones | libre (comodín, no cuenta como apodo de trato) |
-| 2026-12-01 | criaturas | usado (Dinastía 12-01) — descansar |
+| 2026-12-01 | criaturas | libre |
 | 2026-09-09 | pinches salados | libre (tema de la sal: viene del himno, es vocabulario renovable) |
 | 2026-10-20 | señores del fantasy | libre (ya descansó la edición del 10-27) |
 
@@ -497,6 +500,8 @@ existe solo para re-revisar algo ya enviado.
 | 2026-11-24 | Dinastía (jornada 11) | "🗂️ *CIERRE DE VENTANILLA:* La comisión abrió la ventanilla de trades hasta la semana 11 y pidió «ofertas que no se puedan rechazar». Trades cerrados desde la semana 2: 0. Ni el Bebé se mandó una a sí mismo. / Buenos días, mis amores." *(técnica nueva: cierre de trámite; callback al comunicado publicado)* |
 | 2026-12-01 | Gallamijos (jornada 12) | "🚨 *ALERTA SÍSMICA:* El lunes tembló de verdad: 6.8 en Chiapas. «Con este frío todavía se atreve a temblar.» Aquí tembló el domingo: magnitud 230.9, epicentro en el consultorio de Matasanos FC… Daños reportados: TDManiacs. / Buenos días, coaches." *(usa 'alerta sísmica' del banco; trae el viral de la semana)* |
 | 2026-12-01 | Dinastía (jornada 12) | "🧬 *PRUEBA DE PATERNIDAD — JORNADA 12:* Caso 1: Rul–Mijo, positivo. Caso 2: La Dona–Dave, negativo: el hijo le ganó al papá. *Laura en América*: que pase el desgraciado. / Buenos días, criaturas." *(técnica nueva: resultado de laboratorio)* |
+| 2026-12-08 | Gallamijos (jornada 13) | "🎴 *LOTERÍA DE LA ÚLTIMA JORNADA:* Última tabla del año: 4 boletos cobrados, el de los Pythons casi, y 3 en la rifa. 💀 La Muerte, siriquisiaca… 🗡️ El Valiente… 😈 El Diablito… / Buenos días, humanos promedio." *(técnica nueva: cartas de lotería; edición de playoffs)* |
+| 2026-12-08 | Dinastía (jornada 13) | "🎅 *CARTA A SANTA:* «Querido Santa: este año me porté bien. Perdí las 13, ni un puto empate. No te pido playoffs; te pido una victoria. Me quedan el Bebé y Gallagher… — Same Old Jets» / Mi vida: con cualquiera de las 2 decides quién entra a los playoffs. Eso no lo trae Santa. Eso lo trae el Grinch. / Buenos días, corazones." *(usa 'carta a Santa de un EQUIPO' del banco)* |
 
 ## Bitácora de despedidas usadas (no repetir; anotar cada edición nueva)
 
@@ -530,6 +535,8 @@ existe solo para re-revisar algo ya enviado.
 | 2026-11-24 | Dinastía (jornada 11) | "Que La Dona y Dave se midan en la cancha, y que gane el que alinee completo. Que Fer se siga presentando. Y que el Bebé abra su lineup: la ventanilla cerró; la banca, no. / Miroslava, con la ventanilla cerrada y la libreta abierta" *(molde nuevo: deseos con 'Que…')* |
 | 2026-12-01 | Gallamijos (jornada 12) | "Ya es diciembre, ya se puede poner el árbol. Debajo: para el Chapo, Bijan en el lineup. Para Tommy, un quarterback que juegue. Para La Dona, sus 40 puntos de vuelta. / Miroslava, que ya colgó las esferas" |
 | 2026-12-01 | Dinastía (jornada 12) | "Tarea para la jornada 13: Rorro, sentar a DeeJay Dallas. La Dona, revisar la banca antes de pedir revancha. Y Dave, alinear completo, que la suerte no se alinea sola. / Miroslava, con los resultados del laboratorio en la mano" *(molde nuevo: tarea)* |
+| 2026-12-08 | Gallamijos (jornada 13) | "Hoy se meten waivers, mis vidas. El domingo alguien grita «¡lotería!» y 4 se rompen la tabla en la cabeza. 💋 / Miroslava, que ya trae los frijolitos para marcar la tabla" *(callback a la apertura)* |
+| 2026-12-08 | Dinastía (jornada 13) | "Gallagher toca la puerta: «En el nombre del cielo, os pido posada». Adentro, el Bebé contesta: «Aquí no es mesón». Y a Fer le toca romper la piñata, cabrón: la piñata son ellos 2. 💋 / Miroslava, que ya contestó la carta de Fer" *(molde nuevo: posada, estacional)* |
 | 2026-10-13 | Dinastía (jornada 5) | "Lo que se alinea el domingo se sentencia el martes, y el juez soy yo. / Besos a La Dona, que no pierde. A Amarante, mi más sentido «ya era hora». / Miroslava, que esta semana sí tuvo noticia de última hora" |
 
 *Nota: la edición del draft 2026-08-30 reusó por error el cierre de la Edición
@@ -538,7 +545,7 @@ existe solo para re-revisar algo ya enviado.
 *Ideas sin usar (banco de arranques): entrar a media frase como si ya estuviera
 al aire · ~~abrir con un dato demoledor antes de saludar~~ (usado Dinastía 09-15) · ~~saludar solo a un
 bando y ningunear al otro~~ (usado Dinastía 09-29) · ~~fe de erratas~~ (usado Gallamijos 09-29) · ~~llegar "tarde"~~ (usado Dinastía 10-06) · ~~abrir con una pregunta directa al grupo~~ (usado Gallamijos 10-06) · ~~entrar citando un rumor
-sin contexto~~ (usado Gallamijos 10-13) · ~~flash de última hora~~ (usado Dinastía 10-13) · ~~esquela~~ (usado Gallamijos 10-13) · ~~abrir con un 'en exclusiva' falso~~ (usado Gallamijos 10-20) · ~~pronóstico del clima~~ (usado Dinastía 10-20) · ~~abrir con un parte médico~~ (usado Gallamijos 10-27) · ~~abrir con una carta de lector~~ (usado Dinastía 10-27) · ~~dictado de un VAR~~ (usado Dinastía 11-03) · ~~receta de cocina~~ (usado Gallamijos 11-03) · ~~acta~~ (usado Dinastía 11-10) · ~~ticket/recibo~~ (usado Gallamijos 11-17) · ~~comunicado~~ (usado Dinastía 11-17) · ~~acción de gracias~~ (usado Gallamijos 11-24, estacional) · ~~cierre de ventanilla~~ (usado Dinastía 11-24) · ~~aviso de Protección Civil~~ (usado Gallamijos 11-10) · ~~alerta sísmica~~ (usado Gallamijos 12-01) · ~~prueba de paternidad~~ (usado Dinastía 12-01) · banco por rellenar: carta a Santa de un EQUIPO, posada/pastorela (estacional diciembre).*
+sin contexto~~ (usado Gallamijos 10-13) · ~~flash de última hora~~ (usado Dinastía 10-13) · ~~esquela~~ (usado Gallamijos 10-13) · ~~abrir con un 'en exclusiva' falso~~ (usado Gallamijos 10-20) · ~~pronóstico del clima~~ (usado Dinastía 10-20) · ~~abrir con un parte médico~~ (usado Gallamijos 10-27) · ~~abrir con una carta de lector~~ (usado Dinastía 10-27) · ~~dictado de un VAR~~ (usado Dinastía 11-03) · ~~receta de cocina~~ (usado Gallamijos 11-03) · ~~acta~~ (usado Dinastía 11-10) · ~~ticket/recibo~~ (usado Gallamijos 11-17) · ~~comunicado~~ (usado Dinastía 11-17) · ~~acción de gracias~~ (usado Gallamijos 11-24, estacional) · ~~cierre de ventanilla~~ (usado Dinastía 11-24) · ~~aviso de Protección Civil~~ (usado Gallamijos 11-10) · ~~alerta sísmica~~ (usado Gallamijos 12-01) · ~~prueba de paternidad~~ (usado Dinastía 12-01) · ~~lotería~~ (usado Gallamijos 12-08) · ~~carta a Santa de un EQUIPO~~ (usado Dinastía 12-08) · ~~posada~~ (usada como CIERRE Dinastía 12-08) · banco por rellenar: pastorela, recalentado/año nuevo (estacional), sorteo de la Lotería Nacional, boleta electoral.*
 
 ## Lecciones editoriales acumuladas (el user corrige, aquí se aprende)
 
@@ -1416,3 +1423,14 @@ y sin pudor*, dice el himno, y tú lo cantas más fuerte que nadie").
   · **Retrovisor disfrazado**: "Goedert hizo 1.9 y ni se notó" — se fue en la primera serie lastimado; es mala suerte, se dice como tal.
   · Discrepé en 2: no usé *Tonto y Retonto* para Purdy (la cita no cuadra con un titular Fuera) y en Cano no repetí "remontando 40.0" (el número ya está en el Salado: un dato, una vez). Y el Palpitote de la Dinastía pasó de "Gana el Bebé" a "Gana Charly" para no burlarme del Bebé y pronosticar su triunfo en la misma nota (regla 6).
   · Viral de la semana: sismo 6.8 en Chiapas del 30-nov (memes «Con este frío todavía se atreve a temblar») — usado solo en la Gallamijos.
+- 2026-12-08 · **Pase del editor a la J13 (edición de playoffs)**:
+  · **Contar amarrados contra el archivo de escenarios, no a ojo**: "8 boletos y 7 ya tienen dueño" era falso (4 clasificados exactos + Pythons 99%); amarrado, 99% y "en la rifa" se dicen por separado. "Gana y entra" para quien entra aunque pierda también es falso.
+  · **"Con X ganaba" exige la suma**: "perdió con Emanuel Wilson (11.2) en la banca" sugería que con él ganaba; perdió por 23.9.
+  · **El mismo margen dos veces** (El General–Jro91 por 1.2 en 2 filas del ranking): el partido se cuenta en una sola fila.
+  · **Salado sin perdedor limpio**: se usó el Salado de temporada (Pulpo Power, paliza de la jornada y eliminado, 7º en PF y 13º en la tabla) en vez de dejar la sección vacía; sin "Pobre X".
+  · **La referencia tiene que nombrar quién es quién**: *El bueno, el malo y el feo* sin asignar papeles era ilegible → *Highlander*. Y en *El Rey León* el de la estampida es Mufasa: usar Scar y Simba.
+  · **Groserías bajas otra vez** (1 "cabrón" en la redraft): se subió la carga en Putiza, ranking y Muerto, siempre contra el manager, no contra el jugador.
+  · **Regadera que se contradice** ("nadie trae Cowboys" justo después de nombrar a los 2 que los traen): corregido.
+  · **Render**: las líneas de la Calculadora y de la Lotería necesitan `emoji *TÍTULO:*` con los 2 puntos dentro del asterisco para salir como tarjeta.
+  · Discrepé en 1: el Muerto "el muy pendejo" iba contra Bijan, que no tuvo la culpa de estar en la banca; se cambió por "Pinche desperdicio".
+  · Viral de la semana: no se encontró uno mexicano fechado (ESPN y la búsqueda web no salen bien desde el contenedor); se omitió. Los marcadores NFL se derivaron de `pts_allow` de las DEF en Sleeper.
