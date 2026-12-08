@@ -365,3 +365,7 @@ Gallaghers      45 - 72   .385
 - Pulpo Power (1688.2) tiene más PF que 6 de los 12 de arriba: FilledUpRivers, elmijo, ElGeneral4, Gallaghers4, alealvarez7, charlyae17.
 - Probabilidades Montecarlo (SD 26): ElGeneral4 92% · Gallaghers4 80% · jffaya 56% · canogutierrez 44% · aledlg 28%. Tibu23 seed #1 99.99%. maudlgarza seed #2 75%.
 - Bandos en el cuadro de 8: Sin Bandera 3-5 · Gallagher 1-3 · Mijo 2 (+2 con 0.1%).
+
+### Corrección (user, 2026-12-08): Brock Bowers vuelve en la S14
+- Sleeper todavía lo marca Out (tobillo), pero Klint Kubiak dijo que espera que Bowers juegue en la semana 14 contra los Chargers (13-dic), después del bye de LV. Bowers dijo que confía en volver ese día. Fuentes: NBC Sports/Rotoworld, Las Vegas Review-Journal.
+- Bowers es de charlyae17 (⭐️ Scary Terry).
