@@ -46,6 +46,8 @@ loop is always: **Claude analyzes → user executes in the Sleeper app.**
 | DYNASTY TRC | 10t, full PPR (co-owned w/ charlyae17) | in_season, #7 of 10 | One move away: **Lloyd-for-Odunze to RGV95 (rebuilt 9/9, +36.5; Goff version is the fallback — RGV95 carries three QBs)**; Burrow untouchable |
 | League of Record | 12t, **dynasty**, TE-prem, 6pt paTD | in_season, #8 of 12 | Stroud is the trade chip; Bowers untouchable; RB is the hole. (Confirmed settings.type=2 — apply dynasty rules here, incl. dynasty-value waivers and trade-posture framing.) |
 | Gallamijos Dynasty | 12t, full PPR | in_season, #10 of 12 | Rebuild: sell Mahomes/Montgomery for youth + 2027 firsts (offer out to ElGeneral4 for Jeanty) |
+| Gallaghers League | 12t, half PPR, 4pt paTD, 1 WR/RB flex | in_season (agregada a config 2026-12-09) · 7-6, 6º de 6 boletos antes de la S14 | S14 vs davidcruz77 es a muerte: gana y amarra, pierde y queda fuera salvo milagro de puntos |
+| The Megalabowl | 12t, half PPR, 6pt paTD, 2 FLEX | in_season (agregada a config 2026-12-09); `playoff_week_start` = 0 en Sleeper — revisar formato | — |
 
 ## Key decisions & standing rules (chronological)
 

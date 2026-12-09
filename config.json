@@ -8,7 +8,7 @@
    "league_id": "1395839320077656064",
    "name": "Gallamijos League",
    "teams": 18,
-   "status": "pre_draft"
+   "status": "in_season"
   },
   {
    "league_id": "1388097370255794176",
@@ -20,7 +20,7 @@
    "league_id": "1385473470141313024",
    "name": "FANTASY MEXICA",
    "teams": 18,
-   "status": "pre_draft"
+   "status": "in_season"
   },
   {
    "league_id": "1338269686810300416",
@@ -44,12 +44,24 @@
    "league_id": "1389689013551517698",
    "name": "🪓 Guillotine TRC",
    "teams": 18,
-   "status": "pre_draft"
+   "status": "in_season"
   },
   {
    "league_id": "1315407698006646784",
    "name": "DYNASTY TRC",
    "teams": 10,
+   "status": "in_season"
+  },
+  {
+   "league_id": "1400370632062996480",
+   "name": "Gallaghers League",
+   "teams": 12,
+   "status": "in_season"
+  },
+  {
+   "league_id": "1401978065675902979",
+   "name": "The Megalabowl",
+   "teams": 12,
    "status": "in_season"
   }
  ]
