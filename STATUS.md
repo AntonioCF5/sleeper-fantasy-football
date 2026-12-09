@@ -377,6 +377,12 @@ tells the user to re-check news once before accepting.
 
 ## Pending / next actions
 
+### 2026-12-09 (boletín del miércoles, semana 14; recupera 12/3-12/8)
+
+- [ ] 🔴 **IR ilegales que bloquean altas:** DMX (Boutte Q en IR → meter a Malik Washington) y Gallamijos Dyn (Dowdle Q, protocolo de conmoción → activarlo). Después: LV DEF $0 por MIA DEF (Gallamijos Dyn).
+- [ ] 🔴 **Alineaciones semana 14:** MEXICA Lawrence por Milton (+4.9) y claim de J. Love soltando ARI DEF. TRC: Mason al FLEX, NO Kraft (proyección vieja, ≤3.7 PPR cuatro semanas seguidas). Gallamijos Dyn: Pat Bryant por Marks. LoR: Stroud por Mahomes. Gallamijos Lg: NYJ DEF soltando a Ray Davis.
+- **Proceso:** entre el 12/3 y el 12/8 no salió ningún boletín (las corridas murieron sin marcar videos). Esta corrida se protegió con `caffeinate -dimsu -t 5400` y dividió la destilación en 3 subagentes. Envolver la tarea programada en caffeinate sigue pendiente.
+
 ### 2026-11-03 (corrida del martes, semana 9)
 
 - 🔴 **Guillotine TRC: ELIMINADO en la semana 8** (82.9 pts, 3.7 debajo del corte; Lamar se lesionó el pulgar en la primera jugada, 0 pts). El roster ya está vacío. Quitar las dos Guillotine de config.json (`setup_user.py`).
