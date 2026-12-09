@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-09",
  "note": "Curated waiver rulings — the single source of truth for claim recommendations. The daily newsletter task maintains this file (add/update/remove on every run, same commit as the edition); the dashboard's Moves tab overlays these on top of its automatic signals, and a newsletter ruling ALWAYS wins over an auto signal for that player. verdict: claim | optional | skip | protected-hold.",
  "claims": [
   {
@@ -247,17 +247,6 @@
    "why": "Bech is already yours on taxi. Don't promote him this week: promotion costs an active roster spot (25/25), and his volume depended on Bowers being out, while Kubiak is optimistic Bowers plays week 12. Promote only if Bowers is ruled out. He's a 23-year-old who is never cut."
   },
   {
-   "league_id": "1388097370255794176",
-   "league": "Gallamijos Dynasty",
-   "player": "Woody Marks (RB, HOU)",
-   "player_id": "12474",
-   "verdict": "ir-move",
-   "bid": null,
-   "drop": "Miami Dolphins DEF",
-   "date": "2026-11-23",
-   "why": "Ryans says Marks is 'trending in the right direction' for week 12 vs BAL. Once HOU clears him, his Out tag drops and the IR slot becomes illegal, which blocks moves. You're 23/23, so activating him needs a drop. MIA DEF is the second DEF in a 12-team streaming league. Ty Johnson is a clean handcuff behind Cook and is protected. Caley says Montgomery and Marks will share the work."
-  },
-  {
    "league_id": "1338269686810300416",
    "league": "Dynasty Mexica",
    "player": "Sam Roush (TE, CHI)",
@@ -267,17 +256,6 @@
    "drop": null,
    "date": "2026-11-26",
    "why": "Trending because Loveland (yours) left Thanksgiving with a knee injury and Kmet is on IR, making Roush (23, rookie) CHI's TE1 for now (5-5-31). Dynasty Mexica already carries LaPorta, Henry, D. Washington and Delp at TE, so he adds no lineup value; TRC has Kelce/Kraft/Stowers. Skip in both."
-  },
-  {
-   "league_id": "1388097370255794176",
-   "league": "Gallamijos Dynasty",
-   "player": "Kimani Vidal (RB, LAC)",
-   "player_id": "11647",
-   "date": "2026-11-30",
-   "verdict": "ir-move",
-   "bid": null,
-   "drop": null,
-   "why": "MCL sprain, out multiple weeks (Schefter 11/30). IR is 2/4 and the league allows Out on IR, but Sleeper still tags him Questionable; move him to IR as soon as the tag flips to Out/IR. That opens an active spot without a drop. Keep him: 25 and a young dynasty asset."
   },
   {
    "league_id": "1385473470141313024",
@@ -302,26 +280,103 @@
    "why": "Torn ACL, out for the season. Age 25 and young, so never a drop in dynasty. IR is full (Maye, Doubs, Love, McMillan); he takes the first IR slot that opens (Doubs is designated to return, and Love may practice Thursday). Loveland (MCL, Out, 'back at some point') is next in line for IR after him."
   },
   {
-   "league_id": "1385473470141313024",
-   "league": "FANTASY MEXICA",
-   "player": "Elijah Higgins (TE, ARI)",
-   "player_id": "10231",
-   "verdict": "claim",
+   "league_id": "1395839320077656064",
+   "league": "Gallamijos League",
+   "player": "Emanuel Wilson (RB, SEA)",
+   "player_id": "11435",
+   "verdict": "skip",
    "bid": null,
-   "drop": "Cyrus Allen (WR, KC)",
-   "date": "2026-12-02",
-   "why": "Roush went to gonzalezaldo on 12/1. Your claims landed Dulcich (drop M. Taylor) and Parkinson (drop Bateman), but Dulcich is Q (knee, limited Wednesday) at 3.8 and Parkinson is off the injury report at 3.7 with Higbee expected to play. Higgins is a free agent, ARI's TE with no competition, and projects 5.0 under MEXICA scoring. Roster is 19/19 with no IR, so pair the add with Cyrus Allen (2.1, KC WR5). Start Higgins at TE unless Dulcich practices fully Friday."
+   "drop": null,
+   "date": "2026-12-07",
+   "why": "Trending (#1 add) because Jadarian Price tore his ACL in practice 12/4, which leaves Wilson as RB2 behind Charbonnet. You don't own Charbonnet anywhere, so this isn't a handcuff for you. Skip in every league unless Charbonnet gets hurt on MNF."
   },
   {
    "league_id": "1314652488325922816",
    "league": "League of Record",
    "player": "Elijah Higgins (TE, ARI)",
    "player_id": "10231",
+   "verdict": "lost",
+   "bid": "None",
+   "drop": "None",
+   "date": "2026-12-09",
+   "why": "A rival rostered him before the claim went in; dead. Bowers moved Out→Questionable, so the TE-premium hole is smaller. Kamara (now NO RB3: 1 carry in week 13 behind Etienne and Estime) stays the first drop when a real target appears."
+  },
+  {
+   "league_id": "1385473470141313024",
+   "league": "FANTASY MEXICA",
+   "player": "Jeremiyah Love (RB, ARI)",
+   "player_id": "13287",
    "verdict": "claim",
-   "bid": 1,
-   "drop": "Alvin Kamara (RB, NO, 31)",
-   "date": "2026-12-02",
-   "why": "Still a free agent: the 12/1 run used Jennings' spot on Fehoko instead, and Magicalbacon13's claim failed. TE-premium league, Bowers is Out with LV on bye, and Tremble projects 4.0 vs Higgins 5.7. Active roster is at 28/28, so a drop is required. Kamara is 31 with no trade market: 18% of snaps over the last three weeks, 3 carries total since Etienne returned, and he projects 3.4. That's the first-bucket dynasty drop (aging vet, no market). Winston, the old drop candidate, is the NYG starter with a minor hamstring, so keep him."
+   "bid": "None",
+   "drop": "Arizona Cardinals DEF",
+   "date": "2026-12-09",
+   "why": "Re-confirmed 12/9: still a free agent (Juliosg dropped him 12/6). First-round rookie on IR (ankle), practicing; ARI is on bye in week 14, so the target return is week 15 = MEXICA playoff week 1. December-ceiling stash under the phase rule; expect an Allgeier split at first. ARI DEF is on bye and KC DEF (12.3) starts, so it is the clean drop. Rolling waivers in reverse standings and you are 1st, so you pick last — claim anyway."
+  },
+  {
+   "league_id": "1385473470141313024",
+   "league": "FANTASY MEXICA",
+   "player": "Sam Roush (TE, CHI)",
+   "player_id": "13322",
+   "verdict": "skip",
+   "bid": "None",
+   "drop": "None",
+   "date": "2026-12-09",
+   "why": "Superseded: you added Njoku (5.5 proj) for Dulcich in week 13, and Roush now projects 4.1. Bowers is Questionable (no longer Out), Njoku covers if he sits."
+  },
+  {
+   "league_id": "1395839320077656064",
+   "league": "Gallamijos League",
+   "player": "New York Jets DEF",
+   "player_id": "NYJ",
+   "verdict": "claim",
+   "bid": "None",
+   "drop": "Ray Davis (RB, BUF)",
+   "date": "2026-12-09",
+   "why": "18-team two-weeks-ahead stream: NYJ projects 8.6 / 10.1 / 9.3 for weeks 14-16 vs LAR 7.5 / 9.6 / 8.7 and PIT 7.1 / 10.2 / 9.3. Start NYJ in week 14. Ray Davis is dead weight: 2 offensive snaps to Ty Johnson 17 in week 13, so he is no longer the Cook handcuff and you do not own Cook here."
+  },
+  {
+   "league_id": "1388097370255794176",
+   "league": "Gallamijos Dynasty",
+   "player": "Rico Dowdle (RB, PIT)",
+   "player_id": "7021",
+   "verdict": "ir-move",
+   "bid": "None",
+   "drop": "None",
+   "date": "2026-12-09",
+   "why": "COMPLIANCE: Dowdle is tagged Questionable while sitting in an IR slot, and reserve_allow_doubtful=0 (Q is not IR-eligible). Sleeper blocks adds until he is moved off IR. Active is 22/23, so activating him fits with no drop."
+  },
+  {
+   "league_id": "1388097370255794176",
+   "league": "Gallamijos Dynasty",
+   "player": "Las Vegas Raiders DEF",
+   "player_id": "LV",
+   "verdict": "claim",
+   "bid": "0",
+   "drop": "Miami Dolphins DEF",
+   "date": "2026-12-09",
+   "why": "12-team league, weekly DEF stream: LV projects 7.9 (Sleeper) / 10.7 week 14 vs BUF 6.2 and MIA 2.8. Make the claim after Dowdle is activated (roster then 23/23, so MIA DEF is the drop). $0 — DEF streams are $0-1 on the ladder."
+  },
+  {
+   "league_id": "1338269686810300416",
+   "league": "Dynasty Mexica",
+   "player": "Malik Washington (WR, MIA)",
+   "player_id": "11610",
+   "verdict": "ir-move",
+   "bid": "None",
+   "drop": "None",
+   "date": "2026-12-09",
+   "why": "COMPLIANCE: Boutte (Questionable) is in an IR slot, which reserve_allow_doubtful=0 does not permit, so waivers are blocked. Swap: Boutte to the bench, M. Washington (season-ending ACL, IR tag, currently taking a bench spot) into IR. Active stays 26/26. Washington remains protected (age 25, dynasty)."
+  },
+  {
+   "league_id": "1315407698006646784",
+   "league": "DYNASTY TRC",
+   "player": "Cairo Santos (K, CHI)",
+   "player_id": "Santos",
+   "verdict": "claim",
+   "bid": "0",
+   "drop": "Brandon McManus (K, LAR)",
+   "date": "2026-12-09",
+   "why": "10-team weekly K stream: Santos 8.6 vs McManus 6.8 in week 14. $6 FAAB left, so $0. Kickers carry no dynasty asset value. Co-owner charlyae17 has been streaming K/DEF himself — check he has not already moved."
   },
   {
    "league_id": "1315407698006646784",
@@ -329,28 +384,28 @@
    "player": "Tyrone Tracy Jr. (RB, NYG)",
    "player_id": "11655",
    "verdict": "lineup-watch",
-   "bid": null,
-   "drop": null,
-   "date": "2026-12-02",
-   "why": "NYG opened his practice window Wednesday and he was limited. He's in your FLEX, but Sleeper still lists him on NFL IR, and IR is 4/4 full (Conner, Benson, Maye, B. Robinson). Unless NYG activates him before Sunday, he scores 0. Start Kraft (11.5) at FLEX now and re-check the activation Saturday. Robinson's window is not opening (Stefanski), so no IR slot frees up."
+   "bid": "None",
+   "drop": "None",
+   "date": "2026-12-09",
+   "why": "Still on NFL IR; IR is 4/4 so he occupies a bench spot. Week-14 FLEX is J. Mason (9.7, TNF vs NE, TDs in back-to-back games) over Sampson (8.5). NOT Kraft: his 10.4 projection is stale. Measured usage weeks 9-13 is 1.9/2.9/3.4/3.7 PPR on 82-98% snaps (2-5 targets), matching FF's 'truly useless' fade. Sal says Tracy could start if Skattebo (calf) doesn't practice, but FF says don't play him at SEA, so keep him benched."
   },
   {
-   "league_id": "1395839320077656064",
-   "league": "Gallamijos League",
-   "player": "Sean Tucker (RB, TB)",
-   "player_id": "9506",
-   "verdict": "skip",
-   "bid": null,
-   "drop": null,
-   "date": "2026-12-02",
-   "why": "Trending: Gainwell went to IR Wednesday, so Tucker is the RB2 behind Bucky Irving. You don't own Irving in any league (Tibu23 has him here), so this isn't protection for an owned RB1. Roster is 17/17, and the only soft drop is Iosivas. Tucker is a free agent here and in MEXICA, so revisit if Irving gets hurt."
+   "league_id": "1338269686810300416",
+   "league": "Dynasty Mexica",
+   "player": "Ty Johnson (RB, BUF)",
+   "player_id": "TyJohnson",
+   "verdict": "watch-trade",
+   "bid": "None",
+   "drop": "None",
+   "date": "2026-12-09",
+   "why": "Handcuff cross-check: Ty Johnson is now the clear BUF RB2 behind YOUR James Cook (17 snaps to Ray Davis 2 in week 13). Samycas rosters him here, so it is a watch note, not a claim. You own Johnson in Gallamijos Dyn."
   }
  ],
  "roster_compliance": {
-  "date": "2026-11-24",
-  "League of Record": "28/28 active. JCM was activated and Jaydon Blue dropped (by user), so the roster is compliant. Any add needs a drop (Winston first).",
-  "Gallamijos Dynasty": "23/23. Marks is on IR (Out, concussion); activating him needs a drop (MIA DEF).",
-  "Gallamijos League": "17/17. Marks is Out, but reserve_allow_out=0, so he can't go on IR; he stays on the bench.",
-  "others": "MEXICA 19/19 (no IR slots), Dynasty Mexica 26/26 (4/4 IR), TRC 25/25 (4/4 IR). All are at cap, so every add names a drop."
+  "date": "2026-12-09",
+  "Dynasty Mexica": "26/26 active, IR 4/4 but ILLEGAL: Boutte (Q) sits in IR. Swap Boutte out, Malik Washington (IR tag) in. Until then no adds process.",
+  "Gallamijos Dynasty": "22/23 active, IR 3/4 but ILLEGAL: Dowdle (Q) sits in IR. Activate him (fills the open spot), then LV DEF claim drops MIA DEF.",
+  "Gallamijos League": "17/17, IR 0/2 (only IR-designated players qualify). NYJ DEF claim drops Ray Davis.",
+  "others": "MEXICA 19/19 (no IR); LoR 28/28 (IR 4/8, all eligible); TRC 25/25 (IR 4/4, all eligible). Every add names a drop."
  }
 }
