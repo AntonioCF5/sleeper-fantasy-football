@@ -239,65 +239,65 @@
 *Reporte del miércoles, revisado contra las noticias de Sleeper a las 9:45 pm. El jueves sale el segundo reporte, y el viernes los estatus finales.*
 
 - **No practicaron:**
-  - Gibbs (tobillo; Campbell dice que va mejorando).
-  - Judkins (protocolo de conmoción).
-  - Kyren Williams (dedo del pie).
-  - Deebo Samuel (hombro).
-  - Mike Evans (tendinitis de Aquiles).
-  - Skattebo (pantorrilla; no practica desde el 27 de noviembre).
-  - Fannin (ingle).
-  - Godwin (hombro).
-  - Waller (rodilla).
-  - Goedert (hombro).
-  - Ollie Gordon (tobillo).
-  - Tank Dell (hombro).
+  - [Gibbs](https://sleeper.com/nfl/players/9221) (tobillo; Campbell dice que va mejorando).
+  - [Judkins](https://sleeper.com/nfl/players/12512) (protocolo de conmoción).
+  - [Kyren Williams](https://sleeper.com/nfl/players/8150) (dedo del pie).
+  - [Deebo Samuel](https://sleeper.com/nfl/players/5872) (hombro).
+  - [Mike Evans](https://sleeper.com/nfl/players/2216) (tendinitis de Aquiles).
+  - [Skattebo](https://sleeper.com/nfl/players/12481) (pantorrilla; no practica desde el 27 de noviembre).
+  - [Fannin](https://sleeper.com/nfl/players/12506) (ingle).
+  - [Godwin](https://sleeper.com/nfl/players/4037) (hombro).
+  - [Waller](https://sleeper.com/nfl/players/2505) (rodilla).
+  - [Goedert](https://sleeper.com/nfl/players/5022) (hombro).
+  - [Ollie Gordon](https://sleeper.com/nfl/players/12495) (tobillo).
+  - [Tank Dell](https://sleeper.com/nfl/players/9502) (hombro).
 - **Limitados:**
-  - Burrow (tobillo y costillas).
-  - Daniels (tobillo, mano y codo).
-  - Tee Higgins (isquiotibial).
-  - Bowers (tobillo; Kubiak espera que juegue).
-  - Swift (rodilla).
-  - DeVonta Smith (glúteo y codo).
-  - Nabers (talón).
-  - Jacobs (dedo y tobillo).
-  - Golden (tobillo).
-  - Watson (costilla).
-  - Pitts (pie).
-  - Malik Willis (ingle, todavía en la reserva).
+  - [Burrow](https://sleeper.com/nfl/players/6770) (tobillo y costillas).
+  - [Daniels](https://sleeper.com/nfl/players/11566) (tobillo, mano y codo).
+  - [Tee Higgins](https://sleeper.com/nfl/players/6801) (isquiotibial).
+  - [Bowers](https://sleeper.com/nfl/players/11604) (tobillo; Kubiak espera que juegue).
+  - [Swift](https://sleeper.com/nfl/players/6790) (rodilla).
+  - [DeVonta Smith](https://sleeper.com/nfl/players/7525) (glúteo y codo).
+  - [Nabers](https://sleeper.com/nfl/players/11632) (talón).
+  - [Jacobs](https://sleeper.com/nfl/players/5850) (dedo y tobillo).
+  - [Golden](https://sleeper.com/nfl/players/12501) (tobillo).
+  - [Watson](https://sleeper.com/nfl/players/8167) (costilla).
+  - [Pitts](https://sleeper.com/nfl/players/7553) (pie).
+  - [Malik Willis](https://sleeper.com/nfl/players/8161) (ingle, todavía en la reserva).
 - **Fuera:**
-  - Maye ("le falta bastante").
-  - A.J. Brown (reserva; regresa en la semana 16 como pronto).
-  - Penix (reserva).
-  - David Montgomery (reserva, por la temporada).
-  - Lamar Jackson (reserva; la semana 16 como pronto).
-  - Sewell (fuera).
-  - Chimere Dike (reserva, por la temporada).
-  - Antonio Williams (menisco).
-  - Loveland (2 a 4 semanas).
-  - Davante Adams (no regresa esta semana).
-- **El jueves (Vikingos-Patriotas) ya hay reporte final:** fuera Van Ginkel, Isaiah Rodgers y Myles Price, Cashman en duda. Addison juega.
+  - [Maye](https://sleeper.com/nfl/players/11564) ("le falta bastante").
+  - [A.J. Brown](https://sleeper.com/nfl/players/5859) (reserva; regresa en la semana 16 como pronto).
+  - [Penix](https://sleeper.com/nfl/players/11559) (reserva).
+  - [David Montgomery](https://sleeper.com/nfl/players/5892) (reserva, por la temporada).
+  - [Lamar Jackson](https://sleeper.com/nfl/players/4881) (reserva; la semana 16 como pronto).
+  - [Sewell](https://sleeper.com/nfl/players/7643) (fuera).
+  - [Chimere Dike](https://sleeper.com/nfl/players/12540) (reserva, por la temporada).
+  - [Antonio Williams](https://sleeper.com/nfl/players/13301) (menisco).
+  - [Loveland](https://sleeper.com/nfl/players/12517) (2 a 4 semanas).
+  - [Davante Adams](https://sleeper.com/nfl/players/2133) (no regresa esta semana).
+- **El jueves (Vikingos-Patriotas) ya hay reporte final:** fuera [Van Ginkel](https://sleeper.com/nfl/players/6183), [Isaiah Rodgers](https://sleeper.com/nfl/players/7133) y [Myles Price](https://sleeper.com/nfl/players/13075), [Cashman](https://sleeper.com/nfl/players/6217) en duda. [Addison](https://sleeper.com/nfl/players/9756) juega.
 
 ## Para guardar: playoffs de fantasy (semanas 15 a 17)
 
 *Jugadores en 50% o menos de las ligas redraft de Sleeper. Entre paréntesis va el lugar del rival contra esa posición: 1 es el que más permite. Usamos el ranking con peso cuando el rival juega esta semana y el de temporada para Arizona y Dallas, que descansan.*
 
 - **Mariscales:**
-  - **Fernando Mendoza (Raiders, 45%)** es el mejor calendario de playoffs entre los mariscales disponibles: Tennessee (2º) en la 16 y en Arizona (5º) en la 17. Esta semana proyecta 18 puntos.
-  - **Geno Smith (Jets, 27%)** para la 15 en Arizona (5º) y la 16 contra Nueva Inglaterra (11º). Se baja en la 17 contra Minnesota (28º).
-  - **J.J. McCarthy (Gigantes, 30%)** para la 16 en Detroit (4º) y la 17 en Dallas (3º).
+  - **[Fernando Mendoza](https://sleeper.com/nfl/players/13269) (Raiders, 45%)** es el mejor calendario de playoffs entre los mariscales disponibles: Tennessee (2º) en la 16 y en Arizona (5º) en la 17. Esta semana proyecta 18 puntos.
+  - **[Geno Smith](https://sleeper.com/nfl/players/1373) (Jets, 27%)** para la 15 en Arizona (5º) y la 16 contra Nueva Inglaterra (11º). Se baja en la 17 contra Minnesota (28º).
+  - **[J.J. McCarthy](https://sleeper.com/nfl/players/11565) (Gigantes, 30%)** para la 16 en Detroit (4º) y la 17 en Dallas (3º).
 - **Corredores para guardar:**
-  - **Woody Marks (Houston)** está en 62% de las ligas, arriba del corte, pero es el primero que hay que revisar: se quedó con el backfield porque Montgomery se fue por la temporada. Su mejor semana es la 17 en Green Bay (3º).
-  - **Tyrone Tracy (Gigantes, 21%)** practicó limitado y está en su ventana para salir de la reserva. Skattebo no practica desde el 27 de noviembre, y la 17 es en Dallas (2º).
-  - **Dylan Sampson (Cleveland, 43%)** arranca si Judkins no sale del protocolo, y cierra contra Indianápolis (8º) en la 17.
-  - **Para el que solo busca seguro de su titular:** Emari Demercado (3%) detrás de Marks, Ty Johnson (4%) detrás de Cook y Sione Vaki (42%) detrás de Gibbs. El calendario de Vaki es duro (en Minnesota, 29º, en la 15).
+  - **[Woody Marks](https://sleeper.com/nfl/players/12474) (Houston)** está en 62% de las ligas, arriba del corte, pero es el primero que hay que revisar: se quedó con el backfield porque [Montgomery](https://sleeper.com/nfl/players/5892) se fue por la temporada. Su mejor semana es la 17 en Green Bay (3º).
+  - **[Tyrone Tracy](https://sleeper.com/nfl/players/11655) (Gigantes, 21%)** practicó limitado y está en su ventana para salir de la reserva. [Skattebo](https://sleeper.com/nfl/players/12481) no practica desde el 27 de noviembre, y la 17 es en Dallas (2º).
+  - **[Dylan Sampson](https://sleeper.com/nfl/players/12469) (Cleveland, 43%)** arranca si [Judkins](https://sleeper.com/nfl/players/12512) no sale del protocolo, y cierra contra Indianápolis (8º) en la 17.
+  - **Para el que solo busca seguro de su titular:** [Emari Demercado](https://sleeper.com/nfl/players/11199) (3%) detrás de [Marks](https://sleeper.com/nfl/players/12474), [Ty Johnson](https://sleeper.com/nfl/players/6039) (4%) detrás de [Cook](https://sleeper.com/nfl/players/8138) y [Sione Vaki](https://sleeper.com/nfl/players/11729) (42%) detrás de [Gibbs](https://sleeper.com/nfl/players/9221). El calendario de [Vaki](https://sleeper.com/nfl/players/11729) es duro (en Minnesota, 29º, en la 15).
 - **Receptores:**
-  - **Germie Bernard (Pittsburgh, 38%):** Pittsburgh tiene el calendario de playoffs más fácil para receptores. Juega contra Carolina (2º) en la 16 y en Tennessee (3º) en la 17.
-  - **Elic Ayomanor (Tennessee, 30%):** Dike se fue por la temporada, así que hay más targets. Enfrenta a Indianápolis (12º) y en Las Vegas (10º).
-  - **Adonai Mitchell (Jets, 43%):** un solo partidazo, contra Nueva Inglaterra en la 16, que es la que más permite a receptores con peso.
-  - **Malachi Fields (Gigantes, 47%):** juega en Dallas (3º) en la 17.
+  - **[Germie Bernard](https://sleeper.com/nfl/players/13274) (Pittsburgh, 38%):** Pittsburgh tiene el calendario de playoffs más fácil para receptores. Juega contra Carolina (2º) en la 16 y en Tennessee (3º) en la 17.
+  - **[Elic Ayomanor](https://sleeper.com/nfl/players/12499) (Tennessee, 30%):** [Dike](https://sleeper.com/nfl/players/12540) se fue por la temporada, así que hay más targets. Enfrenta a Indianápolis (12º) y en Las Vegas (10º).
+  - **[Adonai Mitchell](https://sleeper.com/nfl/players/11625) (Jets, 43%):** un solo partidazo, contra Nueva Inglaterra en la 16, que es la que más permite a receptores con peso.
+  - **[Malachi Fields](https://sleeper.com/nfl/players/13285) (Gigantes, 47%):** juega en Dallas (3º) en la 17.
 - **Alas cerradas:**
-  - **Pat Freiermuth (Pittsburgh, 38%):** Baltimore (5º) en la 15, Carolina (10º) en la 16 y en Tennessee (9º) en la 17. Es el mejor calendario de los tres.
-  - **Ojo con Dalton Schultz (37%):** sirve esta semana, pero en las tres de playoffs le tocan defensas de las que menos permiten (26º, 29º y 28º).
+  - **[Pat Freiermuth](https://sleeper.com/nfl/players/7600) (Pittsburgh, 38%):** Baltimore (5º) en la 15, Carolina (10º) en la 16 y en Tennessee (9º) en la 17. Es el mejor calendario de los tres.
+  - **Ojo con [Dalton Schultz](https://sleeper.com/nfl/players/5001) (37%):** sirve esta semana, pero en las tres de playoffs le tocan defensas de las que menos permiten (26º, 29º y 28º).
 - **Defensas para guardar desde ya:**
   - **Saints (5%):** en Tampa, contra Arizona (31º en puntos a favor) y en Atlanta (25º).
   - **Cardinals (3%):** contra los Jets (28º) y en Nueva Orleans (30º).
