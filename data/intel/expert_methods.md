@@ -1808,3 +1808,10 @@ without testing it.
 - **A projection can lag a measured role collapse by weeks** (12/9, Kraft): a 10.4 projection against 1.9-3.7 PPR for four straight games on 95%+ snaps. When a starter projects well but usage_lookup shows a dead role for 3+ weeks, the usage wins the lineup call. Put the player in "for your review" as a projection-lag case; don't adjust him ad hoc.
 - **Weather read via the market** (FF): with forecasts days out, track how far the game total has dropped since the open (−3 to −6 = real weather). Only pivot on the ~15-24th-ranked tier at each position, and never bench studs for weather.
 - **Consistency rating** (FF): the share of games clearing a "happy" fantasy-point threshold, weighed with how big the hits are. A 53% boom WR is a set-and-forget WR3/flex, not a weekly agonizer.
+
+
+## 2026-12-09 PM (FF Ep. 2031)
+
+- Bubble teams vs locked-in teams handle a returning hamstring player differently: a team that must win this week needs Tee Higgins now, while a playoff-locked team would rather he sit one more week to avoid a re-injury that costs about 4 playoff weeks.
+- Players coming off a bye with a minor injury (Lamb, Javonte Williams): read the first post-bye Wednesday practice report; a limited tag means the injury is more serious than reported.
+- Bad-weather 'shootout' fades: two good offenses with defenses that look beatable on paper don't reliably shoot out in rain (Rams-Chiefs precedent); downgrade both QBs.

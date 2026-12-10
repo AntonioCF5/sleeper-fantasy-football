@@ -10386,6 +10386,471 @@
    "player_id": "13421",
    "date": "2026-12-09",
    "faab": null
+  },
+  {
+   "player": "Cam Ward",
+   "team": "TEN",
+   "pos": "QB",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "high",
+   "why": "Start Cam Ward as a top-8 QB at Detroit, ahead of Trevor Lawrence, Joe Burrow and Caleb Williams (Jason has him QB4, Andy QB7).",
+   "mechanism": "Producing in every way (TDs, yards, rushing) since the coaching staff (Daboll/Saleh) adapted the offense to him; Detroit will score, forcing a pass-heavy script, and the Lions' good run defense limits Pollard so the game runs through Ward.",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "player_id": "12522",
+   "date": "2026-12-09",
+   "faab": null
+  },
+  {
+   "player": "Joe Burrow",
+   "team": "CIN",
+   "pos": "QB",
+   "source": "Fantasy Footballers",
+   "direction": "bust-risk",
+   "conviction": "medium",
+   "why": "Start Cam Ward over Burrow this week; Burrow vs KC is a weather game and a tough matchup.",
+   "mechanism": "Possibly a 4th straight bad-weather game; 46 attempts last week still yielded only 10.5 points; they compare it to last week's Rams-Chiefs game, where the expected shootout never happened.",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "player_id": "6770",
+   "date": "2026-12-09",
+   "faab": null
+  },
+  {
+   "player": "Trevor Lawrence",
+   "team": "JAX",
+   "pos": "QB",
+   "source": "Fantasy Footballers",
+   "direction": "fade",
+   "conviction": "medium",
+   "why": "Cam Ward over Trevor Lawrence this week.",
+   "mechanism": "Last week's rainy game is mostly thrown out, but losing his top target Parker Washington has clearly hurt him.",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "player_id": "7523",
+   "date": "2026-12-09",
+   "faab": null
+  },
+  {
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "pos": "QB",
+   "source": "Fantasy Footballers",
+   "direction": "bust-risk",
+   "conviction": "low",
+   "why": "Andy ranks Mahomes below Cam Ward this week in the CIN-KC weather game.",
+   "mechanism": "Rain plus the Rams-Chiefs precedent: a feared low-scoring game stayed low-scoring.",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "player_id": "4046",
+   "date": "2026-12-09",
+   "faab": null
+  },
+  {
+   "player": "Jared Goff",
+   "team": "DET",
+   "pos": "QB",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "medium",
+   "why": "Andy: 'I love Goff against Tennessee'.",
+   "mechanism": "Soft Tennessee matchup in a high-total game (54.5).",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "player_id": "3163",
+   "date": "2026-12-09",
+   "faab": null
+  },
+  {
+   "player": "Josh Allen",
+   "team": "BUF",
+   "pos": "QB",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "high",
+   "why": "Jason ranks Allen (vs GB) among the only three QBs above Cam Ward.",
+   "mechanism": "Elite QB1; on Jason's board only Allen, Purdy and Love are ahead of Ward.",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "player_id": "4984",
+   "date": "2026-12-09",
+   "faab": null
+  },
+  {
+   "player": "Brock Purdy",
+   "team": "SF",
+   "pos": "QB",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "medium",
+   "why": "Jason ranks Purdy top-3 at QB this week.",
+   "mechanism": "Ranked ahead of Cam Ward; no specific reason given.",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "player_id": "8183",
+   "date": "2026-12-09",
+   "faab": null
+  },
+  {
+   "player": "Jordan Love",
+   "team": "GB",
+   "pos": "QB",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "medium",
+   "why": "Jason ranks Love top-3 at QB this week, against Buffalo.",
+   "mechanism": "Ranked ahead of Cam Ward; no specific reason given.",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "player_id": "6804",
+   "date": "2026-12-09",
+   "faab": null
+  },
+  {
+   "player": "Shedeur Sanders",
+   "team": "CLE",
+   "pos": "QB",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "low",
+   "why": "Jason starts Shedeur over Joe Milton for the better baseline; Andy disagrees and takes Milton.",
+   "mechanism": "Jason: Shedeur is the better QB and has the higher floor. Andy's counter: last week's 11-75 rushing came on broken plays you can't bank on, plus probable bad weather again in Cleveland.",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "player_id": "12524",
+   "date": "2026-12-09",
+   "faab": null
+  },
+  {
+   "player": "Joe Milton",
+   "team": "PHI",
+   "pos": "QB",
+   "source": "Fantasy Footballers",
+   "direction": "bust-risk",
+   "conviction": "low",
+   "why": "Andy prefers Milton (at IND, in a dome) over Shedeur; Jason calls Milton the higher-variability, lower-floor option.",
+   "mechanism": "Andy: dome game, and Philly should win. Jason: only 9.8 points in a dome vs ARI last week, and his rushing has dried up (7, 15, -4 yards in his last three starts).",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "player_id": "11557",
+   "date": "2026-12-09",
+   "faab": null
+  },
+  {
+   "player": "Tommy DeVito",
+   "team": "NE",
+   "pos": "QB",
+   "source": "Fantasy Footballers",
+   "direction": "fade",
+   "conviction": "medium",
+   "why": "A big week from DeVito doesn't make any NE pass-catcher startable against the Vikings.",
+   "mechanism": "77% completions over two starts, but 1-of-10 on deep attempts, so his receivers have no ceiling; the MIN defense is much harder than last week's opponent.",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "player_id": "11292",
+   "date": "2026-12-09",
+   "faab": null
+  },
+  {
+   "player": "Justin Jefferson",
+   "team": "MIN",
+   "pos": "WR",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "high",
+   "why": "Start Jefferson; he leads the NFL in targets per route since Cousins took over.",
+   "mechanism": "38% targets per route run with Cousins. They add that the Van Ginkel injury to the MIN defense is good for the MIN passing game, since the Vikings allow more points without him.",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "player_id": "6794",
+   "date": "2026-12-09",
+   "faab": null
+  },
+  {
+   "player": "Jordan Addison",
+   "team": "MIN",
+   "pos": "WR",
+   "source": "Fantasy Footballers",
+   "direction": "sleeper",
+   "conviction": "medium",
+   "why": "Add and play Addison; he is 'DJ Moore light' with Cousins and could win a playoff week out of nowhere, a better play than Stefon Diggs.",
+   "mechanism": "Very high targets per route run when on the field in his return (limited snaps, so more to come as he gets healthy); the Van Ginkel loss means more scoring/shootout potential; explosive-play upside.",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "player_id": "9756",
+   "date": "2026-12-09",
+   "faab": null
+  },
+  {
+   "player": "Aaron Jones",
+   "team": "MIN",
+   "pos": "RB",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "medium",
+   "why": "Jones is the MIN RB to play: 10+ points in 9 of 12 weeks, as many as Bijan Robinson.",
+   "mechanism": "Steady weekly floor; was a top RB last week; MIN is favored against a middle-of-the-pack NE defense.",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "player_id": "4199",
+   "date": "2026-12-09",
+   "faab": null
+  },
+  {
+   "player": "Jordan Mason",
+   "team": "MIN",
+   "pos": "RB",
+   "source": "Fantasy Footballers",
+   "direction": "bust-risk",
+   "conviction": "medium",
+   "why": "Mason is touchdown-or-bust.",
+   "mechanism": "Scored last week. Being favorites helps, but a 39.5 total limits TD chances.",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "player_id": "8408",
+   "date": "2026-12-09",
+   "faab": null
+  },
+  {
+   "player": "T.J. Hockenson",
+   "team": "MIN",
+   "pos": "TE",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "medium",
+   "why": "Hockenson is the TE5 since Week 7 and stays startable, though Addison's return is the threat.",
+   "mechanism": "Cousins-era volume; downside: the more Addison gets involved, the more he passes Hockenson as the #2 target.",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "player_id": "5844",
+   "date": "2026-12-09",
+   "faab": null
+  },
+  {
+   "player": "Rhamondre Stevenson",
+   "team": "NE",
+   "pos": "RB",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "medium",
+   "why": "The only Patriot they like; start him despite a bad matchup vs MIN.",
+   "mechanism": "He's been 'everything' for NE: five top-12 finishes this year, as many as Bijan.",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "player_id": "7611",
+   "date": "2026-12-09",
+   "faab": null
+  },
+  {
+   "player": "DeMario Douglas",
+   "team": "NE",
+   "pos": "WR",
+   "source": "Fantasy Footballers",
+   "direction": "fade",
+   "conviction": "low",
+   "why": "If forced to play a NE WR it's Douglas, but the ceiling is low.",
+   "mechanism": "Valuable PPR slot role, but DeVito is 1-of-10 deep, so there's no upside.",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "player_id": "9501",
+   "date": "2026-12-09",
+   "faab": null
+  },
+  {
+   "player": "Hunter Henry",
+   "team": "NE",
+   "pos": "TE",
+   "source": "Fantasy Footballers",
+   "direction": "fade",
+   "conviction": "low",
+   "why": "Henry (and rookie TE Eli Raridon as a hoped-for breakout) are the only NE pass-catchers mentioned, with no confidence.",
+   "mechanism": "Tough MIN defense and a no-deep-ball QB.",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "player_id": "3214",
+   "date": "2026-12-09",
+   "faab": null
+  },
+  {
+   "player": "Stefon Diggs",
+   "team": "WAS",
+   "pos": "WR",
+   "source": "Fantasy Footballers",
+   "direction": "fade",
+   "conviction": "low",
+   "why": "Diggs is the example of a lineup filler to avoid in the playoffs; Addison is preferred.",
+   "mechanism": "Lacks the explosive-play potential you need in the playoffs.",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "player_id": "2449",
+   "date": "2026-12-09",
+   "faab": null
+  },
+  {
+   "player": "Travis Etienne Jr.",
+   "team": "NO",
+   "pos": "RB",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "high",
+   "why": "Start Etienne over Chase Brown; Jason would still start him over Sione Vaki even if Gibbs sits.",
+   "mechanism": "The best matchup in football (opponent 32nd vs the run); 17-118 rushing last week and looked the part. Caveat: NO probably doesn't reach 20 points, and Audric Estime still gets work.",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "player_id": "7543",
+   "date": "2026-12-09",
+   "faab": null
+  },
+  {
+   "player": "Chase Brown",
+   "team": "CIN",
+   "pos": "RB",
+   "source": "Fantasy Footballers",
+   "direction": "bust-risk",
+   "conviction": "medium",
+   "why": "Sit Brown for Etienne; Jason still starts him over Konata Mumpfield 'one more week' but has run out of patience.",
+   "mechanism": "Tough KC matchup in the rain and production has been poor ('sick of this Brown doo-doo'). Mumpfield's matchup is no better ('Shanahan owns McVay').",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "player_id": "9224",
+   "date": "2026-12-09",
+   "faab": null
+  },
+  {
+   "player": "Konata Mumpfield",
+   "team": "LAR",
+   "pos": "WR",
+   "source": "Fantasy Footballers",
+   "direction": "fade",
+   "conviction": "low",
+   "why": "Jason likes Mumpfield but starts Chase Brown over him this week.",
+   "mechanism": "Bad matchup history: 'Shanahan owns McVay' (transcript says the opponent is the Chargers, which conflicts with that; verify).",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "player_id": "12718",
+   "date": "2026-12-09",
+   "faab": null
+  },
+  {
+   "player": "Sione Vaki",
+   "team": "DET",
+   "pos": "RB",
+   "source": "Fantasy Footballers",
+   "direction": "sleeper",
+   "conviction": "medium",
+   "why": "If Gibbs is out, Andy starts Vaki over Etienne/Pollard-tier options; Jason still prefers Etienne and Pollard.",
+   "mechanism": "Andy: at least a dozen carries plus passing-down work against a weak Tennessee defense in a 54.5-total game. Jason: without Gibbs the run game gets less attention and Vaki lacks big-play ability, so he's touchdown-dependent.",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "player_id": "11729",
+   "date": "2026-12-09",
+   "faab": null
+  },
+  {
+   "player": "Tony Pollard",
+   "team": "TEN",
+   "pos": "RB",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "medium",
+   "why": "Start Pollard over Vaki; his volume is bell-cow level even at Detroit.",
+   "mechanism": "37 carries last week, on a 442-carry pace over three weeks; TEN is playing fast; 54.5 total. The Lions' tough run defense caps efficiency (2.8 YPC last week), but he's scored exactly 11 points in each of his last three.",
+   "videos": [
+    "LVMjtnWv7ik",
+    "pVRzsrHB5YM"
+   ],
+   "player_id": "5967",
+   "date": "2026-12-09",
+   "faab": null
+  },
+  {
+   "player": "Luther Burden III",
+   "team": "CHI",
+   "pos": "WR",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "medium",
+   "why": "Jason keeps playing Burden through the slump; he's a boom-bust Jameson Williams type, not benched.",
+   "mechanism": "Route participation is unchanged and the offense is good; production swings week to week with Rome Odunze. Concern: Ben Johnson left him off his list of core young Bears.",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "player_id": "12519",
+   "date": "2026-12-09",
+   "faab": null
+  },
+  {
+   "player": "Jeremiyah Love",
+   "team": "ARI",
+   "pos": "RB",
+   "source": "Fantasy Footballers",
+   "direction": "bust-risk",
+   "conviction": "medium",
+   "why": "On a Week 14 bye, then back for the fantasy playoffs: Andy is 10/10 comfortable (around RB23); Jason is 3/10.",
+   "mechanism": "Jason: no game to watch before the playoffs, he's been bad this year, Slovis is the QB, Tyler Allgeier could take the carries, and Love may not even play. Andy: no fear of him in a lineup at his ranking.",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "player_id": "13287",
+   "date": "2026-12-09",
+   "faab": null
+  },
+  {
+   "player": "Woody Marks",
+   "team": "HOU",
+   "pos": "RB",
+   "source": "Fantasy Footballers",
+   "direction": "league-winner",
+   "conviction": "high",
+   "why": "David Montgomery is on IR; Marks was already the top waiver add and now inherits the Houston backfield.",
+   "mechanism": "Montgomery IR (breaking news during the show) leaves Marks as the lead back.",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "player_id": "12474",
+   "date": "2026-12-09",
+   "faab": null
+  },
+  {
+   "player": "Kirk Cousins",
+   "team": "MIN",
+   "pos": "QB",
+   "source": "Fantasy Footballers",
+   "direction": "target",
+   "conviction": "low",
+   "why": "The Van Ginkel injury makes this a better week for Cousins and the MIN passing game.",
+   "mechanism": "Without Van Ginkel last year, MIN allowed 25.6 points per game (vs 17) and went 1-4, so they expect more scoring and passing. Note: the 39.5 total argues against this.",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "player_id": "1166",
+   "date": "2026-12-09",
+   "faab": null
   }
  ],
  "strategy_notes": [
@@ -14568,6 +15033,143 @@
    "source": "Fantasy Footballers",
    "videos": [
     "LPGy0Sh2NI8"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "fact": "Since Kirk Cousins took over, Justin Jefferson is #1 in the NFL in targets per route run at 38%.",
+   "about": "Justin Jefferson",
+   "source": "Fantasy Footballers",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "fact": "Last year MIN went 8-4 allowing 17 PPG with Andrew Van Ginkel and 1-4 allowing 25.6 PPG in the five games he missed (via Thor Nystrom). Van Ginkel leads MIN in sacks and is out for Week 14.",
+   "about": "MIN",
+   "source": "Fantasy Footballers",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "fact": "MIN (9-3) at NE (7-5): MIN -4.5, O/U 39.5. NE is in the last playoff spot and is 2-0 vs Buffalo, the Bills' only two losses.",
+   "about": "MIN/NE",
+   "source": "Fantasy Footballers",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "fact": "Aaron Jones has 10+ fantasy points in 9 of 12 weeks, as many as Bijan Robinson.",
+   "about": "Aaron Jones",
+   "source": "Fantasy Footballers",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "fact": "Tommy DeVito: 77% completions over two starts but 1-of-10 on deep attempts.",
+   "about": "Tommy DeVito",
+   "source": "Fantasy Footballers",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "fact": "Rhamondre Stevenson has five top-12 RB finishes this year, as many as Bijan Robinson.",
+   "about": "Rhamondre Stevenson",
+   "source": "Fantasy Footballers",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "fact": "T.J. Hockenson is the TE5 since Week 7.",
+   "about": "T.J. Hockenson",
+   "source": "Fantasy Footballers",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "fact": "Shedeur Sanders ran 11-75 last week. Joe Milton's rushing yards in his last three starts were 7, 15, -4, and he scored 9.8 points vs ARI in a dome.",
+   "about": "Shedeur Sanders / Joe Milton",
+   "source": "Fantasy Footballers",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "fact": "Travis Etienne Jr. ran 17-118 last week; Week 14 opponent ranks 32nd against the run; Audric Estime also topped 100 rushing yards.",
+   "about": "Travis Etienne Jr.",
+   "source": "Fantasy Footballers",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "fact": "Joe Burrow threw 46 passes last week for only 10.5 fantasy points; CIN-KC could be his 4th straight bad-weather game.",
+   "about": "Joe Burrow",
+   "source": "Fantasy Footballers",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "fact": "Cam Ward is QB4 in Jason's Week 14 ranks and QB7 in Andy's (Burrow QB8), ahead of Caleb Williams.",
+   "about": "Cam Ward",
+   "source": "Fantasy Footballers",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "fact": "Tony Pollard had 37 carries last week at 2.8 YPC; over the last three weeks he's on pace for 442 carries; he scored exactly ~11 fantasy points in each of his last three; DET-TEN total about 54.5.",
+   "about": "Tony Pollard",
+   "source": "Fantasy Footballers",
+   "videos": [
+    "LVMjtnWv7ik",
+    "pVRzsrHB5YM"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "fact": "With 82 more rushing yards, Tony Pollard joins the list of players with five straight 1,000-yard rushing seasons this century (Tomlinson, Alexander, S. Jackson, Edgerrin James, C. Johnson, T. Jones, Barber).",
+   "about": "Tony Pollard",
+   "source": "Fantasy Footballers",
+   "videos": [
+    "LVMjtnWv7ik",
+    "pVRzsrHB5YM"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "fact": "Luther Burden III was WR6, WR10, WR9 in Weeks 7-9, then scored roughly 2, 6 and 6 fantasy points over the last three weeks.",
+   "about": "Luther Burden III",
+   "source": "Fantasy Footballers",
+   "videos": [
+    "LVMjtnWv7ik"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "fact": "Caleb Williams went 243 yards and 2 TDs in the rain last week while playing through a right middle-finger injury.",
+   "about": "Caleb Williams",
+   "source": "Fantasy Footballers",
+   "videos": [
+    "LVMjtnWv7ik"
    ],
    "date": "2026-12-09"
   }
