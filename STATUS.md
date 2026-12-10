@@ -358,6 +358,21 @@ tells the user to re-check news once before accepting.
     - SEA's override is gone (Darnold is back).
   - Pendiente el viernes: Purdy, Herbert, Tuten, Parker Washington, Nabers,
     Skattebo, Jacobs, Golden.
+  **Resultado semana 13:** 3-1 (PIT, TB y Bajas DET/ATL ganaron; Bajas
+  WSH/TEN perdió con 47). Temporada 11-17. Hay `recap-prep.md` y
+  `recap.json`; el `recap.md` hablado no se escribió (no se pidió).
+  **Previa semana 14 (mié 9 dic):** `week14/rundown.md`, 15 partidos (TNF
+  MIN@NE, MNF PIT@JAX; descansan ARI y DAL).
+  - Picks: ★ TB +2.5 en BAL (🚩 los dos modelos ven ganador a TB) y
+    ★ Bajas KC/CIN 46.5 (Burrow con tobillo y costillas, lluvia).
+  - Alerta que pasamos: TEN@DET; los modelos no saben de Gibbs ni de Sewell.
+  - Survivor: CHI en MIA (~89%). El plan generado decía DET.
+  - `qb_start`: WAS Jayden Daniels (limitado; Mariota si no juega).
+    ATL arranca Dalton (Penix a la reserva), MIA McCord o Willis (decidir el
+    viernes).
+  - Pendiente el viernes: Daniels, Gibbs, Judkins, Willis, Burrow, Higgins,
+    Bowers, Kyren, Deebo, Nabers, Skattebo, Golden, Jacobs, DeVonta Smith.
+  - `survivor.json` sigue sin las semanas 6 a 13 (lo anota el user).
 - **Capa gráfica del Destape** (todo con SVG→`sips`+ffmpeg; el ffmpeg de brew
   NO trae drawtext): `destape_guion.py` (WhatsApp→guion hablado),
   `destape_montaje.py` (video 1080x1920 con escudo, escaleta de cintillos y

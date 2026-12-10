@@ -234,7 +234,8 @@
         "side": "PIT",
         "line": 2.5,
         "conf": 1,
-        "why": "🚩 SRS +5.1 / FPI +3.5 vs market; PIT 5-0 at home, +0.6 TO/g weighted (4th); HOU backup OL (8 sacks last week), Hunter DNP; rain 94% + 63 km/h gusts make points scarce"
+        "why": "🚩 SRS +5.1 / FPI +3.5 vs market; PIT 5-0 at home, +0.6 TO/g weighted (4th); HOU backup OL (8 sacks last week), Hunter DNP; rain 94% + 63 km/h gusts make points scarce",
+        "result": "W"
       },
       {
         "game": "LAC@TB",
@@ -242,7 +243,8 @@
         "side": "TB",
         "line": -6.5,
         "conf": 1,
-        "why": "🚩 SRS +2.7 / FPI +2.8 vs market (with Herbert in the data); Herbert still in protocol, Uiagalelei 4 fumbles; TB 1-6 in one-score games, +0.7 TO/g; LAC 3.7 sacks taken/g, west coast at 1pm ET. Against: TB short week, Winfield DNP"
+        "why": "🚩 SRS +2.7 / FPI +2.8 vs market (with Herbert in the data); Herbert still in protocol, Uiagalelei 4 fumbles; TB 1-6 in one-score games, +0.7 TO/g; LAC 3.7 sacks taken/g, west coast at 1pm ET. Against: TB short week, Winfield DNP",
+        "result": "W"
       },
       {
         "game": "WSH@TEN",
@@ -250,7 +252,8 @@
         "side": "under",
         "line": 44.5,
         "conf": 1,
-        "why": "Heavy rain 96% + 59 km/h gusts; Antonio Williams out, Diggs rest, Tate/Dike hurt"
+        "why": "Heavy rain 96% + 59 km/h gusts; Antonio Williams out, Diggs rest, Tate/Dike hurt",
+        "result": "L"
       },
       {
         "game": "DET@ATL",
@@ -258,7 +261,26 @@
         "side": "under",
         "line": 54.5,
         "conf": 1,
-        "why": "Naive total 49.2; market +7 after a 74-pt game; ATL offense 23rd weighted, scored 14/13/17/0/29 last 5, Penix 9 INT/1 TD last 4"
+        "why": "Naive total 49.2; market +7 after a 74-pt game; ATL offense 23rd weighted, scored 14/13/17/0/29 last 5, Penix 9 INT/1 TD last 4",
+        "result": "W"
+      }
+    ],
+    "14": [
+      {
+        "game": "TB@BAL",
+        "bet": "spread",
+        "side": "TB",
+        "line": 2.5,
+        "conf": 1,
+        "why": "🚩 SRS -5.2 / FPI -6.4 vs market (both make TB the winner); TB +0.4 TO/g weighted (7th) vs BAL -1.0 (32nd); TB 2-6 in one-score games; Lamar on IR, Brissett starts, BAL lost 7 straight. Against: BAL off bye, at home, Godwin DNP"
+      },
+      {
+        "game": "KC@CIN",
+        "bet": "total",
+        "side": "under",
+        "line": 46.5,
+        "conf": 1,
+        "why": "KC 2nd in weighted points allowed (14.3); Burrow limited with ankle + new rib injury after 18 hits/5 sacks; rain 69% + 48 km/h gusts, 4th straight wet CIN game; early sharp action on the Under"
       }
     ]
   }
