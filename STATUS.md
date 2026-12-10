@@ -373,6 +373,13 @@ tells the user to re-check news once before accepting.
   - Pendiente el viernes: Daniels, Gibbs, Judkins, Willis, Burrow, Higgins,
     Bowers, Kyren, Deebo, Nabers, Skattebo, Golden, Jacobs, DeVonta Smith.
   - `survivor.json` sigue sin las semanas 6 a 13 (lo anota el user).
+  - Actualización del mié 9 dic, 9:45 pm: se agregaron dos secciones al guion, "Lesiones" y "Para
+    guardar: playoffs de fantasy". Los jugadores para guardar están en 50% o menos de las ligas y
+    se eligieron por el calendario de las semanas 15 a 17 con rankings con peso: Mendoza, Geno,
+    McCarthy, Marks, Tracy, Sampson, Bernard, Ayomanor, A. Mitchell, Freiermuth, y las defensas
+    de los Saints y los Cardinals.
+    Se corrigieron los rankings de balones (TB 6º, BAL 31º, MIN 2º): la primera hoja tenía
+    box scores viejos de la semana 13.
 - **Capa gráfica del Destape** (todo con SVG→`sips`+ffmpeg; el ffmpeg de brew
   NO trae drawtext): `destape_guion.py` (WhatsApp→guion hablado),
   `destape_montaje.py` (video 1080x1920 con escudo, escaleta de cintillos y

@@ -4,7 +4,7 @@
 
 ## Arranque: las tres historias de la semana
 
-- **Los Patriotas le ganaron a Búfalo con DeVito.** 26-24, con Allen frenado en cuarta y gol a dos minutos del final. Ahora reciben el jueves a Minnesota (9-3), la defensiva que más balones roba de la liga con peso.
+- **Los Patriotas le ganaron a Búfalo con DeVito.** 26-24, con Allen frenado en cuarta y gol a dos minutos del final. Ahora reciben el jueves a Minnesota (9-3), la segunda defensiva que más captura de la liga con peso.
 - **Más mariscales suplentes.** Atlanta puso a Penix en la reserva (hombro) y arranca Andy Dalton. Cleveland va con Shedeur Sanders, que le ganó 27-10 a Cincinnati. Y Miami decide entre McCord y Malik Willis, que regresó a practicar.
 - **Los Cargadores corrieron a Mike McDaniel.** Son el primer equipo eliminado (1-11), y van a Las Vegas con un coordinador interino.
 
@@ -21,7 +21,7 @@
   - En Nueva Inglaterra, **Maye está fuera por tercer partido seguido**; Vrabel dice que "le falta bastante". DeVito practicó completo. **A.J. Brown está en la reserva** y no regresa antes de la semana 16.
   - En Minnesota, **Addison practicó completo y no tiene designación**: regresa. Fuera están el linebacker Van Ginkel (por la temporada), el esquinero Isaiah Rodgers y Myles Price.
   - La semana pasada: Minnesota le ganó 30-17 a Carolina (Jefferson, 13 recepciones para 219 yardas), y DeVito le ganó a Búfalo con 19 de 25, 265 yardas y 2 touchdowns.
-- **Por Minnesota:** con peso, es el mejor de la liga en balones (+0.7 por partido), la segunda defensiva que más captura y la cuarta que menos puntos permite.
+- **Por Minnesota:** con peso, es segundo en diferencial de balones (+0.7 por partido), la segunda defensiva que más captura y la cuarta que menos puntos permite.
 - **Por Nueva Inglaterra:** viene de ganarle al 10-2, y juega en casa. Minnesota va 4-1 en partidos de una posesión, arriba de su diferencial.
 - **El pick:** gana Minnesota. **Paso:** los modelos no se ponen de acuerdo (el SRS ve a Nueva Inglaterra mucho más cerca, el FPI ve a Minnesota más lejos).
 - **Fantasy:**
@@ -139,7 +139,7 @@
 - **Noticias:**
   - **Lamar sigue en la reserva** (pulgar): el mejor escenario según ESPN es la semana 16. **Brissett** arranca. Baltimore suma siete derrotas seguidas, aunque viene de descansar. Henry, Andrews y Flowers no están en el reporte.
   - En Tampa, **Godwin** (hombro) no practicó; él dice que es un golpe. Winfield tampoco. Mayfield, Irving y Egbuka no están en el reporte. Mayfield anotó el touchdown de la victoria contra los Cargadores.
-- **Por Tampa:** con peso, es séptimo en balones (+0.4 por partido), y Baltimore es el último de la liga (-1.0). Tampa va 2-6 en partidos de una posesión: es mejor que su récord.
+- **Por Tampa:** con peso, es sexto en diferencial de balones (+0.5 por partido), y Baltimore es penúltimo (-1.1); solo Atlanta está peor. Tampa va 2-6 en partidos de una posesión: es mejor que su récord.
 - **Por Baltimore:** juega en casa y descansó, y ha ganado los últimos seis de la serie (color).
 - **El pick:** gana Tampa. **★ inclinación Bucaneros +2.5, sirve hasta +2.5.** Los dos modelos ven a Tampa ganador por 3 puntos o más. Es la tercera semana seguida que la data nos dice que Tampa es mejor que su récord, y la semana pasada cobró.
 - **Fantasy:**
@@ -212,7 +212,7 @@
 
 ## Tarjeta de mejores apuestas
 
-1. **★ Bucaneros +2.5 en Baltimore** (sirve hasta +2.5). Los dos modelos ven ganador a Tampa, y Baltimore pierde más balones que nadie.
+1. **★ Bucaneros +2.5 en Baltimore** (sirve hasta +2.5). Los dos modelos ven ganador a Tampa, y Baltimore es penúltimo en diferencial de balones.
 2. **★ Bajas 46.5 Jefes-Bengalíes** (sirve hasta 45.5). La segunda mejor defensiva de la liga con peso, Burrow con tobillo y costillas lastimados, y lluvia.
 
 **Las alertas que pasamos:** Titanes-Leones. Los modelos no saben que Detroit puede jugar sin Gibbs y sin Sewell.
@@ -233,6 +233,75 @@
 - **Mariscales de streaming:** Darnold, Cam Ward y Richardson; en superflex, Shedeur Sanders y Rudolph.
 - **Alas cerradas:** Dalton Schultz contra Washington, que es la que más permite a alas cerradas.
 - **Para agarrar ya:** Woody Marks (Montgomery está fuera por la temporada) y Dylan Sampson, si Judkins no juega.
+
+## Lesiones: cómo llegan al miércoles en la noche
+
+*Reporte del miércoles, revisado contra las noticias de Sleeper a las 9:45 pm. El jueves sale el segundo reporte, y el viernes los estatus finales.*
+
+- **No practicaron:**
+  - Gibbs (tobillo; Campbell dice que va mejorando).
+  - Judkins (protocolo de conmoción).
+  - Kyren Williams (dedo del pie).
+  - Deebo Samuel (hombro).
+  - Mike Evans (tendinitis de Aquiles).
+  - Skattebo (pantorrilla; no practica desde el 27 de noviembre).
+  - Fannin (ingle).
+  - Godwin (hombro).
+  - Waller (rodilla).
+  - Goedert (hombro).
+  - Ollie Gordon (tobillo).
+  - Tank Dell (hombro).
+- **Limitados:**
+  - Burrow (tobillo y costillas).
+  - Daniels (tobillo, mano y codo).
+  - Tee Higgins (isquiotibial).
+  - Bowers (tobillo; Kubiak espera que juegue).
+  - Swift (rodilla).
+  - DeVonta Smith (glúteo y codo).
+  - Nabers (talón).
+  - Jacobs (dedo y tobillo).
+  - Golden (tobillo).
+  - Watson (costilla).
+  - Pitts (pie).
+  - Malik Willis (ingle, todavía en la reserva).
+- **Fuera:**
+  - Maye ("le falta bastante").
+  - A.J. Brown (reserva; regresa en la semana 16 como pronto).
+  - Penix (reserva).
+  - David Montgomery (reserva, por la temporada).
+  - Lamar Jackson (reserva; la semana 16 como pronto).
+  - Sewell (fuera).
+  - Chimere Dike (reserva, por la temporada).
+  - Antonio Williams (menisco).
+  - Loveland (2 a 4 semanas).
+  - Davante Adams (no regresa esta semana).
+- **El jueves (Vikingos-Patriotas) ya hay reporte final:** fuera Van Ginkel, Isaiah Rodgers y Myles Price, Cashman en duda. Addison juega.
+
+## Para guardar: playoffs de fantasy (semanas 15 a 17)
+
+*Jugadores en 50% o menos de las ligas redraft de Sleeper. Entre paréntesis va el lugar del rival contra esa posición: 1 es el que más permite. Usamos el ranking con peso cuando el rival juega esta semana y el de temporada para Arizona y Dallas, que descansan.*
+
+- **Mariscales:**
+  - **Fernando Mendoza (Raiders, 45%)** es el mejor calendario de playoffs entre los mariscales disponibles: Tennessee (2º) en la 16 y en Arizona (5º) en la 17. Esta semana proyecta 18 puntos.
+  - **Geno Smith (Jets, 27%)** para la 15 en Arizona (5º) y la 16 contra Nueva Inglaterra (11º). Se baja en la 17 contra Minnesota (28º).
+  - **J.J. McCarthy (Gigantes, 30%)** para la 16 en Detroit (4º) y la 17 en Dallas (3º).
+- **Corredores para guardar:**
+  - **Woody Marks (Houston)** está en 62% de las ligas, arriba del corte, pero es el primero que hay que revisar: se quedó con el backfield porque Montgomery se fue por la temporada. Su mejor semana es la 17 en Green Bay (3º).
+  - **Tyrone Tracy (Gigantes, 21%)** practicó limitado y está en su ventana para salir de la reserva. Skattebo no practica desde el 27 de noviembre, y la 17 es en Dallas (2º).
+  - **Dylan Sampson (Cleveland, 43%)** arranca si Judkins no sale del protocolo, y cierra contra Indianápolis (8º) en la 17.
+  - **Para el que solo busca seguro de su titular:** Emari Demercado (3%) detrás de Marks, Ty Johnson (4%) detrás de Cook y Sione Vaki (42%) detrás de Gibbs. El calendario de Vaki es duro (en Minnesota, 29º, en la 15).
+- **Receptores:**
+  - **Germie Bernard (Pittsburgh, 38%):** Pittsburgh tiene el calendario de playoffs más fácil para receptores. Juega contra Carolina (2º) en la 16 y en Tennessee (3º) en la 17.
+  - **Elic Ayomanor (Tennessee, 30%):** Dike se fue por la temporada, así que hay más targets. Enfrenta a Indianápolis (12º) y en Las Vegas (10º).
+  - **Adonai Mitchell (Jets, 43%):** un solo partidazo, contra Nueva Inglaterra en la 16, que es la que más permite a receptores con peso.
+  - **Malachi Fields (Gigantes, 47%):** juega en Dallas (3º) en la 17.
+- **Alas cerradas:**
+  - **Pat Freiermuth (Pittsburgh, 38%):** Baltimore (5º) en la 15, Carolina (10º) en la 16 y en Tennessee (9º) en la 17. Es el mejor calendario de los tres.
+  - **Ojo con Dalton Schultz (37%):** sirve esta semana, pero en las tres de playoffs le tocan defensas de las que menos permiten (26º, 29º y 28º).
+- **Defensas para guardar desde ya:**
+  - **Saints (5%):** en Tampa, contra Arizona (31º en puntos a favor) y en Atlanta (25º).
+  - **Cardinals (3%):** contra los Jets (28º) y en Nueva Orleans (30º).
+  - **Green Bay (42%)** solo para la 15, contra Miami, el peor ataque de la liga con peso.
 
 ## Regresión
 

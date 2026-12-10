@@ -1,6 +1,6 @@
 # Preparación del podcast — Semana 14, 2026
 
-*Generado mié 9 dic, 7:03 pm CDMX · líneas de DraftKings vía ESPN · horarios en CDMX (ET entre paréntesis) · descansan: ARI, DAL*
+*Generado mié 9 dic, 9:45 pm CDMX · líneas de DraftKings vía ESPN · horarios en CDMX (ET entre paréntesis) · descansan: ARI, DAL*
 
 **Nuestro récord de picks** — Semana pasada: **3-1** · Temporada: **11-17**
 
@@ -77,7 +77,7 @@ Abajo: MIA 12.5 · ATL 16.0 · PIT 16.0 · NYG 16.8 · NE 17.5 · CLE 19.5
 
 ### Más agregados en Sleeper (48h) de esta cartelera
 
-Sione Vaki (RB, DET) +3,316,831 · Pat Bryant (WR, DEN) +2,556,944 · Shedeur Sanders (QB, CLE) +1,093,952 · Audric Estime (RB, NO) +869,670 · Darren Waller (TE, CAR) +840,807 · Emanuel Wilson (RB, SEA) +751,608 · Fernando Mendoza (QB, LV) +712,384 · Isiah Pacheco (RB, DET) +626,536 · Eli Raridon (TE, NE) +359,065 · AJ Barner (TE, SEA) +304,182 · Brenton Strange (TE, JAX) +274,167 · Devaughn Vele (WR, NO) +270,004
+Sione Vaki (RB, DET) +3,313,562 · Pat Bryant (WR, DEN) +2,496,904 · Shedeur Sanders (QB, CLE) +1,089,568 · Audric Estime (RB, NO) +887,370 · Darren Waller (TE, CAR) +851,859 · Emanuel Wilson (RB, SEA) +738,441 · Fernando Mendoza (QB, LV) +735,936 · Isiah Pacheco (RB, DET) +641,824 · Eli Raridon (TE, NE) +362,474 · Brenton Strange (TE, JAX) +283,068 · AJ Barner (TE, SEA) +278,040 · Devaughn Vele (WR, NO) +269,773
 
 ---
 
@@ -95,7 +95,7 @@ Sione Vaki (RB, DET) +3,316,831 · Pat Bryant (WR, DEN) +2,556,944 · Shedeur Sa
 | Récord (local / visita) | 9-3 (5-1 / 4-2) | 7-5 (4-1 / 3-4) |
 | ATS (de favorito / de no favorito) | 7-5 (4-2 / 3-3) | 5-6-1 (3-3 / 2-3-1) |
 | Altas/Bajas | 3-9 | 8-4 |
-| Margen prom. · cobertura prom. | +4.3 · +3.0 | +0.5 · +0.4 |
+| Margen prom. · cobertura prom. | +4.3 · +3.0 | +0.5 · +0.3 |
 | Rating SRS | +4.5 (7º) | +2.0 (12º) |
 | Puntos a favor / en contra | 20.3 (25º) / 16.0 (2º) | 23.5 (14º) / 23.0 (17º) |
 | Yds netas/intento de pase | 5.7 (23º) | 7.0 (7º) |
@@ -138,8 +138,8 @@ Sione Vaki (RB, DET) +3,316,831 · Pat Bryant (WR, DEN) +2,556,944 · Shedeur Sa
 | Capturas (defensiva) | 3.5/partido (2º) | 2.1/partido (22º) |
 | Jugadas/partido | 61.5 (16º) | 58.7 (28º) |
 
-**MIN últimos 5:** G 30-17 vs CAR (-7 ✓, A) · G 28-14 vs ATL (-6.5 ✓, A) · P 10-35 @ SF (+3.5 ✗, B) · G 30-10 @ GB (+2.5 ✓, B) · P 6-23 vs BUF (+3.5 ✗, B)
-**NE últimos 5:** G 26-24 vs BUF (+9.5 ✓, A) · G 35-10 @ LAC (-3 ✓, A) · P 10-35 @ DET (+2.5 ✗, B) · P 27-45 vs GB (-3.5 ✗, A) · G 24-19 @ MIA (-7 ✗, A)
+**MIN últimos 5:** G 30-17 vs CAR (-6.5 ✓, A) · G 28-14 vs ATL (-6.5 ✓, A) · P 10-35 @ SF (+3.5 ✗, B) · G 30-10 @ GB (+2.5 ✓, B) · P 6-23 vs BUF (+3.5 ✗, B)
+**NE últimos 5:** G 26-24 vs BUF (+8.5 ✓, A) · G 35-10 @ LAC (-3 ✓, A) · P 10-35 @ DET (+2.5 ✗, B) · P 27-45 vs GB (-3.5 ✗, A) · G 24-19 @ MIA (-7 ✗, A)
 
 **Coaches e historia** *(nflverse, desde 1999, incluye playoffs; ATS con líneas de cierre)*
 
@@ -453,7 +453,7 @@ _backfield: comité (Chase Brown 47% de los toques) · top-2 de targets: 50% del
 | Récord (local / visita) | 3-9 (1-6 / 2-3) | 7-5 (5-1 / 2-4) |
 | ATS (de favorito / de no favorito) | 3-9 (0-1 / 3-8) | 8-4 (1-1 / 7-3) |
 | Altas/Bajas | 6-6 | 6-6 |
-| Margen prom. · cobertura prom. | -6.6 · -3.6 | -1.5 · +1.7 |
+| Margen prom. · cobertura prom. | -6.6 · -3.5 | -1.5 · +1.7 |
 | Rating SRS | -2.3 (22º) | -1.8 (21º) |
 | Puntos a favor / en contra | 18.9 (30º) / 25.5 (21º) | 19.0 (28º) / 20.5 (10º) |
 | Yds netas/intento de pase | 6.1 (19º) | 6.1 (20º) |
@@ -496,7 +496,7 @@ _backfield: comité (Chase Brown 47% de los toques) · top-2 de targets: 50% del
 | Capturas (defensiva) | 2.0/partido (25º) | 3.5/partido (1º) |
 | Jugadas/partido | 60.6 (20º) | 62.0 (13º) |
 
-**ATL últimos 5:** P 12-20 vs DET (+4.5 ✗, B) · P 14-28 @ MIN (+6.5 ✗, A) · P 13-35 vs KC (+3 ✗, A) · P 17-34 vs CIN (+3 ✗, B) · P 0-16 @ TB (+2.5 ✗, B)
+**ATL últimos 5:** P 12-20 vs DET (+6.5 ✗, B) · P 14-28 @ MIN (+6.5 ✗, A) · P 13-35 vs KC (+3 ✗, A) · P 17-34 vs CIN (+3 ✗, B) · P 0-16 @ TB (+2.5 ✗, B)
 **CLE últimos 5:** G 27-10 vs CIN (+7 ✓, B) · P 13-16 vs LV (-6.5 ✗, B) · G 27-24 vs HOU (+4.5 ✓, A) · P 22-23 @ NO (+4.5 ✓, A) · P 6-27 @ PIT (+3.5 ✗, B)
 
 **Coaches e historia** *(nflverse, desde 1999, incluye playoffs; ATS con líneas de cierre)*
@@ -628,7 +628,7 @@ _backfield: reparto claro (Quinshon Judkins 64% de los toques) · top-2 de targe
 | Récord (local / visita) | 2-10 (1-5 / 1-5) | 9-3 (6-1 / 3-2) |
 | ATS (de favorito / de no favorito) | 5-7 (0-1 / 5-6) | 6-5-1 (6-3-1 / 0-2) |
 | Altas/Bajas | 9-3 | 7-5 |
-| Margen prom. · cobertura prom. | -8.6 · -1.6 | +6.0 · +2.7 |
+| Margen prom. · cobertura prom. | -8.6 · -1.6 | +6.0 · +2.5 |
 | Rating SRS | -7.6 (32º) | +4.1 (8º) |
 | Puntos a favor / en contra | 20.3 (23º) / 28.9 (30º) | 28.6 (4º) / 22.6 (16º) |
 | Yds netas/intento de pase | 5.8 (22º) | 7.4 (2º) |
@@ -672,7 +672,7 @@ _backfield: reparto claro (Quinshon Judkins 64% de los toques) · top-2 de targe
 | Jugadas/partido | 61.7 (14º) | 66.6 (1º) |
 
 **TEN últimos 5:** G 27-20 vs WSH (+3.5 ✓, A) · P 20-37 @ JAX (+13.5 ✗, A) · P 30-51 @ DAL (+7.5 ✗, A) · P 23-40 vs JAX (+10.5 ✗, A) · P 36-43 @ CIN (+13.5 ✓, A)
-**DET últimos 5:** G 20-12 @ ATL (-4.5 ✓, B) · P 35-39 vs CHI (+1.5 ✗, A) · G 31-21 vs TB (-4.5 ✓, A) · G 35-10 vs NE (-2.5 ✓, B) · G 19-9 @ MIA (-6.5 ✓, B)
+**DET últimos 5:** G 20-12 @ ATL (-6.5 ✓, B) · P 35-39 vs CHI (+1.5 ✗, A) · G 31-21 vs TB (-4.5 ✓, A) · G 35-10 vs NE (-2.5 ✓, B) · G 19-9 @ MIA (-6.5 ✓, B)
 
 **Coaches e historia** *(nflverse, desde 1999, incluye playoffs; ATS con líneas de cierre)*
 
@@ -1170,7 +1170,7 @@ _backfield: comité (Breece Hall 53% de los toques) · top-2 de targets: 49% del
 | Récord (local / visita) | 3-9 (2-4 / 1-5) | 4-8 (2-4 / 2-4) |
 | ATS (de favorito / de no favorito) | 5-7 (1-2 / 4-5) | 4-8 (0-4 / 4-4) |
 | Altas/Bajas | 7-5 | 6-6 |
-| Margen prom. · cobertura prom. | -7.5 · -4.6 | -5.8 · -4.1 |
+| Margen prom. · cobertura prom. | -7.5 · -4.6 | -5.8 · -4.0 |
 | Rating SRS | -5.7 (28º) | -5.4 (27º) |
 | Puntos a favor / en contra | 20.1 (27º) / 27.6 (28º) | 20.3 (26º) / 26.2 (24º) |
 | Yds netas/intento de pase | 4.9 (32º) | 5.0 (31º) |
@@ -1214,7 +1214,7 @@ _backfield: comité (Breece Hall 53% de los toques) · top-2 de targets: 49% del
 | Jugadas/partido | 58.9 (26º) | 57.0 (32º) |
 
 **IND últimos 5:** P 30-34 vs NYG (+3.5 ✗, A) · P 3-26 @ HOU (+12.5 ✗, B) · G 24-22 vs MIA (-5.5 ✗, A) · P 23-27 vs DAL (+4.5 ✓, B) · P 7-42 @ JAX (+10.5 ✗, A)
-**PHI últimos 5:** P 38-39 @ ARI (-4.5 ✗, A) · G 39-38 @ DAL (+9.5 ✓, A) · G 19-16 vs PIT (+3.5 ✓, B) · P 11-19 vs NYG (+3 ✗, B) · P 10-27 @ WSH (+5.5 ✗, B)
+**PHI últimos 5:** P 38-39 @ ARI (-3.5 ✗, A) · G 39-38 @ DAL (+9.5 ✓, A) · G 19-16 vs PIT (+3.5 ✓, B) · P 11-19 vs NYG (+3 ✗, B) · P 10-27 @ WSH (+5.5 ✗, B)
 
 **Coaches e historia** *(nflverse, desde 1999, incluye playoffs; ATS con líneas de cierre)*
 
@@ -1532,7 +1532,7 @@ _backfield: comité (Jacory Croskey-Merritt 63% de los toques) · top-2 de targe
 | Récord (local / visita) | 3-9 (1-6 / 2-3) | 6-6 (2-3 / 4-3) |
 | ATS (de favorito / de no favorito) | 4-8 (1-3 / 3-5) | 5-7 (3-3 / 2-4) |
 | Altas/Bajas | 6-6 | 7-5 |
-| Margen prom. · cobertura prom. | -5.4 · -2.2 | -0.8 · -0.1 |
+| Margen prom. · cobertura prom. | -5.4 · -2.2 | -0.8 · -0.2 |
 | Rating SRS | -3.5 (25º) | -0.2 (17º) |
 | Puntos a favor / en contra | 20.3 (22º) / 25.8 (22º) | 25.8 (8º) / 26.6 (25º) |
 | Yds netas/intento de pase | 5.2 (27º) | 6.4 (16º) |
@@ -1575,8 +1575,8 @@ _backfield: comité (Jacory Croskey-Merritt 63% de los toques) · top-2 de targe
 | Capturas (defensiva) | 2.4/partido (14º) | 2.3/partido (18º) |
 | Jugadas/partido | 66.5 (2º) | 63.6 (10º) |
 
-**NO últimos 5:** P 20-33 vs GB (+6 ✗, A) · P 9-19 @ CIN (+8.5 ✗, B) · P 13-21 @ CHI (+12.5 ✓, B) · P 17-20 vs CAR (+1.5 ✗, B) · G 23-22 vs CLE (-4.5 ✗, A)
-**CAR últimos 5:** P 17-30 @ MIN (+7 ✗, A) · G 38-20 @ TB (+3.5 ✓, A) · G 35-33 vs BAL (-2.5 ✗, A) · G 20-17 @ NO (-1.5 ✓, B) · P 21-26 vs DEN (+3 ✗, A)
+**NO últimos 5:** P 20-33 vs GB (+6.5 ✗, A) · P 9-19 @ CIN (+8.5 ✗, B) · P 13-21 @ CHI (+12.5 ✓, B) · P 17-20 vs CAR (+1.5 ✗, B) · G 23-22 vs CLE (-4.5 ✗, A)
+**CAR últimos 5:** P 17-30 @ MIN (+6.5 ✗, A) · G 38-20 @ TB (+3.5 ✓, A) · G 35-33 vs BAL (-2.5 ✗, A) · G 20-17 @ NO (-1.5 ✓, B) · P 21-26 vs DEN (+3 ✗, A)
 
 **Coaches e historia** *(nflverse, desde 1999, incluye playoffs; ATS con líneas de cierre)*
 
@@ -1716,7 +1716,7 @@ _backfield: un solo hombre (Chuba Hubbard 85% de los toques) · top-2 de targets
 | Récord (local / visita) | 4-8 (2-5 / 2-3) | 4-8 (1-4 / 3-4) |
 | ATS (de favorito / de no favorito) | 5-7 (2-3 / 3-4) | 4-7-1 (1-4-1 / 3-3) |
 | Altas/Bajas | 7-5 | 9-3 |
-| Margen prom. · cobertura prom. | +0.3 · +1.0 | -4.6 · -5.0 |
+| Margen prom. · cobertura prom. | +0.3 · +1.1 | -4.6 · -5.0 |
 | Rating SRS | +0.0 (16º) | -4.1 (26º) |
 | Puntos a favor / en contra | 21.9 (20º) / 21.6 (14º) | 22.1 (18º) / 26.7 (26º) |
 | Yds netas/intento de pase | 5.1 (30º) | 6.6 (11º) |
@@ -1759,7 +1759,7 @@ _backfield: un solo hombre (Chuba Hubbard 85% de los toques) · top-2 de targets
 | Capturas (defensiva) | 1.4/partido (31º) | 2.3/partido (17º) |
 | Jugadas/partido | 64.8 (7º) | 59.8 (24º) |
 
-**TB últimos 5:** G 20-12 vs LAC (-6.5 ✓, B) · P 20-38 vs CAR (-3.5 ✗, A) · P 21-31 @ DET (+4.5 ✗, A) · P 24-27 @ CHI (+6.5 ✓, A) · G 16-0 vs ATL (-2.5 ✓, B)
+**TB últimos 5:** G 20-12 vs LAC (-6 ✓, B) · P 20-38 vs CAR (-3.5 ✗, A) · P 21-31 @ DET (+4.5 ✗, A) · P 24-27 @ CHI (+6.5 ✓, A) · G 16-0 vs ATL (-2.5 ✓, B)
 **BAL últimos 5:** P 23-26 @ HOU (+6.5 ✓, A) · P 33-35 @ CAR (+2.5 ✓, A) · P 20-23 vs LAC (-3.5 ✗, A) · P 10-33 vs JAX (+9.5 ✗, A) · P 10-36 @ BUF (+3 ✗, B)
 
 **Coaches e historia** *(nflverse, desde 1999, incluye playoffs; ATS con líneas de cierre)*
@@ -1937,7 +1937,7 @@ _backfield: comité (Derrick Henry 65% de los toques) · top-2 de targets: 38% d
 | Capturas (defensiva) | 1.3/partido (32º) | 2.1/partido (24º) |
 | Jugadas/partido | 60.2 (22º) | 58.7 (27º) |
 
-**LAC últimos 5:** P 12-20 @ TB (+6.5 ✗, B) · P 10-35 vs NE (+3 ✗, A) · P 24-27 vs NYJ (-3 ✗, A) · G 23-20 @ BAL (+3.5 ✓, A) · P 22-44 vs HOU (+5.5 ✗, A)
+**LAC últimos 5:** P 12-20 @ TB (+6 ✗, B) · P 10-35 vs NE (+3 ✗, A) · P 24-27 vs NYJ (-3 ✗, A) · G 23-20 @ BAL (+3.5 ✓, A) · P 22-44 vs HOU (+5.5 ✗, A)
 **LV últimos 5:** G 16-13 @ CLE (+6.5 ✓, B) · P 24-38 @ DEN (+11.5 ✗, A) · P 13-21 vs SEA (+6.5 ✗, B) · P 17-38 @ SF (+8.5 ✗, A) · G 38-33 @ NYJ (+1.5 ✓, A)
 
 **Coaches e historia** *(nflverse, desde 1999, incluye playoffs; ATS con líneas de cierre)*
@@ -2121,7 +2121,7 @@ _backfield: comité (Ashton Jeanty 60% de los toques) · top-2 de targets: 40% d
 | Jugadas/partido | 65.9 (3º) | 61.2 (18º) |
 
 **LAR últimos 5:** P 10-17 vs KC (+1.5 ✗, B) · G 26-13 vs GB (-2.5 ✓, B) · G 34-6 @ ARI (-8.5 ✓, A) · G 20-13 @ WSH (-4.5 ✓, B) · G 24-9 vs LAC (-6.5 ✓, B)
-**SF últimos 5:** G 33-23 @ NYG (-6.5 ✓, A) · G 20-17 vs SEA (+1.5 ✓, B) · G 35-10 vs MIN (-3.5 ✓, B) · G 46-40 @ DAL (-3.5 ✓, A) · G 38-17 vs LV (-8.5 ✓, A)
+**SF últimos 5:** G 33-23 @ NYG (-7 ✓, A) · G 20-17 vs SEA (+1.5 ✓, B) · G 35-10 vs MIN (-3.5 ✓, B) · G 46-40 @ DAL (-3.5 ✓, A) · G 38-17 vs LV (-8.5 ✓, A)
 
 **Coaches e historia** *(nflverse, desde 1999, incluye playoffs; ATS con líneas de cierre)*
 
@@ -2303,7 +2303,7 @@ _backfield: un solo hombre (Christian McCaffrey 73% de los toques) · top-2 de t
 | Capturas (defensiva) | 2.1/partido (23º) | 2.9/partido (8º) |
 | Jugadas/partido | 61.5 (15º) | 59.6 (25º) |
 
-**NYG últimos 5:** P 23-33 vs SF (+6.5 ✗, A) · G 34-30 @ IND (-3.5 ✓, A) · G 23-18 vs JAX (+6 ✓, B) · P 21-24 vs WSH (-1.5 ✗, A) · G 19-11 @ PHI (-3 ✓, B)
+**NYG últimos 5:** P 23-33 vs SF (+7 ✗, A) · G 34-30 @ IND (-3.5 ✓, A) · G 23-18 vs JAX (+6 ✓, B) · P 21-24 vs WSH (-1.5 ✗, A) · G 19-11 @ PHI (-3 ✓, B)
 **SEA últimos 5:** G 36-10 vs DAL (-6.5 ✓, B) · P 17-20 @ SF (-1.5 ✗, B) · G 21-13 @ LV (-6.5 ✓, B) · G 17-3 vs ARI (-9.5 ✓, B) · P 17-34 vs CHI (-3 ✗, A)
 
 **Coaches e historia** *(nflverse, desde 1999, incluye playoffs; ATS con líneas de cierre)*
@@ -2436,7 +2436,7 @@ _backfield: comité (Zach Charbonnet 65% de los toques) · top-2 de targets: 59%
 | Récord (local / visita) | 10-2 (5-1 / 5-1) | 7-5 (3-2 / 4-3) |
 | ATS (de favorito / de no favorito) | 8-3-1 (7-3-1 / 1-0) | 7-5 (3-3 / 4-2) |
 | Altas/Bajas | 6-6 | 4-8 |
-| Margen prom. · cobertura prom. | +8.8 · +3.2 | +0.4 · -0.2 |
+| Margen prom. · cobertura prom. | +8.8 · +3.3 | +0.4 · -0.2 |
 | Rating SRS | +6.8 (2º) | +1.7 (14º) |
 | Puntos a favor / en contra | 29.2 (3º) / 20.3 (8º) | 22.7 (17º) / 22.2 (15º) |
 | Yds netas/intento de pase | 7.1 (5º) | 7.0 (8º) |
@@ -2479,8 +2479,8 @@ _backfield: comité (Zach Charbonnet 65% de los toques) · top-2 de targets: 59%
 | Capturas (defensiva) | 2.7/partido (11º) | 2.9/partido (10º) |
 | Jugadas/partido | 64.0 (9º) | 58.6 (30º) |
 
-**BUF últimos 5:** P 24-26 @ NE (-9.5 ✗, A) · G 13-10 vs KC (-3 P, B) · G 26-9 vs MIA (-16.5 ✓, B) · G 31-12 @ NYJ (-8.5 ✓, B) · G 23-6 @ MIN (-3.5 ✓, B)
-**GB últimos 5:** G 33-20 @ NO (-6 ✓, A) · P 13-26 @ LAR (+2.5 ✗, B) · P 10-30 vs MIN (-2.5 ✗, B) · G 45-27 @ NE (+3.5 ✓, A) · G 27-19 vs CAR (-3.5 ✓, B)
+**BUF últimos 5:** P 24-26 @ NE (-8.5 ✗, A) · G 13-10 vs KC (-3 P, B) · G 26-9 vs MIA (-16.5 ✓, B) · G 31-12 @ NYJ (-8.5 ✓, B) · G 23-6 @ MIN (-3.5 ✓, B)
+**GB últimos 5:** G 33-20 @ NO (-6.5 ✓, A) · P 13-26 @ LAR (+2.5 ✗, B) · P 10-30 vs MIN (-2.5 ✗, B) · G 45-27 @ NE (+3.5 ✓, A) · G 27-19 vs CAR (-3.5 ✓, B)
 
 **Coaches e historia** *(nflverse, desde 1999, incluye playoffs; ATS con líneas de cierre)*
 
