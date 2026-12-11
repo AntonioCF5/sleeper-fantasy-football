@@ -1815,3 +1815,10 @@ without testing it.
 - Bubble teams vs locked-in teams handle a returning hamstring player differently: a team that must win this week needs Tee Higgins now, while a playoff-locked team would rather he sit one more week to avoid a re-injury that costs about 4 playoff weeks.
 - Players coming off a bye with a minor injury (Lamb, Javonte Williams): read the first post-bye Wednesday practice report; a limited tag means the injury is more serious than reported.
 - Bad-weather 'shootout' fades: two good offenses with defenses that look beatable on paper don't reliably shoot out in rain (Rams-Chiefs precedent); downgrade both QBs.
+
+## 2026-12-10 (FF Ep. 2032 + Sal week-14 RB tiers)
+
+- **Trailing doesn't force passing when the QB can't pass [Sal/FF].** NO trailed and still ran 41 times to 24 Rattler passes (4.8 Y/A). Before projecting "trailing script → more passing", check whether the QB is efficient enough for the coaches to throw. This sharpens our thin-backfield audit: script AND QB competence both decide pass rate.
+- **Near-identical props mean a committee [Sal].** When two backs' rush+rec props sit within ~10 yards (Hall ~65 / Allen ~58), the market prices a true split. Use the gap between props as a split signal before trusting the depth chart.
+- **Caption garbles hide team context.** Sal's "Demercado back to a couple of touches now that Walker is active" was about KC's backup (Emmett Johnson). Sleeper has Demercado as HOU's RB2. Always check a take's team against Sleeper before it reaches a ruling.
+- **League median [FF].** It adds a weekly win or loss vs the league's median score, cuts schedule luck, and keeps every manager's weekend live. It is a commissioner lever, not a lineup method; check rivals' median needs in tiebreak weeks.
