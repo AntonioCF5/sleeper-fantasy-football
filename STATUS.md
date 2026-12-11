@@ -399,6 +399,12 @@ tells the user to re-check news once before accepting.
 
 ## Pending / next actions
 
+### 2026-12-10 (boletín del jueves, semana 14)
+
+- [ ] 🔴 **Gallamijos Lg sigue con un cero:** casilla DB vacía. Will Lee III soltando LAR DEF, Demercado soltando a Ray Davis, Marks al FLEX por Egbuka, NYJ por PIT. Nada de esto se ha hecho.
+- [ ] 🔴 **Cambian dos decisiones por uso:** en Dynasty Mexica se queda Justice Hill (se cancela E. Johnson) y en Gallamijos Dyn se queda Downs (se cancela Bryant). Siguen sin hacerse Lawrence por Milton (MEXICA), Stroud por Mahomes (LoR), y los claims de J. Love (MEXICA), LV DEF (Gallamijos Dyn) y Santos (TRC).
+- [ ] 🟠 **Viernes:** si Judkins queda OUT, en TRC entra Sampson por Chase Brown. En LoR, Tuten entra por Omar Cooper solo si no es DNP ni Doubtful. La decisión de Mason quedó muerta: el TNF arrancó con él en la banca.
+
 ### 2026-12-09 (boletín del miércoles, semana 14; recupera 12/3-12/8)
 
 - [ ] 🔴 **PM 12/9 — Montgomery a IR de temporada → Marks es el RB1 de HOU.** Gallamijos Lg: Marks al FLEX por Egbuka, claim Demercado soltando a Ray Davis, y la casilla DB está VACÍA (se soltó a Antonio Johnson por NYJ): Will Lee III soltando LAR DEF; NYJ por PIT. TRC: Mason por Estime antes del TNF. Ya hechos: los dos IR y NYJ.
