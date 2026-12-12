@@ -399,6 +399,13 @@ tells the user to re-check news once before accepting.
 
 ## Pending / next actions
 
+### 2026-12-11 (boletín del viernes, semana 14)
+
+- [ ] 🔴 **Gallamijos Lg, tercer boletín con un cero:** Will Lee III soltando LAR DEF, Demercado soltando a Ray Davis, Marks al FLEX por Egbuka, NYJ por PIT. Nada hecho.
+- [ ] 🔴 **Dynasty Mexica:** el user metió a Jaylen Wright (2.9) en el RB2. Regresar a Justice Hill.
+- [ ] 🔴 **LoR:** Harvey se queda y Tuten no entra (Q, juega el lunes, sin respaldo). Stroud por Mahomes sigue pendiente. Donaldson a IR.
+- [ ] 🟠 **Gallamijos Dyn:** Donaldson y Vidal a IR, luego LV DEF $0 (ya no hace falta soltar MIA). **MEXICA:** Lawrence por Milton y J. Love soltando ARI DEF. **TRC:** Santos por McManus; la alineación ya está bien (Sampson adentro).
+
 ### 2026-12-10 (boletín del jueves, semana 14)
 
 - [ ] 🔴 **Gallamijos Lg sigue con un cero:** casilla DB vacía. Will Lee III soltando LAR DEF, Demercado soltando a Ray Davis, Marks al FLEX por Egbuka, NYJ por PIT. Nada de esto se ha hecho.
