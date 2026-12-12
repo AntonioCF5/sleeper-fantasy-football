@@ -1822,3 +1822,10 @@ without testing it.
 - **Near-identical props mean a committee [Sal].** When two backs' rush+rec props sit within ~10 yards (Hall ~65 / Allen ~58), the market prices a true split. Use the gap between props as a split signal before trusting the depth chart.
 - **Caption garbles hide team context.** Sal's "Demercado back to a couple of touches now that Walker is active" was about KC's backup (Emmett Johnson). Sleeper has Demercado as HOU's RB2. Always check a take's team against Sleeper before it reaches a ruling.
 - **League median [FF].** It adds a weekly win or loss vs the league's median score, cuts schedule luck, and keeps every manager's weekend live. It is a commissioner lever, not a lineup method; check rivals' median needs in tiebreak weeks.
+
+### 2026-12-11 (FF Ep. 2033 + shorts)
+- **Adjusted fantasy points allowed, all four positions at once.** Opponent output minus that player's own average, per position. A defense ranked #1 vs QB, RB, WR and TE this late in the season (SEA: -7/-6.2/-8/-4.5) justifies benching normally startable players, not just downgrading them.
+- **RB work share = (rushes + targets) / team total over the last month.** A workload-quality filter that beats carry share alone (37% puts a back among the top ~7).
+- **Pre/post-bye efficiency splits** (yards per touch) catch a role or line collapse that season averages hide (Warren: 6.9 in weeks 1-8, 3.1 in weeks 10-13).
+- **Not all "limited" tags are equal:** check whether practice reports put the player in drills (Parker Washington) or on the side with trainers (Skattebo). Our filter adds: a limited-all-week tag on a MONDAY-night player costs the lineup its fallback, so price inactive risk against the bench, not just the projection.
+- **A coordinator firing is a one-week morale bump in an easy matchup, not a scheme upgrade** (consistent with our coaching-layer standard: interim continuity hires rarely change usage).
