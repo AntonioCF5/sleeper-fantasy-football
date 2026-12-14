@@ -272,7 +272,8 @@
         "side": "TB",
         "line": 2.5,
         "conf": 1,
-        "why": "🚩 SRS -5.2 / FPI -6.4 vs market (both make TB the winner); TB +0.5 TO/g weighted (6th) vs BAL -1.1 (31st); TB 2-6 in one-score games; Lamar on IR, Brissett starts, BAL lost 7 straight. Against: BAL off bye, at home, Godwin DNP"
+        "why": "🚩 SRS -5.2 / FPI -6.4 vs market (both make TB the winner); TB +0.5 TO/g weighted (6th) vs BAL -1.1 (31st); TB 2-6 in one-score games; Lamar on IR, Brissett starts, BAL lost 7 straight. Against: BAL off bye, at home, Godwin DNP",
+        "result": "W"
       },
       {
         "game": "KC@CIN",
@@ -280,7 +281,8 @@
         "side": "under",
         "line": 46.5,
         "conf": 1,
-        "why": "KC 2nd in weighted points allowed (14.3); Burrow limited with ankle + new rib injury after 18 hits/5 sacks; rain 69% + 48 km/h gusts, 4th straight wet CIN game; early sharp action on the Under"
+        "why": "KC 2nd in weighted points allowed (14.3); Burrow limited with ankle + new rib injury after 18 hits/5 sacks; rain 69% + 48 km/h gusts, 4th straight wet CIN game; early sharp action on the Under",
+        "result": "L"
       }
     ]
   }

@@ -361,6 +361,11 @@ tells the user to re-check news once before accepting.
   **Resultado semana 13:** 3-1 (PIT, TB y Bajas DET/ATL ganaron; Bajas
   WSH/TEN perdió con 47). Temporada 11-17. Hay `recap-prep.md` y
   `recap.json`; el `recap.md` hablado no se escribió (no se pidió).
+  **Recap semana 14 (lun 14 dic):** `week14/recap.md`, en formato ágil: 3
+  takeaways numerados por partido (cada conductor dice uno). Picks 1-1 (TB +2.5 ✅,
+  Bajas KC/CIN ❌ 50 pts), temporada 12-18. Survivor CHI sobrevivió (29-23).
+  PIT@JAX (MNF) pendiente: volver a correr `podcast_recap.py 14` y agregar su
+  bloque. Sin sección de waivers hablada; las tablas de waivers sí están en recap-prep.
   **Previa semana 14 (mié 9 dic):** `week14/rundown.md`, 15 partidos (TNF
   MIN@NE, MNF PIT@JAX; descansan ARI y DAL).
   - Picks: ★ TB +2.5 en BAL (🚩 los dos modelos ven ganador a TB) y
