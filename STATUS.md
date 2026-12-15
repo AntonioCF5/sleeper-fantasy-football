@@ -405,6 +405,12 @@ tells the user to re-check news once before accepting.
 
 ## Pending / next actions
 
+### 2026-12-14 (boletín del lunes, fin de temporada regular)
+
+- [ ] 🔴 **TRC, semana 15 = gana y entras** (9-5, 4º de 4; JavierMilan gana el desempate por puntos si pierdes): Burrow por Goff, Mason por Sampson, BUF por PHI; claims McLaughlin $0 (soltar McManus) y WAS DEF $1 (soltar PHI).
+- [ ] 🟠 **LoR, ronda 1 (sembrado 3):** Mahomes se queda (se cancela Stroud). El miércoles: Tuten/Javonte Williams vs Harvey/O.Cooper según snaps de MNF y prácticas. Donaldson a IR.
+- [ ] 🟠 **Gallamijos Lg, ronda 1:** Swift por Marks solo si practica para el viernes; NYJ DEF. **MEXICA (#1, bye, posible premio de 1er lugar) y DMX (#2, bye):** confirmar sembrados el martes tras MNF. Gallamijos Dyn eliminado.
+
 ### 2026-12-11 (boletín del viernes, semana 14)
 
 - [ ] 🔴 **Gallamijos Lg, tercer boletín con un cero:** Will Lee III soltando LAR DEF, Demercado soltando a Ray Davis, Marks al FLEX por Egbuka, NYJ por PIT. Nada hecho.

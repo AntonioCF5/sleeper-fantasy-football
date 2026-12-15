@@ -1829,3 +1829,7 @@ without testing it.
 - **Pre/post-bye efficiency splits** (yards per touch) catch a role or line collapse that season averages hide (Warren: 6.9 in weeks 1-8, 3.1 in weeks 10-13).
 - **Not all "limited" tags are equal:** check whether practice reports put the player in drills (Parker Washington) or on the side with trainers (Skattebo). Our filter adds: a limited-all-week tag on a MONDAY-night player costs the lineup its fallback, so price inactive risk against the bench, not just the projection.
 - **A coordinator firing is a one-week morale bump in an easy matchup, not a scheme upgrade** (consistent with our coaching-layer standard: interim continuity hires rarely change usage).
+- **Workhorse RB wins-vs-losses PPG at equal snap share** (FF, 2026-12-14): Chuba 27.9 PPG in wins vs 14.6 in losses at 82%/81% snaps. In playoff weeks the opponent's strength (win probability) predicts TD opportunity better than snap share does.
+- **Read pre-injury share, not the final timeshare** (FF, 2026-12-14): when a back leaves mid-game (Vaki), the box score understates his role. Use his snap/touch share before he exited.
+- **Rookie-QB ceiling haircut for elite TEs** (FF, 2026-12-14): rookie quarterbacks don't support TD counting stats (Bowers with Mendoza). Floor holds, but the ceiling is lower in the weeks 15-17 ceiling phase.
+- **Never start a back fresh off IR who hasn't played in the current offense** over any back with a defined role (Pacheco, FF 2026-12-14).
