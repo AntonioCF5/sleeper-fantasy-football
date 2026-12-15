@@ -15,6 +15,7 @@ blancas; cropdetect pelón solo ve bordes negros).
 Uso: python3 scripts/destape_montaje.py <heygen.mp4> <salida.mp4>
          [--subtitulo "Edición post-draft · La Gallamijos"]
          [--escaleta cues.json] [--vertical] [--ticker "texto de la cinta"]
+         [--outro-puente A-B]  (outro = himno[A:B] encadenado al final del track)
          [--pie "LA DINASTÍA"]
 
 --vertical (2026-10-13, video de Seedance/Higgsfield ya en 9:16): Miroslava a
@@ -206,6 +207,11 @@ def main():
         i = argv.index("--ticker")
         ticker = argv[i + 1]
         del argv[i:i + 2]
+    puente = None  # --outro-puente A-B: el outro toca himno[A:B] y luego el final del track
+    if "--outro-puente" in argv:
+        i = argv.index("--outro-puente")
+        puente = tuple(float(x) for x in argv[i + 1].split("-"))
+        del argv[i:i + 2]
     if "--subtitulo" in argv:
         i = argv.index("--subtitulo")
         sub = argv[i + 1]
@@ -250,6 +256,15 @@ def main():
             audio_outro = ["-ss", f"{max(0, h_dur - d_out):.2f}", "-i", str(HIMNO)]
             fa_outro = (f";[1:a]atrim=0:{d_out},asetpts=PTS-STARTPTS,volume=0.9,"
                         f"afade=t=out:st={d_out - 0.6}:d=0.6[a]")
+            if puente:  # puente del himno ("¿Quiénes somos?… ¡Trust!") + el final, encadenados
+                a, b_ = puente
+                xf = 0.8
+                d_out = round((b_ - a) + 10 - xf, 2)
+                audio_outro = ["-i", str(HIMNO)]
+                fa_outro = (f";[1:a]atrim={a}:{b_},asetpts=PTS-STARTPTS,afade=t=in:d=0.3[p1];"
+                            f"[1:a]atrim={h_dur - 10:.2f}:{h_dur:.2f},asetpts=PTS-STARTPTS[p2];"
+                            f"[p1][p2]acrossfade=d={xf},volume=0.65,"
+                            f"afade=t=out:st={d_out - 0.6}:d=0.6[a]")
         else:
             mudo = ["-f", "lavfi", "-t", str(d_in), "-i", "anullsrc=r=48000:cl=stereo"]
             audio_intro, fa_intro = mudo, ""

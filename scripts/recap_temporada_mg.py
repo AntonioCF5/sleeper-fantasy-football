@@ -30,12 +30,16 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 ROOT = Path(__file__).resolve().parent.parent
 BRAND = ROOT / "data" / "intel" / "brand"
 W, H, FPS = 1080, 1920, 30
-NAVY, NAVY2, ROJO, BLANCO = (10, 20, 40), (19, 36, 72), (213, 10, 10), (255, 255, 255)
+NAVY, NAVY2, ROJO, BLANCO = (10, 20, 40), (19, 36, 72), (222, 62, 72), (255, 255, 255)
+# ROJO suavizado (user 2026-12-15: el rojo puro sobre navy se veía chillón). Barras y
+# veredictos ya no van en bloque rojo: degradado azul cielo y tarjeta con filo dorado.
+CIELO1, CIELO2 = (64, 112, 196), (126, 182, 246)
 GRIS, VERDE, ORO, NOCHE = (175, 187, 208), (34, 170, 90), (240, 190, 50), (6, 9, 20)
 FB = "/System/Library/Fonts/Supplemental/Arial Black.ttf"
 FR = "/System/Library/Fonts/Supplemental/Arial Bold.ttf"
 GAP = 0.35          # silencio entre tomas (la escena visual lo absorbe)
-CAIDOS_DUR = 15.6   # bloque de cañonazos, sin voz
+XF = 0.4            # disolvencia entre escenas (antes: barrido rojo)
+CAIDOS_DUR = 18.1   # bloque de cañonazos, sin voz (CAIDO_FIN + sello final)
 ASSETS = None
 
 
@@ -127,6 +131,19 @@ def sello(txt, color, tam=78):
     d = ImageDraw.Draw(im)
     d.rounded_rectangle((6, 6, im.width - 7, im.height - 7), 18, outline=color + (255,), width=10)
     d.text((40, 26), txt, font=f, fill=color + (255,))
+    return im
+
+
+@lru_cache(maxsize=None)
+def sello_lleno(txt, tam=62):
+    """Sello con fondo oscuro: se lee encima de una foto (los caídos)."""
+    f = fuente(FB, tam)
+    tw = int(f.getlength(txt))
+    im = Image.new("RGBA", (tw + 80, tam + 70), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle((6, 6, im.width - 7, im.height - 7), 18, fill=(12, 16, 32, 230),
+                        outline=ROJO + (255,), width=8)
+    d.text((40, 26), txt, font=f, fill=(255, 120, 120, 255))
     return im
 
 
@@ -311,18 +328,20 @@ def titulo_seccion(base, t, t0, kicker, nombre, color=ROJO, t_nombre=None):
 
 # ---------------------------------------------------------------- los caídos
 CAIDOS = [  # 9º → 18º (récord y causa verificados contra la API, 2026-12-15)
-    (11, "EL GENERAL", "8-6", "Perdió la que lo metía: 114.9 a 150.3"),
-    (3, "MY SON CHARLY", "8-6", "Afuera por puntos: le faltaron 212.6"),
-    (9, "SCORPIONS 2.0", "7-7", "3º en puntos. Lo mató el sobrino"),
-    (7, "SCARY TERRY", "7-7", "Ni frío ni caliente: tibio, 7-7"),
-    (2, "PULPO POWER", "6-8", "Proyectado 7º. Terminó 13º"),
-    (10, "TAQUITO CON CATSUP", "5-9", "Cerró con 3 titulares en bye"),
-    (14, "TDMANIACS", "5-9", "4 derrotas seguidas para despedirse"),
-    (17, "NENES CONSENTIDOS", "3-11", "Despertó del coma en la jornada 7. Recayó"),
-    (18, "JRO91", "3-11", "Josh Allen, 312.5 puntos. Y aun así"),
-    (15, "RYOMEN SUKUNA", "1-13", "No gana desde la jornada 3"),
+    # el apodo-sello: 6 los dictó el user (2026-12-15; "salado" es de Dave), 4 de canon/causa
+    (11, "EL GENERAL", "8-6", "Perdió la que lo metía: 114.9 a 150.3", "PULERIFLES"),
+    (3, "MY SON CHARLY", "8-6", "Afuera por puntos: le faltaron 212.6", "TRAGADAGAS"),
+    (9, "SCORPIONS 2.0", "7-7", "3º en puntos. Lo mató el sobrino", "SE LA COME"),
+    (7, "SCARY TERRY", "7-7", "Ni frío ni caliente: tibio, 7-7", "TRAGASABLES"),
+    (2, "PULPO POWER", "6-8", "Proyectado 7º. Terminó 13º", "MECO"),
+    (10, "TAQUITO CON CATSUP", "5-9", "Cerró con 3 titulares en bye", "PENDEJO"),
+    (14, "TDMANIACS", "5-9", "4 derrotas seguidas para despedirse", "TRAIDOR"),
+    (17, "NENES CONSENTIDOS", "3-11", "Despertó del coma en la jornada 7. Recayó", "COMATOSO"),
+    (18, "JRO91", "3-11", "Josh Allen, 312.5 puntos. Y aun así", "MANCO"),
+    (15, "RYOMEN SUKUNA", "1-13", "No gana desde la jornada 3", "SALADO"),
 ]
-CAIDO_T0, CAIDO_PASO = 1.1, 1.25
+CAIDO_T0, CAIDO_PASO = 1.1, 1.5   # 1.5 s por caído: da tiempo de leer el sello
+CAIDO_FIN = CAIDO_T0 + 10 * CAIDO_PASO  # 16.1
 
 
 def tiempos_canon():
@@ -337,9 +356,9 @@ def halo():
 
 
 def escena_caidos(b, t):
-    texto(b, t, 0.2, "UN MOMENTO DE SILENCIO", FB, 44, GRIS, 540, 420, "fade", dur=0.6, hasta=13.6)
-    texto(b, t, 0.5, "POR LOS CAÍDOS", FB, 70, BLANCO, 540, 500, "fade", dur=0.6, hasta=13.6)
-    for i, (rid, nombre, rec, causa) in enumerate(CAIDOS):
+    texto(b, t, 0.2, "UN MOMENTO DE SILENCIO", FB, 44, GRIS, 540, 420, "fade", dur=0.6, hasta=CAIDO_FIN)
+    texto(b, t, 0.5, "POR LOS CAÍDOS", FB, 70, BLANCO, 540, 500, "fade", dur=0.6, hasta=CAIDO_FIN)
+    for i, (rid, nombre, rec, causa, apodo) in enumerate(CAIDOS):
         t0 = CAIDO_T0 + i * CAIDO_PASO
         t1 = t0 + CAIDO_PASO
         if not (t0 <= t < t1):
@@ -354,11 +373,32 @@ def escena_caidos(b, t):
         pegar(b, sprite_texto(nombre, FB, 70, BLANCO, maxw=960), 540, 1110, a)
         pegar(b, sprite_texto(rec, FB, 58, ORO), 540, 1200, a)
         pegar(b, sprite_texto(causa, FR, 40, GRIS, maxw=980), 540, 1290, a)
-    texto(b, t, 13.75, "QUE LA SUERTE ESTÉ…", FB, 62, BLANCO, 540, 860, "fade", dur=0.4)
-    estampar(b, t, 14.25, "YA NO.", ROJO, 540, 1010, rot=-8, tam=96)
+        if t - t0 >= 0.35:  # el sello de carrilla, encima del avatar
+            q = clamp((t - t0 - 0.35) / 0.3)
+            pegar(b, sello_lleno(apodo), 560, 930, min(a, clamp(q * 2)), 2.2 - 1.2 * ease(q), -11)
+    texto(b, t, CAIDO_FIN + 0.15, "QUE LA SUERTE ESTÉ…", FB, 62, BLANCO, 540, 860, "fade", dur=0.4)
+    estampar(b, t, CAIDO_FIN + 0.65, "YA NO.", ROJO, 540, 1010, rot=-8, tam=96)
 
 
 # ---------------------------------------------------------------- recap
+def escena_puente(b, t):
+    """Toma 2a: Miroslava presenta lo que sigue después del silencio."""
+    texto(b, t, 0.0, "Bueno, ya, ya…", FB, 64, BLANCO, 540, 760, "fade", dur=0.4, hasta=3.0)
+    texto(b, t, 1.4, "sécate las lágrimas", FR, 46, GRIS, 540, 860, "sube", hasta=3.0)
+    texto(b, t, 3.2, "AHORA SÍ", FB, 46, GRIS, 540, 420, "der")
+    texto(b, t, 4.49, "EL RECAP DE LA TEMPORADA", FB, 78, BLANCO, 540, 520, "pop", maxw=1000)
+    for i, (ti, txt, col) in enumerate([(6.49, "QUIÉN REINÓ", BLANCO),
+                                        (7.62, "QUIÉN CARGÓ LA LIGA", BLANCO),
+                                        (8.96, "QUIÉN NOS SORPRENDIÓ", BLANCO),
+                                        (10.58, "Y CÓMO TERMINÓ LA GUERRA", ORO)]):
+        if t < ti:
+            continue
+        y = 760 + i * 190
+        pegar(b, tarjeta(860, 150, NAVY2, borde=ORO if col == ORO else GRIS), 540, y, clamp((t - ti) / 0.3))
+        texto(b, t, ti, txt, FB, 52, col, 540, y, "izq", maxw=800)
+    foto_miroslava(b, t, 0.4, 99, "redaccion", 30, 50, cx=900, cy=1610, rot=-6)
+
+
 def escena_rey(b, t):
     titulo_seccion(b, t, 0.0, "TEMPORADA REGULAR 2026", "EL REY DE LA TEMPORADA", BLANCO)
     texto(b, t, 1.5, "MATASANOS FC", FB, 118, ROJO, 540, 680, "der")
@@ -376,6 +416,20 @@ def escena_rey(b, t):
     foto_miroslava(b, t, 0.6, 99, "podio", 22, 50, cx=880, cy=1430, rot=7)
 
 
+@lru_cache(maxsize=None)
+def barra_png(largo, alto=56):
+    """Barra redondeada con degradado azul cielo (sustituye al bloque rojo)."""
+    grad = Image.new("RGBA", (largo, alto))
+    d = ImageDraw.Draw(grad)
+    for x in range(largo):
+        k = x / max(1, largo - 1)
+        d.line((x, 0, x, alto), fill=tuple(int(CIELO1[i] + (CIELO2[i] - CIELO1[i]) * k) for i in range(3)) + (255,))
+    m = Image.new("L", (largo, alto), 0)
+    ImageDraw.Draw(m).rounded_rectangle((0, 0, largo - 1, alto - 1), alto // 2, fill=255)
+    grad.putalpha(m)
+    return grad
+
+
 def barra(b, t, t0, fila, pid, nombre, pts, dueno, maxpts=360.0):
     if t < t0:
         return
@@ -383,10 +437,10 @@ def barra(b, t, t0, fila, pid, nombre, pts, dueno, maxpts=360.0):
     p = clamp((t - t0) / 0.35)
     pegar(b, headshot(pid), 130, y, clamp(p * 2), back(p))
     pegar(b, sprite_texto(nombre, FB, 46, BLANCO, maxw=760), 230 + 380, y - 58, clamp(p * 2))
-    largo = int(700 * (pts / maxpts) * ease((t - t0) / 1.2))
-    if largo > 4:
-        b.alpha_composite(Image.new("RGBA", (largo, 56), ROJO + (255,)), (230, y - 20))
-    contador(b, t, t0, t0 + 1.2, 0, pts, lambda v: f"{v:.1f}", 230 + 700 - 70, y + 8, 46)
+    largo = int(560 * (pts / maxpts) * ease((t - t0) / 1.2))
+    if largo > 30:
+        b.alpha_composite(barra_png(largo), (230, y - 20))
+    contador(b, t, t0, t0 + 1.2, 0, pts, lambda v: f"{v:.1f}", 230 + 560 + 95, y + 8, 46)
     texto(b, t, t0 + 0.6, dueno, FR, 34, GRIS, 230 + 380, y + 66, "sube")
 
 
@@ -457,17 +511,19 @@ def escena_alacran(b, t):
 
 
 def escena_cano(b, t):
+    # tiempos de la toma 2g3 ("Y el Licenciado…"): 2.72 iba 5-6 · 5.03 un pie · 7.37 cerró con 3 · 10.71 Alacrán
     titulo_seccion(b, t, 0.0, "EL CIERRE MILAGROSO", "PEPESILVIA: RESURRECTION")
-    tiempos = tiempos_seq([(11, 0.96, 0.13), (3, 4.43, 0.3)])
+    texto(b, t, 1.13, "EL LICENCIADO", FB, 40, ORO, 540, 620, "sube")
+    tiempos = tiempos_seq([(11, 2.72, 0.13), (3, 7.37, 0.3)])
     escena_record(b, t, "LWWWLLWLLWLWWW", tiempos, lambda v: v > 11)
-    texto(b, t, 2.53, "un pie en la consolación…", FR, 44, GRIS, 540, 1380, "sube", hasta=4.3)
-    texto(b, t, 5.2, "3 SEGUIDAS · ENTRÓ 8º", FB, 54, VERDE, 540, 1380, "pop")
-    if t >= 7.54:
-        pegar(b, tarjeta(640, 210, NAVY2, borde=ORO), 400, 1580, clamp((t - 7.54) / 0.3))
-        texto(b, t, 7.54, "JORNADA 14", FB, 34, GRIS, 400, 1515, "sube")
-        texto(b, t, 7.64, "CANO 152.0", FB, 52, VERDE, 400, 1575, "pop", maxw=600)
-        texto(b, t, 7.84, "ALACRÁN 140.2", FB, 40, ROJO, 400, 1640, "pop", maxw=600)
-    confeti(b, t, 5.2, n=50, seed=9)
+    texto(b, t, 5.03, "un pie en la consolación…", FR, 44, GRIS, 540, 1380, "sube", hasta=7.25)
+    texto(b, t, 8.1, "3 SEGUIDAS · ENTRÓ 8º", FB, 54, VERDE, 540, 1380, "pop")
+    if t >= 10.71:
+        pegar(b, tarjeta(640, 210, NAVY2, borde=ORO), 400, 1580, clamp((t - 10.71) / 0.3))
+        texto(b, t, 10.71, "JORNADA 14", FB, 34, GRIS, 400, 1515, "sube")
+        texto(b, t, 10.81, "CANO 152.0", FB, 52, VERDE, 400, 1575, "pop", maxw=600)
+        texto(b, t, 11.01, "ALACRÁN 140.2", FB, 40, ROJO, 400, 1640, "pop", maxw=600)
+    confeti(b, t, 8.1, n=50, seed=9)
     foto_miroslava(b, t, 0.3, 99, "palpitote-tarot", 30, 50, cx=900, cy=1560, rot=6)
 
 
@@ -513,21 +569,29 @@ LLAVES = [(8, 6, "#1", "#8"), (16, 5, "#2", "#7"), (12, 4, "#3", "#6"), (13, 1, 
 
 
 def escena_apertura(b, t):
-    titulo_seccion(b, t, 0.0, "RONDA 1 · SEMANA 15", "CUARTOS DE FINAL", BLANCO)
+    # toma 3a3: 0.86 ¡El Palpitote del Escote! · 3.07 ronda uno · 5.18 alineación perfecta · 8.26 aprenden
+    if t < 3.0:
+        texto(b, t, 0.0, "Y AHORA…", FB, 52, GRIS, 540, 700, "fade", dur=0.4, hasta=2.9)
+        texto(b, t, 0.86, "EL PALPITOTE", FB, 108, ORO, 540, 860, "pop", hasta=2.9)
+        texto(b, t, 1.25, "DEL ESCOTE", FB, 108, ORO, 540, 990, "pop", hasta=2.9)
+        foto_miroslava(b, t, 1.0, 2.9, "palpitote", 30, 50, cx=540, cy=1380, rot=-4)
+        return
+    tt = t - 2.47  # el tablero de llaves arranca con "Ronda uno" (3.07 - 0.6)
+    titulo_seccion(b, t, 3.0, "EL PALPITOTE · RONDA 1 · SEMANA 15", "CUARTOS DE FINAL", BLANCO)
     for i, (a, c, sa, sc) in enumerate(LLAVES):
         ti = 0.6 + i * 0.3
-        if t < ti:
+        if tt < ti:
             continue
         y = 720 + i * 200
-        p = clamp((t - ti) / 0.35)
+        p = clamp((tt - ti) / 0.35)
         pegar(b, tarjeta(900, 170, NAVY2, borde=GRIS), 540, y, p)
         pegar(b, avatar(a, 120, BLANCO, 5), 240, y, p, back(p))
         pegar(b, avatar(c, 120, BLANCO, 5), 840, y, p, back(p))
         pegar(b, sprite_texto(sa, FB, 40, GRIS), 360, y, p)
         pegar(b, sprite_texto(sc, FB, 40, GRIS), 720, y, p)
         pegar(b, sprite_texto("VS", FB, 56, ROJO), 540, y, p)
-    texto(b, t, 2.22, "SU ALINEACIÓN PERFECTA", FB, 56, ORO, 540, 1560, "pop")
-    texto(b, t, 4.91, "a ver si así aprenden", FR, 40, GRIS, 540, 1640, "sube")
+    texto(b, t, 5.18, "SU ALINEACIÓN PERFECTA", FB, 56, ORO, 540, 1560, "pop")
+    texto(b, t, 8.26, "a ver si así aprenden", FR, 40, GRIS, 540, 1640, "sube")
 
 
 def lado(b, t, cx, rid, apodo, equipo, sembrado, t0, gana_t, gana):
@@ -558,8 +622,8 @@ def veredicto(b, t, t0, quien, prob):
         return
     p = clamp((t - t0) / 0.3)
     ancho = int(1000 * ease(p))
-    if ancho > 10:
-        b.alpha_composite(Image.new("RGBA", (ancho, 110), ROJO + (255,)), (540 - ancho // 2, 1340))
+    if ancho > 60:
+        pegar(b, tarjeta(ancho, 110, NAVY2, radio=55, borde=ORO, alfa=250), 540, 1395)
     texto(b, t, t0 + 0.15, f"VEREDICTO: {quien}", FB, 62, BLANCO, 540, 1395, "pop", maxw=960)
     texto(b, t, t0 + 0.5, prob, FR, 34, GRIS, 540, 1490, "sube", maxw=980)
 
@@ -648,11 +712,11 @@ def escena_rorro(b, t):
 
 # ---------------------------------------------------------------- línea de tiempo
 TOMAS = [  # (escena, toma de voz)
-    ("rey", "2b"), ("mvp", "2c"), ("sorpresa", "2d"), ("zenitsu", "2e"),
-    ("alacran", "2f"), ("cano", "2g"), ("guerra", "2h"),
-    ("apertura", "3a"), ("doctor", "3b2"), ("frijol", "3c2"), ("george", "3d2"), ("rorro", "3e2"),
+    ("puente", "2a"), ("rey", "2b"), ("mvp", "2c"), ("sorpresa", "2d"), ("zenitsu", "2e"),
+    ("alacran", "2f"), ("cano", "2g3"), ("guerra", "2h"),
+    ("apertura", "3a3"), ("doctor", "3b2"), ("frijol", "3c2"), ("george", "3d2"), ("rorro", "3e2"),
 ]
-FUNC = {"caidos": escena_caidos, "rey": escena_rey, "mvp": escena_mvp, "sorpresa": escena_sorpresa,
+FUNC = {"caidos": escena_caidos, "puente": escena_puente, "rey": escena_rey, "mvp": escena_mvp, "sorpresa": escena_sorpresa,
         "zenitsu": escena_zenitsu, "alacran": escena_alacran, "cano": escena_cano,
         "guerra": escena_guerra, "apertura": escena_apertura, "doctor": escena_doctor,
         "frijol": escena_frijol, "george": escena_george, "rorro": escena_rorro}
@@ -673,24 +737,29 @@ def linea_de_tiempo(voz):
     return escenas
 
 
+def escena_en(escenas, i, t):
+    """Cuadro RGBA de la escena i al tiempo absoluto t (recortado a su rango)."""
+    nombre, t0, t1 = escenas[i]
+    tl = min(max(t - t0, 0.0), t1 - t0 - 1e-3)
+    b = cielo(t) if nombre in ("caidos",) else fondo(t)
+    FUNC[nombre](b, tl)
+    if nombre == "caidos" and tl < 0.5:  # entra desde negro
+        b.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, int(255 * (1 - tl / 0.5)))))
+    return b
+
+
 def cuadro(escenas, t):
-    for nombre, t0, t1 in escenas:
+    """Disolvencia suave entre escenas (user 2026-12-15: el barrido rojo se veía feo)."""
+    for i, (nombre, t0, t1) in enumerate(escenas):
         if t0 <= t < t1:
             break
     else:
-        nombre, t0, t1 = escenas[-1]
-    tl = t - t0
-    b = cielo(t) if nombre == "caidos" else fondo(t)
-    FUNC[nombre](b, tl)
-    d = ImageDraw.Draw(b)
-    if nombre == "caidos":
-        if tl < 0.5:  # entra desde negro
-            b.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, int(255 * (1 - tl / 0.5)))))
-    elif tl < 0.25:
-        d.rectangle((int(W * tl / 0.25), 330, W, 1750), fill=ROJO + (255,))
-    if t1 - t < 0.25 and nombre != escenas[-1][0]:
-        k = (0.25 - (t1 - t)) / 0.25
-        d.rectangle((0, 330, int(W * k), 1750), fill=ROJO + (255,))
+        i = len(escenas) - 1
+        nombre, t0, t1 = escenas[i]
+    b = escena_en(escenas, i, t)
+    if i > 0 and t - t0 < XF:
+        prev = escena_en(escenas, i - 1, t)
+        b = Image.blend(prev, b, ease((t - t0) / XF))
     return b.convert("RGB")
 
 
