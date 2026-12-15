@@ -142,3 +142,55 @@
 - **Mariscales:** Milton puede perder el puesto en Filadelfia. DeVito juega con las costillas lastimadas. Willis no está decidido en Miami. Shough no juega en Nueva Orleans, así que sigue Rattler.
 - **Washington:** sin Dyami Brown ni Antonio Williams.
 - **Godwin (Tampa):** se espera que juegue contra Nueva Orleans.
+
+## Waivers por posición
+
+*Para la semana 15. Cada nombre lleva su uso de la semana 14 con el de la temporada entre paréntesis, y el % de ligas de Sleeper donde ya está tomado. FAAB = % del presupuesto. Los waivers se procesan el martes en la noche.*
+
+**Corredores**
+1. **Raheim Sanders (Cleveland, 21%):** 24 acarreos, 107 yardas y 2 touchdowns. Tuvo el 60% del backfield (antes 18%) en el 51% de los snaps (antes 29%), sin targets. Judkins sigue en el protocolo, y si regresa, Monken dice que reparte entre Judkins, Sampson y Sanders. Es titular mientras Judkins no esté, no un dueño del backfield. Contra Gigantes. **15-25%.**
+2. **Isiah Pacheco (Detroit, 38%):** 15 acarreos y el 59% del backfield en el 42% de los snaps. Gibbs apunta a regresar el domingo en Minnesota, así que Pacheco es el seguro de un corredor de élite justo para los playoffs de fantasy. Vaki está en protocolo. **5%; si Gibbs no juega, 25%.**
+3. **Kaytron Allen (Miami, 3%):** 15 acarreos y el 55% del backfield (antes 14%) en el 41% de los snaps. Visita Green Bay, la 5ª defensiva que más permite a corredores. **3%.**
+4. **Jaylen Wright (Miami, 12%):** la otra mitad de ese backfield: 41% de los toques y 45% de los snaps, con un touchdown. Es un comité. **1%.**
+5. **Jawhar Jordan (Houston, 0%):** 50% de los snaps, igual que Marks, y el 48% del backfield (antes 29%). Recibe a Jacksonville, la defensiva que menos permite a corredores. Solo para ligas profundas. **1%.**
+6. **Kaelon Black (San Francisco, 38%):** seguro de McCaffrey. Tuvo el 27% del backfield en el 24% de los snaps, y anotó. Para guardarlo de cara a los playoffs. **1%.**
+- *Si está libre en tu liga:* Croskey-Merritt (Washington, 77%) corrió 130 yardas en 17 acarreos.
+
+**Receptores**
+1. **Deebo Samuel (San Francisco, libre en el 24%):** el 33% de los targets (antes 16%): 6 recepciones para 80 yardas. Ojo: jugó solo el 45% de los snaps (antes 59%). Evans quedó en el 12%. Visita a los Cargadores. **15%.**
+2. **Quentin Johnston (Cargadores, 19%):** el 32% de los targets (antes 13%) y 136 yardas en el debut de Shane Day. Fue una paliza, pero el ataque cambió de verdad. Recibe a San Francisco. **7%.**
+3. **Konata Mumpfield (Rams, libre en el 49%):** jugó el 97% de los snaps con el 21% de los targets, y lleva dos semanas así. Recibe a Dallas, la 3ª defensiva que más permite a receptores. **5%.**
+4. **Kalif Raymond (Chicago, 8%):** el 30% de los targets (antes 14%), sin Loveland, en solo el 48% de los snaps. Visita Búfalo. **3%.**
+5. **Xavier Hutchinson (Houston, 23%):** el 21% de los targets en el 62% de los snaps, con touchdown. Recibe a Jacksonville, la 5ª que más permite a receptores. **3%.**
+6. **Mack Hollins (Nueva Inglaterra, 16%):** el 28% de los targets en el 90% de los snaps, pero con DeVito atrapó 2 de 9, y visita Kansas City, la defensiva que menos permite. Solo ligas profundas. **1%.**
+
+**Alas cerradas**
+1. **Chig Okonkwo (Washington, libre en el 38%):** el 35% de los targets (antes 19%) en el 68% de los snaps. Washington se quedó sin Dyami Brown ni Antonio Williams, así que hay más targets para repartir. Recibe a Atlanta. **15%.**
+2. **Gunnar Helm (Tennessee, 7%):** 8 recepciones en 10 targets, el 26% (antes 11%), en el 84% de los snaps. Recibe a Indianápolis. **15%.**
+3. **Tyler Higbee (Rams, 26%):** el 26% de los targets (antes 12%) en el 63% de los snaps. Recibe a Dallas. **9%.**
+4. **Juwan Johnson (Nueva Orleans, 27%):** el 24% de los targets (antes 12%) con Rattler, en el 65% de los snaps. Visita Tampa, la 6ª que más permite al ala cerrada. **7%.**
+5. **Tommy Tremble (Carolina, 2%):** jugó el 91% de los snaps (antes 64%) con el 24% de los targets y 2 touchdowns. Vale si Waller sigue fuera; si regresa, se cae. **5%.**
+6. **Cade Otton (Tampa, 17%):** 9 de 9 y el 90% de los snaps, pero con Godwin de vuelta los targets bajan. **3%.**
+- Green Bay perdió a Kraft por la temporada y Musgrave no regresa: no hay ala cerrada de Green Bay que valga la pena.
+
+**Mariscales**
+1. **Anthony Richardson (Indianápolis, 17%):** 3 touchdowns y 61 yardas por tierra, con el 20% de los acarreos del equipo. Visita Tennessee, la defensiva que más permite a mariscales. El mejor streaming de la semana. **7%.**
+2. **Spencer Rattler (Nueva Orleans, 6%):** 32.9 puntos, y Shough no juega la semana 15. Visita Tampa, que es de las que menos permite. **5%; en superflex, 15%.**
+3. **Geno Smith (Jets, 28%):** visita Arizona, la 7ª que más permite. Sleeper lo proyecta en 20 puntos. **5%.**
+4. **Baker Mayfield (Tampa, 32%):** 4 touchdowns, y recibe a Nueva Orleans. **5%.**
+5. **Shedeur Sanders (Cleveland, 38%):** 30 de 33. Visita a los Gigantes. Es más útil en superflex que como streaming. **3%.**
+
+**Defensivas**
+1. **Green Bay (37%)** contra Miami: Miami tiene 15 puntos implícitos, y puede jugar McCord otra vez. Si regresa Willis, baja un escalón.
+2. **Kansas City (49%)** contra Nueva Inglaterra: 14 puntos implícitos, con DeVito y las costillas lastimadas. Se juega el lunes 21.
+3. **Washington (22%)** contra Atlanta, con Dalton: 18 puntos implícitos.
+4. **Gigantes (10%)** contra Cleveland: 18.2 implícitos. Ojo: esta semana Seattle les metió 38.
+5. **Jets (6%)** en Arizona: 20.5 implícitos. Solo si todo lo demás está tomado.
+
+## Los que NO
+
+- **Ted Hurst (Tampa, 8%, 111 mil agregados):** jugó el 92% de los snaps porque Godwin no jugó. Bowles dice que Godwin regresa contra Nueva Orleans, y los 2 touchdowns no se repiten con el 21% de los targets.
+- **Tommy DeVito (Nueva Inglaterra, 7%):** 0 touchdowns y 2 intercepciones esta semana, con costillas lastimadas, y visita Kansas City, la defensiva que menos permite a mariscales.
+- **Tyrone Tracy (Gigantes, 18%):** el 24% del backfield fue en una paliza de 28: 4 acarreos para 5 yardas.
+- **Samaje Perine (Cincinnati, 49%):** el 25% del backfield y 19% de los acarreos. Chase Brown tuvo 21 puntos; Perine no tiene rol.
+- **Pat Bryant (Denver, 68%):** 17.9 puntos con 6 targets y un touchdown. Es un receptor que depende del touchdown, no del volumen.

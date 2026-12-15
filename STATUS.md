@@ -365,7 +365,8 @@ tells the user to re-check news once before accepting.
   takeaways numerados por partido (cada conductor dice uno). Picks 1-1 (TB +2.5 ✅,
   Bajas KC/CIN ❌ 50 pts), temporada 12-18. Survivor CHI sobrevivió (29-23).
   PIT@JAX (MNF) pendiente: volver a correr `podcast_recap.py 14` y agregar su
-  bloque. Sin sección de waivers hablada; las tablas de waivers sí están en recap-prep.
+  bloque. Waivers hablados agregados: Raheim Sanders 15-25%, Deebo 15%, Okonkwo/Helm 15%,
+  Richardson streaming; Los que NO: Hurst (vuelve Godwin), DeVito, Tracy, Perine, Bryant.
   **Previa semana 14 (mié 9 dic):** `week14/rundown.md`, 15 partidos (TNF
   MIN@NE, MNF PIT@JAX; descansan ARI y DAL).
   - Picks: ★ TB +2.5 en BAL (🚩 los dos modelos ven ganador a TB) y
