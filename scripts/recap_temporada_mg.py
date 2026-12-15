@@ -695,7 +695,7 @@ def cuadro(escenas, t):
 
 
 def audio(d, tmp):
-    """Bloque de cañonazos (dron grave + un estruendo por caído) + las tomas con su pausa."""
+    """Bloque de cañonazos (silencio total + un estruendo por caído) + las tomas con su pausa."""
     voz = d / "voz2" / "n"
     boom = tmp / "boom.wav"
     subprocess.run(["ffmpeg", "-v", "error", "-y",
@@ -709,7 +709,7 @@ def audio(d, tmp):
                     str(boom)], check=True)
     tiempos = tiempos_canon()
     ins = ["-f", "lavfi", "-i", f"sine=f=55:d={CAIDOS_DUR}"]
-    fc = "[0]volume=0.05,afade=t=in:d=1,afade=t=out:st=14.1:d=1.5[dr];"
+    fc = "[0]volume=0[dr];"
     for i, ti in enumerate(tiempos):
         ins += ["-i", str(boom)]
         fc += f"[{i + 1}]adelay={int(ti * 1000)}[b{i}];"
