@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "note": "Curated waiver rulings — the single source of truth for claim recommendations. The daily newsletter task maintains this file (add/update/remove on every run, same commit as the edition); the dashboard's Moves tab overlays these on top of its automatic signals, and a newsletter ruling ALWAYS wins over an auto signal for that player. verdict: claim | optional | skip | protected-hold.",
  "claims": [
   {
@@ -163,11 +163,11 @@
    "league": "DYNASTY TRC",
    "player": "Chase McLaughlin (K, TB)",
    "player_id": "6650",
-   "verdict": "superseded",
-   "bid": null,
-   "drop": null,
-   "date": "2026-11-25",
-   "why": "Co-owner charlyae17 streamed WAS DEF + McManus instead (dropped GB DEF, Ryland, Noah Gray). Weekly stream already made; no claim."
+   "verdict": "claim",
+   "bid": "0",
+   "drop": "Brandon McManus (K, LAR)",
+   "date": "2026-12-16",
+   "why": "12/16: still a free agent after the Tuesday run (no claim went in). 8.5 vs McManus 7.7 in wk15; $0 is the only possible bid (FAAB 100/100 used). Week 15 vs JavierMilan (8-6) decides the 4th playoff spot, so +0.8 matters."
   },
   {
    "league_id": "1314652488325922816",
@@ -460,11 +460,11 @@
    "league": "League of Record",
    "player": "CJ Donaldson (RB, NO)",
    "player_id": "13277",
-   "verdict": "ir-move",
+   "verdict": "done",
    "bid": null,
    "drop": null,
-   "date": "2026-12-14",
-   "why": "12/14: still on the LoR bench. IR 4/8 and his IR tag is eligible — move him to IR (free bench spot before the playoff wire). | prior: Saints placed Donaldson on IR 12/11; LoR IR is 4/8 (IR status always eligible). Move him to IR. Bartholomew (MCL, \"extended time\") is tagged Out, and LoR reserve_allow_out=0, so he can't go to IR until NFL IR."
+   "date": "2026-12-16",
+   "why": "12/16: Donaldson now sits in an LoR IR slot (verified) — done."
   },
   {
    "league_id": "1385473470141313024",
@@ -504,11 +504,11 @@
    "league": "League of Record",
    "player": "Bhayshul Tuten (RB, JAX)",
    "player_id": "12490",
-   "verdict": "lineup-watch",
+   "verdict": "done",
    "bid": null,
    "drop": null,
    "date": "2026-12-14",
-   "why": "12/14: Tuten is ACTIVE for MNF tonight (rain game, JAX-PIT). Wk15 is LoR playoff R1 (ceiling phase): projections have Tuten 12.2 and Javonte Williams (Q ankle) 12.8 over Harvey 8.6 / O.Cooper 9.3. Decide Wed on Tuten's MNF snap share and Williams' practice reports. | prior: 12/11: limited all week (Wed-Fri), officially Questionable, and JAX plays MONDAY night. FLIPS the 12/10 rule: keep RJ Harvey (7.5, Sunday) in the RB slot. Tuten's +2.2 projection does not cover a ~25% inactive risk with no Monday fallback on the bench (no PIT/JAX RB). The 12/10 line naming Omar Coop"
+   "why": "12/16: Tuten returned as workhorse on MNF (20 carries, 79 yds, TD); starts in LoR playoff R1. 12/14: Tuten is ACTIVE for MNF tonight (rain game, JAX-PIT). Wk15 is LoR playoff R1 (ceiling phase): projections have Tuten 12.2 and Javonte Williams (Q ankle) 12.8 over Harvey 8.6 / O.Cooper 9.3. Dec"
   },
   {
    "league_id": "1338269686810300416",
@@ -537,11 +537,44 @@
    "league": "DYNASTY TRC",
    "player": "Washington Commanders DEF",
    "player_id": "WAS",
-   "verdict": "claim",
+   "verdict": "done",
    "bid": 1,
    "drop": "Philadelphia Eagles DEF",
-   "date": "2026-12-14",
-   "why": "12/14: WAS 10.0 wk15 / 8.8 wk16 vs PHI 7.2/8.0 (BUF 8.9 starts either way). Stream per the <=12-team rule; 15k trending adds so $1 not $0. Drop PHI."
+   "date": "2026-12-16",
+   "why": "DONE 12/16 02:11: WAS DEF won for $6 (PHI dropped); TRC FAAB is now $0/100. WAS (10.4) must be slotted into the EMPTY DEF slot for week 15 vs JavierMilan (win-and-in)."
+  },
+  {
+   "league_id": "1395839320077656064",
+   "player_id": "10905",
+   "date": "2026-12-16",
+   "league": "Gallamijos League",
+   "player": "Brian Branch (DB, DET) or Kerby Joseph (DB, DET)",
+   "verdict": "claim",
+   "bid": "0",
+   "drop": "Los Angeles Rams DEF",
+   "why": "COMPLIANCE 12/16: the 02:10 waiver run added Tremble and DROPPED Antonio Johnson, so the DB slot is EMPTY again for playoff round 1 vs rodrigodiaz. Roster 17/17: add any healthy depth-1 DB free agent (Branch/Kerby Joseph, DET; Antonio Johnson himself is on waivers now) and drop LAR DEF, the third DEF (8.2; NYJ 11.1 starts, PIT is the backup). Tremble (6.0) does not beat Okonkwo (8.7); keep him only as TE depth."
+  },
+  {
+   "league_id": "1385473470141313024",
+   "player_id": "11292",
+   "date": "2026-12-16",
+   "league": "FANTASY MEXICA",
+   "player": "Tommy DeVito (QB, NE)",
+   "verdict": "claim",
+   "bid": "0",
+   "drop": "Ray Davis (RB, BUF)",
+   "why": "12/16: Lawrence is in the concussion protocol after MNF; MEXICA has the wk15 bye, so the game that matters is wk16 (Lawrence 25.3 if cleared). The backup is Milton (≈9). DeVito starts for NE with Maye out and projects 16.9 in wk16. MEXICA has no IR and is 19/19: drop Ray Davis (1.1). Insurance, not a Lawrence replacement — if Lawrence clears, he starts."
+  },
+  {
+   "league_id": "1314652488325922816",
+   "player_id": "7588",
+   "date": "2026-12-16",
+   "league": "League of Record",
+   "player": "Javonte Williams (RB, DAL)",
+   "verdict": "lineup-watch",
+   "bid": "None",
+   "drop": "None",
+   "why": "12/16 playoff R1 vs CptFluffyBoots: Mahomes (21.5, says ready) over Stroud (20.3). Tuten returned as the workhorse (20-79-1 on MNF) and stays in. Javonte (Q, ankle, 13.3) replaces RJ Harvey (8.8) at FLEX if he practices by Friday; otherwise Harvey stays."
   }
  ],
  "roster_compliance": {

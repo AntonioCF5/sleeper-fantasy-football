@@ -1833,3 +1833,9 @@ without testing it.
 - **Read pre-injury share, not the final timeshare** (FF, 2026-12-14): when a back leaves mid-game (Vaki), the box score understates his role. Use his snap/touch share before he exited.
 - **Rookie-QB ceiling haircut for elite TEs** (FF, 2026-12-14): rookie quarterbacks don't support TD counting stats (Bowers with Mendoza). Floor holds, but the ceiling is lower in the weeks 15-17 ceiling phase.
 - **Never start a back fresh off IR who hasn't played in the current offense** over any back with a defined role (Pacheco, FF 2026-12-14).
+
+### 2026-12-16 (FF Ep. 2035 + Sal week-15 adds + shorts)
+- **Opponent-aware playoff pickups (FF).** In a playoff week, check what your opponent needs (an injured RB's handcuff, a QB, a DEF) and block it. A team on a bye week scouts its likely week-16 opponent and blocks that one. Under our rules this is a claim only when a roster spot is genuinely free: it is never a reason to drop a protected handcuff or a young dynasty stash.
+- **Rank handcuffs by playoff schedule and clinch status, not this week's projection.** Two cases: Dobbins vs DAL in week 16, and SF's backup RB with week-17 upside because SF has clinched and may rest McCaffrey. The week-17 rest risk on a clinched team is a contingent-value input our clean-handcuff test doesn't yet see.
+- **Targets per route run (TPRR) is the best measure of whether a WR earns targets, but discount samples under about 100 routes** (Sal, Wallace at 32% on 72 routes).
+- **Judge a backup RB by his share of carries in the first three quarters** (FF). If his work comes mostly in blowouts, he can't be trusted in a close playoff game.
