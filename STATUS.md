@@ -361,11 +361,21 @@ tells the user to re-check news once before accepting.
   **Resultado semana 13:** 3-1 (PIT, TB y Bajas DET/ATL ganaron; Bajas
   WSH/TEN perdió con 47). Temporada 11-17. Hay `recap-prep.md` y
   `recap.json`; el `recap.md` hablado no se escribió (no se pidió).
+  **Previa semana 15 (mié 16 dic, 9:45pm):** `week15/rundown.md`, 16 partidos,
+  nadie descansa (TNF SF@LAC; sábado SEA@PHI y CHI@BUF; MNF NE@KC). Picks ★:
+  Bajas 56.5 CHI/BUF (hasta 54.5), PIT -2.5 vs BAL (🚩, hasta -3), LAR -3.5 vs
+  DAL (🚩, paso en -4). DET/MIN 🚩 = PASO (modelos no ven Sewell ni Blake Miller).
+  Las líneas de 10+ pts (SF, SEA, GB) eran lookahead de mayo, sin noticia.
+  Survivor GB vs MIA (86%), alterna SEA el sábado. survivor.json: semanas 9-14
+  asumidas = recomendación del podcast (confirmar con el user; 6-8 sin dato).
+  qb_start actualizado (Milton, McCord, Slovis, Rattler, Dalton, DeVito…).
+  Pendiente día de grabación: Irving (TB), Lawrence/Ewers (JAX), Willis/McCord,
+  Pollard, Judkins, Mahomes; re-correr hoja y revisar los "sirve hasta".
   **Recap semana 14 (lun 14 dic):** `week14/recap.md`, en formato ágil: 3
   takeaways numerados por partido (cada conductor dice uno). Picks 1-1 (TB +2.5 ✅,
   Bajas KC/CIN ❌ 50 pts), temporada 12-18. Survivor CHI sobrevivió (29-23).
-  PIT@JAX (MNF) pendiente: volver a correr `podcast_recap.py 14` y agregar su
-  bloque. Waivers hablados agregados: Raheim Sanders 15-25%, Deebo 15%, Okonkwo/Helm 15%,
+  PIT@JAX (MNF) cerrado el 16 dic: JAX 27-9, cubrió -6 por 12, bajas 36.
+  Waivers hablados agregados: Raheim Sanders 15-25%, Deebo 15%, Okonkwo/Helm 15%,
   Richardson streaming; Los que NO: Hurst (vuelve Godwin), DeVito, Tracy, Perine, Bryant.
   **Previa semana 14 (mié 9 dic):** `week14/rundown.md`, 15 partidos (TNF
   MIN@NE, MNF PIT@JAX; descansan ARI y DAL).

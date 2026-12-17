@@ -5,7 +5,13 @@
   "2": "TB",
   "3": "KC",
   "4": "MIN",
-  "5": "DAL"
+  "5": "DAL",
+  "9": "JAX",
+  "10": "LAR",
+  "11": "BUF",
+  "12": "CIN",
+  "13": "DEN",
+  "14": "CHI"
  },
  "pool": "survivor NFL 2026 \u2014 3 vidas, sin repetir equipo",
  "results": {
@@ -13,22 +19,19 @@
   "2": "TB 19-23 CLE \u2717 (vida perdida)",
   "3": "KC 24-10 MIA \u2713",
   "4": "MIN 15-10 MIA \u2713 (pick asumido = recomendaci\u00f3n; confirmar)",
-  "5": "DAL 16-24 TB \u2717 (vida perdida; pick asumido = recomendaci\u00f3n, confirmar)"
+  "5": "DAL 16-24 TB \u2717 (vida perdida; pick asumido = recomendaci\u00f3n, confirmar)",
+  "9": "JAX (pick asumido = recomendaci\u00f3n del podcast; confirmar)",
+  "10": "LAR (pick asumido = recomendaci\u00f3n del podcast; confirmar)",
+  "11": "BUF (pick asumido = recomendaci\u00f3n del podcast; confirmar)",
+  "12": "CIN (pick asumido = recomendaci\u00f3n del podcast; confirmar)",
+  "13": "DEN (pick asumido = recomendaci\u00f3n del podcast; confirmar)",
+  "14": "CHI (pick asumido = recomendaci\u00f3n del podcast; confirmar)"
  },
  "nota": "Orden S2/S3 asumido (TB S2 seg\u00fan la recomendaci\u00f3n previa); TB perdi\u00f3 las tres semanas, as\u00ed que en cualquier orden se perdi\u00f3 UNA vida.",
  "plan_generated": {
-  "6": "IND",
-  "7": "HOU",
-  "8": "NE",
-  "9": "SEA",
-  "10": "LAR",
-  "11": "CHI",
-  "12": "JAX",
-  "13": "DEN",
-  "14": "DET",
-  "15": "SF",
-  "16": "BAL",
-  "17": "BUF",
-  "18": "CIN"
+  "15": "GB",
+  "16": "DET",
+  "17": "SF",
+  "18": "HOU"
  }
 }

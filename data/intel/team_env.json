@@ -25,7 +25,8 @@
   "vac_tgt_pct": 30.0,
   "vac_rush_pct": 33.5,
   "play_caller": "Tommy Rees (OC)",
-  "hc": "Kevin Stefanski"
+  "hc": "Kevin Stefanski",
+  "qb_start": "Andy Dalton"
  },
  "BAL": {
   "win_total": 11.5,
@@ -297,7 +298,8 @@
   "vac_tgt_pct": 37.1,
   "vac_rush_pct": 15.1,
   "play_caller": "Josh McDaniels (OC)",
-  "hc": "Mike Vrabel"
+  "hc": "Mike Vrabel",
+  "qb_start": "Tommy DeVito"
  },
  "NO": {
   "win_total": 7.5,
@@ -351,7 +353,8 @@
   "vac_tgt_pct": 36.9,
   "vac_rush_pct": 2.5,
   "play_caller": "Sean Mannion (OC)",
-  "hc": "Nick Sirianni"
+  "hc": "Nick Sirianni",
+  "qb_start": "Joe Milton"
  },
  "PIT": {
   "win_total": 8.5,

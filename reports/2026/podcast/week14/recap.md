@@ -1,6 +1,6 @@
 # Recap semana 14
 
-*Escrito el lunes 14 de diciembre. Formato ágil: cada partido trae 3 takeaways numerados. Cada quien dice uno; si el compañero dice el tuyo, pasa al siguiente. El 1 es el titular. Pittsburgh-Jacksonville se juega esta noche.*
+*Escrito el lunes 14 de diciembre. Formato ágil: cada partido trae 3 takeaways numerados. Cada quien dice uno; si el compañero dice el tuyo, pasa al siguiente. El 1 es el titular. Actualizado el miércoles 16 con el resultado del lunes (Jacksonville 27-9).*
 
 ## Lo que pasó
 
@@ -128,9 +128,13 @@
   - **2.** **Tucker Kraft tiene un desgarro importante en el ligamento colateral de la rodilla** y probablemente se pierde lo que queda de la temporada. Green Bay no tiene ala cerrada titular, porque Musgrave tampoco regresa. Jacobs tuvo el 85% de los toques del backfield y Golden anotó 2 touchdowns.
   - **3.** **Green Bay (7-6) quedó eliminado del Norte de la NFC.** Cook sumó 26.7 puntos (96 yardas por tierra y 2 touchdowns) y Shakir atrapó 9 de 9.
 
-### PIT @ JAX: se juega esta noche
+### PIT @ JAX: Acereros 9, Jaguares 27 · lunes por la noche
 
-- **El dato:** se juega esta noche, 7:15 pm CDMX. Pittsburgh y Jacksonville van 8-4. Si gana Pittsburgh, recupera el liderato del Norte de la AFC sobre Cincinnati.
+- **El dato:** Pittsburgh no anotó un touchdown: 0 de 2 en zona roja. Jacksonville fue 3 de 5, y es 9-4.
+  - **Contra el casino:** cerró JAX -6; Jacksonville cubrió por 12. El total era 36.5 y salieron 36: bajas por 0.5.
+  - **1.** **Jakobi Meyers atrapó 9 de 12 para 88 yardas y un touchdown** (23.8 puntos). Tuvo el 46% de los targets sin Parker Washington.
+  - **2.** **Trevor Lawrence salió con una conmoción** y no practicó el miércoles. Si no juega en Houston, arranca Quinn Ewers.
+  - **3.** **Mason Rudolph jugó todos los snaps** y Pittsburgh sigue con él contra Baltimore. Pittsburgh corrió para 2.7 yardas por acarreo.
 
 ## Lesiones
 

@@ -284,6 +284,32 @@
         "why": "KC 2nd in weighted points allowed (14.3); Burrow limited with ankle + new rib injury after 18 hits/5 sacks; rain 69% + 48 km/h gusts, 4th straight wet CIN game; early sharp action on the Under",
         "result": "L"
       }
+    ],
+    "15": [
+      {
+        "game": "CHI@BUF",
+        "bet": "total",
+        "side": "under",
+        "line": 56.5,
+        "conf": 1,
+        "why": "Total up 5 (51.5->56.5) off one 77-pt game; PF/PA model 49.7; -1C with 42 km/h gusts; CHI 6-1 and BUF 6-2 in one-score games. Good to 54.5"
+      },
+      {
+        "game": "BAL@PIT",
+        "bet": "spread",
+        "side": "PIT",
+        "line": -2.5,
+        "conf": 1,
+        "why": "🚩 SRS +3.8 / FPI +3.7 vs market (both PIT by ~6); PIT +0.7 TO/g weighted (2nd) vs BAL -1.1 (32nd); PIT 6-0 at home; Lamar out, Brissett; sharp money on PIT. Good to -3"
+      },
+      {
+        "game": "DAL@LAR",
+        "bet": "spread",
+        "side": "LAR",
+        "line": -3.5,
+        "conf": 1,
+        "why": "🚩 SRS +2.4 / FPI +3.2 vs market (both LAR by ~6); DAL weighted defense 32nd (33.5 pts allowed); LAR 1st in ypc; Stafford full practice; LAR 2-4 one-score. Against: no Nacua/Adams, DAL off bye. Pass at -4"
+      }
     ]
   }
 }
