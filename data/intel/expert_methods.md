@@ -1839,3 +1839,10 @@ without testing it.
 - **Rank handcuffs by playoff schedule and clinch status, not this week's projection.** Two cases: Dobbins vs DAL in week 16, and SF's backup RB with week-17 upside because SF has clinched and may rest McCaffrey. The week-17 rest risk on a clinched team is a contingent-value input our clean-handcuff test doesn't yet see.
 - **Targets per route run (TPRR) is the best measure of whether a WR earns targets, but discount samples under about 100 routes** (Sal, Wallace at 32% on 72 routes).
 - **Judge a backup RB by his share of carries in the first three quarters** (FF). If his work comes mostly in blowouts, he can't be trusted in a close playoff game.
+
+### 2026-12-16 PM (FF Ep. 2036 week-15 start/sit + Darnold/Richardson short; Sal Flock League predictions)
+- **Weather caps ceiling, not floor (FF, Burrow).** A stud QB whose slump came entirely in rain games (19.9, 19.1) still posted a floor; restart him the moment he gets a clean, high-total spot (CIN at CAR, 55.5). Slump-in-weather is noise, not a role change.
+- **Playoff QB choice follows your matchup odds (FF).** The underdog takes the high-variance rushing QB (more 30-point outcomes); the favorite takes the safer pocket QB. Test each with "how does it go wrong for him here?" This is the phase-based ceiling rule applied per matchup instead of per calendar.
+- **Team style caps a QB's ceiling (FF, Darnold).** A team that can win with defense and RB/TE rushing TDs caps its QB even in a good matchup. The mirror image: QBs on teams that can't run, facing pass-funnel defenses, get the ceiling bump.
+- **Rank a handcuff by what he did with real volume (FF, Tucker).** Count career games with a full workload (13+ carries) and what he scored in them (Tucker: 34 and 36). A backup's season average with scraps says nothing about his workhorse outcome.
+- **In the playoffs, cut fixed-low-ceiling bench pieces for contingency (FF).** A player who scores the same 8-9 points whatever his role (Marks) has no December use on a bench. Swap him for a pure handcuff behind your own starter. This doesn't override handcuff protection or dynasty asset value; it applies to redraft benches.

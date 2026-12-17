@@ -405,6 +405,12 @@ tells the user to re-check news once before accepting.
 
 ## Pending / next actions
 
+### 2026-12-16 PM (boletín de la noche, semana 15)
+
+- [ ] 🔴 **Gallamijos Lg, ronda 1 (eliminación):** la casilla DB sigue VACÍA: Caleb Downs (DAL, 6.1) $0 soltando LAR DEF. Swift por Marks (práctica completa real el miércoles) y NYJ por PIT. Nada de esto se ha hecho.
+- [ ] 🔴 **LoR:** Javonte Williams (fuera del reporte) por Harvey. Stroud se queda (se cancela Mahomes: Q de isquio, 19.2 vs 19.7). Tuten Q (limitado): si el viernes empeora, entra Omar Cooper.
+- [ ] 🟠 **TRC:** Mason por Sampson en el FLEX. Stevenson en la banca (no practicó y Henderson regresa de IR). Claim de McLaughlin $0 soltando McManus. **MEXICA:** DeVito $0 soltando Ray Davis (Lawrence DNP el miércoles).
+
 ### 2026-12-14 (boletín del lunes, fin de temporada regular)
 
 - [ ] 🔴 **TRC, semana 15 = gana y entras** (9-5, 4º de 4; JavierMilan gana el desempate por puntos si pierdes): Burrow por Goff, Mason por Sampson, BUF por PHI; claims McLaughlin $0 (soltar McManus) y WAS DEF $1 (soltar PHI).

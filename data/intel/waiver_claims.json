@@ -552,7 +552,7 @@
    "verdict": "claim",
    "bid": "0",
    "drop": "Los Angeles Rams DEF",
-   "why": "COMPLIANCE 12/16: the 02:10 waiver run added Tremble and DROPPED Antonio Johnson, so the DB slot is EMPTY again for playoff round 1 vs rodrigodiaz. Roster 17/17: add any healthy depth-1 DB free agent (Branch/Kerby Joseph, DET; Antonio Johnson himself is on waivers now) and drop LAR DEF, the third DEF (8.2; NYJ 11.1 starts, PIT is the backup). Tremble (6.0) does not beat Okonkwo (8.7); keep him only as TE depth."
+   "why": "COMPLIANCE 12/16: the 02:10 waiver run added Tremble and DROPPED Antonio Johnson, so the DB slot is EMPTY again for playoff round 1 vs rodrigodiaz. Roster 17/17: add any healthy depth-1 DB free agent (Branch/Kerby Joseph, DET; Antonio Johnson himself is on waivers now) and drop LAR DEF, the third DEF (8.2; NYJ 11.1 starts, PIT is the backup). Tremble (6.0) does not beat Okonkwo (8.7); keep him only as TE depth. | 12/16 PM: STILL NOT DONE — DB slot remains EMPTY for the round-1 elimination game. Top projected FA DB under league scoring is now Caleb Downs (DAL, 6.1); Brandon Jones 6.0; Branch/K. Joseph still fine. Any of them $0, drop LAR DEF. Swift confirmed with a real full practice Wednesday (Tuesday's 'full' was a walkthrough estimate) -> Swift over Marks (13.2 vs 9.3) and NYJ over PIT (11.1 vs 10.6) also still unmade. Mayfield stays at QB despite FF's fade (no FA QB above 16.1; Shedeur 14.3)."
   },
   {
    "league_id": "1385473470141313024",
@@ -571,10 +571,21 @@
    "date": "2026-12-16",
    "league": "League of Record",
    "player": "Javonte Williams (RB, DAL)",
+   "verdict": "lineup-start",
+   "bid": "None",
+   "drop": "None",
+   "why": "12/16 PM: Javonte is OFF Wednesday's injury report (cleared) -> starts at FLEX over RJ Harvey (13.1 vs 8.9). Mahomes call REVERSED: projections flipped to Stroud 19.7 vs Mahomes 19.2 and Mahomes carries a Q (hamstring, plays MNF at NE) -> Stroud stays, as currently set. Tuten now Q (ankle/foot, limited Wed) but stays in (11.9 vs O. Cooper 8.7) unless Friday's report downgrades him."
+  },
+  {
+   "league_id": "1315407698006646784",
+   "player_id": "7611",
+   "date": "2026-12-16",
+   "league": "DYNASTY TRC",
+   "player": "Rhamondre Stevenson (RB, NE)",
    "verdict": "lineup-watch",
    "bid": "None",
    "drop": "None",
-   "why": "12/16 playoff R1 vs CptFluffyBoots: Mahomes (21.5, says ready) over Stroud (20.3). Tuten returned as the workhorse (20-79-1 on MNF) and stays in. Javonte (Q, ankle, 13.3) replaces RJ Harvey (8.8) at FLEX if he practices by Friday; otherwise Harvey stays."
+   "why": "12/16 PM win-and-in vs JavierMilan: Burrow/Shakir/WAS DEF are set. FLEX2 now: Jordan Mason (9.8) over Dylan Sampson (8.1) immediately. Stevenson projects 12.6 (NE lead back) but missed Wednesday practice (undisclosed) and plays MNF at KC; he replaces Mason only if he practices by Saturday's report — Mason's Sunday lock means a Monday Stevenson gamble has no fallback. McLaughlin $0 over McManus still pending (still a FA)."
   }
  ],
  "roster_compliance": {
