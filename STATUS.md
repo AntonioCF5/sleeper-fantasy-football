@@ -415,6 +415,11 @@ tells the user to re-check news once before accepting.
 
 ## Pending / next actions
 
+### 2026-12-17 (boletín del jueves, semana 15)
+
+- [ ] 🔴 **TRC:** se CANCELA Mason por Sampson: Sampson se queda en el FLEX (Judkins DNP mié+jue, conmoción). Mason entra solo si el viernes dan de alta a Judkins. Burrow Q (costillas, limitado): juega salvo DNP/Doubtful el viernes.
+- [ ] 🔴 **Gallamijos Lg:** NUEVO Tremble por Okonkwo (Waller Doubtful). Siguen sin hacerse: Downs $0 por LAR DEF (DB vacía), Swift por Marks (juega el SÁBADO en BUF), NYJ por PIT.
+
 ### 2026-12-16 PM (boletín de la noche, semana 15)
 
 - [ ] 🔴 **Gallamijos Lg, ronda 1 (eliminación):** la casilla DB sigue VACÍA: Caleb Downs (DAL, 6.1) $0 soltando LAR DEF. Swift por Marks (práctica completa real el miércoles) y NYJ por PIT. Nada de esto se ha hecho.
