@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "note": "Curated waiver rulings — the single source of truth for claim recommendations. The daily newsletter task maintains this file (add/update/remove on every run, same commit as the edition); the dashboard's Moves tab overlays these on top of its automatic signals, and a newsletter ruling ALWAYS wins over an auto signal for that player. verdict: claim | optional | skip | protected-hold.",
  "claims": [
   {
@@ -578,14 +578,36 @@
   },
   {
    "league_id": "1315407698006646784",
-   "player_id": "7611",
-   "date": "2026-12-16",
+   "player_id": "12469",
+   "date": "2026-12-17",
    "league": "DYNASTY TRC",
-   "player": "Rhamondre Stevenson (RB, NE)",
-   "verdict": "lineup-watch",
-   "bid": "None",
-   "drop": "None",
-   "why": "12/16 PM win-and-in vs JavierMilan: Burrow/Shakir/WAS DEF are set. FLEX2 now: Jordan Mason (9.8) over Dylan Sampson (8.1) immediately. Stevenson projects 12.6 (NE lead back) but missed Wednesday practice (undisclosed) and plays MNF at KC; he replaces Mason only if he practices by Saturday's report — Mason's Sunday lock means a Monday Stevenson gamble has no fallback. McLaughlin $0 over McManus still pending (still a FA)."
+   "player": "Dylan Sampson (RB, CLE)",
+   "verdict": "lineup-start",
+   "bid": null,
+   "drop": null,
+   "why": "12/17 reversal of the 12/16 Mason-for-Sampson swap. Judkins (concussion) DNP Wed+Thu; base rate <=40% play the week after a concussion. With Judkins out last week Sampson took 16 touches incl. 6/6 targets (101 scrimmage yds) in full PPR (TRC rec=1.0); both FF ('full start if Judkins out, best CLE back in PPR') and Sal (RB29, more if Judkins sits) agree. Mason is TD-dependent (Sal RB36, 5-6 pts without a score; 38 carries/151 yds over 3 weeks). Sampson's 8.1 projection still carries Judkins at 8.8. Rule: Sampson stays in FLEX if Judkins is OUT/Doubtful on Friday's report; if Judkins is cleared, Mason (9.8) goes in. Stevenson stays benched (Q knee, limited Thu, Henderson returning, MNF at KC)."
+  },
+  {
+   "league_id": "1395839320077656064",
+   "player_id": "7694",
+   "date": "2026-12-17",
+   "league": "Gallamijos League",
+   "player": "Tommy Tremble (TE, CAR)",
+   "verdict": "lineup-start",
+   "bid": null,
+   "drop": null,
+   "why": "12/17: Waller (knee) Doubtful, DNP Thu and says he's unlikely to play Sunday vs CIN. Tremble (on your bench) went 5-87-2 on 7 targets without Waller in week 14; CAR-CIN total 55.5. Projection 10.5 vs Okonkwo 8.7 (0 TDs in 11 games, 2 red-zone targets all year). Ceiling phase: Tremble in at TE for Okonkwo. FF list him as a deep TE start if Waller sits."
+  },
+  {
+   "league_id": "1315407698006646784",
+   "player_id": "6770",
+   "date": "2026-12-17",
+   "league": "DYNASTY TRC",
+   "player": "Joe Burrow (QB, CIN)",
+   "verdict": "lineup-start",
+   "bid": null,
+   "drop": null,
+   "why": "12/17: newly Questionable (ribs), limited Thursday. He played through the same ankle/ribs tags in week 14. Start stands at CAR (55.5 total), 25.1 vs Bryce Young 22.2; FF+Sal both call him a start. Only a Friday DNP or Doubtful changes this, and then Bryce Young starts. Untouchable (never traded) — start/sit only."
   }
  ],
  "roster_compliance": {
