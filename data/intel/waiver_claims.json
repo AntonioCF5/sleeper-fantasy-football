@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "note": "Curated waiver rulings — the single source of truth for claim recommendations. The daily newsletter task maintains this file (add/update/remove on every run, same commit as the edition); the dashboard's Moves tab overlays these on top of its automatic signals, and a newsletter ruling ALWAYS wins over an auto signal for that player. verdict: claim | optional | skip | protected-hold.",
  "claims": [
   {
@@ -526,7 +526,7 @@
    "league": "DYNASTY TRC",
    "player": "Chase McLaughlin (K, TB)",
    "player_id": "6650",
-   "verdict": "claim",
+   "verdict": "superseded",
    "bid": 0,
    "drop": "Brandon McManus (K, LAR)",
    "date": "2026-12-14",
@@ -549,10 +549,10 @@
    "date": "2026-12-16",
    "league": "Gallamijos League",
    "player": "Brian Branch (DB, DET) or Kerby Joseph (DB, DET)",
-   "verdict": "claim",
+   "verdict": "superseded",
    "bid": "0",
    "drop": "Los Angeles Rams DEF",
-   "why": "COMPLIANCE 12/16: the 02:10 waiver run added Tremble and DROPPED Antonio Johnson, so the DB slot is EMPTY again for playoff round 1 vs rodrigodiaz. Roster 17/17: add any healthy depth-1 DB free agent (Branch/Kerby Joseph, DET; Antonio Johnson himself is on waivers now) and drop LAR DEF, the third DEF (8.2; NYJ 11.1 starts, PIT is the backup). Tremble (6.0) does not beat Okonkwo (8.7); keep him only as TE depth. | 12/16 PM: STILL NOT DONE — DB slot remains EMPTY for the round-1 elimination game. Top projected FA DB under league scoring is now Caleb Downs (DAL, 6.1); Brandon Jones 6.0; Branch/K. Joseph still fine. Any of them $0, drop LAR DEF. Swift confirmed with a real full practice Wednesday (Tuesday's 'full' was a walkthrough estimate) -> Swift over Marks (13.2 vs 9.3) and NYJ over PIT (11.1 vs 10.6) also still unmade. Mayfield stays at QB despite FF's fade (no FA QB above 16.1; Shedeur 14.3)."
+   "why": "COMPLIANCE 12/16: the 02:10 waiver run added Tremble and DROPPED Antonio Johnson, so the DB slot is EMPTY again for playoff round 1 vs rodrigodiaz. Roster 17/17: add any healthy depth-1 DB free agent (Branch/Kerby Joseph, DET; Antonio Johnson himself is on waivers now) and drop LAR DEF, the third DEF (8.2; NYJ 11.1 starts, PIT is the backup). Tremble (6.0) does not beat Okonkwo (8.7); keep him only as TE depth. | 12/16 PM: STILL NOT DONE — DB slot remains EMPTY for the round-1 elimination game. Top projected FA DB under league scoring is now Caleb Downs (DAL, 6.1); Brandon Jones 6.0; Branch/K. Joseph still fine. Any of them $0, drop LAR DEF. Swift confirmed with a real full practice Wednesday (Tuesday's 'full' was a walkthrough estimate) -> Swift over Marks (13.2 vs 9.3) and NYJ over PIT (11.1 vs 10.6) also still unmade. Mayfield stays at QB despite FF's fade (no FA QB above 16.1; Shedeur 14.3). | 2026-12-18: superseded by Caleb Downs (FA, off injury report)."
   },
   {
    "league_id": "1385473470141313024",
@@ -560,10 +560,10 @@
    "date": "2026-12-16",
    "league": "FANTASY MEXICA",
    "player": "Tommy DeVito (QB, NE)",
-   "verdict": "claim",
+   "verdict": "superseded",
    "bid": "0",
    "drop": "Ray Davis (RB, BUF)",
-   "why": "12/16: Lawrence is in the concussion protocol after MNF; MEXICA has the wk15 bye, so the game that matters is wk16 (Lawrence 25.3 if cleared). The backup is Milton (≈9). DeVito starts for NE with Maye out and projects 16.9 in wk16. MEXICA has no IR and is 19/19: drop Ray Davis (1.1). Insurance, not a Lawrence replacement — if Lawrence clears, he starts."
+   "why": "12/16: Lawrence is in the concussion protocol after MNF; MEXICA has the wk15 bye, so the game that matters is wk16 (Lawrence 25.3 if cleared). The backup is Milton (≈9). DeVito starts for NE with Maye out and projects 16.9 in wk16. MEXICA has no IR and is 19/19: drop Ray Davis (1.1). Insurance, not a Lawrence replacement — if Lawrence clears, he starts. | 2026-12-18: superseded by Quinn Ewers, the direct Lawrence handcuff (DeVito is Q, ribs)."
   },
   {
    "league_id": "1314652488325922816",
@@ -608,6 +608,33 @@
    "bid": null,
    "drop": null,
    "why": "12/17: newly Questionable (ribs), limited Thursday. He played through the same ankle/ribs tags in week 14. Start stands at CAR (55.5 total), 25.1 vs Bryce Young 22.2; FF+Sal both call him a start. Only a Friday DNP or Doubtful changes this, and then Bryce Young starts. Untouchable (never traded) — start/sit only."
+  },
+  {
+   "league_id": "1395839320077656064",
+   "player": "Caleb Downs (DB, DAL)",
+   "verdict": "claim",
+   "bid": 0,
+   "drop": "Los Angeles Rams DEF",
+   "date": "2026-12-18",
+   "why": "The DB starting slot is EMPTY in a round-1 elimination game, and the roster is at 17/17. IR is unusable: allow_out and allow_doubtful are 0. Downs is a free agent and is off the injury report (hamstring) for DAL at LAR. LAR DEF is the third DEF on the roster, behind NYJ (the starter) and PIT. Contingency: if Mike Green (DL, Q foot) is inactive Sunday, add Cameron Jordan (DL, NO) as a free agent and drop PIT DEF."
+  },
+  {
+   "league_id": "1385473470141313024",
+   "player": "Quinn Ewers (QB, JAX)",
+   "verdict": "claim",
+   "bid": 0,
+   "drop": "Ray Davis (RB, BUF)",
+   "date": "2026-12-18",
+   "why": "Lawrence (concussion) is OUT for week 15, and JAX named Ewers the starter. Ewers is a pure handcuff for week 16: if Lawrence stays in protocol Ewers starts, and if Lawrence clears Lawrence starts. That beats DeVito, who is Q with a rib injury and doesn't depend on Lawrence. LaloCura dropped Ewers 9 hours ago, so he's on rolling waivers (2 days). MEXICA is on a bye in week 15, and Ray Davis is the 19th man with no playoff role."
+  },
+  {
+   "league_id": "1314652488325922816",
+   "player": "C.J. Stroud (QB, HOU)",
+   "verdict": "lineup-start",
+   "bid": null,
+   "drop": null,
+   "date": "2026-12-18",
+   "why": "Mahomes was a full participant Friday with no designation, but the projections are a coin flip (19.7 vs 19.2). Stroud plays Sunday vs JAX (now with Ewers at QB), and Mahomes plays MNF. Starting Stroud keeps a Monday pivot available if something happens before kickoff; starting Mahomes leaves no fallback."
   }
  ],
  "roster_compliance": {

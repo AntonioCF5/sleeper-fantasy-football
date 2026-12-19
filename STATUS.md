@@ -415,6 +415,11 @@ tells the user to re-check news once before accepting.
 
 ## Pending / next actions
 
+### 2026-12-18 (boletín del viernes, semana 15)
+
+- [ ] 🔴 **Gallamijos Lg (antes del sábado, Swift juega en BUF):** Swift por Marks, Downs $0 por LAR DEF (DB vacía), Tremble por Okonkwo (Waller Doubtful/GTD), NYJ por PIT. Si Mike Green (DL, Q pie) queda inactivo el domingo: Cameron Jordan soltando PIT DEF.
+- [ ] 🟠 **MEXICA:** claim de Quinn Ewers $0 soltando a Ray Davis (reemplaza a DeVito, que está Q de costillas). TRC sin cambios (Sampson en FLEX; Burrow sin designación). LoR: Javonte por Harvey, Stroud se queda.
+
 ### 2026-12-17 (boletín del jueves, semana 15)
 
 - [ ] 🔴 **TRC:** se CANCELA Mason por Sampson: Sampson se queda en el FLEX (Judkins DNP mié+jue, conmoción). Mason entra solo si el viernes dan de alta a Judkins. Burrow Q (costillas, limitado): juega salvo DNP/Doubtful el viernes.
