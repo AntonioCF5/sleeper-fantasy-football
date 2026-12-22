@@ -1009,6 +1009,22 @@ a card at the top of the Recap tab, so keep these headings:
 ## Los que NO: the trap adds (a trending name whose role isn't real), with the stat that says so
 ```
 
+**Partido por partido = 3 numbered takeaways per game** (user 2026-12-14, repeated
+2026-12-21: "recuerda los 3 takeaways por partido... estadísticas interesantes que
+no se puedan detectar o ver simple"). Each host says one, so all three stand alone.
+- Block: `- **El dato:**`, then nested `**Contra el casino:**`, `**1.**` (the
+  headline), `**2.**`, `**3.**`.
+- Takeaways carry stats the box score doesn't show, from nflverse play-by-play
+  (`play_by_play_<season>.csv.gz`, nflverse-data releases, updated the morning
+  after): success rate, EPA on third down / after turnovers, win probability lows,
+  YAC over expected, CPOE, aDOT, pass rate over expected, minutes in the lead, one
+  play that flipped the spread or total, usage-expected fantasy points vs actual.
+- Rank each one against every team-game of the season and say the sample
+  ("el más bajo entre 455 partidos"). Open with `## Cómo leer los números`, one
+  plain line per metric. No English acronyms on air.
+- A turnover credited to a defender needs the recovery checked (wk 15: Garrett
+  had two strip-sacks, but Dallas lost only one).
+
 Waiver rules (the same discipline as the weekly report):
 - **Rank several per position (user 2026-11-02).** Give at least 5 for each of
   RB, WR, TE, QB and DST, numbered 1-N. The script's pool is larger than

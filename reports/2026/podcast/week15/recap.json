@@ -1,0 +1,6785 @@
+{
+ "season": "2026",
+ "week": 15,
+ "generated": "2026-12-21T21:16:14.037027-06:00",
+ "record": "Semana 15: **1-2** · Temporada: **13-20**",
+ "picks": [
+  {
+   "game": "CHI@BUF",
+   "bet": "total",
+   "side": "under",
+   "line": 56.5,
+   "conf": 1,
+   "why": "Total up 5 (51.5->56.5) off one 77-pt game; PF/PA model 49.7; -1C with 42 km/h gusts; CHI 6-1 and BUF 6-2 in one-score games. Good to 54.5",
+   "result": "L"
+  },
+  {
+   "game": "BAL@PIT",
+   "bet": "spread",
+   "side": "PIT",
+   "line": -2.5,
+   "conf": 1,
+   "why": "🚩 SRS +3.8 / FPI +3.7 vs market (both PIT by ~6); PIT +0.7 TO/g weighted (2nd) vs BAL -1.1 (32nd); PIT 6-0 at home; Lamar out, Brissett; sharp money on PIT. Good to -3",
+   "result": "L"
+  },
+  {
+   "game": "DAL@LAR",
+   "bet": "spread",
+   "side": "LAR",
+   "line": -3.5,
+   "conf": 1,
+   "why": "🚩 SRS +2.4 / FPI +3.2 vs market (both LAR by ~6); DAL weighted defense 32nd (33.5 pts allowed); LAR 1st in ypc; Stafford full practice; LAR 2-4 one-score. Against: no Nacua/Adams, DAL off bye. Pass at -4",
+   "result": "W"
+  }
+ ],
+ "summary": {
+  "fav": [
+   5,
+   10,
+   0
+  ],
+  "home": [
+   9,
+   6,
+   0
+  ],
+  "ou": [
+   10,
+   5,
+   0
+  ]
+ },
+ "results": [
+  {
+   "game": "SF@LAC",
+   "away": "SF",
+   "home": "LAC",
+   "as": 31,
+   "hs": 21,
+   "winner": "SF",
+   "spread": 10.5,
+   "total": 50.5,
+   "line_txt": "SF -10.5",
+   "ats": "LAC",
+   "cover_by": 0.5,
+   "miss": 0.5,
+   "ou": "altas",
+   "picks": []
+  },
+  {
+   "game": "SEA@PHI",
+   "away": "SEA",
+   "home": "PHI",
+   "as": 25,
+   "hs": 17,
+   "winner": "SEA",
+   "spread": 11.5,
+   "total": 39.5,
+   "line_txt": "SEA -11.5",
+   "ats": "PHI",
+   "cover_by": 3.5,
+   "miss": 3.5,
+   "ou": "altas",
+   "picks": []
+  },
+  {
+   "game": "CHI@BUF",
+   "away": "CHI",
+   "home": "BUF",
+   "as": 28,
+   "hs": 34,
+   "winner": "BUF",
+   "spread": -3.0,
+   "total": 56.5,
+   "line_txt": "BUF -3",
+   "ats": "BUF",
+   "cover_by": 3.0,
+   "miss": 3.0,
+   "ou": "altas",
+   "picks": [
+    {
+     "game": "CHI@BUF",
+     "bet": "total",
+     "side": "under",
+     "line": 56.5,
+     "conf": 1,
+     "why": "Total up 5 (51.5->56.5) off one 77-pt game; PF/PA model 49.7; -1C with 42 km/h gusts; CHI 6-1 and BUF 6-2 in one-score games. Good to 54.5",
+     "result": "L"
+    }
+   ]
+  },
+  {
+   "game": "MIA@GB",
+   "away": "MIA",
+   "home": "GB",
+   "as": 7,
+   "hs": 28,
+   "winner": "GB",
+   "spread": -13.5,
+   "total": 42.5,
+   "line_txt": "GB -13.5",
+   "ats": "GB",
+   "cover_by": 7.5,
+   "miss": 7.5,
+   "ou": "bajas",
+   "picks": []
+  },
+  {
+   "game": "IND@TEN",
+   "away": "IND",
+   "home": "TEN",
+   "as": 14,
+   "hs": 20,
+   "winner": "TEN",
+   "spread": 1.5,
+   "total": 48.5,
+   "line_txt": "IND -1.5",
+   "ats": "TEN",
+   "cover_by": 7.5,
+   "miss": 7.5,
+   "ou": "bajas",
+   "picks": []
+  },
+  {
+   "game": "CLE@NYG",
+   "away": "CLE",
+   "home": "NYG",
+   "as": 13,
+   "hs": 21,
+   "winner": "NYG",
+   "spread": -3.0,
+   "total": 41.5,
+   "line_txt": "NYG -3",
+   "ats": "NYG",
+   "cover_by": 5.0,
+   "miss": 5.0,
+   "ou": "bajas",
+   "picks": []
+  },
+  {
+   "game": "BAL@PIT",
+   "away": "BAL",
+   "home": "PIT",
+   "as": 13,
+   "hs": 13,
+   "winner": null,
+   "spread": -2.5,
+   "total": 39.5,
+   "line_txt": "PIT -2.5",
+   "ats": "BAL",
+   "cover_by": 2.5,
+   "miss": -2.5,
+   "ou": "bajas",
+   "picks": [
+    {
+     "game": "BAL@PIT",
+     "bet": "spread",
+     "side": "PIT",
+     "line": -2.5,
+     "conf": 1,
+     "why": "🚩 SRS +3.8 / FPI +3.7 vs market (both PIT by ~6); PIT +0.7 TO/g weighted (2nd) vs BAL -1.1 (32nd); PIT 6-0 at home; Lamar out, Brissett; sharp money on PIT. Good to -3",
+     "result": "L"
+    }
+   ]
+  },
+  {
+   "game": "NO@TB",
+   "away": "NO",
+   "home": "TB",
+   "as": 32,
+   "hs": 20,
+   "winner": "NO",
+   "spread": -6.5,
+   "total": 42.5,
+   "line_txt": "TB -6.5",
+   "ats": "NO",
+   "cover_by": 18.5,
+   "miss": -18.5,
+   "ou": "altas",
+   "picks": []
+  },
+  {
+   "game": "ATL@WSH",
+   "away": "ATL",
+   "home": "WSH",
+   "as": 22,
+   "hs": 21,
+   "winner": "ATL",
+   "spread": -5.5,
+   "total": 41.5,
+   "line_txt": "WSH -5.5",
+   "ats": "ATL",
+   "cover_by": 6.5,
+   "miss": -6.5,
+   "ou": "altas",
+   "picks": []
+  },
+  {
+   "game": "CIN@CAR",
+   "away": "CIN",
+   "home": "CAR",
+   "as": 20,
+   "hs": 45,
+   "winner": "CAR",
+   "spread": 3.5,
+   "total": 55.5,
+   "line_txt": "CIN -3.5",
+   "ats": "CAR",
+   "cover_by": 28.5,
+   "miss": 28.5,
+   "ou": "altas",
+   "picks": []
+  },
+  {
+   "game": "JAX@HOU",
+   "away": "JAX",
+   "home": "HOU",
+   "as": 16,
+   "hs": 10,
+   "winner": "JAX",
+   "spread": -3.0,
+   "total": 42.5,
+   "line_txt": "HOU -3",
+   "ats": "JAX",
+   "cover_by": 9.0,
+   "miss": -9.0,
+   "ou": "bajas",
+   "picks": []
+  },
+  {
+   "game": "NYJ@ARI",
+   "away": "NYJ",
+   "home": "ARI",
+   "as": 35,
+   "hs": 14,
+   "winner": "NYJ",
+   "spread": 4.5,
+   "total": 43.5,
+   "line_txt": "NYJ -4.5",
+   "ats": "NYJ",
+   "cover_by": 16.5,
+   "miss": -16.5,
+   "ou": "altas",
+   "picks": []
+  },
+  {
+   "game": "DEN@LV",
+   "away": "DEN",
+   "home": "LV",
+   "as": 31,
+   "hs": 30,
+   "winner": "DEN",
+   "spread": 7.0,
+   "total": 45.5,
+   "line_txt": "DEN -7",
+   "ats": "LV",
+   "cover_by": 6.0,
+   "miss": 6.0,
+   "ou": "altas",
+   "picks": []
+  },
+  {
+   "game": "DAL@LAR",
+   "away": "DAL",
+   "home": "LAR",
+   "as": 23,
+   "hs": 30,
+   "winner": "LAR",
+   "spread": -3.5,
+   "total": 51.5,
+   "line_txt": "LAR -3.5",
+   "ats": "LAR",
+   "cover_by": 3.5,
+   "miss": 3.5,
+   "ou": "altas",
+   "picks": [
+    {
+     "game": "DAL@LAR",
+     "bet": "spread",
+     "side": "LAR",
+     "line": -3.5,
+     "conf": 1,
+     "why": "🚩 SRS +2.4 / FPI +3.2 vs market (both LAR by ~6); DAL weighted defense 32nd (33.5 pts allowed); LAR 1st in ypc; Stafford full practice; LAR 2-4 one-score. Against: no Nacua/Adams, DAL off bye. Pass at -4",
+     "result": "W"
+    }
+   ]
+  },
+  {
+   "game": "DET@MIN",
+   "away": "DET",
+   "home": "MIN",
+   "as": 27,
+   "hs": 24,
+   "winner": "DET",
+   "spread": -4.5,
+   "total": 44.5,
+   "line_txt": "MIN -4.5",
+   "ats": "DET",
+   "cover_by": 7.5,
+   "miss": -7.5,
+   "ou": "altas",
+   "picks": []
+  }
+ ],
+ "pending": [
+  {
+   "game": "NE@KC",
+   "date": "2026-12-22T01:15:00+00:00"
+  }
+ ],
+ "games": [
+  {
+   "game": "SF@LAC",
+   "away": "SF",
+   "home": "LAC",
+   "away_id": "25",
+   "home_id": "24",
+   "as": 31,
+   "hs": 21,
+   "row": {
+    "game": "SF@LAC",
+    "away": "SF",
+    "home": "LAC",
+    "as": 31,
+    "hs": 21,
+    "winner": "SF",
+    "spread": 10.5,
+    "total": 50.5,
+    "line_txt": "SF -10.5",
+    "ats": "LAC",
+    "cover_by": 0.5,
+    "miss": 0.5,
+    "ou": "altas",
+    "picks": []
+   },
+   "box": {
+    "SF": {
+     "yds": "434",
+     "ypp": "6.2",
+     "to": "2",
+     "third": "5-12",
+     "sacks": "2",
+     "rz": "3-5",
+     "top": "33:05",
+     "ypa": "8.9",
+     "ypc": "3.5"
+    },
+    "LAC": {
+     "yds": "319",
+     "ypp": "4.9",
+     "to": "2",
+     "third": "1-13",
+     "sacks": "4",
+     "rz": "2-2",
+     "top": "26:55",
+     "ypa": "5.3",
+     "ypc": "3.6"
+    }
+   },
+   "top": [
+    {
+     "pid": "4034",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "team": "SF",
+     "ppr": 28.2,
+     "line": "tierra 15-39 · recepción 7/7, 113 yds, 1 TD"
+    },
+    {
+     "pid": "8183",
+     "name": "Brock Purdy",
+     "pos": "QB",
+     "team": "SF",
+     "ppr": 23.6,
+     "line": "24/33, 327 yds, 3 TD, 1 INT"
+    },
+    {
+     "pid": "6797",
+     "name": "Justin Herbert",
+     "pos": "QB",
+     "team": "LAC",
+     "ppr": 22.4,
+     "line": "29/45, 291 yds, 2 TD, 0 INT"
+    },
+    {
+     "pid": "8127",
+     "name": "Charlie Kolar",
+     "pos": "TE",
+     "team": "LAC",
+     "ppr": 16.2,
+     "line": "5/6, 52 yds, 1 TD"
+    },
+    {
+     "pid": "2216",
+     "name": "Mike Evans",
+     "pos": "WR",
+     "team": "SF",
+     "ppr": 15.6,
+     "line": "5/7, 106 yds"
+    }
+   ],
+   "swings": [
+    {
+     "pid": "10234",
+     "name": "Derius Davis",
+     "pos": "WR",
+     "team": "LAC",
+     "notes": [
+      {
+       "k": "snap",
+       "now": 0.5352112676056338,
+       "pre": 0.13350449293966624
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "12507",
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "team": "LAC",
+     "notes": [
+      {
+       "k": "touch",
+       "now": 0.8888888888888888,
+       "pre": 0.5977011494252874
+      },
+      {
+       "k": "snap",
+       "now": 0.8028169014084507,
+       "pre": 0.5054021608643458
+      }
+     ],
+     "first": false
+    }
+   ],
+   "injuries": [
+    {
+     "team": "LAC",
+     "name": "Tre' Harris",
+     "pos": "WR",
+     "pid": "12509",
+     "status": "Out",
+     "body": "Espalda",
+     "side": "Not Specified",
+     "detail": "Not Specified",
+     "date": "2026-12-21T17:31Z",
+     "role": 0.1840277777777778,
+     "key": "tgt",
+     "played": false,
+     "now": null,
+     "heir": {
+      "pid": "9754",
+      "name": "Quentin Johnston",
+      "now": 0.21428571428571427,
+      "snap": 0.7605633802816901,
+      "owned": 30.4
+     },
+     "game": "SF@LAC",
+     "news": "Tre' Harris - Inactive versus 49ers"
+    },
+    {
+     "team": "LAC",
+     "name": "Kimani Vidal",
+     "pos": "RB",
+     "pid": "11647",
+     "status": "Out",
+     "body": "Rodilla - LCM",
+     "side": "Not Specified",
+     "detail": "Sprain",
+     "date": "2026-12-21T17:30Z",
+     "role": 0.2161290322580645,
+     "key": "touch",
+     "played": false,
+     "now": null,
+     "heir": null,
+     "game": "SF@LAC"
+    },
+    {
+     "team": "SF",
+     "name": "Deebo Samuel Sr.",
+     "pos": "WR",
+     "pid": "5872",
+     "status": "Questionable",
+     "body": "Hombro",
+     "side": "Right",
+     "detail": "Not Specified",
+     "date": "2026-12-18T21:57Z",
+     "role": 0.17842323651452283,
+     "key": "tgt",
+     "played": true,
+     "now": 0.4305555555555556,
+     "heir": null,
+     "game": "SF@LAC"
+    },
+    {
+     "team": "SF",
+     "name": "Mike Evans",
+     "pos": "WR",
+     "pid": "2216",
+     "status": "Questionable",
+     "body": "Aquiles",
+     "side": "Left",
+     "detail": "Not Specified",
+     "date": "2026-12-18T20:21Z",
+     "role": 0.23161764705882354,
+     "key": "tgt",
+     "played": true,
+     "now": 0.5,
+     "heir": null,
+     "game": "SF@LAC",
+     "news": "Mike Evans - New Achilles injury 'doesn't seem as bad'"
+    },
+    {
+     "team": "SF",
+     "name": "De'Zhaun Stribling",
+     "pos": "WR",
+     "pid": "13417",
+     "status": "Injured Reserve",
+     "body": "Tobillo",
+     "side": "Left",
+     "detail": "Surgery",
+     "date": "2026-12-18T20:18Z",
+     "role": 0.0,
+     "key": "tgt",
+     "played": true,
+     "now": null,
+     "heir": null,
+     "game": "SF@LAC"
+    }
+   ],
+   "blowout": null
+  },
+  {
+   "game": "SEA@PHI",
+   "away": "SEA",
+   "home": "PHI",
+   "away_id": "26",
+   "home_id": "21",
+   "as": 25,
+   "hs": 17,
+   "row": {
+    "game": "SEA@PHI",
+    "away": "SEA",
+    "home": "PHI",
+    "as": 25,
+    "hs": 17,
+    "winner": "SEA",
+    "spread": 11.5,
+    "total": 39.5,
+    "line_txt": "SEA -11.5",
+    "ats": "PHI",
+    "cover_by": 3.5,
+    "miss": 3.5,
+    "ou": "altas",
+    "picks": []
+   },
+   "box": {
+    "SEA": {
+     "yds": "332",
+     "ypp": "5.8",
+     "to": "0",
+     "third": "6-11",
+     "sacks": "2",
+     "rz": "2-4",
+     "top": "32:15",
+     "ypa": "6.8",
+     "ypc": "4.7"
+    },
+    "PHI": {
+     "yds": "363",
+     "ypp": "6.0",
+     "to": "1",
+     "third": "4-11",
+     "sacks": "4",
+     "rz": "1-3",
+     "top": "27:45",
+     "ypa": "6.8",
+     "ypc": "5.1"
+    }
+   },
+   "top": [
+    {
+     "pid": "11557",
+     "name": "Joe Milton",
+     "pos": "QB",
+     "team": "PHI",
+     "ppr": 22.8,
+     "line": "16/24, 235 yds, 1 TD, 0 INT · por tierra 3-34, 1 TD"
+    },
+    {
+     "pid": "7525",
+     "name": "DeVonta Smith",
+     "pos": "WR",
+     "team": "PHI",
+     "ppr": 19.9,
+     "line": "4/7, 99 yds, 1 TD"
+    },
+    {
+     "pid": "9488",
+     "name": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "team": "SEA",
+     "ppr": 17.5,
+     "line": "5/8, 65 yds, 1 TD"
+    },
+    {
+     "pid": "4943",
+     "name": "Sam Darnold",
+     "pos": "QB",
+     "team": "SEA",
+     "ppr": 16.7,
+     "line": "21/28, 221 yds, 2 TD, 0 INT"
+    },
+    {
+     "pid": "4039",
+     "name": "Cooper Kupp",
+     "pos": "WR",
+     "team": "SEA",
+     "ppr": 16.6,
+     "line": "6/7, 46 yds, 1 TD"
+    }
+   ],
+   "swings": [
+    {
+     "pid": "9230",
+     "name": "Tanner McKee",
+     "pos": "QB",
+     "team": "PHI",
+     "notes": [
+      {
+       "k": "drop",
+       "now": 0.12903225806451613,
+       "pre": 0.8571428571428571
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "13349",
+     "name": "Eli Stowers",
+     "pos": "TE",
+     "team": "PHI",
+     "notes": [
+      {
+       "k": "tgt",
+       "now": 0.19230769230769232,
+       "pre": 0.06111111111111111
+      },
+      {
+       "k": "snap",
+       "now": 0.8225806451612904,
+       "pre": 0.22527472527472528
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "7596",
+     "name": "Elijah Moore",
+     "pos": "WR",
+     "team": "PHI",
+     "notes": [
+      {
+       "k": "snap",
+       "now": 0.5967741935483871,
+       "pre": 0.23853211009174313
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "4039",
+     "name": "Cooper Kupp",
+     "pos": "WR",
+     "team": "SEA",
+     "notes": [
+      {
+       "k": "tgt",
+       "now": 0.25,
+       "pre": 0.12
+      }
+     ],
+     "first": false
+    }
+   ],
+   "injuries": [
+    {
+     "team": "PHI",
+     "name": "Darius Cooper",
+     "pos": "WR",
+     "pid": "13150",
+     "status": "Out",
+     "body": "Rodilla",
+     "side": "Not Specified",
+     "detail": "Not Specified",
+     "date": "2026-12-22T01:00Z",
+     "role": 0.12082262210796915,
+     "key": "tgt",
+     "played": false,
+     "now": null,
+     "heir": null,
+     "game": "SEA@PHI"
+    },
+    {
+     "team": "PHI",
+     "name": "Eli Stowers",
+     "pos": "TE",
+     "pid": "13349",
+     "status": "Questionable",
+     "body": "Tobillo",
+     "side": "Not Specified",
+     "detail": "Not Specified",
+     "date": "2026-12-22T00:58Z",
+     "role": 0.06111111111111111,
+     "key": "tgt",
+     "played": true,
+     "now": 0.8225806451612904,
+     "heir": null,
+     "game": "SEA@PHI"
+    },
+    {
+     "team": "PHI",
+     "name": "Will Shipley",
+     "pos": "RB",
+     "pid": "11577",
+     "status": "Questionable",
+     "body": "Oblicuo",
+     "side": "Not Specified",
+     "detail": "Not Specified",
+     "date": "2026-12-22T00:36Z",
+     "role": 0.25139664804469275,
+     "key": "touch",
+     "played": true,
+     "now": 0.5161290322580645,
+     "heir": null,
+     "game": "SEA@PHI"
+    },
+    {
+     "team": "SEA",
+     "name": "George Holani",
+     "pos": "RB",
+     "pid": "12048",
+     "status": "Injured Reserve",
+     "body": "Rodilla - LCM",
+     "side": "Not Specified",
+     "detail": "Sprain",
+     "date": "2026-12-22T00:25Z",
+     "role": 0.19444444444444445,
+     "key": "touch",
+     "played": true,
+     "now": null,
+     "heir": null,
+     "game": "SEA@PHI"
+    }
+   ],
+   "blowout": null
+  },
+  {
+   "game": "CHI@BUF",
+   "away": "CHI",
+   "home": "BUF",
+   "away_id": "3",
+   "home_id": "2",
+   "as": 28,
+   "hs": 34,
+   "row": {
+    "game": "CHI@BUF",
+    "away": "CHI",
+    "home": "BUF",
+    "as": 28,
+    "hs": 34,
+    "winner": "BUF",
+    "spread": -3.0,
+    "total": 56.5,
+    "line_txt": "BUF -3",
+    "ats": "BUF",
+    "cover_by": 3.0,
+    "miss": 3.0,
+    "ou": "altas",
+    "picks": [
+     {
+      "game": "CHI@BUF",
+      "bet": "total",
+      "side": "under",
+      "line": 56.5,
+      "conf": 1,
+      "why": "Total up 5 (51.5->56.5) off one 77-pt game; PF/PA model 49.7; -1C with 42 km/h gusts; CHI 6-1 and BUF 6-2 in one-score games. Good to 54.5",
+      "result": "L"
+     }
+    ]
+   },
+   "box": {
+    "CHI": {
+     "yds": "465",
+     "ypp": "7.3",
+     "to": "0",
+     "third": "6-11",
+     "sacks": "5",
+     "rz": "3-3",
+     "top": "30:56",
+     "ypa": "8.5",
+     "ypc": "5.0"
+    },
+    "BUF": {
+     "yds": "444",
+     "ypp": "7.4",
+     "to": "1",
+     "third": "6-12",
+     "sacks": "3",
+     "rz": "2-3",
+     "top": "29:04",
+     "ypa": "8.9",
+     "ypc": "5.8"
+    }
+   },
+   "top": [
+    {
+     "pid": "4984",
+     "name": "Josh Allen",
+     "pos": "QB",
+     "team": "BUF",
+     "ppr": 33.5,
+     "line": "17/28, 296 yds, 4 TD, 1 INT · por tierra 7-47"
+    },
+    {
+     "pid": "11560",
+     "name": "Caleb Williams",
+     "pos": "QB",
+     "team": "CHI",
+     "ppr": 32.5,
+     "line": "26/36, 391 yds, 1 TD, 0 INT · por tierra 5-48, 1 TD"
+    },
+    {
+     "pid": "4983",
+     "name": "DJ Moore",
+     "pos": "WR",
+     "team": "BUF",
+     "ppr": 29.3,
+     "line": "6/8, 113 yds, 2 TD"
+    },
+    {
+     "pid": "8134",
+     "name": "Khalil Shakir",
+     "pos": "WR",
+     "team": "BUF",
+     "ppr": 25.0,
+     "line": "5/5, 130 yds, 1 TD"
+    },
+    {
+     "pid": "12519",
+     "name": "Luther Burden III",
+     "pos": "WR",
+     "team": "CHI",
+     "ppr": 21.2,
+     "line": "6/8, 92 yds, 1 TD"
+    }
+   ],
+   "swings": [
+    {
+     "pid": "13322",
+     "name": "Sam Roush",
+     "pos": "TE",
+     "team": "CHI",
+     "notes": [
+      {
+       "k": "snap",
+       "now": 0.8450704225352113,
+       "pre": 0.41847826086956524
+      }
+     ],
+     "first": false
+    }
+   ],
+   "injuries": [
+    {
+     "team": "BUF",
+     "name": "Keleki Latu",
+     "pos": "TE",
+     "pid": "12765",
+     "status": "Out",
+     "body": "Pulgar",
+     "side": "Not Specified",
+     "detail": "Not Specified",
+     "date": "2026-12-21T17:04Z",
+     "role": 0.013477088948787063,
+     "key": "tgt",
+     "played": false,
+     "now": null,
+     "heir": null,
+     "game": "CHI@BUF"
+    },
+    {
+     "team": "CHI",
+     "name": "Colston Loveland",
+     "pos": "TE",
+     "pid": "12517",
+     "status": "Out",
+     "body": "Rodilla - LCM",
+     "side": "Left",
+     "detail": "Sprain",
+     "date": "2026-12-21T17:10Z",
+     "role": 0.16991643454038996,
+     "key": "tgt",
+     "played": false,
+     "now": null,
+     "heir": {
+      "pid": "13322",
+      "name": "Sam Roush",
+      "now": 0.09375,
+      "snap": 0.8450704225352113,
+      "owned": 13.3
+     },
+     "game": "CHI@BUF",
+     "news": "Colston Loveland (knee) ruled out for Week 15"
+    }
+   ],
+   "blowout": null
+  },
+  {
+   "game": "MIA@GB",
+   "away": "MIA",
+   "home": "GB",
+   "away_id": "15",
+   "home_id": "9",
+   "as": 7,
+   "hs": 28,
+   "row": {
+    "game": "MIA@GB",
+    "away": "MIA",
+    "home": "GB",
+    "as": 7,
+    "hs": 28,
+    "winner": "GB",
+    "spread": -13.5,
+    "total": 42.5,
+    "line_txt": "GB -13.5",
+    "ats": "GB",
+    "cover_by": 7.5,
+    "miss": 7.5,
+    "ou": "bajas",
+    "picks": []
+   },
+   "box": {
+    "MIA": {
+     "yds": "161",
+     "ypp": "4.0",
+     "to": "0",
+     "third": "3-11",
+     "sacks": "4",
+     "rz": "0-0",
+     "top": "21:53",
+     "ypa": "4.2",
+     "ypc": "3.9"
+    },
+    "GB": {
+     "yds": "380",
+     "ypp": "5.2",
+     "to": "0",
+     "third": "8-15",
+     "sacks": "2",
+     "rz": "4-5",
+     "top": "38:07",
+     "ypa": "6.4",
+     "ypc": "4.2"
+    }
+   },
+   "top": [
+    {
+     "pid": "6804",
+     "name": "Jordan Love",
+     "pos": "QB",
+     "team": "GB",
+     "ppr": 27.3,
+     "line": "21/31, 215 yds, 2 TD, 0 INT · por tierra 6-47, 1 TD"
+    },
+    {
+     "pid": "8167",
+     "name": "Christian Watson",
+     "pos": "WR",
+     "team": "GB",
+     "ppr": 17.6,
+     "line": "6/11, 56 yds, 1 TD"
+    },
+    {
+     "pid": "5850",
+     "name": "Josh Jacobs",
+     "pos": "RB",
+     "team": "GB",
+     "ppr": 17.5,
+     "line": "tierra 22-82, 1 TD · recepción 1/2, 23 yds"
+    },
+    {
+     "pid": "11370",
+     "name": "Chris Brooks",
+     "pos": "RB",
+     "team": "GB",
+     "ppr": 14.4,
+     "line": "tierra 5-25 · recepción 3/3, 29 yds, 1 TD"
+    },
+    {
+     "pid": "13338",
+     "name": "Kevin Coleman Jr.",
+     "pos": "WR",
+     "team": "MIA",
+     "ppr": 12.3,
+     "line": "2/2, 43 yds, 1 TD"
+    }
+   ],
+   "swings": [
+    {
+     "pid": "11643",
+     "name": "Jaylen Wright",
+     "pos": "RB",
+     "team": "MIA",
+     "notes": [
+      {
+       "k": "touch",
+       "now": 0.6875,
+       "pre": 0.19924812030075187
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "4144",
+     "name": "Jonnu Smith",
+     "pos": "TE",
+     "team": "GB",
+     "notes": [
+      {
+       "k": "snap",
+       "now": 0.589041095890411,
+       "pre": 0.2855227882037534
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "13434",
+     "name": "Will Kacmarek",
+     "pos": "TE",
+     "team": "MIA",
+     "notes": [
+      {
+       "k": "snap",
+       "now": 0.6585365853658537,
+       "pre": 0.3915737298636927
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "13311",
+     "name": "Chris Bell",
+     "pos": "WR",
+     "team": "MIA",
+     "notes": [
+      {
+       "k": "tgt",
+       "now": 0.3333333333333333,
+       "pre": 0.1394658753709199
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "8167",
+     "name": "Christian Watson",
+     "pos": "WR",
+     "team": "GB",
+     "notes": [
+      {
+       "k": "tgt",
+       "now": 0.34375,
+       "pre": 0.22394678492239467
+      }
+     ],
+     "first": false
+    }
+   ],
+   "injuries": [
+    {
+     "team": "GB",
+     "name": "Josh Jacobs",
+     "pos": "RB",
+     "pid": "5850",
+     "status": "Questionable",
+     "body": "Enfermedad",
+     "side": "Not Specified",
+     "detail": "Not Specified",
+     "date": "2026-12-20T21:53Z",
+     "role": 0.6474820143884892,
+     "key": "touch",
+     "played": true,
+     "now": 0.6027397260273972,
+     "heir": null,
+     "game": "MIA@GB",
+     "news": "Josh Jacobs leads backfield attack in Week 15 win over Dolphins"
+    },
+    {
+     "team": "MIA",
+     "name": "Jalen Reagor",
+     "pos": "WR",
+     "pid": "6798",
+     "status": "Questionable",
+     "body": "Ingle",
+     "side": "Not Specified",
+     "detail": "Not Specified",
+     "date": "2026-12-21T19:59Z",
+     "role": 0.031914893617021274,
+     "key": "tgt",
+     "played": true,
+     "now": null,
+     "heir": null,
+     "game": "MIA@GB"
+    },
+    {
+     "team": "MIA",
+     "name": "Ollie Gordon II",
+     "pos": "RB",
+     "pid": "12495",
+     "status": "Out",
+     "body": "Tobillo",
+     "side": "Left",
+     "detail": "Soreness",
+     "date": "2026-12-21T17:33Z",
+     "role": 0.6535714285714286,
+     "key": "touch",
+     "played": false,
+     "now": null,
+     "heir": {
+      "pid": "11643",
+      "name": "Jaylen Wright",
+      "now": 0.6875,
+      "snap": 0.4146341463414634,
+      "owned": 10.2
+     },
+     "game": "MIA@GB",
+     "news": "Ollie Gordon II (ankle) inactive for Week 15"
+    },
+    {
+     "team": "MIA",
+     "name": "Jaylen Wright",
+     "pos": "RB",
+     "pid": "11643",
+     "status": "Questionable",
+     "body": "Hombro",
+     "side": "Not Specified",
+     "detail": "Not Specified",
+     "date": "2026-12-21T17:30Z",
+     "role": 0.19924812030075187,
+     "key": "touch",
+     "played": true,
+     "now": 0.4146341463414634,
+     "heir": null,
+     "game": "MIA@GB"
+    }
+   ],
+   "blowout": 21
+  },
+  {
+   "game": "IND@TEN",
+   "away": "IND",
+   "home": "TEN",
+   "away_id": "11",
+   "home_id": "10",
+   "as": 14,
+   "hs": 20,
+   "row": {
+    "game": "IND@TEN",
+    "away": "IND",
+    "home": "TEN",
+    "as": 14,
+    "hs": 20,
+    "winner": "TEN",
+    "spread": 1.5,
+    "total": 48.5,
+    "line_txt": "IND -1.5",
+    "ats": "TEN",
+    "cover_by": 7.5,
+    "miss": 7.5,
+    "ou": "bajas",
+    "picks": []
+   },
+   "box": {
+    "IND": {
+     "yds": "256",
+     "ypp": "4.4",
+     "to": "1",
+     "third": "5-15",
+     "sacks": "2",
+     "rz": "1-2",
+     "top": "26:56",
+     "ypa": "4.0",
+     "ypc": "5.0"
+    },
+    "TEN": {
+     "yds": "365",
+     "ypp": "5.2",
+     "to": "0",
+     "third": "6-14",
+     "sacks": "4",
+     "rz": "2-4",
+     "top": "33:04",
+     "ypa": "5.2",
+     "ypc": "5.2"
+    }
+   },
+   "top": [
+    {
+     "pid": "12499",
+     "name": "Elic Ayomanor",
+     "pos": "WR",
+     "team": "TEN",
+     "ppr": 19.0,
+     "line": "6/6, 70 yds, 1 TD"
+    },
+    {
+     "pid": "12522",
+     "name": "Cam Ward",
+     "pos": "QB",
+     "team": "TEN",
+     "ppr": 18.8,
+     "line": "25/37, 249 yds, 2 TD, 0 INT"
+    },
+    {
+     "pid": "5967",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "team": "TEN",
+     "ppr": 17.8,
+     "line": "tierra 25-143 · recepción 2/4, 15 yds"
+    },
+    {
+     "pid": "9229",
+     "name": "Anthony Richardson Sr.",
+     "pos": "QB",
+     "team": "IND",
+     "ppr": 16.4,
+     "line": "18/32, 145 yds, 0 TD, 0 INT · por tierra 8-46, 1 TD"
+    },
+    {
+     "pid": "12502",
+     "name": "Gunnar Helm",
+     "pos": "TE",
+     "team": "TEN",
+     "ppr": 15.6,
+     "line": "4/7, 56 yds, 1 TD"
+    }
+   ],
+   "swings": [
+    {
+     "pid": "13279",
+     "name": "Carnell Tate",
+     "pos": "WR",
+     "team": "TEN",
+     "notes": [
+      {
+       "k": "drop",
+       "now": 0.2361111111111111,
+       "pre": 0.8330871491875923
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "12520",
+     "name": "Xavier Restrepo",
+     "pos": "WR",
+     "team": "TEN",
+     "notes": [
+      {
+       "k": "tgt",
+       "now": 0.29411764705882354,
+       "pre": 0.10975609756097561
+      },
+      {
+       "k": "snap",
+       "now": 0.8472222222222222,
+       "pre": 0.3641791044776119
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "9229",
+     "name": "Anthony Richardson Sr.",
+     "pos": "QB",
+     "team": "IND",
+     "notes": [
+      {
+       "k": "snap",
+       "now": 1.0,
+       "pre": 0.6245059288537549
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "11762",
+     "name": "Anthony Gould",
+     "pos": "WR",
+     "team": "IND",
+     "notes": [
+      {
+       "k": "tgt",
+       "now": 0.2,
+       "pre": 0.08771929824561403
+      },
+      {
+       "k": "snap",
+       "now": 0.7377049180327869,
+       "pre": 0.3743718592964824
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "12499",
+     "name": "Elic Ayomanor",
+     "pos": "WR",
+     "team": "TEN",
+     "notes": [
+      {
+       "k": "snap",
+       "now": 0.9861111111111112,
+       "pre": 0.6522811344019729
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "4981",
+     "name": "Calvin Ridley",
+     "pos": "WR",
+     "team": "TEN",
+     "notes": [
+      {
+       "k": "snap",
+       "now": 0.6944444444444444,
+       "pre": 0.41310160427807485
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "12518",
+     "name": "Tyler Warren",
+     "pos": "TE",
+     "team": "IND",
+     "notes": [
+      {
+       "k": "tgt",
+       "now": 0.3333333333333333,
+       "pre": 0.23100303951367782
+      }
+     ],
+     "first": false
+    }
+   ],
+   "injuries": [
+    {
+     "team": "TEN",
+     "name": "Carnell Tate",
+     "pos": "WR",
+     "pid": "13279",
+     "status": "Questionable",
+     "body": "Tobillo",
+     "side": "Not Specified",
+     "detail": "Sprain",
+     "date": "2026-12-21T15:18Z",
+     "role": 0.2631578947368421,
+     "key": "tgt",
+     "played": true,
+     "now": 0.2361111111111111,
+     "heir": {
+      "pid": "12520",
+      "name": "Xavier Restrepo",
+      "now": 0.29411764705882354,
+      "snap": 0.8472222222222222,
+      "owned": 5.1
+     },
+     "game": "IND@TEN",
+     "news": "Carnell Tate (ankle) considered week-to-week "
+    },
+    {
+     "team": "IND",
+     "name": "Drew Ogletree",
+     "pos": "TE",
+     "pid": "8489",
+     "status": "Out",
+     "body": "Rodilla",
+     "side": "Not Specified",
+     "detail": "Not Specified",
+     "date": "2026-12-21T17:18Z",
+     "role": 0.01775147928994083,
+     "key": "tgt",
+     "played": false,
+     "now": null,
+     "heir": null,
+     "game": "IND@TEN"
+    }
+   ],
+   "blowout": null
+  },
+  {
+   "game": "CLE@NYG",
+   "away": "CLE",
+   "home": "NYG",
+   "away_id": "5",
+   "home_id": "19",
+   "as": 13,
+   "hs": 21,
+   "row": {
+    "game": "CLE@NYG",
+    "away": "CLE",
+    "home": "NYG",
+    "as": 13,
+    "hs": 21,
+    "winner": "NYG",
+    "spread": -3.0,
+    "total": 41.5,
+    "line_txt": "NYG -3",
+    "ats": "NYG",
+    "cover_by": 5.0,
+    "miss": 5.0,
+    "ou": "bajas",
+    "picks": []
+   },
+   "box": {
+    "CLE": {
+     "yds": "291",
+     "ypp": "5.3",
+     "to": "3",
+     "third": "2-7",
+     "sacks": "2",
+     "rz": "1-3",
+     "top": "30:07",
+     "ypa": "7.1",
+     "ypc": "3.5"
+    },
+    "NYG": {
+     "yds": "289",
+     "ypp": "5.1",
+     "to": "0",
+     "third": "6-14",
+     "sacks": "1",
+     "rz": "3-4",
+     "top": "29:53",
+     "ypa": "6.6",
+     "ypc": "4.3"
+    }
+   },
+   "top": [
+    {
+     "pid": "11632",
+     "name": "Malik Nabers",
+     "pos": "WR",
+     "team": "NYG",
+     "ppr": 21.4,
+     "line": "6/8, 94 yds, 1 TD"
+    },
+    {
+     "pid": "12481",
+     "name": "Cam Skattebo",
+     "pos": "RB",
+     "team": "NYG",
+     "ppr": 19.2,
+     "line": "tierra 18-117, 1 TD · recepción 1/1, 5 yds"
+    },
+    {
+     "pid": "12506",
+     "name": "Harold Fannin Jr.",
+     "pos": "TE",
+     "team": "CLE",
+     "ppr": 18.4,
+     "line": "7/7, 114 yds"
+    },
+    {
+     "pid": "11655",
+     "name": "Tyrone Tracy Jr.",
+     "pos": "RB",
+     "team": "NYG",
+     "ppr": 13.1,
+     "line": "tierra 12-52, 1 TD · recepción 1/1, 9 yds"
+    },
+    {
+     "pid": "12472",
+     "name": "Raheim Sanders",
+     "pos": "RB",
+     "team": "CLE",
+     "ppr": 12.2,
+     "line": "tierra 11-28, 1 TD · recepción 2/2, 14 yds"
+    }
+   ],
+   "swings": [
+    {
+     "pid": "12524",
+     "name": "Shedeur Sanders",
+     "pos": "QB",
+     "team": "CLE",
+     "notes": [
+      {
+       "k": "snap",
+       "now": 1.0,
+       "pre": 0.5097560975609756
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "11655",
+     "name": "Tyrone Tracy Jr.",
+     "pos": "RB",
+     "team": "NYG",
+     "notes": [
+      {
+       "k": "touch",
+       "now": 0.40625,
+       "pre": 0.13679245283018868
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "12472",
+     "name": "Raheim Sanders",
+     "pos": "RB",
+     "team": "CLE",
+     "notes": [
+      {
+       "k": "touch",
+       "now": 0.5416666666666666,
+       "pre": 0.2727272727272727
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "11632",
+     "name": "Malik Nabers",
+     "pos": "WR",
+     "team": "NYG",
+     "notes": [
+      {
+       "k": "tgt",
+       "now": 0.4444444444444444,
+       "pre": 0.2857142857142857
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "12506",
+     "name": "Harold Fannin Jr.",
+     "pos": "TE",
+     "team": "CLE",
+     "notes": [
+      {
+       "k": "tgt",
+       "now": 0.3333333333333333,
+       "pre": 0.2109181141439206
+      }
+     ],
+     "first": false
+    }
+   ],
+   "injuries": [
+    {
+     "team": "NYG",
+     "name": "Darnell Mooney",
+     "pos": "WR",
+     "pid": "7090",
+     "status": "Out",
+     "body": "Rodilla",
+     "side": "Not Specified",
+     "detail": "Not Specified",
+     "date": "2026-12-21T17:38Z",
+     "role": 0.1016949152542373,
+     "key": "tgt",
+     "played": false,
+     "now": null,
+     "heir": null,
+     "game": "CLE@NYG"
+    },
+    {
+     "team": "CLE",
+     "name": "Quinshon Judkins",
+     "pos": "RB",
+     "pid": "12512",
+     "status": "Out",
+     "body": "Conmoción",
+     "side": "Not Specified",
+     "detail": "Concussion",
+     "date": "2026-12-21T18:55Z",
+     "role": 0.7131474103585658,
+     "key": "touch",
+     "played": false,
+     "now": null,
+     "heir": {
+      "pid": "12472",
+      "name": "Raheim Sanders",
+      "now": 0.5416666666666666,
+      "snap": 0.45,
+      "owned": 49.3
+     },
+     "game": "CLE@NYG",
+     "news": "Quinshon Judkins (concussion) expected to practice Wednesday "
+    }
+   ],
+   "blowout": null
+  },
+  {
+   "game": "BAL@PIT",
+   "away": "BAL",
+   "home": "PIT",
+   "away_id": "33",
+   "home_id": "23",
+   "as": 13,
+   "hs": 13,
+   "row": {
+    "game": "BAL@PIT",
+    "away": "BAL",
+    "home": "PIT",
+    "as": 13,
+    "hs": 13,
+    "winner": null,
+    "spread": -2.5,
+    "total": 39.5,
+    "line_txt": "PIT -2.5",
+    "ats": "BAL",
+    "cover_by": 2.5,
+    "miss": -2.5,
+    "ou": "bajas",
+    "picks": [
+     {
+      "game": "BAL@PIT",
+      "bet": "spread",
+      "side": "PIT",
+      "line": -2.5,
+      "conf": 1,
+      "why": "🚩 SRS +3.8 / FPI +3.7 vs market (both PIT by ~6); PIT +0.7 TO/g weighted (2nd) vs BAL -1.1 (32nd); PIT 6-0 at home; Lamar out, Brissett; sharp money on PIT. Good to -3",
+      "result": "L"
+     }
+    ]
+   },
+   "box": {
+    "BAL": {
+     "yds": "235",
+     "ypp": "3.8",
+     "to": "1",
+     "third": "0-13",
+     "sacks": "3",
+     "rz": "1-1",
+     "top": "31:09",
+     "ypa": "4.1",
+     "ypc": "3.3"
+    },
+    "PIT": {
+     "yds": "278",
+     "ypp": "3.6",
+     "to": "2",
+     "third": "4-18",
+     "sacks": "1",
+     "rz": "1-3",
+     "top": "38:51",
+     "ypa": "4.5",
+     "ypc": "2.3"
+    }
+   },
+   "top": [
+    {
+     "pid": "4972",
+     "name": "Mason Rudolph",
+     "pos": "QB",
+     "team": "PIT",
+     "ppr": 16.3,
+     "line": "26/43, 209 yds, 0 TD, 0 INT · por tierra 6-19, 1 TD"
+    },
+    {
+     "pid": "3198",
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "team": "BAL",
+     "ppr": 13.4,
+     "line": "tierra 10-40, 1 TD · recepción 3/4, 4 yds"
+    },
+    {
+     "pid": "5995",
+     "name": "Justice Hill",
+     "pos": "RB",
+     "team": "BAL",
+     "ppr": 13.0,
+     "line": "tierra 7-31 · recepción 6/7, 39 yds"
+    },
+    {
+     "pid": "5846",
+     "name": "DK Metcalf",
+     "pos": "WR",
+     "team": "PIT",
+     "ppr": 12.7,
+     "line": "6/7, 67 yds"
+    },
+    {
+     "pid": "13274",
+     "name": "Germie Bernard",
+     "pos": "WR",
+     "team": "PIT",
+     "ppr": 10.6,
+     "line": "6/9, 46 yds"
+    }
+   ],
+   "swings": [
+    {
+     "pid": "4972",
+     "name": "Mason Rudolph",
+     "pos": "QB",
+     "team": "PIT",
+     "notes": [
+      {
+       "k": "snap",
+       "now": 1.0,
+       "pre": 0.44471153846153844
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "13293",
+     "name": "Ja'Kobi Lane",
+     "pos": "WR",
+     "team": "BAL",
+     "notes": [
+      {
+       "k": "snap",
+       "now": 0.875,
+       "pre": 0.5471014492753623
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "5995",
+     "name": "Justice Hill",
+     "pos": "RB",
+     "team": "BAL",
+     "notes": [
+      {
+       "k": "touch",
+       "now": 0.5,
+       "pre": 0.2521489971346705
+      }
+     ],
+     "first": false
+    }
+   ],
+   "injuries": [
+    {
+     "team": "PIT",
+     "name": "Mason Rudolph",
+     "pos": "QB",
+     "pid": "4972",
+     "status": "Out",
+     "body": "Isquiotibial",
+     "side": "Right",
+     "detail": "Strain",
+     "date": "2026-12-21T20:14Z",
+     "role": 0.44471153846153844,
+     "key": "snap",
+     "played": true,
+     "now": 1.0,
+     "heir": null,
+     "game": "BAL@PIT"
+    },
+    {
+     "team": "BAL",
+     "name": "Devontez Walker",
+     "pos": "WR",
+     "pid": "11629",
+     "status": "Injured Reserve",
+     "body": "Rodilla",
+     "side": "Not Specified",
+     "detail": "Not Specified",
+     "date": "2026-12-21T19:22Z",
+     "role": 0.04011461318051576,
+     "key": "tgt",
+     "played": true,
+     "now": null,
+     "heir": null,
+     "game": "BAL@PIT"
+    }
+   ],
+   "blowout": null
+  },
+  {
+   "game": "NO@TB",
+   "away": "NO",
+   "home": "TB",
+   "away_id": "18",
+   "home_id": "27",
+   "as": 32,
+   "hs": 20,
+   "row": {
+    "game": "NO@TB",
+    "away": "NO",
+    "home": "TB",
+    "as": 32,
+    "hs": 20,
+    "winner": "NO",
+    "spread": -6.5,
+    "total": 42.5,
+    "line_txt": "TB -6.5",
+    "ats": "NO",
+    "cover_by": 18.5,
+    "miss": -18.5,
+    "ou": "altas",
+    "picks": []
+   },
+   "box": {
+    "NO": {
+     "yds": "346",
+     "ypp": "5.3",
+     "to": "1",
+     "third": "7-15",
+     "sacks": "4",
+     "rz": "2-3",
+     "top": "30:25",
+     "ypa": "5.7",
+     "ypc": "4.7"
+    },
+    "TB": {
+     "yds": "290",
+     "ypp": "4.5",
+     "to": "5",
+     "third": "5-14",
+     "sacks": "3",
+     "rz": "2-5",
+     "top": "29:35",
+     "ypa": "4.1",
+     "ypc": "5.0"
+    }
+   },
+   "top": [
+    {
+     "pid": "11579",
+     "name": "Audric Estime",
+     "pos": "RB",
+     "team": "NO",
+     "ppr": 21.3,
+     "line": "tierra 5-57, 2 TD · recepción 2/2, 16 yds"
+    },
+    {
+     "pid": "9506",
+     "name": "Sean Tucker",
+     "pos": "RB",
+     "team": "TB",
+     "ppr": 21.3,
+     "line": "tierra 21-93, 2 TD · recepción 0/2, 0 yds"
+    },
+    {
+     "pid": "8144",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "team": "NO",
+     "ppr": 19.4,
+     "line": "3/6, 104 yds, 1 TD"
+    },
+    {
+     "pid": "11562",
+     "name": "Spencer Rattler",
+     "pos": "QB",
+     "team": "NO",
+     "ppr": 14.8,
+     "line": "24/35, 241 yds, 1 TD, 1 INT"
+    },
+    {
+     "pid": "7543",
+     "name": "Travis Etienne Jr.",
+     "pos": "RB",
+     "team": "NO",
+     "ppr": 14.4,
+     "line": "tierra 13-46, 1 TD · recepción 3/4, 8 yds"
+    }
+   ],
+   "swings": [
+    {
+     "pid": "9506",
+     "name": "Sean Tucker",
+     "pos": "RB",
+     "team": "TB",
+     "notes": [
+      {
+       "k": "touch",
+       "now": 0.7777777777777778,
+       "pre": 0.11299435028248588
+      },
+      {
+       "k": "snap",
+       "now": 0.5942028985507246,
+       "pre": 0.08393285371702638
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "4037",
+     "name": "Chris Godwin Jr.",
+     "pos": "WR",
+     "team": "TB",
+     "notes": [
+      {
+       "k": "drop",
+       "now": 0.15942028985507245,
+       "pre": 0.8114856429463171
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "11562",
+     "name": "Spencer Rattler",
+     "pos": "QB",
+     "team": "NO",
+     "notes": [
+      {
+       "k": "snap",
+       "now": 1.0,
+       "pre": 0.5092936802973977
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "11618",
+     "name": "Jalen McMillan",
+     "pos": "WR",
+     "team": "TB",
+     "notes": [
+      {
+       "k": "tgt",
+       "now": 0.23333333333333334,
+       "pre": 0.051470588235294115
+      },
+      {
+       "k": "snap",
+       "now": 0.5652173913043478,
+       "pre": 0.21708185053380782
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "7002",
+     "name": "Juwan Johnson",
+     "pos": "TE",
+     "team": "NO",
+     "notes": [
+      {
+       "k": "tgt",
+       "now": 0.29411764705882354,
+       "pre": 0.12559241706161137
+      }
+     ],
+     "first": false
+    }
+   ],
+   "injuries": [
+    {
+     "team": "TB",
+     "name": "Kameron Johnson",
+     "pos": "WR",
+     "pid": "11994",
+     "status": "Out",
+     "body": "Tobillo",
+     "side": "Left",
+     "detail": "Fracture",
+     "date": "2026-12-21T20:19Z",
+     "role": 0.008333333333333333,
+     "key": "tgt",
+     "played": true,
+     "now": null,
+     "heir": null,
+     "game": "NO@TB"
+    },
+    {
+     "team": "TB",
+     "name": "Bucky Irving",
+     "pos": "RB",
+     "pid": "11584",
+     "status": "Out",
+     "body": "Personal",
+     "side": "Not Specified",
+     "detail": "Not Specified",
+     "date": "2026-12-21T17:53Z",
+     "role": 0.7131979695431472,
+     "key": "touch",
+     "played": false,
+     "now": null,
+     "heir": {
+      "pid": "9506",
+      "name": "Sean Tucker",
+      "now": 0.7777777777777778,
+      "snap": 0.5942028985507246,
+      "owned": 77.6
+     },
+     "game": "NO@TB",
+     "news": "Bucky Irving is \"Doing Better\""
+    },
+    {
+     "team": "NO",
+     "name": "Tyler Shough",
+     "pos": "QB",
+     "pid": "12545",
+     "status": "Out",
+     "body": "Hombro - articulación AC",
+     "side": "Right",
+     "detail": "Sprain",
+     "date": "2026-12-21T19:53Z",
+     "role": 0.988173455978975,
+     "key": "snap",
+     "played": false,
+     "now": null,
+     "heir": {
+      "pid": "11562",
+      "name": "Spencer Rattler",
+      "now": 1.0,
+      "snap": 1.0,
+      "owned": 8.5
+     },
+     "game": "NO@TB",
+     "news": "Tyler Shough (shoulder) to remain sidelined in Week 16",
+     "mates": [
+      {
+       "pid": "7002",
+       "name": "Juwan Johnson",
+       "pos": "TE",
+       "line": "6/10, 55 yds"
+      },
+      {
+       "pid": "8144",
+       "name": "Chris Olave",
+       "pos": "WR",
+       "line": "3/6, 104 yds, 1 TD"
+      },
+      {
+       "pid": "13281",
+       "name": "Jordyn Tyson",
+       "pos": "WR",
+       "line": "4/5, 38 yds"
+      }
+     ]
+    },
+    {
+     "team": "NO",
+     "name": "Barion Brown",
+     "pos": "WR",
+     "pid": "13533",
+     "status": "Out",
+     "body": "Rodilla",
+     "side": "Left",
+     "detail": "Not Specified",
+     "date": "2026-12-21T17:37Z",
+     "role": 0.01466275659824047,
+     "key": "tgt",
+     "played": false,
+     "now": null,
+     "heir": null,
+     "game": "NO@TB"
+    }
+   ],
+   "blowout": null
+  },
+  {
+   "game": "ATL@WSH",
+   "away": "ATL",
+   "home": "WSH",
+   "away_id": "1",
+   "home_id": "28",
+   "as": 22,
+   "hs": 21,
+   "row": {
+    "game": "ATL@WSH",
+    "away": "ATL",
+    "home": "WSH",
+    "as": 22,
+    "hs": 21,
+    "winner": "ATL",
+    "spread": -5.5,
+    "total": 41.5,
+    "line_txt": "WSH -5.5",
+    "ats": "ATL",
+    "cover_by": 6.5,
+    "miss": -6.5,
+    "ou": "altas",
+    "picks": []
+   },
+   "box": {
+    "ATL": {
+     "yds": "400",
+     "ypp": "5.3",
+     "to": "2",
+     "third": "8-18",
+     "sacks": "2",
+     "rz": "2-4",
+     "top": "34:13",
+     "ypa": "7.6",
+     "ypc": "2.9"
+    },
+    "WSH": {
+     "yds": "277",
+     "ypp": "5.7",
+     "to": "3",
+     "third": "5-11",
+     "sacks": "2",
+     "rz": "1-1",
+     "top": "25:47",
+     "ypa": "7.6",
+     "ypc": "3.5"
+    }
+   },
+   "top": [
+    {
+     "pid": "829",
+     "name": "Andy Dalton",
+     "pos": "QB",
+     "team": "ATL",
+     "ppr": 25.3,
+     "line": "24/37, 309 yds, 3 TD, 1 INT"
+    },
+    {
+     "pid": "8119",
+     "name": "Jahan Dotson",
+     "pos": "WR",
+     "team": "ATL",
+     "ppr": 18.0,
+     "line": "4/7, 80 yds, 1 TD"
+    },
+    {
+     "pid": "7553",
+     "name": "Kyle Pitts Sr.",
+     "pos": "TE",
+     "team": "ATL",
+     "ppr": 17.7,
+     "line": "6/8, 57 yds, 1 TD"
+    },
+    {
+     "pid": "13320",
+     "name": "Zachariah Branch",
+     "pos": "WR",
+     "team": "ATL",
+     "ppr": 17.1,
+     "line": "3/4, 81 yds, 1 TD"
+    },
+    {
+     "pid": "11566",
+     "name": "Jayden Daniels",
+     "pos": "QB",
+     "team": "WAS",
+     "ppr": 15.8,
+     "line": "15/22, 192 yds, 2 TD, 2 INT · por tierra 6-21"
+    }
+   ],
+   "swings": [
+    {
+     "pid": "8112",
+     "name": "Drake London",
+     "pos": "WR",
+     "team": "ATL",
+     "notes": [
+      {
+       "k": "drop",
+       "now": 0.28205128205128205,
+       "pre": 0.8929889298892989
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "7521",
+     "name": "Chris Blair",
+     "pos": "WR",
+     "team": "ATL",
+     "notes": [
+      {
+       "k": "snap",
+       "now": 0.6282051282051282,
+       "pre": 0.2730627306273063
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "829",
+     "name": "Andy Dalton",
+     "pos": "QB",
+     "team": "ATL",
+     "notes": [
+      {
+       "k": "snap",
+       "now": 1.0,
+       "pre": 0.7100591715976331
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "13320",
+     "name": "Zachariah Branch",
+     "pos": "WR",
+     "team": "ATL",
+     "notes": [
+      {
+       "k": "snap",
+       "now": 0.5769230769230769,
+       "pre": 0.29983792544570503
+      }
+     ],
+     "first": false
+    }
+   ],
+   "injuries": [
+    {
+     "team": "WSH",
+     "name": "Treylon Burks",
+     "pos": "WR",
+     "pid": "8135",
+     "status": "Doubtful",
+     "body": "Cuádriceps",
+     "side": "Not Specified",
+     "detail": "Not Specified",
+     "date": "2026-12-21T20:31Z",
+     "role": 0.10526315789473684,
+     "key": "tgt",
+     "played": true,
+     "now": 0.75,
+     "heir": null,
+     "game": "ATL@WSH"
+    },
+    {
+     "team": "ATL",
+     "name": "Drake London",
+     "pos": "WR",
+     "pid": "8112",
+     "status": "Questionable",
+     "body": "Conmoción",
+     "side": "Not Specified",
+     "detail": "Concussion",
+     "date": "2026-12-21T18:29Z",
+     "role": 0.2935064935064935,
+     "key": "tgt",
+     "played": true,
+     "now": 0.28205128205128205,
+     "heir": {
+      "pid": "8119",
+      "name": "Jahan Dotson",
+      "now": 0.19444444444444445,
+      "snap": 0.9358974358974359,
+      "owned": 2.3
+     },
+     "game": "ATL@WSH",
+     "news": "Drake London - In concussion protocol"
+    },
+    {
+     "team": "ATL",
+     "name": "Bijan Robinson",
+     "pos": "RB",
+     "pid": "9509",
+     "status": "Questionable",
+     "body": "Rodilla",
+     "side": "Not Specified",
+     "detail": "Not Specified",
+     "date": "2026-12-21T18:22Z",
+     "role": 0.7805555555555556,
+     "key": "touch",
+     "played": true,
+     "now": 0.5512820512820513,
+     "heir": null,
+     "game": "ATL@WSH",
+     "news": "Bijan Robinson - Deemed 'day-to-day' by Stefanski"
+    }
+   ],
+   "blowout": null
+  },
+  {
+   "game": "CIN@CAR",
+   "away": "CIN",
+   "home": "CAR",
+   "away_id": "4",
+   "home_id": "29",
+   "as": 20,
+   "hs": 45,
+   "row": {
+    "game": "CIN@CAR",
+    "away": "CIN",
+    "home": "CAR",
+    "as": 20,
+    "hs": 45,
+    "winner": "CAR",
+    "spread": 3.5,
+    "total": 55.5,
+    "line_txt": "CIN -3.5",
+    "ats": "CAR",
+    "cover_by": 28.5,
+    "miss": 28.5,
+    "ou": "altas",
+    "picks": []
+   },
+   "box": {
+    "CIN": {
+     "yds": "369",
+     "ypp": "6.0",
+     "to": "1",
+     "third": "6-14",
+     "sacks": "1",
+     "rz": "0-3",
+     "top": "27:06",
+     "ypa": "6.4",
+     "ypc": "5.0"
+    },
+    "CAR": {
+     "yds": "500",
+     "ypp": "7.6",
+     "to": "0",
+     "third": "9-14",
+     "sacks": "1",
+     "rz": "3-3",
+     "top": "32:54",
+     "ypa": "10.5",
+     "ypc": "4.6"
+    }
+   },
+   "top": [
+    {
+     "pid": "12526",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "team": "CAR",
+     "ppr": 34.1,
+     "line": "5/6, 171 yds, 2 TD"
+    },
+    {
+     "pid": "9228",
+     "name": "Bryce Young",
+     "pos": "QB",
+     "team": "CAR",
+     "ppr": 30.5,
+     "line": "23/31, 340 yds, 4 TD, 0 INT"
+    },
+    {
+     "pid": "7564",
+     "name": "Ja'Marr Chase",
+     "pos": "WR",
+     "team": "CIN",
+     "ppr": 27.1,
+     "line": "9/16, 121 yds, 1 TD"
+    },
+    {
+     "pid": "7594",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "team": "CAR",
+     "ppr": 26.0,
+     "line": "tierra 19-100, 2 TD · recepción 3/5, 10 yds"
+    },
+    {
+     "pid": "6801",
+     "name": "Tee Higgins",
+     "pos": "WR",
+     "team": "CIN",
+     "ppr": 21.6,
+     "line": "6/8, 96 yds, 1 TD"
+    }
+   ],
+   "swings": [
+    {
+     "pid": "7694",
+     "name": "Tommy Tremble",
+     "pos": "TE",
+     "team": "CAR",
+     "notes": [
+      {
+       "k": "tgt",
+       "now": 0.23333333333333334,
+       "pre": 0.11494252873563218
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "7564",
+     "name": "Ja'Marr Chase",
+     "pos": "WR",
+     "team": "CIN",
+     "notes": [
+      {
+       "k": "tgt",
+       "now": 0.4,
+       "pre": 0.2857142857142857
+      }
+     ],
+     "first": false
+    }
+   ],
+   "injuries": [
+    {
+     "team": "CAR",
+     "name": "Darren Waller",
+     "pos": "TE",
+     "pid": "2505",
+     "status": "Out",
+     "body": "Rodilla",
+     "side": "Not Specified",
+     "detail": "Soreness",
+     "date": "2026-12-21T17:05Z",
+     "role": 0.11822660098522167,
+     "key": "tgt",
+     "played": false,
+     "now": null,
+     "heir": null,
+     "game": "CIN@CAR"
+    },
+    {
+     "team": "CIN",
+     "name": "Chase Brown",
+     "pos": "RB",
+     "pid": "9224",
+     "status": "Questionable",
+     "body": "Tobillo",
+     "side": "Left",
+     "detail": "Not Specified",
+     "date": "2026-12-20T21:05Z",
+     "role": 0.6533742331288344,
+     "key": "touch",
+     "played": true,
+     "now": 0.7142857142857143,
+     "heir": null,
+     "game": "CIN@CAR",
+     "news": "Chase Brown suffers ankle injury in loss Sunday"
+    }
+   ],
+   "blowout": 25
+  },
+  {
+   "game": "JAX@HOU",
+   "away": "JAX",
+   "home": "HOU",
+   "away_id": "30",
+   "home_id": "34",
+   "as": 16,
+   "hs": 10,
+   "row": {
+    "game": "JAX@HOU",
+    "away": "JAX",
+    "home": "HOU",
+    "as": 16,
+    "hs": 10,
+    "winner": "JAX",
+    "spread": -3.0,
+    "total": 42.5,
+    "line_txt": "HOU -3",
+    "ats": "JAX",
+    "cover_by": 9.0,
+    "miss": -9.0,
+    "ou": "bajas",
+    "picks": []
+   },
+   "box": {
+    "JAX": {
+     "yds": "233",
+     "ypp": "3.4",
+     "to": "1",
+     "third": "7-18",
+     "sacks": "1",
+     "rz": "1-2",
+     "top": "34:29",
+     "ypa": "3.0",
+     "ypc": "3.7"
+    },
+    "HOU": {
+     "yds": "248",
+     "ypp": "4.2",
+     "to": "3",
+     "third": "1-13",
+     "sacks": "2",
+     "rz": "0-0",
+     "top": "25:31",
+     "ypa": "4.7",
+     "ypc": "2.4"
+    }
+   },
+   "top": [
+    {
+     "pid": "11628",
+     "name": "Marvin Harrison Jr.",
+     "pos": "WR",
+     "team": "HOU",
+     "ppr": 15.8,
+     "line": "4/5, 58 yds, 1 TD"
+    },
+    {
+     "pid": "12490",
+     "name": "Bhayshul Tuten",
+     "pos": "RB",
+     "team": "JAX",
+     "ppr": 13.9,
+     "line": "tierra 21-70, 1 TD · recepción 1/2, -1 yds"
+    },
+    {
+     "pid": "9502",
+     "name": "Tank Dell",
+     "pos": "WR",
+     "team": "HOU",
+     "ppr": 11.8,
+     "line": "5/7, 68 yds"
+    },
+    {
+     "pid": "9758",
+     "name": "C.J. Stroud",
+     "pos": "QB",
+     "team": "HOU",
+     "ppr": 10.9,
+     "line": "27/45, 235 yds, 1 TD, 2 INT"
+    },
+    {
+     "pid": "7569",
+     "name": "Nico Collins",
+     "pos": "WR",
+     "team": "HOU",
+     "ppr": 8.7,
+     "line": "5/7, 37 yds"
+    }
+   ],
+   "swings": [
+    {
+     "pid": "12500",
+     "name": "Quinn Ewers",
+     "pos": "QB",
+     "team": "JAX",
+     "notes": [
+      {
+       "k": "snap",
+       "now": 1.0,
+       "pre": 0.11206896551724138
+      }
+     ],
+     "first": false
+    }
+   ],
+   "injuries": [
+    {
+     "team": "HOU",
+     "name": "Xavier Hutchinson",
+     "pos": "WR",
+     "pid": "10218",
+     "status": "Questionable",
+     "body": "Cadera",
+     "side": "Not Specified",
+     "detail": "Not Specified",
+     "date": "2026-12-22T01:11Z",
+     "role": 0.1696035242290749,
+     "key": "tgt",
+     "played": true,
+     "now": 0.8688524590163934,
+     "heir": null,
+     "game": "JAX@HOU"
+    },
+    {
+     "team": "HOU",
+     "name": "Tank Dell",
+     "pos": "WR",
+     "pid": "9502",
+     "status": "Questionable",
+     "body": "Abdomen",
+     "side": "Not Specified",
+     "detail": "Not Specified",
+     "date": "2026-12-22T01:05Z",
+     "role": 0.12749003984063745,
+     "key": "tgt",
+     "played": true,
+     "now": 0.5737704918032787,
+     "heir": null,
+     "game": "JAX@HOU"
+    },
+    {
+     "team": "HOU",
+     "name": "Marlin Klein",
+     "pos": "TE",
+     "pid": "13307",
+     "status": "Out",
+     "body": "Conmoción",
+     "side": "Not Specified",
+     "detail": "Concussion",
+     "date": "2026-12-22T01:04Z",
+     "role": 0.03283582089552239,
+     "key": "tgt",
+     "played": false,
+     "now": null,
+     "heir": null,
+     "game": "JAX@HOU"
+    },
+    {
+     "team": "JAX",
+     "name": "Trevor Lawrence",
+     "pos": "QB",
+     "pid": "7523",
+     "status": "Out",
+     "body": "Conmoción",
+     "side": "Not Specified",
+     "detail": "Concussion",
+     "date": "2026-12-21T18:25Z",
+     "role": 0.9757869249394673,
+     "key": "snap",
+     "played": false,
+     "now": null,
+     "heir": {
+      "pid": "12500",
+      "name": "Quinn Ewers",
+      "now": 1.0,
+      "snap": 1.0,
+      "owned": 2.2
+     },
+     "game": "JAX@HOU",
+     "news": "Trevor Lawrence - Remains in concussion protocol",
+     "mates": [
+      {
+       "pid": "9487",
+       "name": "Parker Washington",
+       "pos": "WR",
+       "line": "5/8, 33 yds"
+      },
+      {
+       "pid": "5947",
+       "name": "Jakobi Meyers",
+       "pos": "WR",
+       "line": "0/5, 0 yds"
+      },
+      {
+       "pid": "12490",
+       "name": "Bhayshul Tuten",
+       "pos": "RB",
+       "line": "tierra 21-70, 1 TD · recepción 1/2, -1 yds"
+      }
+     ]
+    }
+   ],
+   "blowout": null
+  },
+  {
+   "game": "NYJ@ARI",
+   "away": "NYJ",
+   "home": "ARI",
+   "away_id": "20",
+   "home_id": "22",
+   "as": 35,
+   "hs": 14,
+   "row": {
+    "game": "NYJ@ARI",
+    "away": "NYJ",
+    "home": "ARI",
+    "as": 35,
+    "hs": 14,
+    "winner": "NYJ",
+    "spread": 4.5,
+    "total": 43.5,
+    "line_txt": "NYJ -4.5",
+    "ats": "NYJ",
+    "cover_by": 16.5,
+    "miss": -16.5,
+    "ou": "altas",
+    "picks": []
+   },
+   "box": {
+    "NYJ": {
+     "yds": "415",
+     "ypp": "6.2",
+     "to": "3",
+     "third": "4-11",
+     "sacks": "2",
+     "rz": "4-7",
+     "top": "35:51",
+     "ypa": "10.7",
+     "ypc": "3.2"
+    },
+    "ARI": {
+     "yds": "361",
+     "ypp": "5.5",
+     "to": "3",
+     "third": "4-14",
+     "sacks": "2",
+     "rz": "1-2",
+     "top": "24:09",
+     "ypa": "6.8",
+     "ypc": "3.1"
+    }
+   },
+   "top": [
+    {
+     "pid": "11576",
+     "name": "Braelon Allen",
+     "pos": "RB",
+     "team": "NYJ",
+     "ppr": 20.6,
+     "line": "tierra 24-86, 1 TD · recepción 3/3, 10 yds"
+    },
+    {
+     "pid": "13670",
+     "name": "Harrison Wallace III",
+     "pos": "WR",
+     "team": "ARI",
+     "ppr": 19.4,
+     "line": "5/10, 84 yds, 1 TD"
+    },
+    {
+     "pid": "13297",
+     "name": "Reggie Virgil",
+     "pos": "WR",
+     "team": "ARI",
+     "ppr": 18.9,
+     "line": "5/9, 79 yds, 1 TD"
+    },
+    {
+     "pid": "8146",
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "team": "NYJ",
+     "ppr": 17.7,
+     "line": "4/8, 77 yds, 1 TD"
+    },
+    {
+     "pid": "13330",
+     "name": "Kenyon Sadiq",
+     "pos": "TE",
+     "team": "NYJ",
+     "ppr": 14.8,
+     "line": "4/4, 48 yds, 1 TD"
+    }
+   ],
+   "swings": [
+    {
+     "pid": "13297",
+     "name": "Reggie Virgil",
+     "pos": "WR",
+     "team": "ARI",
+     "notes": [
+      {
+       "k": "tgt",
+       "now": 0.23076923076923078,
+       "pre": 0.05460750853242321
+      },
+      {
+       "k": "snap",
+       "now": 0.7391304347826086,
+       "pre": 0.24054982817869416
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "7812",
+     "name": "Simi Fehoko",
+     "pos": "WR",
+     "team": "ARI",
+     "notes": [
+      {
+       "k": "snap",
+       "now": 0.8405797101449275,
+       "pre": 0.4002828854314003
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "13670",
+     "name": "Harrison Wallace III",
+     "pos": "WR",
+     "team": "ARI",
+     "notes": [
+      {
+       "k": "snap",
+       "now": 0.7971014492753623,
+       "pre": 0.41818181818181815
+      }
+     ],
+     "first": false
+    }
+   ],
+   "injuries": [
+    {
+     "team": "ARI",
+     "name": "Kedon Slovis",
+     "pos": "QB",
+     "pid": "11648",
+     "status": "Questionable",
+     "body": "Abdomen",
+     "side": "Not Specified",
+     "detail": "Not Specified",
+     "date": "2026-12-21T22:15Z",
+     "role": 0.6090225563909775,
+     "key": "snap",
+     "played": true,
+     "now": 0.5362318840579711,
+     "heir": null,
+     "game": "NYJ@ARI"
+    },
+    {
+     "team": "ARI",
+     "name": "Jeremiyah Love",
+     "pos": "RB",
+     "pid": "13287",
+     "status": "Injured Reserve",
+     "body": "Tobillo",
+     "side": "Right",
+     "detail": "Sprain",
+     "date": "2026-12-21T21:49Z",
+     "role": 0.554140127388535,
+     "key": "touch",
+     "played": true,
+     "now": null,
+     "heir": {
+      "pid": "8132",
+      "name": "Tyler Allgeier",
+      "now": 0.6521739130434783,
+      "snap": 0.6376811594202898,
+      "owned": 78.2
+     },
+     "game": "NYJ@ARI",
+     "news": "Jeremiyah Love (ankle) uncertain for Week 16"
+    }
+   ],
+   "blowout": 21
+  },
+  {
+   "game": "DEN@LV",
+   "away": "DEN",
+   "home": "LV",
+   "away_id": "7",
+   "home_id": "13",
+   "as": 31,
+   "hs": 30,
+   "row": {
+    "game": "DEN@LV",
+    "away": "DEN",
+    "home": "LV",
+    "as": 31,
+    "hs": 30,
+    "winner": "DEN",
+    "spread": 7.0,
+    "total": 45.5,
+    "line_txt": "DEN -7",
+    "ats": "LV",
+    "cover_by": 6.0,
+    "miss": 6.0,
+    "ou": "altas",
+    "picks": []
+   },
+   "box": {
+    "DEN": {
+     "yds": "398",
+     "ypp": "6.3",
+     "to": "2",
+     "third": "6-12",
+     "sacks": "0",
+     "rz": "3-3",
+     "top": "28:27",
+     "ypa": "7.8",
+     "ypc": "3.4"
+    },
+    "LV": {
+     "yds": "382",
+     "ypp": "6.4",
+     "to": "1",
+     "third": "6-15",
+     "sacks": "5",
+     "rz": "1-3",
+     "top": "31:33",
+     "ypa": "7.0",
+     "ypc": "5.7"
+    }
+   },
+   "top": [
+    {
+     "pid": "13269",
+     "name": "Fernando Mendoza",
+     "pos": "QB",
+     "team": "LV",
+     "ppr": 29.0,
+     "line": "17/24, 224 yds, 2 TD, 1 INT · por tierra 4-70, 1 TD"
+    },
+    {
+     "pid": "11563",
+     "name": "Bo Nix",
+     "pos": "QB",
+     "team": "DEN",
+     "ppr": 23.0,
+     "line": "30/42, 326 yds, 3 TD, 2 INT"
+    },
+    {
+     "pid": "12527",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "team": "LV",
+     "ppr": 22.5,
+     "line": "tierra 14-39 · recepción 4/5, 86 yds, 1 TD"
+    },
+    {
+     "pid": "12492",
+     "name": "Pat Bryant",
+     "pos": "WR",
+     "team": "DEN",
+     "ppr": 21.4,
+     "line": "7/9, 84 yds, 1 TD"
+    },
+    {
+     "pid": "11604",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "team": "LV",
+     "ppr": 20.0,
+     "line": "9/10, 110 yds"
+    }
+   ],
+   "swings": [
+    {
+     "pid": "11604",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "team": "LV",
+     "notes": [
+      {
+       "k": "tgt",
+       "now": 0.45454545454545453,
+       "pre": 0.24382716049382716
+      }
+     ],
+     "first": false
+    }
+   ],
+   "injuries": [
+    {
+     "team": "LV",
+     "name": "Jack Bech",
+     "pos": "WR",
+     "pid": "12483",
+     "status": "Out",
+     "body": "Conmoción",
+     "side": "Not Specified",
+     "detail": "Concussion",
+     "date": "2026-12-21T17:28Z",
+     "role": 0.10112359550561797,
+     "key": "tgt",
+     "played": false,
+     "now": null,
+     "heir": null,
+     "game": "DEN@LV"
+    }
+   ],
+   "blowout": null
+  },
+  {
+   "game": "DAL@LAR",
+   "away": "DAL",
+   "home": "LAR",
+   "away_id": "6",
+   "home_id": "14",
+   "as": 23,
+   "hs": 30,
+   "row": {
+    "game": "DAL@LAR",
+    "away": "DAL",
+    "home": "LAR",
+    "as": 23,
+    "hs": 30,
+    "winner": "LAR",
+    "spread": -3.5,
+    "total": 51.5,
+    "line_txt": "LAR -3.5",
+    "ats": "LAR",
+    "cover_by": 3.5,
+    "miss": 3.5,
+    "ou": "altas",
+    "picks": [
+     {
+      "game": "DAL@LAR",
+      "bet": "spread",
+      "side": "LAR",
+      "line": -3.5,
+      "conf": 1,
+      "why": "🚩 SRS +2.4 / FPI +3.2 vs market (both LAR by ~6); DAL weighted defense 32nd (33.5 pts allowed); LAR 1st in ypc; Stafford full practice; LAR 2-4 one-score. Against: no Nacua/Adams, DAL off bye. Pass at -4",
+      "result": "W"
+     }
+    ]
+   },
+   "box": {
+    "DAL": {
+     "yds": "276",
+     "ypp": "5.3",
+     "to": "1",
+     "third": "6-12",
+     "sacks": "3",
+     "rz": "3-3",
+     "top": "23:05",
+     "ypa": "5.8",
+     "ypc": "4.8"
+    },
+    "LAR": {
+     "yds": "370",
+     "ypp": "5.7",
+     "to": "0",
+     "third": "5-8",
+     "sacks": "0",
+     "rz": "4-6",
+     "top": "36:55",
+     "ypa": "6.4",
+     "ypc": "5.1"
+    }
+   },
+   "top": [
+    {
+     "pid": "3294",
+     "name": "Dak Prescott",
+     "pos": "QB",
+     "team": "DAL",
+     "ppr": 28.0,
+     "line": "15/25, 181 yds, 0 TD, 0 INT · por tierra 7-48, 3 TD"
+    },
+    {
+     "pid": "11586",
+     "name": "Blake Corum",
+     "pos": "RB",
+     "team": "LAR",
+     "ppr": 23.4,
+     "line": "tierra 27-149, 1 TD · recepción 2/2, 5 yds"
+    },
+    {
+     "pid": "12718",
+     "name": "Konata Mumpfield",
+     "pos": "WR",
+     "team": "LAR",
+     "ppr": 16.9,
+     "line": "6/6, 45 yds, 1 TD"
+    },
+    {
+     "pid": "6865",
+     "name": "Colby Parkinson",
+     "pos": "TE",
+     "team": "LAR",
+     "ppr": 15.1,
+     "line": "8/10, 71 yds"
+    },
+    {
+     "pid": "421",
+     "name": "Matthew Stafford",
+     "pos": "QB",
+     "team": "LAR",
+     "ppr": 15.0,
+     "line": "24/28, 180 yds, 2 TD, 0 INT"
+    }
+   ],
+   "swings": [
+    {
+     "pid": "11586",
+     "name": "Blake Corum",
+     "pos": "RB",
+     "team": "LAR",
+     "notes": [
+      {
+       "k": "touch",
+       "now": 0.7631578947368421,
+       "pre": 0.4485294117647059
+      },
+      {
+       "k": "snap",
+       "now": 0.8059701492537313,
+       "pre": 0.3933333333333333
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "13278",
+     "name": "Max Klare",
+     "pos": "TE",
+     "team": "LAR",
+     "notes": [
+      {
+       "k": "snap",
+       "now": 0.6716417910447762,
+       "pre": 0.28465346534653463
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "12718",
+     "name": "Konata Mumpfield",
+     "pos": "WR",
+     "team": "LAR",
+     "notes": [
+      {
+       "k": "tgt",
+       "now": 0.21428571428571427,
+       "pre": 0.0979498861047836
+      },
+      {
+       "k": "snap",
+       "now": 0.8507462686567164,
+       "pre": 0.5477777777777778
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "11593",
+     "name": "Brevyn Spann-Ford",
+     "pos": "TE",
+     "team": "DAL",
+     "notes": [
+      {
+       "k": "snap",
+       "now": 0.8333333333333334,
+       "pre": 0.5569060773480663
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "6865",
+     "name": "Colby Parkinson",
+     "pos": "TE",
+     "team": "LAR",
+     "notes": [
+      {
+       "k": "tgt",
+       "now": 0.35714285714285715,
+       "pre": 0.10164835164835165
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "8137",
+     "name": "George Pickens",
+     "pos": "WR",
+     "team": "DAL",
+     "notes": [
+      {
+       "k": "tgt",
+       "now": 0.44,
+       "pre": 0.2447058823529412
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "11783",
+     "name": "Ryan Flournoy",
+     "pos": "WR",
+     "team": "DAL",
+     "notes": [
+      {
+       "k": "tgt",
+       "now": 0.24,
+       "pre": 0.13071895424836602
+      }
+     ],
+     "first": false
+    }
+   ],
+   "injuries": [
+    {
+     "team": "LAR",
+     "name": "Davante Adams",
+     "pos": "WR",
+     "pid": "2133",
+     "status": "Injured Reserve",
+     "body": "Isquiotibial",
+     "side": "Left",
+     "detail": "Surgery",
+     "date": "2026-12-21T16:43Z",
+     "role": 0.2024793388429752,
+     "key": "tgt",
+     "played": true,
+     "now": null,
+     "heir": {
+      "pid": "12718",
+      "name": "Konata Mumpfield",
+      "now": 0.21428571428571427,
+      "snap": 0.8507462686567164,
+      "owned": 49.6
+     },
+     "game": "DAL@LAR",
+     "news": "Davante Adams (hamstring) will have practice window opened"
+    }
+   ],
+   "blowout": null
+  },
+  {
+   "game": "DET@MIN",
+   "away": "DET",
+   "home": "MIN",
+   "away_id": "8",
+   "home_id": "16",
+   "as": 27,
+   "hs": 24,
+   "row": {
+    "game": "DET@MIN",
+    "away": "DET",
+    "home": "MIN",
+    "as": 27,
+    "hs": 24,
+    "winner": "DET",
+    "spread": -4.5,
+    "total": 44.5,
+    "line_txt": "MIN -4.5",
+    "ats": "DET",
+    "cover_by": 7.5,
+    "miss": -7.5,
+    "ou": "altas",
+    "picks": []
+   },
+   "box": {
+    "DET": {
+     "yds": "293",
+     "ypp": "5.2",
+     "to": "0",
+     "third": "6-14",
+     "sacks": "1",
+     "rz": "1-2",
+     "top": "29:26",
+     "ypa": "5.9",
+     "ypc": "4.7"
+    },
+    "MIN": {
+     "yds": "278",
+     "ypp": "4.0",
+     "to": "2",
+     "third": "5-13",
+     "sacks": "7",
+     "rz": "2-2",
+     "top": "30:34",
+     "ypa": "4.0",
+     "ypc": "4.2"
+    }
+   },
+   "top": [
+    {
+     "pid": "9221",
+     "name": "Jahmyr Gibbs",
+     "pos": "RB",
+     "team": "DET",
+     "ppr": 30.2,
+     "line": "tierra 26-133, 2 TD · recepción 3/4, 19 yds"
+    },
+    {
+     "pid": "9756",
+     "name": "Jordan Addison",
+     "pos": "WR",
+     "team": "MIN",
+     "ppr": 23.6,
+     "line": "7/9, 91 yds, 1 TD"
+    },
+    {
+     "pid": "1166",
+     "name": "Kirk Cousins",
+     "pos": "QB",
+     "team": "MIN",
+     "ppr": 20.8,
+     "line": "35/44, 262 yds, 3 TD, 2 INT"
+    },
+    {
+     "pid": "6794",
+     "name": "Justin Jefferson",
+     "pos": "WR",
+     "team": "MIN",
+     "ppr": 19.4,
+     "line": "8/10, 54 yds, 1 TD"
+    },
+    {
+     "pid": "5844",
+     "name": "T.J. Hockenson",
+     "pos": "TE",
+     "team": "MIN",
+     "ppr": 15.2,
+     "line": "6/8, 32 yds, 1 TD"
+    }
+   ],
+   "swings": [
+    {
+     "pid": "10859",
+     "name": "Sam LaPorta",
+     "pos": "TE",
+     "team": "DET",
+     "notes": [
+      {
+       "k": "tgt",
+       "now": 0.3076923076923077,
+       "pre": 0.17688679245283018
+      }
+     ],
+     "first": false
+    },
+    {
+     "pid": "8148",
+     "name": "Jameson Williams",
+     "pos": "WR",
+     "team": "DET",
+     "notes": [
+      {
+       "k": "tgt",
+       "now": 0.3076923076923077,
+       "pre": 0.18396226415094338
+      }
+     ],
+     "first": false
+    }
+   ],
+   "injuries": [
+    {
+     "team": "MIN",
+     "name": "Carson Wentz",
+     "pos": "QB",
+     "pid": "3161",
+     "status": "Out",
+     "body": "Espalda",
+     "side": "Not Specified",
+     "detail": "Spasms",
+     "date": "2026-12-21T17:33Z",
+     "role": 0.6594827586206896,
+     "key": "snap",
+     "played": false,
+     "now": null,
+     "heir": null,
+     "game": "DET@MIN"
+    },
+    {
+     "team": "DET",
+     "name": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "pid": "7547",
+     "status": "Questionable",
+     "body": "Costillas",
+     "side": "Right",
+     "detail": "Not Specified",
+     "date": "2026-12-21T23:12Z",
+     "role": 0.30424528301886794,
+     "key": "tgt",
+     "played": true,
+     "now": 0.42105263157894735,
+     "heir": {
+      "pid": "8148",
+      "name": "Jameson Williams",
+      "now": 0.3076923076923077,
+      "snap": 0.7894736842105263,
+      "owned": 91.7
+     },
+     "game": "DET@MIN",
+     "news": "Amon-Ra St. Brown (ribs) 'has a chance' to play in Week 16"
+    },
+    {
+     "team": "DET",
+     "name": "Sione Vaki",
+     "pos": "RB",
+     "pid": "11729",
+     "status": "Out",
+     "body": "Conmoción",
+     "side": "Not Specified",
+     "detail": "Concussion",
+     "date": "2026-12-21T17:15Z",
+     "role": 0.17892156862745098,
+     "key": "touch",
+     "played": false,
+     "now": null,
+     "heir": null,
+     "game": "DET@MIN"
+    },
+    {
+     "team": "DET",
+     "name": "Isiah Pacheco",
+     "pos": "RB",
+     "pid": "8205",
+     "status": "Out",
+     "body": "Tobillo",
+     "side": "Not Specified",
+     "detail": "Not Specified",
+     "date": "2026-12-21T17:15Z",
+     "role": 0.5925925925925926,
+     "key": "touch",
+     "played": false,
+     "now": null,
+     "heir": {
+      "pid": "9221",
+      "name": "Jahmyr Gibbs",
+      "now": 0.9354838709677419,
+      "snap": 0.8596491228070176,
+      "owned": 99.0
+     },
+     "game": "DET@MIN",
+     "news": "Isiah Pacheco (ankle) ruled out for Sunday"
+    }
+   ],
+   "blowout": null
+  }
+ ],
+ "injuries": [
+  {
+   "team": "LAC",
+   "name": "Tre' Harris",
+   "pos": "WR",
+   "pid": "12509",
+   "status": "Out",
+   "body": "Espalda",
+   "side": "Not Specified",
+   "detail": "Not Specified",
+   "date": "2026-12-21T17:31Z",
+   "role": 0.1840277777777778,
+   "key": "tgt",
+   "played": false,
+   "now": null,
+   "heir": {
+    "pid": "9754",
+    "name": "Quentin Johnston",
+    "now": 0.21428571428571427,
+    "snap": 0.7605633802816901,
+    "owned": 30.4
+   },
+   "game": "SF@LAC",
+   "news": "Tre' Harris - Inactive versus 49ers"
+  },
+  {
+   "team": "SF",
+   "name": "Mike Evans",
+   "pos": "WR",
+   "pid": "2216",
+   "status": "Questionable",
+   "body": "Aquiles",
+   "side": "Left",
+   "detail": "Not Specified",
+   "date": "2026-12-18T20:21Z",
+   "role": 0.23161764705882354,
+   "key": "tgt",
+   "played": true,
+   "now": 0.5,
+   "heir": null,
+   "game": "SF@LAC",
+   "news": "Mike Evans - New Achilles injury 'doesn't seem as bad'"
+  },
+  {
+   "team": "CHI",
+   "name": "Colston Loveland",
+   "pos": "TE",
+   "pid": "12517",
+   "status": "Out",
+   "body": "Rodilla - LCM",
+   "side": "Left",
+   "detail": "Sprain",
+   "date": "2026-12-21T17:10Z",
+   "role": 0.16991643454038996,
+   "key": "tgt",
+   "played": false,
+   "now": null,
+   "heir": {
+    "pid": "13322",
+    "name": "Sam Roush",
+    "now": 0.09375,
+    "snap": 0.8450704225352113,
+    "owned": 13.3
+   },
+   "game": "CHI@BUF",
+   "news": "Colston Loveland (knee) ruled out for Week 15"
+  },
+  {
+   "team": "GB",
+   "name": "Josh Jacobs",
+   "pos": "RB",
+   "pid": "5850",
+   "status": "Questionable",
+   "body": "Enfermedad",
+   "side": "Not Specified",
+   "detail": "Not Specified",
+   "date": "2026-12-20T21:53Z",
+   "role": 0.6474820143884892,
+   "key": "touch",
+   "played": true,
+   "now": 0.6027397260273972,
+   "heir": null,
+   "game": "MIA@GB",
+   "news": "Josh Jacobs leads backfield attack in Week 15 win over Dolphins"
+  },
+  {
+   "team": "MIA",
+   "name": "Ollie Gordon II",
+   "pos": "RB",
+   "pid": "12495",
+   "status": "Out",
+   "body": "Tobillo",
+   "side": "Left",
+   "detail": "Soreness",
+   "date": "2026-12-21T17:33Z",
+   "role": 0.6535714285714286,
+   "key": "touch",
+   "played": false,
+   "now": null,
+   "heir": {
+    "pid": "11643",
+    "name": "Jaylen Wright",
+    "now": 0.6875,
+    "snap": 0.4146341463414634,
+    "owned": 10.2
+   },
+   "game": "MIA@GB",
+   "news": "Ollie Gordon II (ankle) inactive for Week 15"
+  },
+  {
+   "team": "TEN",
+   "name": "Carnell Tate",
+   "pos": "WR",
+   "pid": "13279",
+   "status": "Questionable",
+   "body": "Tobillo",
+   "side": "Not Specified",
+   "detail": "Sprain",
+   "date": "2026-12-21T15:18Z",
+   "role": 0.2631578947368421,
+   "key": "tgt",
+   "played": true,
+   "now": 0.2361111111111111,
+   "heir": {
+    "pid": "12520",
+    "name": "Xavier Restrepo",
+    "now": 0.29411764705882354,
+    "snap": 0.8472222222222222,
+    "owned": 5.1
+   },
+   "game": "IND@TEN",
+   "news": "Carnell Tate (ankle) considered week-to-week "
+  },
+  {
+   "team": "CLE",
+   "name": "Quinshon Judkins",
+   "pos": "RB",
+   "pid": "12512",
+   "status": "Out",
+   "body": "Conmoción",
+   "side": "Not Specified",
+   "detail": "Concussion",
+   "date": "2026-12-21T18:55Z",
+   "role": 0.7131474103585658,
+   "key": "touch",
+   "played": false,
+   "now": null,
+   "heir": {
+    "pid": "12472",
+    "name": "Raheim Sanders",
+    "now": 0.5416666666666666,
+    "snap": 0.45,
+    "owned": 49.3
+   },
+   "game": "CLE@NYG",
+   "news": "Quinshon Judkins (concussion) expected to practice Wednesday "
+  },
+  {
+   "team": "TB",
+   "name": "Bucky Irving",
+   "pos": "RB",
+   "pid": "11584",
+   "status": "Out",
+   "body": "Personal",
+   "side": "Not Specified",
+   "detail": "Not Specified",
+   "date": "2026-12-21T17:53Z",
+   "role": 0.7131979695431472,
+   "key": "touch",
+   "played": false,
+   "now": null,
+   "heir": {
+    "pid": "9506",
+    "name": "Sean Tucker",
+    "now": 0.7777777777777778,
+    "snap": 0.5942028985507246,
+    "owned": 77.6
+   },
+   "game": "NO@TB",
+   "news": "Bucky Irving is \"Doing Better\""
+  },
+  {
+   "team": "NO",
+   "name": "Tyler Shough",
+   "pos": "QB",
+   "pid": "12545",
+   "status": "Out",
+   "body": "Hombro - articulación AC",
+   "side": "Right",
+   "detail": "Sprain",
+   "date": "2026-12-21T19:53Z",
+   "role": 0.988173455978975,
+   "key": "snap",
+   "played": false,
+   "now": null,
+   "heir": {
+    "pid": "11562",
+    "name": "Spencer Rattler",
+    "now": 1.0,
+    "snap": 1.0,
+    "owned": 8.5
+   },
+   "game": "NO@TB",
+   "news": "Tyler Shough (shoulder) to remain sidelined in Week 16",
+   "mates": [
+    {
+     "pid": "7002",
+     "name": "Juwan Johnson",
+     "pos": "TE",
+     "line": "6/10, 55 yds"
+    },
+    {
+     "pid": "8144",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "line": "3/6, 104 yds, 1 TD"
+    },
+    {
+     "pid": "13281",
+     "name": "Jordyn Tyson",
+     "pos": "WR",
+     "line": "4/5, 38 yds"
+    }
+   ]
+  },
+  {
+   "team": "ATL",
+   "name": "Drake London",
+   "pos": "WR",
+   "pid": "8112",
+   "status": "Questionable",
+   "body": "Conmoción",
+   "side": "Not Specified",
+   "detail": "Concussion",
+   "date": "2026-12-21T18:29Z",
+   "role": 0.2935064935064935,
+   "key": "tgt",
+   "played": true,
+   "now": 0.28205128205128205,
+   "heir": {
+    "pid": "8119",
+    "name": "Jahan Dotson",
+    "now": 0.19444444444444445,
+    "snap": 0.9358974358974359,
+    "owned": 2.3
+   },
+   "game": "ATL@WSH",
+   "news": "Drake London - In concussion protocol"
+  },
+  {
+   "team": "ATL",
+   "name": "Bijan Robinson",
+   "pos": "RB",
+   "pid": "9509",
+   "status": "Questionable",
+   "body": "Rodilla",
+   "side": "Not Specified",
+   "detail": "Not Specified",
+   "date": "2026-12-21T18:22Z",
+   "role": 0.7805555555555556,
+   "key": "touch",
+   "played": true,
+   "now": 0.5512820512820513,
+   "heir": null,
+   "game": "ATL@WSH",
+   "news": "Bijan Robinson - Deemed 'day-to-day' by Stefanski"
+  },
+  {
+   "team": "CIN",
+   "name": "Chase Brown",
+   "pos": "RB",
+   "pid": "9224",
+   "status": "Questionable",
+   "body": "Tobillo",
+   "side": "Left",
+   "detail": "Not Specified",
+   "date": "2026-12-20T21:05Z",
+   "role": 0.6533742331288344,
+   "key": "touch",
+   "played": true,
+   "now": 0.7142857142857143,
+   "heir": null,
+   "game": "CIN@CAR",
+   "news": "Chase Brown suffers ankle injury in loss Sunday"
+  },
+  {
+   "team": "JAX",
+   "name": "Trevor Lawrence",
+   "pos": "QB",
+   "pid": "7523",
+   "status": "Out",
+   "body": "Conmoción",
+   "side": "Not Specified",
+   "detail": "Concussion",
+   "date": "2026-12-21T18:25Z",
+   "role": 0.9757869249394673,
+   "key": "snap",
+   "played": false,
+   "now": null,
+   "heir": {
+    "pid": "12500",
+    "name": "Quinn Ewers",
+    "now": 1.0,
+    "snap": 1.0,
+    "owned": 2.2
+   },
+   "game": "JAX@HOU",
+   "news": "Trevor Lawrence - Remains in concussion protocol",
+   "mates": [
+    {
+     "pid": "9487",
+     "name": "Parker Washington",
+     "pos": "WR",
+     "line": "5/8, 33 yds"
+    },
+    {
+     "pid": "5947",
+     "name": "Jakobi Meyers",
+     "pos": "WR",
+     "line": "0/5, 0 yds"
+    },
+    {
+     "pid": "12490",
+     "name": "Bhayshul Tuten",
+     "pos": "RB",
+     "line": "tierra 21-70, 1 TD · recepción 1/2, -1 yds"
+    }
+   ]
+  },
+  {
+   "team": "ARI",
+   "name": "Jeremiyah Love",
+   "pos": "RB",
+   "pid": "13287",
+   "status": "Injured Reserve",
+   "body": "Tobillo",
+   "side": "Right",
+   "detail": "Sprain",
+   "date": "2026-12-21T21:49Z",
+   "role": 0.554140127388535,
+   "key": "touch",
+   "played": true,
+   "now": null,
+   "heir": {
+    "pid": "8132",
+    "name": "Tyler Allgeier",
+    "now": 0.6521739130434783,
+    "snap": 0.6376811594202898,
+    "owned": 78.2
+   },
+   "game": "NYJ@ARI",
+   "news": "Jeremiyah Love (ankle) uncertain for Week 16"
+  },
+  {
+   "team": "LAR",
+   "name": "Davante Adams",
+   "pos": "WR",
+   "pid": "2133",
+   "status": "Injured Reserve",
+   "body": "Isquiotibial",
+   "side": "Left",
+   "detail": "Surgery",
+   "date": "2026-12-21T16:43Z",
+   "role": 0.2024793388429752,
+   "key": "tgt",
+   "played": true,
+   "now": null,
+   "heir": {
+    "pid": "12718",
+    "name": "Konata Mumpfield",
+    "now": 0.21428571428571427,
+    "snap": 0.8507462686567164,
+    "owned": 49.6
+   },
+   "game": "DAL@LAR",
+   "news": "Davante Adams (hamstring) will have practice window opened"
+  },
+  {
+   "team": "DET",
+   "name": "Amon-Ra St. Brown",
+   "pos": "WR",
+   "pid": "7547",
+   "status": "Questionable",
+   "body": "Costillas",
+   "side": "Right",
+   "detail": "Not Specified",
+   "date": "2026-12-21T23:12Z",
+   "role": 0.30424528301886794,
+   "key": "tgt",
+   "played": true,
+   "now": 0.42105263157894735,
+   "heir": {
+    "pid": "8148",
+    "name": "Jameson Williams",
+    "now": 0.3076923076923077,
+    "snap": 0.7894736842105263,
+    "owned": 91.7
+   },
+   "game": "DET@MIN",
+   "news": "Amon-Ra St. Brown (ribs) 'has a chance' to play in Week 16"
+  },
+  {
+   "team": "DET",
+   "name": "Isiah Pacheco",
+   "pos": "RB",
+   "pid": "8205",
+   "status": "Out",
+   "body": "Tobillo",
+   "side": "Not Specified",
+   "detail": "Not Specified",
+   "date": "2026-12-21T17:15Z",
+   "role": 0.5925925925925926,
+   "key": "touch",
+   "played": false,
+   "now": null,
+   "heir": {
+    "pid": "9221",
+    "name": "Jahmyr Gibbs",
+    "now": 0.9354838709677419,
+    "snap": 0.8596491228070176,
+    "owned": 99.0
+   },
+   "game": "DET@MIN",
+   "news": "Isiah Pacheco (ankle) ruled out for Sunday"
+  }
+ ],
+ "waivers": {
+  "QB": [
+   {
+    "pid": "13269",
+    "name": "Fernando Mendoza",
+    "pos": "QB",
+    "team": "LV",
+    "owned": 46.0,
+    "started": 15.4,
+    "trend": 87080,
+    "pts_wk": 29.0,
+    "line_wk": "17/24, 224 yds, 2 TD, 1 INT · por tierra 4-70, 1 TD",
+    "now": {
+     "snap": 1.0,
+     "tgt": 0.0,
+     "rush": 0.12903225806451613,
+     "touch": null,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.7933130699088146,
+     "tgt": 0.0,
+     "rush": 0.16666666666666666,
+     "touch": null,
+     "g": 5
+    },
+    "proj": 19.2,
+    "uproj": null,
+    "est": 19.2,
+    "opp": "vs TEN",
+    "opp_rank": 1,
+    "inj": null,
+    "tier": "B",
+    "faab": "15-25%",
+    "heir": false,
+    "why": [],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "TEN",
+      "ARI",
+      "KC"
+     ],
+     "ranks": [
+      1,
+      7,
+      31
+     ],
+     "avg": 13.0,
+     "pos": "QB"
+    }
+   },
+   {
+    "pid": "6797",
+    "name": "Justin Herbert",
+    "pos": "QB",
+    "team": "LAC",
+    "owned": 36.2,
+    "started": 16.6,
+    "trend": 0,
+    "pts_wk": 22.4,
+    "line_wk": "29/45, 291 yds, 2 TD, 0 INT",
+    "now": {
+     "snap": 1.0,
+     "tgt": 0.0,
+     "rush": 0.1875,
+     "touch": null,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.9802631578947368,
+     "tgt": 0.003134796238244514,
+     "rush": 0.18154761904761904,
+     "touch": null,
+     "g": 12
+    },
+    "proj": 18.1,
+    "uproj": null,
+    "est": 18.1,
+    "opp": "@ MIA",
+    "opp_rank": 13,
+    "inj": null,
+    "tier": "B",
+    "faab": "15-25%",
+    "heir": false,
+    "why": [],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "MIA",
+      "KC",
+      "DEN"
+     ],
+     "ranks": [
+      13,
+      31,
+      17
+     ],
+     "avg": 20.333333333333332,
+     "pos": "QB"
+    }
+   },
+   {
+    "pid": "11562",
+    "name": "Spencer Rattler",
+    "pos": "QB",
+    "team": "NO",
+    "owned": 8.5,
+    "started": 4.0,
+    "trend": 21056,
+    "pts_wk": 14.8,
+    "line_wk": "24/35, 241 yds, 1 TD, 1 INT",
+    "now": {
+     "snap": 1.0,
+     "tgt": 0.029411764705882353,
+     "rush": 0.15384615384615385,
+     "touch": null,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.5092936802973977,
+     "tgt": 0.0,
+     "rush": 0.06504065040650407,
+     "touch": null,
+     "g": 4
+    },
+    "proj": 17.7,
+    "uproj": null,
+    "est": 17.7,
+    "opp": "vs ARI",
+    "opp_rank": 7,
+    "inj": null,
+    "tier": "B",
+    "faab": "15-25%",
+    "heir": true,
+    "why": [
+     "hereda el rol de Tyler Shough (fuera, hombro - articulación ac; tenía 99% de los snaps)"
+    ],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "ARI",
+      "ATL",
+      "TB"
+     ],
+     "ranks": [
+      7,
+      15,
+      27
+     ],
+     "avg": 16.333333333333332,
+     "pos": "QB"
+    }
+   },
+   {
+    "pid": "12500",
+    "name": "Quinn Ewers",
+    "pos": "QB",
+    "team": "JAX",
+    "owned": 2.2,
+    "started": 0.8,
+    "trend": 3879,
+    "pts_wk": 2.9,
+    "line_wk": "11/23, 80 yds, 0 TD, 1 INT",
+    "now": {
+     "snap": 1.0,
+     "tgt": 0.0,
+     "rush": 0.09302325581395349,
+     "touch": null,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.11206896551724138,
+     "tgt": 0.0,
+     "rush": 0.0,
+     "touch": null,
+     "g": 2
+    },
+    "proj": 0,
+    "uproj": null,
+    "est": 0,
+    "opp": "@ DAL",
+    "opp_rank": 4,
+    "inj": null,
+    "tier": "B",
+    "faab": "15-25%",
+    "heir": true,
+    "why": [
+     "hereda el rol de Trevor Lawrence (fuera, conmoción; tenía 98% de los snaps)"
+    ],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "DAL",
+      "WAS",
+      "IND"
+     ],
+     "ranks": [
+      4,
+      8,
+      19
+     ],
+     "avg": 10.333333333333334,
+     "pos": "QB"
+    }
+   },
+   {
+    "pid": "9229",
+    "name": "Anthony Richardson Sr.",
+    "pos": "QB",
+    "team": "IND",
+    "owned": 37.6,
+    "started": 24.7,
+    "trend": 0,
+    "pts_wk": 16.4,
+    "line_wk": "18/32, 145 yds, 0 TD, 0 INT · por tierra 8-46, 1 TD",
+    "now": {
+     "snap": 1.0,
+     "tgt": 0.0,
+     "rush": 0.3333333333333333,
+     "touch": null,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.6245059288537549,
+     "tgt": 0.00909090909090909,
+     "rush": 0.20491803278688525,
+     "touch": null,
+     "g": 4
+    },
+    "proj": 17.5,
+    "uproj": null,
+    "est": 17.5,
+    "opp": "vs CIN",
+    "opp_rank": 11,
+    "inj": null,
+    "tier": "C",
+    "faab": "1-5%",
+    "heir": false,
+    "why": [],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "CIN",
+      "CLE",
+      "JAX"
+     ],
+     "ranks": [
+      11,
+      28,
+      25
+     ],
+     "avg": 21.333333333333332,
+     "pos": "QB"
+    }
+   },
+   {
+    "pid": "11565",
+    "name": "J.J. McCarthy",
+    "pos": "QB",
+    "team": "NYG",
+    "owned": 26.3,
+    "started": 8.2,
+    "trend": 0,
+    "pts_wk": 8.5,
+    "line_wk": "11/18, 133 yds, 1 TD, 0 INT",
+    "now": {
+     "snap": 0.9661016949152542,
+     "tgt": 0.0,
+     "rush": 0.18421052631578946,
+     "touch": null,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.7302100161550888,
+     "tgt": 0.0,
+     "rush": 0.12236286919831224,
+     "touch": null,
+     "g": 9
+    },
+    "proj": 16.7,
+    "uproj": null,
+    "est": 16.7,
+    "opp": "@ DET",
+    "opp_rank": 2,
+    "inj": null,
+    "tier": "C",
+    "faab": "1-5%",
+    "heir": false,
+    "why": [],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "DET",
+      "DAL",
+      "PHI"
+     ],
+     "ranks": [
+      2,
+      4,
+      5
+     ],
+     "avg": 3.6666666666666665,
+     "pos": "QB"
+    }
+   },
+   {
+    "pid": "8161",
+    "name": "Malik Willis",
+    "pos": "QB",
+    "team": "MIA",
+    "owned": 11.3,
+    "started": 1.4,
+    "trend": 4431,
+    "pts_wk": 12.2,
+    "line_wk": "9/15, 110 yds, 1 TD, 0 INT · por tierra 5-38",
+    "now": {
+     "snap": 1.0,
+     "tgt": 0.0,
+     "rush": 0.23809523809523808,
+     "touch": null,
+     "g": 1
+    },
+    "pre": {
+     "snap": 1.0,
+     "tgt": 0.0,
+     "rush": 0.17757009345794392,
+     "touch": null,
+     "g": 8
+    },
+    "proj": 16.6,
+    "uproj": null,
+    "est": 16.6,
+    "opp": "vs LAC",
+    "opp_rank": 18,
+    "inj": null,
+    "tier": "C",
+    "faab": "1-5%",
+    "heir": false,
+    "why": [],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "LAC",
+      "BUF",
+      "NE"
+     ],
+     "ranks": [
+      18,
+      20,
+      23
+     ],
+     "avg": 20.333333333333332,
+     "pos": "QB"
+    }
+   },
+   {
+    "pid": "12524",
+    "name": "Shedeur Sanders",
+    "pos": "QB",
+    "team": "CLE",
+    "owned": 41.5,
+    "started": 18.4,
+    "trend": 2272,
+    "pts_wk": 6.5,
+    "line_wk": "15/25, 208 yds, 0 TD, 2 INT · por tierra 8-22",
+    "now": {
+     "snap": 1.0,
+     "tgt": 0.0,
+     "rush": 0.2857142857142857,
+     "touch": null,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.5097560975609756,
+     "tgt": 0.0,
+     "rush": 0.14792899408284024,
+     "touch": null,
+     "g": 6
+    },
+    "proj": 16.1,
+    "uproj": null,
+    "est": 16.1,
+    "opp": "@ BAL",
+    "opp_rank": 10,
+    "inj": null,
+    "tier": "C",
+    "faab": "1-5%",
+    "heir": false,
+    "why": [],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "BAL",
+      "IND",
+      "CIN"
+     ],
+     "ranks": [
+      10,
+      19,
+      11
+     ],
+     "avg": 13.333333333333334,
+     "pos": "QB"
+    }
+   }
+  ],
+  "RB": [
+   {
+    "pid": "9506",
+    "name": "Sean Tucker",
+    "pos": "RB",
+    "team": "TB",
+    "owned": 77.6,
+    "started": 47.7,
+    "trend": 30816,
+    "pts_wk": 21.3,
+    "line_wk": "tierra 21-93, 2 TD · recepción 0/2, 0 yds",
+    "now": {
+     "snap": 0.5942028985507246,
+     "tgt": 0.06666666666666667,
+     "rush": 0.75,
+     "touch": 0.7777777777777778,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.08393285371702638,
+     "tgt": 0.005405405405405406,
+     "rush": 0.10674157303370786,
+     "touch": 0.11299435028248588,
+     "g": 6
+    },
+    "proj": 7.5,
+    "uproj": 21.1,
+    "est": 14.3,
+    "opp": "@ ATL",
+    "opp_rank": 5,
+    "inj": null,
+    "tier": "A",
+    "faab": "30-60%",
+    "heir": true,
+    "why": [
+     "hereda el rol de Bucky Irving (fuera, personal; tenía 71% de los toques del backfield)",
+     "uso al alza: 78% de los toques del backfield (antes 11%)",
+     "la proyección de Sleeper (7.5) todavía no refleja el uso (21.1)"
+    ],
+    "deep": true,
+    "sched": {
+     "opps": [
+      "ATL",
+      "LAR",
+      "NO"
+     ],
+     "ranks": [
+      5,
+      31,
+      1
+     ],
+     "avg": 12.333333333333334,
+     "pos": "RB"
+    }
+   },
+   {
+    "pid": "8132",
+    "name": "Tyler Allgeier",
+    "pos": "RB",
+    "team": "ARI",
+    "owned": 78.2,
+    "started": 28.2,
+    "trend": 2265,
+    "pts_wk": 6.4,
+    "line_wk": "tierra 14-48 · recepción 1/1, 6 yds",
+    "now": {
+     "snap": 0.6376811594202898,
+     "tgt": 0.02564102564102564,
+     "rush": 0.5833333333333334,
+     "touch": 0.6521739130434783,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.5825581395348837,
+     "tgt": 0.06575963718820861,
+     "rush": 0.4561933534743202,
+     "touch": 0.5382262996941896,
+     "g": 13
+    },
+    "proj": 8.6,
+    "uproj": 11.0,
+    "est": 9.8,
+    "opp": "@ NO",
+    "opp_rank": 1,
+    "inj": null,
+    "tier": "A",
+    "faab": "30-60%",
+    "heir": true,
+    "why": [
+     "hereda el rol de Jeremiyah Love (injured reserve, tobillo; tenía 55% de los toques del backfield)",
+     "uso al alza: 65% de los toques del backfield (antes 54%)",
+     "ojo: su partido se decidió por 21 — confirmar que no fue uso de paliza"
+    ],
+    "deep": true,
+    "sched": {
+     "opps": [
+      "NO",
+      "LV",
+      "SF"
+     ],
+     "ranks": [
+      1,
+      8,
+      29
+     ],
+     "avg": 12.666666666666666,
+     "pos": "RB"
+    }
+   },
+   {
+    "pid": "12472",
+    "name": "Raheim Sanders",
+    "pos": "RB",
+    "team": "CLE",
+    "owned": 49.3,
+    "started": 21.1,
+    "trend": 35096,
+    "pts_wk": 12.2,
+    "line_wk": "tierra 11-28, 1 TD · recepción 2/2, 14 yds",
+    "now": {
+     "snap": 0.45,
+     "tgt": 0.09523809523809523,
+     "rush": 0.39285714285714285,
+     "touch": 0.5416666666666666,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.3219954648526077,
+     "tgt": 0.06060606060606061,
+     "rush": 0.19072164948453607,
+     "touch": 0.2727272727272727,
+     "g": 7
+    },
+    "proj": 5.9,
+    "uproj": 11.3,
+    "est": 8.6,
+    "opp": "@ BAL",
+    "opp_rank": 25,
+    "inj": null,
+    "tier": "A",
+    "faab": "30-60%",
+    "heir": true,
+    "why": [
+     "hereda el rol de Quinshon Judkins (fuera, conmoción; tenía 71% de los toques del backfield)",
+     "uso al alza: 54% de los toques del backfield (antes 27%)",
+     "la proyección de Sleeper (5.9) todavía no refleja el uso (11.3)"
+    ],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "BAL",
+      "IND",
+      "CIN"
+     ],
+     "ranks": [
+      25,
+      16,
+      23
+     ],
+     "avg": 21.333333333333332,
+     "pos": "RB"
+    }
+   },
+   {
+    "pid": "11643",
+    "name": "Jaylen Wright",
+    "pos": "RB",
+    "team": "MIA",
+    "owned": 10.2,
+    "started": 1.9,
+    "trend": 0,
+    "pts_wk": 3.6,
+    "line_wk": "tierra 11-36",
+    "now": {
+     "snap": 0.4146341463414634,
+     "tgt": 0.0,
+     "rush": 0.5238095238095238,
+     "touch": 0.6875,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.18168389955686853,
+     "tgt": 0.035256410256410256,
+     "rush": 0.1624548736462094,
+     "touch": 0.19924812030075187,
+     "g": 11
+    },
+    "proj": 4.4,
+    "uproj": 10.5,
+    "est": 7.5,
+    "opp": "vs LAC",
+    "opp_rank": 4,
+    "inj": "Questionable",
+    "tier": "A",
+    "faab": "30-60%",
+    "heir": true,
+    "why": [
+     "hereda el rol de Ollie Gordon II (fuera, tobillo; tenía 65% de los toques del backfield)",
+     "uso al alza: 69% de los toques del backfield (antes 20%)",
+     "ojo: su partido se decidió por 21 — confirmar que no fue uso de paliza",
+     "la proyección de Sleeper (4.4) todavía no refleja el uso (10.5)"
+    ],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "LAC",
+      "BUF",
+      "NE"
+     ],
+     "ranks": [
+      4,
+      11,
+      13
+     ],
+     "avg": 9.333333333333334,
+     "pos": "RB"
+    }
+   },
+   {
+    "pid": "11576",
+    "name": "Braelon Allen",
+    "pos": "RB",
+    "team": "NYJ",
+    "owned": 69.9,
+    "started": 22.3,
+    "trend": 19360,
+    "pts_wk": 20.6,
+    "line_wk": "tierra 24-86, 1 TD · recepción 3/3, 10 yds",
+    "now": {
+     "snap": 0.6056338028169014,
+     "tgt": 0.12,
+     "rush": 0.6,
+     "touch": 0.6428571428571429,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.6053921568627451,
+     "tgt": 0.08244680851063829,
+     "rush": 0.4942857142857143,
+     "touch": 0.5414364640883977,
+     "g": 13
+    },
+    "proj": 9.8,
+    "uproj": 13.1,
+    "est": 11.4,
+    "opp": "vs NE",
+    "opp_rank": 13,
+    "inj": null,
+    "tier": "C",
+    "faab": "1-5%",
+    "heir": false,
+    "why": [
+     "uso al alza: 64% de los toques del backfield (antes 54%)",
+     "ojo: su partido se decidió por 21 — confirmar que no fue uso de paliza",
+     "la proyección de Sleeper (9.8) todavía no refleja el uso (13.1)"
+    ],
+    "deep": true,
+    "sched": {
+     "opps": [
+      "NE",
+      "MIN",
+      "BUF"
+     ],
+     "ranks": [
+      13,
+      27,
+      11
+     ],
+     "avg": 17.0,
+     "pos": "RB"
+    }
+   },
+   {
+    "pid": "12489",
+    "name": "RJ Harvey",
+    "pos": "RB",
+    "team": "DEN",
+    "owned": 76.4,
+    "started": 39.8,
+    "trend": 0,
+    "pts_wk": 11.7,
+    "line_wk": "tierra 6-18 · recepción 6/6, 39 yds",
+    "now": {
+     "snap": 0.47619047619047616,
+     "tgt": 0.15384615384615385,
+     "rush": 0.3,
+     "touch": 0.46153846153846156,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.36507936507936506,
+     "tgt": 0.17699115044247787,
+     "rush": 0.14705882352941177,
+     "touch": 0.3130841121495327,
+     "g": 8
+    },
+    "proj": 9.4,
+    "uproj": 11.7,
+    "est": 10.6,
+    "opp": "vs BUF",
+    "opp_rank": 11,
+    "inj": null,
+    "tier": "C",
+    "faab": "1-5%",
+    "heir": false,
+    "why": [
+     "uso al alza: 46% de los toques del backfield (antes 31%)"
+    ],
+    "deep": true,
+    "sched": {
+     "opps": [
+      "BUF",
+      "NE",
+      "LAC"
+     ],
+     "ranks": [
+      11,
+      13,
+      4
+     ],
+     "avg": 9.333333333333334,
+     "pos": "RB"
+    }
+   },
+   {
+    "pid": "7021",
+    "name": "Rico Dowdle",
+    "pos": "RB",
+    "team": "PIT",
+    "owned": 58.5,
+    "started": 16.4,
+    "trend": 4600,
+    "pts_wk": 6.8,
+    "line_wk": "tierra 12-38 · recepción 3/4, 20 yds",
+    "now": {
+     "snap": 0.43209876543209874,
+     "tgt": 0.10810810810810811,
+     "rush": 0.35294117647058826,
+     "touch": 0.5,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.37362637362637363,
+     "tgt": 0.09446254071661238,
+     "rush": 0.2976190476190476,
+     "touch": 0.36,
+     "g": 10
+    },
+    "proj": 10.2,
+    "uproj": 9.6,
+    "est": 9.9,
+    "opp": "vs CAR",
+    "opp_rank": 3,
+    "inj": null,
+    "tier": "C",
+    "faab": "1-5%",
+    "heir": false,
+    "why": [
+     "uso al alza: 50% de los toques del backfield (antes 36%)"
+    ],
+    "deep": true,
+    "sched": {
+     "opps": [
+      "CAR",
+      "TEN",
+      "BAL"
+     ],
+     "ranks": [
+      3,
+      12,
+      25
+     ],
+     "avg": 13.333333333333334,
+     "pos": "RB"
+    }
+   },
+   {
+    "pid": "5995",
+    "name": "Justice Hill",
+    "pos": "RB",
+    "team": "BAL",
+    "owned": 49.0,
+    "started": 11.6,
+    "trend": 10116,
+    "pts_wk": 13.0,
+    "line_wk": "tierra 7-31 · recepción 6/7, 39 yds",
+    "now": {
+     "snap": 0.46875,
+     "tgt": 0.19444444444444445,
+     "rush": 0.3181818181818182,
+     "touch": 0.5,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.44963144963144963,
+     "tgt": 0.12332439678284182,
+     "rush": 0.15041782729805014,
+     "touch": 0.2521489971346705,
+     "g": 13
+    },
+    "proj": 7.7,
+    "uproj": 12.2,
+    "est": 9.9,
+    "opp": "vs CLE",
+    "opp_rank": 21,
+    "inj": "Questionable",
+    "tier": "C",
+    "faab": "1-5%",
+    "heir": false,
+    "why": [
+     "uso al alza: 50% de los toques del backfield (antes 25%)",
+     "la proyección de Sleeper (7.7) todavía no refleja el uso (12.2)"
+    ],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "CLE",
+      "CIN",
+      "PIT"
+     ],
+     "ranks": [
+      21,
+      23,
+      15
+     ],
+     "avg": 19.666666666666668,
+     "pos": "RB"
+    }
+   },
+   {
+    "pid": "12469",
+    "name": "Dylan Sampson",
+    "pos": "RB",
+    "team": "CLE",
+    "owned": 62.1,
+    "started": 27.4,
+    "trend": 0,
+    "pts_wk": 8.2,
+    "line_wk": "tierra 9-48 · recepción 2/3, 14 yds",
+    "now": {
+     "snap": 0.55,
+     "tgt": 0.14285714285714285,
+     "rush": 0.32142857142857145,
+     "touch": 0.4583333333333333,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.5146443514644351,
+     "tgt": 0.15021459227467812,
+     "rush": 0.18848167539267016,
+     "touch": 0.34831460674157305,
+     "g": 7
+    },
+    "proj": 7.2,
+    "uproj": 9.6,
+    "est": 8.4,
+    "opp": "@ BAL",
+    "opp_rank": 25,
+    "inj": null,
+    "tier": "C",
+    "faab": "1-5%",
+    "heir": false,
+    "why": [
+     "uso al alza: 46% de los toques del backfield (antes 35%)"
+    ],
+    "deep": true,
+    "sched": {
+     "opps": [
+      "BAL",
+      "IND",
+      "CIN"
+     ],
+     "ranks": [
+      25,
+      16,
+      23
+     ],
+     "avg": 21.333333333333332,
+     "pos": "RB"
+    }
+   },
+   {
+    "pid": "11435",
+    "name": "Emanuel Wilson",
+    "pos": "RB",
+    "team": "SEA",
+    "owned": 31.7,
+    "started": 5.0,
+    "trend": 285120,
+    "pts_wk": 11.6,
+    "line_wk": "tierra 9-49 · recepción 3/4, 37 yds",
+    "now": {
+     "snap": 0.45,
+     "tgt": 0.14285714285714285,
+     "rush": 0.3333333333333333,
+     "touch": 0.42857142857142855,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.38581314878892736,
+     "tgt": 0.044534412955465584,
+     "rush": 0.48736462093862815,
+     "touch": 0.5259259259259259,
+     "g": 9
+    },
+    "proj": 7.6,
+    "uproj": 8.6,
+    "est": 8.1,
+    "opp": "vs LAR",
+    "opp_rank": 31,
+    "inj": null,
+    "tier": "C",
+    "faab": "1-5%",
+    "heir": false,
+    "why": [],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "LAR",
+      "CAR",
+      "LAR"
+     ],
+     "ranks": [
+      31,
+      3,
+      31
+     ],
+     "avg": 21.666666666666668,
+     "pos": "RB"
+    }
+   },
+   {
+    "pid": "11588",
+    "name": "Jawhar Jordan",
+    "pos": "RB",
+    "team": "HOU",
+    "owned": 8.3,
+    "started": 2.4,
+    "trend": 0,
+    "pts_wk": 2.0,
+    "line_wk": "tierra 5-7 · recepción 1/1, 3 yds",
+    "now": {
+     "snap": 0.4262295081967213,
+     "tgt": 0.025,
+     "rush": 0.4166666666666667,
+     "touch": 0.46153846153846156,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.3793103448275862,
+     "tgt": 0.05,
+     "rush": 0.34615384615384615,
+     "touch": 0.4,
+     "g": 2
+    },
+    "proj": 8.6,
+    "uproj": 7.2,
+    "est": 7.9,
+    "opp": "@ PHI",
+    "opp_rank": 19,
+    "inj": null,
+    "tier": "C",
+    "faab": "1-5%",
+    "heir": false,
+    "why": [],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "PHI",
+      "GB",
+      "TEN"
+     ],
+     "ranks": [
+      19,
+      7,
+      12
+     ],
+     "avg": 12.666666666666666,
+     "pos": "RB"
+    }
+   },
+   {
+    "pid": "11655",
+    "name": "Tyrone Tracy Jr.",
+    "pos": "RB",
+    "team": "NYG",
+    "owned": 18.4,
+    "started": 2.2,
+    "trend": 4100,
+    "pts_wk": 13.1,
+    "line_wk": "tierra 12-52, 1 TD · recepción 1/1, 9 yds",
+    "now": {
+     "snap": 0.4067796610169492,
+     "tgt": 0.05555555555555555,
+     "rush": 0.3157894736842105,
+     "touch": 0.40625,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.18345323741007194,
+     "tgt": 0.03076923076923077,
+     "rush": 0.10267857142857142,
+     "touch": 0.13679245283018868,
+     "g": 8
+    },
+    "proj": 8.1,
+    "uproj": 7.5,
+    "est": 7.8,
+    "opp": "@ DET",
+    "opp_rank": 18,
+    "inj": null,
+    "tier": "C",
+    "faab": "1-5%",
+    "heir": false,
+    "why": [
+     "uso al alza: 41% de los toques del backfield (antes 14%)"
+    ],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "DET",
+      "DAL",
+      "PHI"
+     ],
+     "ranks": [
+      18,
+      2,
+      19
+     ],
+     "avg": 13.0,
+     "pos": "RB"
+    }
+   }
+  ],
+  "WR": [
+   {
+    "pid": "12520",
+    "name": "Xavier Restrepo",
+    "pos": "WR",
+    "team": "TEN",
+    "owned": 5.1,
+    "started": 1.3,
+    "trend": 14754,
+    "pts_wk": 14.6,
+    "line_wk": "8/10, 66 yds",
+    "now": {
+     "snap": 0.8472222222222222,
+     "tgt": 0.29411764705882354,
+     "rush": 0.0,
+     "touch": null,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.3641791044776119,
+     "tgt": 0.10975609756097561,
+     "rush": 0.0,
+     "touch": null,
+     "g": 5
+    },
+    "proj": 8.9,
+    "uproj": 16.0,
+    "est": 12.4,
+    "opp": "@ LV",
+    "opp_rank": 5,
+    "inj": null,
+    "tier": "B",
+    "faab": "15-25%",
+    "heir": true,
+    "why": [
+     "hereda el rol de Carnell Tate (cuestionable, tobillo; tenía 26% de los targets)",
+     "uso al alza: 29% de los targets (antes 11%)",
+     "la proyección de Sleeper (8.9) todavía no refleja el uso (16.0)"
+    ],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "LV",
+      "PIT",
+      "HOU"
+     ],
+     "ranks": [
+      5,
+      24,
+      23
+     ],
+     "avg": 17.333333333333332,
+     "pos": "WR"
+    }
+   },
+   {
+    "pid": "9754",
+    "name": "Quentin Johnston",
+    "pos": "WR",
+    "team": "LAC",
+    "owned": 30.4,
+    "started": 8.4,
+    "trend": 28210,
+    "pts_wk": 12.2,
+    "line_wk": "6/9, 62 yds",
+    "now": {
+     "snap": 0.7605633802816901,
+     "tgt": 0.21428571428571427,
+     "rush": 0.0,
+     "touch": null,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.783289817232376,
+     "tgt": 0.14634146341463414,
+     "rush": 0.011940298507462687,
+     "touch": null,
+     "g": 12
+    },
+    "proj": 8.7,
+    "uproj": 10.5,
+    "est": 9.6,
+    "opp": "@ MIA",
+    "opp_rank": 22,
+    "inj": null,
+    "tier": "B",
+    "faab": "15-25%",
+    "heir": true,
+    "why": [
+     "hereda el rol de Tre' Harris (fuera, espalda; tenía 18% de los targets)"
+    ],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "MIA",
+      "KC",
+      "DEN"
+     ],
+     "ranks": [
+      22,
+      32,
+      29
+     ],
+     "avg": 27.666666666666668,
+     "pos": "WR"
+    }
+   },
+   {
+    "pid": "12718",
+    "name": "Konata Mumpfield",
+    "pos": "WR",
+    "team": "LAR",
+    "owned": 49.6,
+    "started": 19.9,
+    "trend": 10872,
+    "pts_wk": 16.9,
+    "line_wk": "6/6, 45 yds, 1 TD",
+    "now": {
+     "snap": 0.8507462686567164,
+     "tgt": 0.21428571428571427,
+     "rush": 0.02702702702702703,
+     "touch": null,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.5477777777777778,
+     "tgt": 0.0979498861047836,
+     "rush": 0.0,
+     "touch": null,
+     "g": 13
+    },
+    "proj": 5.5,
+    "uproj": 12.6,
+    "est": 9.1,
+    "opp": "@ SEA",
+    "opp_rank": 31,
+    "inj": null,
+    "tier": "B",
+    "faab": "15-25%",
+    "heir": true,
+    "why": [
+     "hereda el rol de Davante Adams (injured reserve, isquiotibial; tenía 20% de los targets)",
+     "uso al alza: 21% de los targets (antes 10%)",
+     "la proyección de Sleeper (5.5) todavía no refleja el uso (12.6)"
+    ],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "SEA",
+      "TB",
+      "SEA"
+     ],
+     "ranks": [
+      31,
+      21,
+      31
+     ],
+     "avg": 27.666666666666668,
+     "pos": "WR"
+    }
+   },
+   {
+    "pid": "8119",
+    "name": "Jahan Dotson",
+    "pos": "WR",
+    "team": "ATL",
+    "owned": 2.3,
+    "started": 0.4,
+    "trend": 9798,
+    "pts_wk": 18.0,
+    "line_wk": "4/7, 80 yds, 1 TD",
+    "now": {
+     "snap": 0.9358974358974359,
+     "tgt": 0.19444444444444445,
+     "rush": 0.0,
+     "touch": null,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.717201166180758,
+     "tgt": 0.13271604938271606,
+     "rush": 0.0,
+     "touch": null,
+     "g": 11
+    },
+    "proj": 7.2,
+    "uproj": 10.3,
+    "est": 8.8,
+    "opp": "vs TB",
+    "opp_rank": 21,
+    "inj": null,
+    "tier": "B",
+    "faab": "15-25%",
+    "heir": true,
+    "why": [
+     "hereda el rol de Drake London (cuestionable, conmoción; tenía 29% de los targets)",
+     "la proyección de Sleeper (7.2) todavía no refleja el uso (10.3)"
+    ],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "TB",
+      "NO",
+      "CAR"
+     ],
+     "ranks": [
+      21,
+      26,
+      4
+     ],
+     "avg": 17.0,
+     "pos": "WR"
+    }
+   },
+   {
+    "pid": "13670",
+    "name": "Harrison Wallace III",
+    "pos": "WR",
+    "team": "ARI",
+    "owned": 26.7,
+    "started": 7.9,
+    "trend": 0,
+    "pts_wk": 19.4,
+    "line_wk": "5/10, 84 yds, 1 TD",
+    "now": {
+     "snap": 0.7971014492753623,
+     "tgt": 0.2564102564102564,
+     "rush": 0.0,
+     "touch": null,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.41818181818181815,
+     "tgt": 0.1796875,
+     "rush": 0.0,
+     "touch": null,
+     "g": 5
+    },
+    "proj": 11.7,
+    "uproj": 15.5,
+    "est": 13.6,
+    "opp": "@ NO",
+    "opp_rank": 26,
+    "inj": null,
+    "tier": "C",
+    "faab": "1-5%",
+    "heir": false,
+    "why": [
+     "la proyección de Sleeper (11.7) todavía no refleja el uso (15.5)"
+    ],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "NO",
+      "LV",
+      "SF"
+     ],
+     "ranks": [
+      26,
+      5,
+      15
+     ],
+     "avg": 15.333333333333334,
+     "pos": "WR"
+    }
+   },
+   {
+    "pid": "13297",
+    "name": "Reggie Virgil",
+    "pos": "WR",
+    "team": "ARI",
+    "owned": 2.2,
+    "started": 0.3,
+    "trend": 0,
+    "pts_wk": 18.9,
+    "line_wk": "5/9, 79 yds, 1 TD",
+    "now": {
+     "snap": 0.7391304347826086,
+     "tgt": 0.23076923076923078,
+     "rush": 0.0,
+     "touch": null,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.24054982817869416,
+     "tgt": 0.05460750853242321,
+     "rush": 0.0,
+     "touch": null,
+     "g": 9
+    },
+    "proj": 9.1,
+    "uproj": 13.9,
+    "est": 11.5,
+    "opp": "@ NO",
+    "opp_rank": 26,
+    "inj": null,
+    "tier": "C",
+    "faab": "1-5%",
+    "heir": false,
+    "why": [
+     "uso al alza: 23% de los targets (antes 5%)",
+     "ojo: su partido se decidió por 21 — confirmar que no fue uso de paliza",
+     "la proyección de Sleeper (9.1) todavía no refleja el uso (13.9)"
+    ],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "NO",
+      "LV",
+      "SF"
+     ],
+     "ranks": [
+      26,
+      5,
+      15
+     ],
+     "avg": 15.333333333333334,
+     "pos": "WR"
+    }
+   },
+   {
+    "pid": "11783",
+    "name": "Ryan Flournoy",
+    "pos": "WR",
+    "team": "DAL",
+    "owned": 34.7,
+    "started": 3.3,
+    "trend": 0,
+    "pts_wk": 8.2,
+    "line_wk": "5/6, 32 yds",
+    "now": {
+     "snap": 0.7407407407407407,
+     "tgt": 0.24,
+     "rush": 0.0,
+     "touch": null,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.7513812154696132,
+     "tgt": 0.13071895424836602,
+     "rush": 0.002898550724637681,
+     "touch": null,
+     "g": 13
+    },
+    "proj": 8.2,
+    "uproj": 14.6,
+    "est": 11.4,
+    "opp": "vs JAX",
+    "opp_rank": 7,
+    "inj": null,
+    "tier": "C",
+    "faab": "1-5%",
+    "heir": false,
+    "why": [
+     "uso al alza: 24% de los targets (antes 13%)",
+     "la proyección de Sleeper (8.2) todavía no refleja el uso (14.6)"
+    ],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "JAX",
+      "NYG",
+      "WAS"
+     ],
+     "ranks": [
+      7,
+      20,
+      8
+     ],
+     "avg": 11.666666666666666,
+     "pos": "WR"
+    }
+   },
+   {
+    "pid": "13274",
+    "name": "Germie Bernard",
+    "pos": "WR",
+    "team": "PIT",
+    "owned": 31.3,
+    "started": 5.3,
+    "trend": 0,
+    "pts_wk": 10.6,
+    "line_wk": "6/9, 46 yds",
+    "now": {
+     "snap": 0.8395061728395061,
+     "tgt": 0.24324324324324326,
+     "rush": 0.0,
+     "touch": null,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.7196149217809867,
+     "tgt": 0.1547911547911548,
+     "rush": 0.00949367088607595,
+     "touch": null,
+     "g": 13
+    },
+    "proj": 6.7,
+    "uproj": 13.6,
+    "est": 10.2,
+    "opp": "vs CAR",
+    "opp_rank": 4,
+    "inj": null,
+    "tier": "C",
+    "faab": "1-5%",
+    "heir": false,
+    "why": [
+     "la proyección de Sleeper (6.7) todavía no refleja el uso (13.6)"
+    ],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "CAR",
+      "TEN",
+      "BAL"
+     ],
+     "ranks": [
+      4,
+      1,
+      10
+     ],
+     "avg": 5.0,
+     "pos": "WR"
+    }
+   },
+   {
+    "pid": "11834",
+    "name": "Devaughn Vele",
+    "pos": "WR",
+    "team": "NO",
+    "owned": 45.4,
+    "started": 12.1,
+    "trend": 0,
+    "pts_wk": 0,
+    "line_wk": "0/0, 0 yds",
+    "now": {
+     "snap": 0.9117647058823529,
+     "tgt": 0.0,
+     "rush": 0.0,
+     "touch": null,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.9086809470124013,
+     "tgt": 0.16956521739130434,
+     "rush": 0.0,
+     "touch": null,
+     "g": 13
+    },
+    "proj": 9.4,
+    "uproj": 10.5,
+    "est": 9.9,
+    "opp": "vs ARI",
+    "opp_rank": 18,
+    "inj": null,
+    "tier": "C",
+    "faab": "1-5%",
+    "heir": false,
+    "why": [],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "ARI",
+      "ATL",
+      "TB"
+     ],
+     "ranks": [
+      18,
+      11,
+      21
+     ],
+     "avg": 16.666666666666668,
+     "pos": "WR"
+    }
+   },
+   {
+    "pid": "12499",
+    "name": "Elic Ayomanor",
+    "pos": "WR",
+    "team": "TEN",
+    "owned": 26.3,
+    "started": 7.0,
+    "trend": 86016,
+    "pts_wk": 19.0,
+    "line_wk": "6/6, 70 yds, 1 TD",
+    "now": {
+     "snap": 0.9861111111111112,
+     "tgt": 0.17647058823529413,
+     "rush": 0.0,
+     "touch": null,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.6522811344019729,
+     "tgt": 0.12280701754385964,
+     "rush": 0.0030211480362537764,
+     "touch": null,
+     "g": 13
+    },
+    "proj": 10.1,
+    "uproj": 9.6,
+    "est": 9.8,
+    "opp": "@ LV",
+    "opp_rank": 5,
+    "inj": null,
+    "tier": "C",
+    "faab": "1-5%",
+    "heir": false,
+    "why": [],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "LV",
+      "PIT",
+      "HOU"
+     ],
+     "ranks": [
+      5,
+      24,
+      23
+     ],
+     "avg": 17.333333333333332,
+     "pos": "WR"
+    }
+   },
+   {
+    "pid": "13301",
+    "name": "Antonio Williams",
+    "pos": "WR",
+    "team": "WAS",
+    "owned": 25.9,
+    "started": 2.0,
+    "trend": 3310,
+    "pts_wk": 14.6,
+    "line_wk": "4/5, 46 yds, 1 TD",
+    "now": {
+     "snap": 0.4423076923076923,
+     "tgt": 0.20833333333333334,
+     "rush": 0.0,
+     "touch": null,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.665283540802213,
+     "tgt": 0.16374269005847952,
+     "rush": 0.0,
+     "touch": null,
+     "g": 11
+    },
+    "proj": 8.2,
+    "uproj": 10.8,
+    "est": 9.5,
+    "opp": "@ MIN",
+    "opp_rank": 30,
+    "inj": null,
+    "tier": "C",
+    "faab": "1-5%",
+    "heir": false,
+    "why": [],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "MIN",
+      "JAX",
+      "DAL"
+     ],
+     "ranks": [
+      30,
+      7,
+      3
+     ],
+     "avg": 13.333333333333334,
+     "pos": "WR"
+    }
+   },
+   {
+    "pid": "11625",
+    "name": "Adonai Mitchell",
+    "pos": "WR",
+    "team": "NYJ",
+    "owned": 40.3,
+    "started": 7.9,
+    "trend": 0,
+    "pts_wk": 6.9,
+    "line_wk": "2/2, 49 yds",
+    "now": {
+     "snap": 0.5352112676056338,
+     "tgt": 0.08,
+     "rush": 0.0,
+     "touch": null,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.7235494880546075,
+     "tgt": 0.20599250936329588,
+     "rush": 0.0,
+     "touch": null,
+     "g": 9
+    },
+    "proj": 8.3,
+    "uproj": 10.4,
+    "est": 9.4,
+    "opp": "vs NE",
+    "opp_rank": 9,
+    "inj": null,
+    "tier": "C",
+    "faab": "1-5%",
+    "heir": false,
+    "why": [],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "NE",
+      "MIN",
+      "BUF"
+     ],
+     "ranks": [
+      9,
+      30,
+      12
+     ],
+     "avg": 17.0,
+     "pos": "WR"
+    }
+   }
+  ],
+  "TE": [
+   {
+    "pid": "6865",
+    "name": "Colby Parkinson",
+    "pos": "TE",
+    "team": "LAR",
+    "owned": 6.0,
+    "started": 2.1,
+    "trend": 14706,
+    "pts_wk": 15.1,
+    "line_wk": "8/10, 71 yds",
+    "now": {
+     "snap": 0.8656716417910447,
+     "tgt": 0.35714285714285715,
+     "rush": 0.0,
+     "touch": null,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.6811023622047244,
+     "tgt": 0.10164835164835165,
+     "rush": 0.0,
+     "touch": null,
+     "g": 11
+    },
+    "proj": 5.7,
+    "uproj": 21.2,
+    "est": 13.4,
+    "opp": "@ SEA",
+    "opp_rank": 23,
+    "inj": null,
+    "tier": "B",
+    "faab": "15-25%",
+    "heir": false,
+    "why": [
+     "uso al alza: 36% de los targets (antes 10%)",
+     "la proyección de Sleeper (5.7) todavía no refleja el uso (21.2)"
+    ],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "SEA",
+      "TB",
+      "SEA"
+     ],
+     "ranks": [
+      23,
+      6,
+      23
+     ],
+     "avg": 17.333333333333332,
+     "pos": "TE"
+    }
+   },
+   {
+    "pid": "7002",
+    "name": "Juwan Johnson",
+    "pos": "TE",
+    "team": "NO",
+    "owned": 27.6,
+    "started": 9.6,
+    "trend": 6584,
+    "pts_wk": 11.5,
+    "line_wk": "6/10, 55 yds",
+    "now": {
+     "snap": 0.6176470588235294,
+     "tgt": 0.29411764705882354,
+     "rush": 0.0,
+     "touch": null,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.5980392156862745,
+     "tgt": 0.12559241706161137,
+     "rush": 0.0,
+     "touch": null,
+     "g": 12
+    },
+    "proj": 7.5,
+    "uproj": 18.4,
+    "est": 12.9,
+    "opp": "vs ARI",
+    "opp_rank": 3,
+    "inj": null,
+    "tier": "B",
+    "faab": "15-25%",
+    "heir": false,
+    "why": [
+     "uso al alza: 29% de los targets (antes 13%)",
+     "la proyección de Sleeper (7.5) todavía no refleja el uso (18.4)"
+    ],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "ARI",
+      "ATL",
+      "TB"
+     ],
+     "ranks": [
+      3,
+      19,
+      6
+     ],
+     "avg": 9.333333333333334,
+     "pos": "TE"
+    }
+   },
+   {
+    "pid": "7694",
+    "name": "Tommy Tremble",
+    "pos": "TE",
+    "team": "CAR",
+    "owned": 39.3,
+    "started": 28.0,
+    "trend": 113180,
+    "pts_wk": 17.0,
+    "line_wk": "6/7, 50 yds, 1 TD",
+    "now": {
+     "snap": 0.75,
+     "tgt": 0.23333333333333334,
+     "rush": 0.0,
+     "touch": null,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.6584821428571429,
+     "tgt": 0.11494252873563218,
+     "rush": 0.0,
+     "touch": null,
+     "g": 13
+    },
+    "proj": 8.6,
+    "uproj": 13.8,
+    "est": 11.2,
+    "opp": "@ PIT",
+    "opp_rank": 25,
+    "inj": null,
+    "tier": "B",
+    "faab": "15-25%",
+    "heir": false,
+    "why": [
+     "uso al alza: 23% de los targets (antes 11%)",
+     "ojo: su partido se decidió por 25 — confirmar que no fue uso de paliza",
+     "la proyección de Sleeper (8.6) todavía no refleja el uso (13.8)"
+    ],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "PIT",
+      "SEA",
+      "ATL"
+     ],
+     "ranks": [
+      25,
+      23,
+      19
+     ],
+     "avg": 22.333333333333332,
+     "pos": "TE"
+    }
+   },
+   {
+    "pid": "9482",
+    "name": "Michael Mayer",
+    "pos": "TE",
+    "team": "LV",
+    "owned": 31.9,
+    "started": 5.8,
+    "trend": 0,
+    "pts_wk": 3.8,
+    "line_wk": "2/5, 18 yds",
+    "now": {
+     "snap": 0.8095238095238095,
+     "tgt": 0.22727272727272727,
+     "rush": 0.0,
+     "touch": null,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.7897793263646922,
+     "tgt": 0.14780600461893764,
+     "rush": 0.0030303030303030303,
+     "touch": null,
+     "g": 13
+    },
+    "proj": 6.9,
+    "uproj": 13.1,
+    "est": 10.0,
+    "opp": "vs TEN",
+    "opp_rank": 21,
+    "inj": null,
+    "tier": "B",
+    "faab": "15-25%",
+    "heir": false,
+    "why": [
+     "la proyección de Sleeper (6.9) todavía no refleja el uso (13.1)"
+    ],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "TEN",
+      "ARI",
+      "KC"
+     ],
+     "ranks": [
+      21,
+      3,
+      8
+     ],
+     "avg": 10.666666666666666,
+     "pos": "TE"
+    }
+   },
+   {
+    "pid": "5001",
+    "name": "Dalton Schultz",
+    "pos": "TE",
+    "team": "HOU",
+    "owned": 33.7,
+    "started": 14.2,
+    "trend": 0,
+    "pts_wk": 8.6,
+    "line_wk": "5/8, 36 yds",
+    "now": {
+     "snap": 0.6721311475409836,
+     "tgt": 0.2,
+     "rush": 0.0,
+     "touch": null,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.5780542986425339,
+     "tgt": 0.14096916299559473,
+     "rush": 0.0,
+     "touch": null,
+     "g": 13
+    },
+    "proj": 7.4,
+    "uproj": 12.5,
+    "est": 9.9,
+    "opp": "@ PHI",
+    "opp_rank": 29,
+    "inj": null,
+    "tier": "B",
+    "faab": "15-25%",
+    "heir": false,
+    "why": [
+     "la proyección de Sleeper (7.4) todavía no refleja el uso (12.5)"
+    ],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "PHI",
+      "GB",
+      "TEN"
+     ],
+     "ranks": [
+      29,
+      30,
+      21
+     ],
+     "avg": 26.666666666666668,
+     "pos": "TE"
+    }
+   },
+   {
+    "pid": "12502",
+    "name": "Gunnar Helm",
+    "pos": "TE",
+    "team": "TEN",
+    "owned": 7.6,
+    "started": 2.3,
+    "trend": 79422,
+    "pts_wk": 15.6,
+    "line_wk": "4/7, 56 yds, 1 TD",
+    "now": {
+     "snap": 0.7638888888888888,
+     "tgt": 0.20588235294117646,
+     "rush": 0.0,
+     "touch": null,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.7879161528976573,
+     "tgt": 0.12030075187969924,
+     "rush": 0.0,
+     "touch": null,
+     "g": 13
+    },
+    "proj": 7.6,
+    "uproj": 11.3,
+    "est": 9.4,
+    "opp": "@ LV",
+    "opp_rank": 5,
+    "inj": null,
+    "tier": "B",
+    "faab": "15-25%",
+    "heir": false,
+    "why": [
+     "la proyección de Sleeper (7.6) todavía no refleja el uso (11.3)"
+    ],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "LV",
+      "PIT",
+      "HOU"
+     ],
+     "ranks": [
+      5,
+      25,
+      26
+     ],
+     "avg": 18.666666666666668,
+     "pos": "TE"
+    }
+   },
+   {
+    "pid": "13322",
+    "name": "Sam Roush",
+    "pos": "TE",
+    "team": "CHI",
+    "owned": 13.3,
+    "started": 3.4,
+    "trend": 0,
+    "pts_wk": 5.2,
+    "line_wk": "3/3, 22 yds",
+    "now": {
+     "snap": 0.8450704225352113,
+     "tgt": 0.09375,
+     "rush": 0.0,
+     "touch": null,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.41847826086956524,
+     "tgt": 0.038929440389294405,
+     "rush": 0.0,
+     "touch": null,
+     "g": 13
+    },
+    "proj": 3.9,
+    "uproj": 2.2,
+    "est": 3.0,
+    "opp": "vs GB",
+    "opp_rank": 30,
+    "inj": null,
+    "tier": "B",
+    "faab": "15-25%",
+    "heir": true,
+    "why": [
+     "hereda el rol de Colston Loveland (fuera, rodilla - lcm; tenía 17% de los targets)"
+    ],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "GB",
+      "DET",
+      "MIN"
+     ],
+     "ranks": [
+      30,
+      1,
+      24
+     ],
+     "avg": 18.333333333333332,
+     "pos": "TE"
+    }
+   },
+   {
+    "pid": "8111",
+    "name": "Cade Otton",
+    "pos": "TE",
+    "team": "TB",
+    "owned": 43.9,
+    "started": 26.1,
+    "trend": 1830,
+    "pts_wk": 5.2,
+    "line_wk": "2/2, 32 yds",
+    "now": {
+     "snap": 0.9710144927536232,
+     "tgt": 0.06666666666666667,
+     "rush": 0.0,
+     "touch": null,
+     "g": 1
+    },
+    "pre": {
+     "snap": 0.931740614334471,
+     "tgt": 0.16533333333333333,
+     "rush": 0.0,
+     "touch": null,
+     "g": 13
+    },
+    "proj": 6.8,
+    "uproj": 8.5,
+    "est": 7.7,
+    "opp": "@ ATL",
+    "opp_rank": 19,
+    "inj": null,
+    "tier": "C",
+    "faab": "1-5%",
+    "heir": false,
+    "why": [],
+    "deep": false,
+    "sched": {
+     "opps": [
+      "ATL",
+      "LAR",
+      "NO"
+     ],
+     "ranks": [
+      19,
+      31,
+      10
+     ],
+     "avg": 20.0,
+     "pos": "TE"
+    }
+   }
+  ],
+  "DST": [
+   {
+    "pid": "LAC",
+    "name": "LAC",
+    "pos": "DST",
+    "team": "LAC",
+    "owned": 8.1,
+    "proj": 7.3,
+    "opp": "@ MIA",
+    "opp_implied": 18.5,
+    "sacks": 2.68,
+    "takeaways": 1.3399999999999999,
+    "tier": "DST",
+    "faab": "0-1%",
+    "why": []
+   },
+   {
+    "pid": "BAL",
+    "name": "BAL",
+    "pos": "DST",
+    "team": "BAL",
+    "owned": 31.9,
+    "proj": 7.0,
+    "opp": "vs CLE",
+    "opp_implied": 18.75,
+    "sacks": 2.41,
+    "takeaways": 1.29,
+    "tier": "DST",
+    "faab": "0-1%",
+    "why": []
+   },
+   {
+    "pid": "NO",
+    "name": "NO",
+    "pos": "DST",
+    "team": "NO",
+    "owned": 7.4,
+    "proj": 7.0,
+    "opp": "vs ARI",
+    "opp_implied": 19.25,
+    "sacks": 3.04,
+    "takeaways": 1.4,
+    "tier": "DST",
+    "faab": "0-1%",
+    "why": []
+   },
+   {
+    "pid": "NYJ",
+    "name": "NYJ",
+    "pos": "DST",
+    "team": "NYJ",
+    "owned": 22.8,
+    "proj": 6.7,
+    "opp": "vs NE",
+    "opp_implied": 18.75,
+    "sacks": 2.75,
+    "takeaways": 1.14,
+    "tier": "DST",
+    "faab": "0-1%",
+    "why": []
+   },
+   {
+    "pid": "CAR",
+    "name": "CAR",
+    "pos": "DST",
+    "team": "CAR",
+    "owned": 15.1,
+    "proj": 6.6,
+    "opp": "@ PIT",
+    "opp_implied": 19.75,
+    "sacks": 2.52,
+    "takeaways": 1.29,
+    "tier": "DST",
+    "faab": "0-1%",
+    "why": []
+   },
+   {
+    "pid": "CIN",
+    "name": "CIN",
+    "pos": "DST",
+    "team": "CIN",
+    "owned": 41.1,
+    "proj": 6.2,
+    "opp": "@ IND",
+    "opp_implied": 23.25,
+    "sacks": 2.88,
+    "takeaways": 1.4,
+    "tier": "DST",
+    "faab": "0-1%",
+    "why": []
+   },
+   {
+    "pid": "DET",
+    "name": "DET",
+    "pos": "DST",
+    "team": "DET",
+    "owned": 44.3,
+    "proj": 5.9,
+    "opp": "vs NYG",
+    "opp_implied": 21.75,
+    "sacks": 2.38,
+    "takeaways": 1.3599999999999999,
+    "tier": "DST",
+    "faab": "0-1%",
+    "why": []
+   },
+   {
+    "pid": "BUF",
+    "name": "BUF",
+    "pos": "DST",
+    "team": "BUF",
+    "owned": 42.1,
+    "proj": 5.8,
+    "opp": "@ DEN",
+    "opp_implied": 24.75,
+    "sacks": 2.43,
+    "takeaways": 1.28,
+    "tier": "DST",
+    "faab": "0-1%",
+    "why": []
+   }
+  ]
+ },
+ "hot": [
+  {
+   "pid": "11435",
+   "name": "Emanuel Wilson",
+   "pos": "RB",
+   "team": "SEA",
+   "adds": 285120,
+   "owned": 31.7,
+   "pts_wk": 11.6,
+   "line_wk": "tierra 9-49 · recepción 3/4, 37 yds",
+   "inj": null
+  },
+  {
+   "pid": "8154",
+   "name": "Brian Robinson Jr.",
+   "pos": "RB",
+   "team": "ATL",
+   "adds": 129720,
+   "owned": 15.2,
+   "pts_wk": 6.8,
+   "line_wk": "tierra 11-36 · recepción 2/3, 12 yds",
+   "inj": null
+  },
+  {
+   "pid": "7694",
+   "name": "Tommy Tremble",
+   "pos": "TE",
+   "team": "CAR",
+   "adds": 113180,
+   "owned": 39.3,
+   "pts_wk": 17.0,
+   "line_wk": "6/7, 50 yds, 1 TD",
+   "inj": null
+  },
+  {
+   "pid": "13269",
+   "name": "Fernando Mendoza",
+   "pos": "QB",
+   "team": "LV",
+   "adds": 87080,
+   "owned": 46.0,
+   "pts_wk": 29.0,
+   "line_wk": "17/24, 224 yds, 2 TD, 1 INT · por tierra 4-70, 1 TD",
+   "inj": null
+  },
+  {
+   "pid": "12499",
+   "name": "Elic Ayomanor",
+   "pos": "WR",
+   "team": "TEN",
+   "adds": 86016,
+   "owned": 26.3,
+   "pts_wk": 19.0,
+   "line_wk": "6/6, 70 yds, 1 TD",
+   "inj": null
+  },
+  {
+   "pid": "12511",
+   "name": "Will Howard",
+   "pos": "QB",
+   "team": "PIT",
+   "adds": 80675,
+   "owned": 0,
+   "pts_wk": 0,
+   "line_wk": "0/0, 0 yds, 0 TD, 0 INT",
+   "inj": null
+  },
+  {
+   "pid": "12502",
+   "name": "Gunnar Helm",
+   "pos": "TE",
+   "team": "TEN",
+   "adds": 79422,
+   "owned": 7.6,
+   "pts_wk": 15.6,
+   "line_wk": "4/7, 56 yds, 1 TD",
+   "inj": null
+  },
+  {
+   "pid": "9756",
+   "name": "Jordan Addison",
+   "pos": "WR",
+   "team": "MIN",
+   "adds": 50904,
+   "owned": 63.3,
+   "pts_wk": 23.6,
+   "line_wk": "7/9, 91 yds, 1 TD",
+   "inj": null
+  },
+  {
+   "pid": "12492",
+   "name": "Pat Bryant",
+   "pos": "WR",
+   "team": "DEN",
+   "adds": 36088,
+   "owned": 74.7,
+   "pts_wk": 21.4,
+   "line_wk": "7/9, 84 yds, 1 TD",
+   "inj": null
+  }
+ ],
+ "watch": {
+  "streaks": [
+   {
+    "pid": "6794",
+    "name": "Justin Jefferson",
+    "pos": "WR",
+    "team": "MIN",
+    "what": "8+ targets",
+    "n": 8,
+    "owned": 98.6,
+    "sched": {
+     "opps": [
+      "WAS",
+      "NYJ",
+      "CHI"
+     ],
+     "ranks": [
+      8,
+      27,
+      14
+     ],
+     "avg": 16.333333333333332,
+     "pos": "WR"
+    }
+   },
+   {
+    "pid": "11586",
+    "name": "Blake Corum",
+    "pos": "RB",
+    "team": "LAR",
+    "what": "100+ yardas totales",
+    "n": 5,
+    "owned": 93.2,
+    "sched": {
+     "opps": [
+      "SEA",
+      "TB",
+      "SEA"
+     ],
+     "ranks": [
+      30,
+      26,
+      30
+     ],
+     "avg": 28.666666666666668,
+     "pos": "RB"
+    }
+   },
+   {
+    "pid": "5967",
+    "name": "Tony Pollard",
+    "pos": "RB",
+    "team": "TEN",
+    "what": "17+ acarreos",
+    "n": 5,
+    "owned": 93.8,
+    "sched": {
+     "opps": [
+      "LV",
+      "PIT",
+      "HOU"
+     ],
+     "ranks": [
+      8,
+      15,
+      20
+     ],
+     "avg": 14.333333333333334,
+     "pos": "RB"
+    }
+   },
+   {
+    "pid": "9221",
+    "name": "Jahmyr Gibbs",
+    "pos": "RB",
+    "team": "DET",
+    "what": "100+ yardas totales y 9 con 17+ acarreos",
+    "n": 5,
+    "owned": 99.0,
+    "sched": {
+     "opps": [
+      "NYG",
+      "CHI",
+      "GB"
+     ],
+     "ranks": [
+      22,
+      17,
+      7
+     ],
+     "avg": 15.333333333333334,
+     "pos": "RB"
+    }
+   },
+   {
+    "pid": "8151",
+    "name": "Kenneth Walker III",
+    "pos": "RB",
+    "team": "KC",
+    "what": "17+ acarreos",
+    "n": 5,
+    "owned": 98.5,
+    "sched": {
+     "opps": [
+      "SF",
+      "LAC",
+      "LV"
+     ],
+     "ranks": [
+      29,
+      4,
+      8
+     ],
+     "avg": 13.666666666666666,
+     "pos": "RB"
+    }
+   },
+   {
+    "pid": "12506",
+    "name": "Harold Fannin Jr.",
+    "pos": "TE",
+    "team": "CLE",
+    "what": "7+ targets",
+    "n": 5,
+    "owned": 91.1,
+    "sched": {
+     "opps": [
+      "BAL",
+      "IND",
+      "CIN"
+     ],
+     "ranks": [
+      9,
+      13,
+      7
+     ],
+     "avg": 9.666666666666666,
+     "pos": "TE"
+    }
+   },
+   {
+    "pid": "9228",
+    "name": "Bryce Young",
+    "pos": "QB",
+    "team": "CAR",
+    "what": "20+ puntos",
+    "n": 4,
+    "owned": 82.3,
+    "sched": {
+     "opps": [
+      "PIT",
+      "SEA",
+      "ATL"
+     ],
+     "ranks": [
+      30,
+      29,
+      15
+     ],
+     "avg": 24.666666666666668,
+     "pos": "QB"
+    }
+   },
+   {
+    "pid": "4984",
+    "name": "Josh Allen",
+    "pos": "QB",
+    "team": "BUF",
+    "what": "20+ puntos",
+    "n": 3,
+    "owned": 98.7,
+    "sched": {
+     "opps": [
+      "DEN",
+      "MIA",
+      "NYJ"
+     ],
+     "ranks": [
+      17,
+      13,
+      14
+     ],
+     "avg": 14.666666666666666,
+     "pos": "QB"
+    }
+   },
+   {
+    "pid": "6804",
+    "name": "Jordan Love",
+    "pos": "QB",
+    "team": "GB",
+    "what": "20+ puntos",
+    "n": 3,
+    "owned": 91.6,
+    "sched": {
+     "opps": [
+      "CHI",
+      "HOU",
+      "DET"
+     ],
+     "ranks": [
+      9,
+      24,
+      2
+     ],
+     "avg": 11.666666666666666,
+     "pos": "QB"
+    }
+   },
+   {
+    "pid": "4034",
+    "name": "Christian McCaffrey",
+    "pos": "RB",
+    "team": "SF",
+    "what": "100+ yardas totales",
+    "n": 3,
+    "owned": 98.8,
+    "sched": {
+     "opps": [
+      "KC",
+      "PHI",
+      "ARI"
+     ],
+     "ranks": [
+      28,
+      19,
+      9
+     ],
+     "avg": 18.666666666666668,
+     "pos": "RB"
+    }
+   },
+   {
+    "pid": "5850",
+    "name": "Josh Jacobs",
+    "pos": "RB",
+    "team": "GB",
+    "what": "17+ acarreos",
+    "n": 3,
+    "owned": 92.8,
+    "sched": {
+     "opps": [
+      "CHI",
+      "HOU",
+      "DET"
+     ],
+     "ranks": [
+      17,
+      20,
+      18
+     ],
+     "avg": 18.333333333333332,
+     "pos": "RB"
+    }
+   },
+   {
+    "pid": "9487",
+    "name": "Parker Washington",
+    "pos": "WR",
+    "team": "JAX",
+    "what": "8+ targets",
+    "n": 3,
+    "owned": 93.3,
+    "sched": {
+     "opps": [
+      "DAL",
+      "WAS",
+      "IND"
+     ],
+     "ranks": [
+      3,
+      8,
+      19
+     ],
+     "avg": 10.0,
+     "pos": "WR"
+    }
+   },
+   {
+    "pid": "7564",
+    "name": "Ja'Marr Chase",
+    "pos": "WR",
+    "team": "CIN",
+    "what": "8+ targets",
+    "n": 3,
+    "owned": 98.8,
+    "sched": {
+     "opps": [
+      "IND",
+      "BAL",
+      "CLE"
+     ],
+     "ranks": [
+      19,
+      10,
+      25
+     ],
+     "avg": 18.0,
+     "pos": "WR"
+    }
+   }
+  ],
+  "losers": [
+   {
+    "pid": "8150",
+    "name": "Kyren Williams",
+    "pos": "RB",
+    "team": "LAR",
+    "k": "touch",
+    "now": 0.23684210526315788,
+    "pre": 0.5,
+    "snap": 0.417910447761194,
+    "line": "tierra 6-34 · recepción 3/4, 15 yds, 1 TD",
+    "blowout": null
+   },
+   {
+    "pid": "11834",
+    "name": "Devaughn Vele",
+    "pos": "WR",
+    "team": "NO",
+    "k": "tgt",
+    "now": 0.0,
+    "pre": 0.16956521739130434,
+    "snap": 0.9117647058823529,
+    "line": "0/0, 0 yds",
+    "blowout": null
+   },
+   {
+    "pid": "8155",
+    "name": "Breece Hall",
+    "pos": "RB",
+    "team": "NYJ",
+    "k": "touch",
+    "now": 0.3333333333333333,
+    "pre": 0.6042553191489362,
+    "snap": 0.39436619718309857,
+    "line": "tierra 13-40 · recepción 1/2, 9 yds",
+    "blowout": 21
+   },
+   {
+    "pid": "5045",
+    "name": "Courtland Sutton",
+    "pos": "WR",
+    "team": "DEN",
+    "k": "tgt",
+    "now": 0.02564102564102564,
+    "pre": 0.15979381443298968,
+    "snap": 0.5714285714285714,
+    "line": "1/1, 26 yds",
+    "blowout": null
+   }
+  ],
+  "flops": [
+   {
+    "pid": "6786",
+    "name": "CeeDee Lamb",
+    "pos": "WR",
+    "team": "DAL",
+    "pts": 4.1,
+    "avg": 22.6,
+    "k": "tgt",
+    "now": 0.16,
+    "pre": 0.3311546840958606,
+    "held": false,
+    "line": "2/4, 21 yds",
+    "owned": 98.7,
+    "sched": {
+     "opps": [
+      "JAX",
+      "NYG",
+      "WAS"
+     ],
+     "ranks": [
+      7,
+      20,
+      8
+     ],
+     "avg": 11.666666666666666,
+     "pos": "WR"
+    }
+   },
+   {
+    "pid": "3163",
+    "name": "Jared Goff",
+    "pos": "QB",
+    "team": "DET",
+    "pts": 6.6,
+    "avg": 19.2,
+    "k": "snap",
+    "now": 1.0,
+    "pre": 0.9851088201603666,
+    "held": true,
+    "line": "19/26, 167 yds, 0 TD, 0 INT",
+    "owned": 87.8,
+    "sched": {
+     "opps": [
+      "NYG",
+      "CHI",
+      "GB"
+     ],
+     "ranks": [
+      6,
+      9,
+      26
+     ],
+     "avg": 13.666666666666666,
+     "pos": "QB"
+    }
+   },
+   {
+    "pid": "8131",
+    "name": "Isaiah Likely",
+    "pos": "TE",
+    "team": "NYG",
+    "pts": 4.0,
+    "avg": 15.6,
+    "k": "tgt",
+    "now": 0.2777777777777778,
+    "pre": 0.26150121065375304,
+    "held": true,
+    "line": "2/5, 20 yds",
+    "owned": 95.8,
+    "sched": {
+     "opps": [
+      "DET",
+      "DAL",
+      "PHI"
+     ],
+     "ranks": [
+      1,
+      18,
+      29
+     ],
+     "avg": 16.0,
+     "pos": "TE"
+    }
+   },
+   {
+    "pid": "12501",
+    "name": "Matthew Golden",
+    "pos": "WR",
+    "team": "GB",
+    "pts": 8.4,
+    "avg": 17.8,
+    "k": "tgt",
+    "now": 0.15625,
+    "pre": 0.2682926829268293,
+    "held": false,
+    "line": "4/5, 38 yds",
+    "owned": 95.9,
+    "sched": {
+     "opps": [
+      "CHI",
+      "HOU",
+      "DET"
+     ],
+     "ranks": [
+      14,
+      23,
+      6
+     ],
+     "avg": 14.333333333333334,
+     "pos": "WR"
+    }
+   },
+   {
+    "pid": "8228",
+    "name": "Jaylen Warren",
+    "pos": "RB",
+    "team": "PIT",
+    "pts": 4.9,
+    "avg": 14.0,
+    "k": "touch",
+    "now": 0.5,
+    "pre": 0.6598240469208211,
+    "held": false,
+    "line": "tierra 13-19 · recepción 2/2, 10 yds",
+    "owned": 91.5,
+    "sched": {
+     "opps": [
+      "CAR",
+      "TEN",
+      "BAL"
+     ],
+     "ranks": [
+      3,
+      12,
+      25
+     ],
+     "avg": 13.333333333333334,
+     "pos": "RB"
+    }
+   },
+   {
+    "pid": "10236",
+    "name": "Dalton Kincaid",
+    "pos": "TE",
+    "team": "BUF",
+    "pts": 1.6,
+    "avg": 9.8,
+    "k": "tgt",
+    "now": 0.14814814814814814,
+    "pre": 0.16819571865443425,
+    "held": true,
+    "line": "1/4, 6 yds",
+    "owned": 84.4,
+    "sched": {
+     "opps": [
+      "DEN",
+      "MIA",
+      "NYJ"
+     ],
+     "ranks": [
+      4,
+      16,
+      12
+     ],
+     "avg": 10.666666666666666,
+     "pos": "TE"
+    }
+   },
+   {
+    "pid": "8155",
+    "name": "Breece Hall",
+    "pos": "RB",
+    "team": "NYJ",
+    "pts": 5.9,
+    "avg": 12.4,
+    "k": "touch",
+    "now": 0.3333333333333333,
+    "pre": 0.6042553191489362,
+    "held": false,
+    "line": "tierra 13-40 · recepción 1/2, 9 yds",
+    "owned": 90.2,
+    "sched": {
+     "opps": [
+      "NE",
+      "MIN",
+      "BUF"
+     ],
+     "ranks": [
+      13,
+      27,
+      11
+     ],
+     "avg": 17.0,
+     "pos": "RB"
+    }
+   }
+  ],
+  "qbs": [
+   {
+    "pid": "11557",
+    "name": "Joe Milton",
+    "team": "PHI",
+    "starter": "Jalen Hurts",
+    "snap": 0.8709677419354839,
+    "line": "16/24, 235 yds, 1 TD, 0 INT · por tierra 3-34, 1 TD",
+    "owned": 25.9,
+    "why": "entró con el partido en juego"
+   },
+   {
+    "pid": "9230",
+    "name": "Tanner McKee",
+    "team": "PHI",
+    "starter": "Jalen Hurts",
+    "snap": 0.12903225806451613,
+    "line": "2/6, 19 yds, 0 TD, 1 INT · por tierra 2-20",
+    "owned": 1.2,
+    "why": "entró con el partido en juego"
+   },
+   {
+    "pid": "2307",
+    "name": "Marcus Mariota",
+    "team": "WAS",
+    "starter": "Jayden Daniels",
+    "snap": 0.057692307692307696,
+    "line": "1/2, 23 yds, 0 TD, 0 INT",
+    "owned": 1.3,
+    "why": "entró con el partido en juego"
+   },
+   {
+    "pid": "8160",
+    "name": "Kenny Pickett",
+    "team": "CAR",
+    "starter": "Bryce Young",
+    "snap": 0.1111111111111111,
+    "line": "1/1, 17 yds, 0 TD, 0 INT",
+    "owned": 0,
+    "why": "paliza de 25: puede ser solo relevo"
+   },
+   {
+    "pid": "19",
+    "name": "Joe Flacco",
+    "team": "CIN",
+    "starter": "Joe Burrow",
+    "snap": 0.09523809523809523,
+    "line": "1/3, 12 yds, 0 TD, 0 INT",
+    "owned": 0,
+    "why": "paliza de 25: puede ser solo relevo"
+   },
+   {
+    "pid": "11648",
+    "name": "Kedon Slovis",
+    "team": "ARI",
+    "starter": "Carson Beck",
+    "snap": 0.5362318840579711,
+    "line": "7/17, 117 yds, 0 TD, 1 INT",
+    "owned": 5.3,
+    "why": "paliza de 21: puede ser solo relevo"
+   },
+   {
+    "pid": "13303",
+    "name": "Cade Klubnik",
+    "team": "NYJ",
+    "starter": "Geno Smith",
+    "snap": 0.056338028169014086,
+    "line": "2/2, 42 yds, 1 TD, 0 INT",
+    "owned": 0,
+    "why": "paliza de 21: puede ser solo relevo"
+   }
+  ]
+ },
+ "md": "# Recap del podcast — Semana 15, 2026\n\n*Generado lun 21 dic, 9:16 pm CDMX · 15 partidos terminados · pendientes: NE @ KC (lun 21 dic 7:15 pm) (vuelve a correr después)*\n\n**Nuestro récord de picks** — Semana 15: **1-2** · Temporada: **13-20**\n\n- CHI@BUF: bajas 56.5 ★ → ❌ perdido\n- BAL@PIT: PIT -2.5 ★ → ❌ perdido\n- DAL@LAR: LAR -3.5 ★ → ✅ ganado\n\n## Resultados\n\n| Partido | Final | Línea de cierre | Contra la línea | Total | Altas/bajas |\n|---|---|---|---|---|---|\n| SF @ LAC | SF 31 - 21 LAC | SF -10.5 | LAC por 0.5 | 52 (50.5) | altas |\n| SEA @ PHI | SEA 25 - 17 PHI | SEA -11.5 | PHI por 3.5 | 42 (39.5) | altas |\n| CHI @ BUF | CHI 28 - 34 BUF | BUF -3 | BUF por 3 | 62 (56.5) | altas |\n| MIA @ GB | MIA 7 - 28 GB | GB -13.5 | GB por 7.5 | 35 (42.5) | bajas |\n| IND @ TEN | IND 14 - 20 TEN | IND -1.5 | TEN por 7.5 | 34 (48.5) | bajas |\n| CLE @ NYG | CLE 13 - 21 NYG | NYG -3 | NYG por 5 | 34 (41.5) | bajas |\n| BAL @ PIT | BAL 13 - 13 PIT | PIT -2.5 | BAL por 2.5 | 26 (39.5) | bajas |\n| NO @ TB | NO 32 - 20 TB | TB -6.5 | NO por 18.5 | 52 (42.5) | altas |\n| ATL @ WSH | ATL 22 - 21 WSH | WSH -5.5 | ATL por 6.5 | 43 (41.5) | altas |\n| CIN @ CAR | CIN 20 - 45 CAR | CIN -3.5 | CAR por 28.5 | 65 (55.5) | altas |\n| JAX @ HOU | JAX 16 - 10 HOU | HOU -3 | JAX por 9 | 26 (42.5) | bajas |\n| NYJ @ ARI | NYJ 35 - 14 ARI | NYJ -4.5 | NYJ por 16.5 | 49 (43.5) | altas |\n| DEN @ LV | DEN 31 - 30 LV | DEN -7 | LV por 6 | 61 (45.5) | altas |\n| DAL @ LAR | DAL 23 - 30 LAR | LAR -3.5 | LAR por 3.5 | 53 (51.5) | altas |\n| DET @ MIN | DET 27 - 24 MIN | MIN -4.5 | DET por 7.5 | 51 (44.5) | altas |\n\n## La semana en números\n\n- Favoritos contra la línea: **5-10** · locales: **9-6** · altas/bajas: **10-5**\n- Donde más falló el mercado: CIN @ CAR (CAR cubrió por 28.5); NO @ TB (NO cubrió por 18.5); NYJ @ ARI (NYJ cubrió por 16.5)\n\n## Lesiones que mueven el fantasy\n\n| Jugador | Lesión | Estatus | Rol antes | Jugó (snaps) | Quién lo absorbió |\n|---|---|---|---|---|---|\n| Tyler Shough (QB, NO) | Hombro - articulación AC | Fuera | 99% de snaps | — | Spencer Rattler (100% de snaps, 8% en ligas) |\n|  ↳ *Tyler Shough (shoulder) to remain sidelined in Week 16* | | | | | |\n| Trevor Lawrence (QB, JAX) | Conmoción | Fuera | 98% de snaps | — | Quinn Ewers (100% de snaps, 2% en ligas) |\n|  ↳ *Trevor Lawrence - Remains in concussion protocol* | | | | | |\n| Bijan Robinson (RB, ATL) | Rodilla | Cuestionable | 78% de toques backfield | 55% | — |\n|  ↳ *Bijan Robinson - Deemed 'day-to-day' by Stefanski* | | | | | |\n| Bucky Irving (RB, TB) | Personal | Fuera | 71% de toques backfield | — | Sean Tucker (78% de toques backfield, 78% en ligas) |\n|  ↳ *Bucky Irving is \"Doing Better\"* | | | | | |\n| Quinshon Judkins (RB, CLE) | Conmoción | Fuera | 71% de toques backfield | — | Raheim Sanders (54% de toques backfield, 49% en ligas) |\n|  ↳ *Quinshon Judkins (concussion) expected to practice Wednesday * | | | | | |\n| Ollie Gordon II (RB, MIA) | Tobillo | Fuera | 65% de toques backfield | — | Jaylen Wright (69% de toques backfield, 10% en ligas) |\n|  ↳ *Ollie Gordon II (ankle) inactive for Week 15* | | | | | |\n| Chase Brown (RB, CIN) | Tobillo | Cuestionable | 65% de toques backfield | 71% | — |\n|  ↳ *Chase Brown suffers ankle injury in loss Sunday* | | | | | |\n| Josh Jacobs (RB, GB) | Enfermedad | Cuestionable | 65% de toques backfield | 60% | — |\n|  ↳ *Josh Jacobs leads backfield attack in Week 15 win over Dolphins* | | | | | |\n| Isiah Pacheco (RB, DET) | Tobillo | Fuera | 59% de toques backfield | — | Jahmyr Gibbs (94% de toques backfield, 99% en ligas) |\n|  ↳ *Isiah Pacheco (ankle) ruled out for Sunday* | | | | | |\n| Jeremiyah Love (RB, ARI) | Tobillo | Injured Reserve | 55% de toques backfield | — | Tyler Allgeier (65% de toques backfield, 78% en ligas) |\n|  ↳ *Jeremiyah Love (ankle) uncertain for Week 16* | | | | | |\n| Amon-Ra St. Brown (WR, DET) | Costillas | Cuestionable | 30% de targets | 42% | Jameson Williams (31% de targets, 92% en ligas) |\n|  ↳ *Amon-Ra St. Brown (ribs) 'has a chance' to play in Week 16* | | | | | |\n| Drake London (WR, ATL) | Conmoción | Cuestionable | 29% de targets | 28% | Jahan Dotson (19% de targets, 2% en ligas) |\n|  ↳ *Drake London - In concussion protocol* | | | | | |\n| Carnell Tate (WR, TEN) | Tobillo | Cuestionable | 26% de targets | 24% | Xavier Restrepo (29% de targets, 5% en ligas) |\n|  ↳ *Carnell Tate (ankle) considered week-to-week * | | | | | |\n| Mike Evans (WR, SF) | Aquiles | Cuestionable | 23% de targets | 50% | — |\n|  ↳ *Mike Evans - New Achilles injury 'doesn't seem as bad'* | | | | | |\n| Davante Adams (WR, LAR) | Isquiotibial | Injured Reserve | 20% de targets | — | Konata Mumpfield (21% de targets, 50% en ligas) |\n|  ↳ *Davante Adams (hamstring) will have practice window opened* | | | | | |\n| Tre' Harris (WR, LAC) | Espalda | Fuera | 18% de targets | — | Quentin Johnston (21% de targets, 30% en ligas) |\n|  ↳ *Tre' Harris - Inactive versus 49ers* | | | | | |\n| Colston Loveland (TE, CHI) | Rodilla - LCM | Fuera | 17% de targets | — | Sam Roush (9% de targets, 13% en ligas) |\n|  ↳ *Colston Loveland (knee) ruled out for Week 15* | | | | | |\n\nOtras: Kimani Vidal (RB, LAC, fuera); Deebo Samuel Sr. (WR, SF, cuestionable); De'Zhaun Stribling (WR, SF, injured reserve); Darius Cooper (WR, PHI, fuera); Eli Stowers (TE, PHI, cuestionable); Will Shipley (RB, PHI, cuestionable); George Holani (RB, SEA, injured reserve); Keleki Latu (TE, BUF, fuera); Jalen Reagor (WR, MIA, cuestionable); Jaylen Wright (RB, MIA, cuestionable); Drew Ogletree (TE, IND, fuera); Darnell Mooney (WR, NYG, fuera); Mason Rudolph (QB, PIT, fuera); Devontez Walker (WR, BAL, injured reserve); Kameron Johnson (WR, TB, fuera); Barion Brown (WR, NO, fuera); Treylon Burks (WR, WSH, dudoso); Darren Waller (TE, CAR, fuera); Xavier Hutchinson (WR, HOU, cuestionable); Tank Dell (WR, HOU, cuestionable); Marlin Klein (TE, HOU, fuera); Kedon Slovis (QB, ARI, cuestionable); Jack Bech (WR, LV, fuera); Carson Wentz (QB, MIN, fuera); Sione Vaki (RB, DET, fuera)\n\n## Partido por partido\n\n### SF @ LAC: SF 31, LAC 21\n\n- **La línea:** cerró SF -10.5, total 50.5 → LAC cubrió por 0.5; 52 puntos (altas)\n- **SF:** 434 yds (6.2 por jugada; 8.9 por pase, 3.5 por acarreo) · balones perdidos 2 · 3ª 5-12 · capturas recibidas 2 · zona roja 3-5 · posesión 33:05\n- **LAC:** 319 yds (4.9 por jugada; 5.3 por pase, 3.6 por acarreo) · balones perdidos 2 · 3ª 1-13 · capturas recibidas 4 · zona roja 2-2 · posesión 26:55\n- **Fantasy (PPR):** Christian McCaffrey (RB, SF) 28.2 — tierra 15-39 · recepción 7/7, 113 yds, 1 TD; Brock Purdy (QB, SF) 23.6 — 24/33, 327 yds, 3 TD, 1 INT; Justin Herbert (QB, LAC) 22.4 — 29/45, 291 yds, 2 TD, 0 INT; Charlie Kolar (TE, LAC) 16.2 — 5/6, 52 yds, 1 TD; Mike Evans (WR, SF) 15.6 — 5/7, 106 yds\n- **Uso:** Derius Davis (WR, LAC): 54% de los snaps (antes 13%); Omarion Hampton (RB, LAC): 89% de los toques del backfield (antes 60%), 80% de los snaps (antes 51%)\n- **Lesiones:** Tre' Harris (WR, LAC) Espalda — Fuera; Kimani Vidal (RB, LAC) Rodilla - LCM — Fuera; Deebo Samuel Sr. (WR, SF) Hombro — Cuestionable; Mike Evans (WR, SF) Aquiles — Cuestionable; De'Zhaun Stribling (WR, SF) Tobillo — Injured Reserve\n\n### SEA @ PHI: SEA 25, PHI 17\n\n- **La línea:** cerró SEA -11.5, total 39.5 → PHI cubrió por 3.5; 42 puntos (altas)\n- **SEA:** 332 yds (5.8 por jugada; 6.8 por pase, 4.7 por acarreo) · balones perdidos 0 · 3ª 6-11 · capturas recibidas 2 · zona roja 2-4 · posesión 32:15\n- **PHI:** 363 yds (6.0 por jugada; 6.8 por pase, 5.1 por acarreo) · balones perdidos 1 · 3ª 4-11 · capturas recibidas 4 · zona roja 1-3 · posesión 27:45\n- **Fantasy (PPR):** Joe Milton (QB, PHI) 22.8 — 16/24, 235 yds, 1 TD, 0 INT · por tierra 3-34, 1 TD; DeVonta Smith (WR, PHI) 19.9 — 4/7, 99 yds, 1 TD; Jaxon Smith-Njigba (WR, SEA) 17.5 — 5/8, 65 yds, 1 TD; Sam Darnold (QB, SEA) 16.7 — 21/28, 221 yds, 2 TD, 0 INT; Cooper Kupp (WR, SEA) 16.6 — 6/7, 46 yds, 1 TD\n- **Uso:** Tanner McKee (QB, PHI): jugó solo 13% de los snaps (antes 86%); Eli Stowers (TE, PHI): 19% de los targets (antes 6%), 82% de los snaps (antes 23%); Elijah Moore (WR, PHI): 60% de los snaps (antes 24%); Cooper Kupp (WR, SEA): 25% de los targets (antes 12%)\n- **Lesiones:** Darius Cooper (WR, PHI) Rodilla — Fuera; Eli Stowers (TE, PHI) Tobillo — Cuestionable; Will Shipley (RB, PHI) Oblicuo — Cuestionable; George Holani (RB, SEA) Rodilla - LCM — Injured Reserve\n\n### CHI @ BUF: CHI 28, BUF 34\n\n- **La línea:** cerró BUF -3, total 56.5 → BUF cubrió por 3; 62 puntos (altas)\n- **Nuestro pick:** bajas 56.5 → perdido\n- **CHI:** 465 yds (7.3 por jugada; 8.5 por pase, 5.0 por acarreo) · balones perdidos 0 · 3ª 6-11 · capturas recibidas 5 · zona roja 3-3 · posesión 30:56\n- **BUF:** 444 yds (7.4 por jugada; 8.9 por pase, 5.8 por acarreo) · balones perdidos 1 · 3ª 6-12 · capturas recibidas 3 · zona roja 2-3 · posesión 29:04\n- **Fantasy (PPR):** Josh Allen (QB, BUF) 33.5 — 17/28, 296 yds, 4 TD, 1 INT · por tierra 7-47; Caleb Williams (QB, CHI) 32.5 — 26/36, 391 yds, 1 TD, 0 INT · por tierra 5-48, 1 TD; DJ Moore (WR, BUF) 29.3 — 6/8, 113 yds, 2 TD; Khalil Shakir (WR, BUF) 25.0 — 5/5, 130 yds, 1 TD; Luther Burden III (WR, CHI) 21.2 — 6/8, 92 yds, 1 TD\n- **Uso:** Sam Roush (TE, CHI): 85% de los snaps (antes 42%)\n- **Lesiones:** Keleki Latu (TE, BUF) Pulgar — Fuera; Colston Loveland (TE, CHI) Rodilla - LCM — Fuera\n\n### MIA @ GB: MIA 7, GB 28\n\n- **La línea:** cerró GB -13.5, total 42.5 → GB cubrió por 7.5; 35 puntos (bajas)\n- **MIA:** 161 yds (4.0 por jugada; 4.2 por pase, 3.9 por acarreo) · balones perdidos 0 · 3ª 3-11 · capturas recibidas 4 · zona roja 0-0 · posesión 21:53\n- **GB:** 380 yds (5.2 por jugada; 6.4 por pase, 4.2 por acarreo) · balones perdidos 0 · 3ª 8-15 · capturas recibidas 2 · zona roja 4-5 · posesión 38:07\n- **Fantasy (PPR):** Jordan Love (QB, GB) 27.3 — 21/31, 215 yds, 2 TD, 0 INT · por tierra 6-47, 1 TD; Christian Watson (WR, GB) 17.6 — 6/11, 56 yds, 1 TD; Josh Jacobs (RB, GB) 17.5 — tierra 22-82, 1 TD · recepción 1/2, 23 yds; Chris Brooks (RB, GB) 14.4 — tierra 5-25 · recepción 3/3, 29 yds, 1 TD; Kevin Coleman Jr. (WR, MIA) 12.3 — 2/2, 43 yds, 1 TD\n- **Uso:** Jaylen Wright (RB, MIA): 69% de los toques del backfield (antes 20%); Jonnu Smith (TE, GB): 59% de los snaps (antes 29%); Will Kacmarek (TE, MIA): 66% de los snaps (antes 39%); Chris Bell (WR, MIA): 33% de los targets (antes 14%); Christian Watson (WR, GB): 34% de los targets (antes 22%) *(partido decidido por 21: confirmar que no es uso de paliza)*\n- **Lesiones:** Josh Jacobs (RB, GB) Enfermedad — Cuestionable; Jalen Reagor (WR, MIA) Ingle — Cuestionable; Ollie Gordon II (RB, MIA) Tobillo — Fuera; Jaylen Wright (RB, MIA) Hombro — Cuestionable\n\n### IND @ TEN: IND 14, TEN 20\n\n- **La línea:** cerró IND -1.5, total 48.5 → TEN cubrió por 7.5; 34 puntos (bajas)\n- **IND:** 256 yds (4.4 por jugada; 4.0 por pase, 5.0 por acarreo) · balones perdidos 1 · 3ª 5-15 · capturas recibidas 2 · zona roja 1-2 · posesión 26:56\n- **TEN:** 365 yds (5.2 por jugada; 5.2 por pase, 5.2 por acarreo) · balones perdidos 0 · 3ª 6-14 · capturas recibidas 4 · zona roja 2-4 · posesión 33:04\n- **Fantasy (PPR):** Elic Ayomanor (WR, TEN) 19.0 — 6/6, 70 yds, 1 TD; Cam Ward (QB, TEN) 18.8 — 25/37, 249 yds, 2 TD, 0 INT; Tony Pollard (RB, TEN) 17.8 — tierra 25-143 · recepción 2/4, 15 yds; Anthony Richardson Sr. (QB, IND) 16.4 — 18/32, 145 yds, 0 TD, 0 INT · por tierra 8-46, 1 TD; Gunnar Helm (TE, TEN) 15.6 — 4/7, 56 yds, 1 TD\n- **Uso:** Carnell Tate (WR, TEN): jugó solo 24% de los snaps (antes 83%); Xavier Restrepo (WR, TEN): 29% de los targets (antes 11%), 85% de los snaps (antes 36%); Anthony Richardson Sr. (QB, IND): 100% de los snaps (antes 62%); Anthony Gould (WR, IND): 20% de los targets (antes 9%), 74% de los snaps (antes 37%); Elic Ayomanor (WR, TEN): 99% de los snaps (antes 65%)\n- **Lesiones:** Carnell Tate (WR, TEN) Tobillo — Cuestionable; Drew Ogletree (TE, IND) Rodilla — Fuera\n\n### CLE @ NYG: CLE 13, NYG 21\n\n- **La línea:** cerró NYG -3, total 41.5 → NYG cubrió por 5; 34 puntos (bajas)\n- **CLE:** 291 yds (5.3 por jugada; 7.1 por pase, 3.5 por acarreo) · balones perdidos 3 · 3ª 2-7 · capturas recibidas 2 · zona roja 1-3 · posesión 30:07\n- **NYG:** 289 yds (5.1 por jugada; 6.6 por pase, 4.3 por acarreo) · balones perdidos 0 · 3ª 6-14 · capturas recibidas 1 · zona roja 3-4 · posesión 29:53\n- **Fantasy (PPR):** Malik Nabers (WR, NYG) 21.4 — 6/8, 94 yds, 1 TD; Cam Skattebo (RB, NYG) 19.2 — tierra 18-117, 1 TD · recepción 1/1, 5 yds; Harold Fannin Jr. (TE, CLE) 18.4 — 7/7, 114 yds; Tyrone Tracy Jr. (RB, NYG) 13.1 — tierra 12-52, 1 TD · recepción 1/1, 9 yds; Raheim Sanders (RB, CLE) 12.2 — tierra 11-28, 1 TD · recepción 2/2, 14 yds\n- **Uso:** Shedeur Sanders (QB, CLE): 100% de los snaps (antes 51%); Tyrone Tracy Jr. (RB, NYG): 41% de los toques del backfield (antes 14%); Raheim Sanders (RB, CLE): 54% de los toques del backfield (antes 27%); Malik Nabers (WR, NYG): 44% de los targets (antes 29%); Harold Fannin Jr. (TE, CLE): 33% de los targets (antes 21%)\n- **Lesiones:** Darnell Mooney (WR, NYG) Rodilla — Fuera; Quinshon Judkins (RB, CLE) Conmoción — Fuera\n\n### BAL @ PIT: BAL 13, PIT 13\n\n- **La línea:** cerró PIT -2.5, total 39.5 → BAL cubrió por 2.5; 26 puntos (bajas)\n- **Nuestro pick:** PIT -2.5 → perdido\n- **BAL:** 235 yds (3.8 por jugada; 4.1 por pase, 3.3 por acarreo) · balones perdidos 1 · 3ª 0-13 · capturas recibidas 3 · zona roja 1-1 · posesión 31:09\n- **PIT:** 278 yds (3.6 por jugada; 4.5 por pase, 2.3 por acarreo) · balones perdidos 2 · 3ª 4-18 · capturas recibidas 1 · zona roja 1-3 · posesión 38:51\n- **Fantasy (PPR):** Mason Rudolph (QB, PIT) 16.3 — 26/43, 209 yds, 0 TD, 0 INT · por tierra 6-19, 1 TD; Derrick Henry (RB, BAL) 13.4 — tierra 10-40, 1 TD · recepción 3/4, 4 yds; Justice Hill (RB, BAL) 13.0 — tierra 7-31 · recepción 6/7, 39 yds; DK Metcalf (WR, PIT) 12.7 — 6/7, 67 yds; Germie Bernard (WR, PIT) 10.6 — 6/9, 46 yds\n- **Uso:** Mason Rudolph (QB, PIT): 100% de los snaps (antes 44%); Ja'Kobi Lane (WR, BAL): 88% de los snaps (antes 55%); Justice Hill (RB, BAL): 50% de los toques del backfield (antes 25%)\n- **Lesiones:** Mason Rudolph (QB, PIT) Isquiotibial — Fuera; Devontez Walker (WR, BAL) Rodilla — Injured Reserve\n\n### NO @ TB: NO 32, TB 20\n\n- **La línea:** cerró TB -6.5, total 42.5 → NO cubrió por 18.5; 52 puntos (altas)\n- **NO:** 346 yds (5.3 por jugada; 5.7 por pase, 4.7 por acarreo) · balones perdidos 1 · 3ª 7-15 · capturas recibidas 4 · zona roja 2-3 · posesión 30:25\n- **TB:** 290 yds (4.5 por jugada; 4.1 por pase, 5.0 por acarreo) · balones perdidos 5 · 3ª 5-14 · capturas recibidas 3 · zona roja 2-5 · posesión 29:35\n- **Fantasy (PPR):** Audric Estime (RB, NO) 21.3 — tierra 5-57, 2 TD · recepción 2/2, 16 yds; Sean Tucker (RB, TB) 21.3 — tierra 21-93, 2 TD · recepción 0/2, 0 yds; Chris Olave (WR, NO) 19.4 — 3/6, 104 yds, 1 TD; Spencer Rattler (QB, NO) 14.8 — 24/35, 241 yds, 1 TD, 1 INT; Travis Etienne Jr. (RB, NO) 14.4 — tierra 13-46, 1 TD · recepción 3/4, 8 yds\n- **Uso:** Sean Tucker (RB, TB): 78% de los toques del backfield (antes 11%), 59% de los snaps (antes 8%); Chris Godwin Jr. (WR, TB): jugó solo 16% de los snaps (antes 81%); Spencer Rattler (QB, NO): 100% de los snaps (antes 51%); Jalen McMillan (WR, TB): 23% de los targets (antes 5%), 57% de los snaps (antes 22%); Juwan Johnson (TE, NO): 29% de los targets (antes 13%)\n- **Lesiones:** Kameron Johnson (WR, TB) Tobillo — Fuera; Bucky Irving (RB, TB) Personal — Fuera; Tyler Shough (QB, NO) Hombro - articulación AC — Fuera; Barion Brown (WR, NO) Rodilla — Fuera\n\n### ATL @ WSH: ATL 22, WSH 21\n\n- **La línea:** cerró WSH -5.5, total 41.5 → ATL cubrió por 6.5; 43 puntos (altas)\n- **ATL:** 400 yds (5.3 por jugada; 7.6 por pase, 2.9 por acarreo) · balones perdidos 2 · 3ª 8-18 · capturas recibidas 2 · zona roja 2-4 · posesión 34:13\n- **WSH:** 277 yds (5.7 por jugada; 7.6 por pase, 3.5 por acarreo) · balones perdidos 3 · 3ª 5-11 · capturas recibidas 2 · zona roja 1-1 · posesión 25:47\n- **Fantasy (PPR):** Andy Dalton (QB, ATL) 25.3 — 24/37, 309 yds, 3 TD, 1 INT; Jahan Dotson (WR, ATL) 18.0 — 4/7, 80 yds, 1 TD; Kyle Pitts Sr. (TE, ATL) 17.7 — 6/8, 57 yds, 1 TD; Zachariah Branch (WR, ATL) 17.1 — 3/4, 81 yds, 1 TD; Jayden Daniels (QB, WAS) 15.8 — 15/22, 192 yds, 2 TD, 2 INT · por tierra 6-21\n- **Uso:** Drake London (WR, ATL): jugó solo 28% de los snaps (antes 89%); Chris Blair (WR, ATL): 63% de los snaps (antes 27%); Andy Dalton (QB, ATL): 100% de los snaps (antes 71%); Zachariah Branch (WR, ATL): 58% de los snaps (antes 30%)\n- **Lesiones:** Treylon Burks (WR, WSH) Cuádriceps — Dudoso; Drake London (WR, ATL) Conmoción — Cuestionable; Bijan Robinson (RB, ATL) Rodilla — Cuestionable\n\n### CIN @ CAR: CIN 20, CAR 45\n\n- **La línea:** cerró CIN -3.5, total 55.5 → CAR cubrió por 28.5; 65 puntos (altas)\n- **CIN:** 369 yds (6.0 por jugada; 6.4 por pase, 5.0 por acarreo) · balones perdidos 1 · 3ª 6-14 · capturas recibidas 1 · zona roja 0-3 · posesión 27:06\n- **CAR:** 500 yds (7.6 por jugada; 10.5 por pase, 4.6 por acarreo) · balones perdidos 0 · 3ª 9-14 · capturas recibidas 1 · zona roja 3-3 · posesión 32:54\n- **Fantasy (PPR):** Tetairoa McMillan (WR, CAR) 34.1 — 5/6, 171 yds, 2 TD; Bryce Young (QB, CAR) 30.5 — 23/31, 340 yds, 4 TD, 0 INT; Ja'Marr Chase (WR, CIN) 27.1 — 9/16, 121 yds, 1 TD; Chuba Hubbard (RB, CAR) 26.0 — tierra 19-100, 2 TD · recepción 3/5, 10 yds; Tee Higgins (WR, CIN) 21.6 — 6/8, 96 yds, 1 TD\n- **Uso:** Tommy Tremble (TE, CAR): 23% de los targets (antes 11%); Ja'Marr Chase (WR, CIN): 40% de los targets (antes 29%) *(partido decidido por 25: confirmar que no es uso de paliza)*\n- **Lesiones:** Darren Waller (TE, CAR) Rodilla — Fuera; Chase Brown (RB, CIN) Tobillo — Cuestionable\n\n### JAX @ HOU: JAX 16, HOU 10\n\n- **La línea:** cerró HOU -3, total 42.5 → JAX cubrió por 9; 26 puntos (bajas)\n- **JAX:** 233 yds (3.4 por jugada; 3.0 por pase, 3.7 por acarreo) · balones perdidos 1 · 3ª 7-18 · capturas recibidas 1 · zona roja 1-2 · posesión 34:29\n- **HOU:** 248 yds (4.2 por jugada; 4.7 por pase, 2.4 por acarreo) · balones perdidos 3 · 3ª 1-13 · capturas recibidas 2 · zona roja 0-0 · posesión 25:31\n- **Fantasy (PPR):** Marvin Harrison Jr. (WR, HOU) 15.8 — 4/5, 58 yds, 1 TD; Bhayshul Tuten (RB, JAX) 13.9 — tierra 21-70, 1 TD · recepción 1/2, -1 yds; Tank Dell (WR, HOU) 11.8 — 5/7, 68 yds; C.J. Stroud (QB, HOU) 10.9 — 27/45, 235 yds, 1 TD, 2 INT; Nico Collins (WR, HOU) 8.7 — 5/7, 37 yds\n- **Uso:** Quinn Ewers (QB, JAX): 100% de los snaps (antes 11%)\n- **Lesiones:** Xavier Hutchinson (WR, HOU) Cadera — Cuestionable; Tank Dell (WR, HOU) Abdomen — Cuestionable; Marlin Klein (TE, HOU) Conmoción — Fuera; Trevor Lawrence (QB, JAX) Conmoción — Fuera\n\n### NYJ @ ARI: NYJ 35, ARI 14\n\n- **La línea:** cerró NYJ -4.5, total 43.5 → NYJ cubrió por 16.5; 49 puntos (altas)\n- **NYJ:** 415 yds (6.2 por jugada; 10.7 por pase, 3.2 por acarreo) · balones perdidos 3 · 3ª 4-11 · capturas recibidas 2 · zona roja 4-7 · posesión 35:51\n- **ARI:** 361 yds (5.5 por jugada; 6.8 por pase, 3.1 por acarreo) · balones perdidos 3 · 3ª 4-14 · capturas recibidas 2 · zona roja 1-2 · posesión 24:09\n- **Fantasy (PPR):** Braelon Allen (RB, NYJ) 20.6 — tierra 24-86, 1 TD · recepción 3/3, 10 yds; Harrison Wallace III (WR, ARI) 19.4 — 5/10, 84 yds, 1 TD; Reggie Virgil (WR, ARI) 18.9 — 5/9, 79 yds, 1 TD; Garrett Wilson (WR, NYJ) 17.7 — 4/8, 77 yds, 1 TD; Kenyon Sadiq (TE, NYJ) 14.8 — 4/4, 48 yds, 1 TD\n- **Uso:** Reggie Virgil (WR, ARI): 23% de los targets (antes 5%), 74% de los snaps (antes 24%); Simi Fehoko (WR, ARI): 84% de los snaps (antes 40%); Harrison Wallace III (WR, ARI): 80% de los snaps (antes 42%) *(partido decidido por 21: confirmar que no es uso de paliza)*\n- **Lesiones:** Kedon Slovis (QB, ARI) Abdomen — Cuestionable; Jeremiyah Love (RB, ARI) Tobillo — Injured Reserve\n\n### DEN @ LV: DEN 31, LV 30\n\n- **La línea:** cerró DEN -7, total 45.5 → LV cubrió por 6; 61 puntos (altas)\n- **DEN:** 398 yds (6.3 por jugada; 7.8 por pase, 3.4 por acarreo) · balones perdidos 2 · 3ª 6-12 · capturas recibidas 0 · zona roja 3-3 · posesión 28:27\n- **LV:** 382 yds (6.4 por jugada; 7.0 por pase, 5.7 por acarreo) · balones perdidos 1 · 3ª 6-15 · capturas recibidas 5 · zona roja 1-3 · posesión 31:33\n- **Fantasy (PPR):** Fernando Mendoza (QB, LV) 29.0 — 17/24, 224 yds, 2 TD, 1 INT · por tierra 4-70, 1 TD; Bo Nix (QB, DEN) 23.0 — 30/42, 326 yds, 3 TD, 2 INT; Ashton Jeanty (RB, LV) 22.5 — tierra 14-39 · recepción 4/5, 86 yds, 1 TD; Pat Bryant (WR, DEN) 21.4 — 7/9, 84 yds, 1 TD; Brock Bowers (TE, LV) 20.0 — 9/10, 110 yds\n- **Uso:** Brock Bowers (TE, LV): 45% de los targets (antes 24%)\n- **Lesiones:** Jack Bech (WR, LV) Conmoción — Fuera\n\n### DAL @ LAR: DAL 23, LAR 30\n\n- **La línea:** cerró LAR -3.5, total 51.5 → LAR cubrió por 3.5; 53 puntos (altas)\n- **Nuestro pick:** LAR -3.5 → ganado\n- **DAL:** 276 yds (5.3 por jugada; 5.8 por pase, 4.8 por acarreo) · balones perdidos 1 · 3ª 6-12 · capturas recibidas 3 · zona roja 3-3 · posesión 23:05\n- **LAR:** 370 yds (5.7 por jugada; 6.4 por pase, 5.1 por acarreo) · balones perdidos 0 · 3ª 5-8 · capturas recibidas 0 · zona roja 4-6 · posesión 36:55\n- **Fantasy (PPR):** Dak Prescott (QB, DAL) 28.0 — 15/25, 181 yds, 0 TD, 0 INT · por tierra 7-48, 3 TD; Blake Corum (RB, LAR) 23.4 — tierra 27-149, 1 TD · recepción 2/2, 5 yds; Konata Mumpfield (WR, LAR) 16.9 — 6/6, 45 yds, 1 TD; Colby Parkinson (TE, LAR) 15.1 — 8/10, 71 yds; Matthew Stafford (QB, LAR) 15.0 — 24/28, 180 yds, 2 TD, 0 INT\n- **Uso:** Blake Corum (RB, LAR): 76% de los toques del backfield (antes 45%), 81% de los snaps (antes 39%); Max Klare (TE, LAR): 67% de los snaps (antes 28%); Konata Mumpfield (WR, LAR): 21% de los targets (antes 10%), 85% de los snaps (antes 55%); Brevyn Spann-Ford (TE, DAL): 83% de los snaps (antes 56%); Colby Parkinson (TE, LAR): 36% de los targets (antes 10%)\n- **Lesiones:** Davante Adams (WR, LAR) Isquiotibial — Injured Reserve\n\n### DET @ MIN: DET 27, MIN 24\n\n- **La línea:** cerró MIN -4.5, total 44.5 → DET cubrió por 7.5; 51 puntos (altas)\n- **DET:** 293 yds (5.2 por jugada; 5.9 por pase, 4.7 por acarreo) · balones perdidos 0 · 3ª 6-14 · capturas recibidas 1 · zona roja 1-2 · posesión 29:26\n- **MIN:** 278 yds (4.0 por jugada; 4.0 por pase, 4.2 por acarreo) · balones perdidos 2 · 3ª 5-13 · capturas recibidas 7 · zona roja 2-2 · posesión 30:34\n- **Fantasy (PPR):** Jahmyr Gibbs (RB, DET) 30.2 — tierra 26-133, 2 TD · recepción 3/4, 19 yds; Jordan Addison (WR, MIN) 23.6 — 7/9, 91 yds, 1 TD; Kirk Cousins (QB, MIN) 20.8 — 35/44, 262 yds, 3 TD, 2 INT; Justin Jefferson (WR, MIN) 19.4 — 8/10, 54 yds, 1 TD; T.J. Hockenson (TE, MIN) 15.2 — 6/8, 32 yds, 1 TD\n- **Uso:** Sam LaPorta (TE, DET): 31% de los targets (antes 18%); Jameson Williams (WR, DET): 31% de los targets (antes 18%)\n- **Lesiones:** Carson Wentz (QB, MIN) Espalda — Fuera; Amon-Ra St. Brown (WR, DET) Costillas — Cuestionable; Sione Vaki (RB, DET) Conmoción — Fuera; Isiah Pacheco (RB, DET) Tobillo — Fuera\n\n## Para comprar, vender y vigilar\n\n**Rachas** (partidos seguidos; calendario = lugar del rival en puntos que permite a la posición, 1º = el más blando):\n- Justin Jefferson (WR, MIN, 99% en ligas): 8 seguidos con 8+ targets — próximos: WAS 8º, NYJ 27º, CHI 14º (promedio 16º)\n- Blake Corum (RB, LAR, 93% en ligas): 5 seguidos con 100+ yardas totales — próximos: SEA 30º, TB 26º, SEA 30º (promedio 29º)\n- Tony Pollard (RB, TEN, 94% en ligas): 5 seguidos con 17+ acarreos — próximos: LV 8º, PIT 15º, HOU 20º (promedio 14º)\n- Jahmyr Gibbs (RB, DET, 99% en ligas): 5 seguidos con 100+ yardas totales y 9 con 17+ acarreos — próximos: NYG 22º, CHI 17º, GB 7º (promedio 15º)\n- Kenneth Walker III (RB, KC, 98% en ligas): 5 seguidos con 17+ acarreos — próximos: SF 29º, LAC 4º, LV 8º (promedio 14º)\n- Harold Fannin Jr. (TE, CLE, 91% en ligas): 5 seguidos con 7+ targets — próximos: BAL 9º, IND 13º, CIN 7º (promedio 10º)\n- Bryce Young (QB, CAR, 82% en ligas): 4 seguidos con 20+ puntos — próximos: PIT 30º, SEA 29º, ATL 15º (promedio 25º)\n- Josh Allen (QB, BUF, 99% en ligas): 3 seguidos con 20+ puntos — próximos: DEN 17º, MIA 13º, NYJ 14º (promedio 15º)\n- Jordan Love (QB, GB, 92% en ligas): 3 seguidos con 20+ puntos — próximos: CHI 9º, HOU 24º, DET 2º (promedio 12º)\n- Christian McCaffrey (RB, SF, 99% en ligas): 3 seguidos con 100+ yardas totales — próximos: KC 28º, PHI 19º, ARI 9º (promedio 19º)\n- Josh Jacobs (RB, GB, 93% en ligas): 3 seguidos con 17+ acarreos — próximos: CHI 17º, HOU 20º, DET 18º (promedio 18º)\n- Parker Washington (WR, JAX, 93% en ligas): 3 seguidos con 8+ targets — próximos: DAL 3º, WAS 8º, IND 19º (promedio 10º)\n- Ja'Marr Chase (WR, CIN, 99% en ligas): 3 seguidos con 8+ targets — próximos: IND 19º, BAL 10º, CLE 25º (promedio 18º)\n\n**Perdieron el rol sin estar lesionados:**\n- Kyren Williams (RB, LAR): 24% de los toques del backfield (antes 50%) con 42% de los snaps — tierra 6-34 · recepción 3/4, 15 yds, 1 TD\n- Devaughn Vele (WR, NO): 0% de los targets (antes 17%) con 91% de los snaps — 0/0, 0 yds\n- Breece Hall (RB, NYJ): 33% de los toques del backfield (antes 60%) con 39% de los snaps — tierra 13-40 · recepción 1/2, 9 yds *(paliza de 21: puede ser guion)*\n- Courtland Sutton (WR, DEN): 3% de los targets (antes 16%) con 57% de los snaps — 1/1, 26 yds\n\n**Titulares que fallaron** (menos de la mitad de su promedio):\n- CeeDee Lamb (WR, DAL): 4.1 contra 22.6 de promedio — 2/4, 21 yds; 16% de targets (antes 33%): el uso también bajó: cuidado. próximos: JAX 7º, NYG 20º, WAS 8º (promedio 12º)\n- Jared Goff (QB, DET): 6.6 contra 19.2 de promedio — 19/26, 167 yds, 0 TD, 0 INT; 100% de snaps (antes 99%): uso intacto: candidato a comprar barato. próximos: NYG 6º, CHI 9º, GB 26º (promedio 14º)\n- Isaiah Likely (TE, NYG): 4.0 contra 15.6 de promedio — 2/5, 20 yds; 28% de targets (antes 26%): uso intacto: candidato a comprar barato. próximos: DET 1º, DAL 18º, PHI 29º (promedio 16º)\n- Matthew Golden (WR, GB): 8.4 contra 17.8 de promedio — 4/5, 38 yds; 16% de targets (antes 27%): el uso también bajó: cuidado. próximos: CHI 14º, HOU 23º, DET 6º (promedio 14º)\n- Jaylen Warren (RB, PIT): 4.9 contra 14.0 de promedio — tierra 13-19 · recepción 2/2, 10 yds; 50% de toques del backfield (antes 66%): el uso también bajó: cuidado. próximos: CAR 3º, TEN 12º, BAL 25º (promedio 13º)\n- Dalton Kincaid (TE, BUF): 1.6 contra 9.8 de promedio — 1/4, 6 yds; 15% de targets (antes 17%): uso intacto: candidato a comprar barato. próximos: DEN 4º, MIA 16º, NYJ 12º (promedio 11º)\n- Breece Hall (RB, NYJ): 5.9 contra 12.4 de promedio — tierra 13-40 · recepción 1/2, 9 yds; 33% de toques del backfield (antes 60%): el uso también bajó: cuidado. próximos: NE 13º, MIN 27º, BUF 11º (promedio 17º)\n\n**Mariscales en duda** (alguien más jugó):\n- Joe Milton (PHI, 26% en ligas) por Jalen Hurts: 87% de los snaps, 16/24, 235 yds, 1 TD, 0 INT · por tierra 3-34, 1 TD — entró con el partido en juego\n- Tanner McKee (PHI, 1% en ligas) por Jalen Hurts: 13% de los snaps, 2/6, 19 yds, 0 TD, 1 INT · por tierra 2-20 — entró con el partido en juego\n- Marcus Mariota (WAS, 1% en ligas) por Jayden Daniels: 6% de los snaps, 1/2, 23 yds, 0 TD, 0 INT — entró con el partido en juego\n- Kenny Pickett (CAR, 0% en ligas) por Bryce Young: 11% de los snaps, 1/1, 17 yds, 0 TD, 0 INT — paliza de 25: puede ser solo relevo\n- Joe Flacco (CIN, 0% en ligas) por Joe Burrow: 10% de los snaps, 1/3, 12 yds, 0 TD, 0 INT — paliza de 25: puede ser solo relevo\n- Kedon Slovis (ARI, 5% en ligas) por Carson Beck: 54% de los snaps, 7/17, 117 yds, 0 TD, 1 INT — paliza de 21: puede ser solo relevo\n- Cade Klubnik (NYJ, 0% en ligas) por Geno Smith: 6% de los snaps, 2/2, 42 yds, 1 TD, 0 INT — paliza de 21: puede ser solo relevo\n\n**Sin Tyler Shough:** Juwan Johnson (TE) 6/10, 55 yds; Chris Olave (WR) 3/6, 104 yds, 1 TD; Jordyn Tyson (WR) 4/5, 38 yds\n**Sin Trevor Lawrence:** Parker Washington (WR) 5/8, 33 yds; Jakobi Meyers (WR) 0/5, 0 yds; Bhayshul Tuten (RB) tierra 21-70, 1 TD · recepción 1/2, -1 yds\n\n## Waivers para la semana 16\n\n*Disponibles = en 50% de las ligas redraft de Sleeper o menos (hasta 80% si su rol cambió esta semana: \"si está libre en tu liga\"). Orden: nivel (A heredó un backfield de trabajo · B rol o proyección de titular · C profundidad), luego la proyección PPR de la semana 16 (promedio de la de Sleeper y la implícita por el uso). FAAB = % del presupuesto. Confirma la duración de cada lesión antes de decir un nivel A al aire.*\n\n### Mariscales\n\n| # | Jugador | % ligas | Semana 15 | Uso sem. 15 (antes) | Semana 16: rival | Proy. Sleeper / por uso | Por qué | FAAB |\n|---|---|---|---|---|---|---|---|---|\n| 1 | Fernando Mendoza (LV) 📈87,080 | 46% | 29.0 — 17/24, 224 yds, 2 TD, 1 INT · por tierra 4-70, 1 TD | 100% (79%) snaps<br>13% (17%) acarreos | vs TEN (1º que más permite) | 19.2 / — | — | **B** 15-25% |\n| 2 | Justin Herbert (LAC) | 36% | 22.4 — 29/45, 291 yds, 2 TD, 0 INT | 100% (98%) snaps<br>19% (18%) acarreos | @ MIA (13º que más permite) | 18.1 / — | — | **B** 15-25% |\n| 3 | Spencer Rattler (NO) 📈21,056 | 8% | 14.8 — 24/35, 241 yds, 1 TD, 1 INT | 100% (51%) snaps<br>15% (7%) acarreos | vs ARI (7º que más permite) | 17.7 / — | hereda el rol de Tyler Shough (fuera, hombro - articulación ac; tenía 99% de los snaps) | **B** 15-25% |\n| 4 | Quinn Ewers (JAX) 📈3,879 | 2% | 2.9 — 11/23, 80 yds, 0 TD, 1 INT | 100% (11%) snaps<br>9% (0%) acarreos | @ DAL (4º que más permite) | 0 / — | hereda el rol de Trevor Lawrence (fuera, conmoción; tenía 98% de los snaps) | **B** 15-25% |\n| 5 | Anthony Richardson Sr. (IND) | 38% | 16.4 — 18/32, 145 yds, 0 TD, 0 INT · por tierra 8-46, 1 TD | 100% (62%) snaps<br>33% (20%) acarreos | vs CIN (11º que más permite) | 17.5 / — | — | **C** 1-5% |\n| 6 | J.J. McCarthy (NYG) | 26% | 8.5 — 11/18, 133 yds, 1 TD, 0 INT | 97% (73%) snaps<br>18% (12%) acarreos | @ DET (2º que más permite) | 16.7 / — | — | **C** 1-5% |\n| 7 | Malik Willis (MIA) 📈4,431 | 11% | 12.2 — 9/15, 110 yds, 1 TD, 0 INT · por tierra 5-38 | 100% (100%) snaps<br>24% (18%) acarreos | vs LAC (18º que más permite) | 16.6 / — | — | **C** 1-5% |\n| 8 | Shedeur Sanders (CLE) 📈2,272 | 42% | 6.5 — 15/25, 208 yds, 0 TD, 2 INT · por tierra 8-22 | 100% (51%) snaps<br>29% (15%) acarreos | @ BAL (10º que más permite) | 16.1 / — | — | **C** 1-5% |\n\n### Corredores\n\n| # | Jugador | % ligas | Semana 15 | Uso sem. 15 (antes) | Semana 16: rival | Proy. Sleeper / por uso | Por qué | FAAB |\n|---|---|---|---|---|---|---|---|---|\n| 1 | Sean Tucker (TB) 📈30,816 | 78% (libre en 22%) | 21.3 — tierra 21-93, 2 TD · recepción 0/2, 0 yds | 59% (8%) snaps<br>78% (11%) backfield<br>75% (11%) acarreos<br>7% (1%) targets | @ ATL (5º que más permite) | 7.5 / 21.1 | hereda el rol de Bucky Irving (fuera, personal; tenía 71% de los toques del backfield); uso al alza: 78% de los toques del backfield (antes 11%); la proyección de Sleeper (7.5) todavía no refleja el uso (21.1) | **A** 30-60% |\n| 2 | Tyler Allgeier (ARI) 📈2,265 | 78% (libre en 22%) | 6.4 — tierra 14-48 · recepción 1/1, 6 yds | 64% (58%) snaps<br>65% (54%) backfield<br>58% (46%) acarreos<br>3% (7%) targets | @ NO (1º que más permite) | 8.6 / 11.0 | hereda el rol de Jeremiyah Love (injured reserve, tobillo; tenía 55% de los toques del backfield); uso al alza: 65% de los toques del backfield (antes 54%); ojo: su partido se decidió por 21 — confirmar que no fue uso de paliza | **A** 30-60% |\n| 3 | Raheim Sanders (CLE) 📈35,096 | 49% | 12.2 — tierra 11-28, 1 TD · recepción 2/2, 14 yds | 45% (32%) snaps<br>54% (27%) backfield<br>39% (19%) acarreos<br>10% (6%) targets | @ BAL (25º que más permite) | 5.9 / 11.3 | hereda el rol de Quinshon Judkins (fuera, conmoción; tenía 71% de los toques del backfield); uso al alza: 54% de los toques del backfield (antes 27%); la proyección de Sleeper (5.9) todavía no refleja el uso (11.3) | **A** 30-60% |\n| 4 | Jaylen Wright (MIA) **Cuestionable** | 10% | 3.6 — tierra 11-36 | 41% (18%) snaps<br>69% (20%) backfield<br>52% (16%) acarreos<br>0% (4%) targets | vs LAC (4º que más permite) | 4.4 / 10.5 | hereda el rol de Ollie Gordon II (fuera, tobillo; tenía 65% de los toques del backfield); uso al alza: 69% de los toques del backfield (antes 20%); ojo: su partido se decidió por 21 — confirmar que no fue uso de paliza; la proyección de Sleeper (4.4) todavía no refleja el uso (10.5) | **A** 30-60% |\n| 5 | Braelon Allen (NYJ) 📈19,360 | 70% (libre en 30%) | 20.6 — tierra 24-86, 1 TD · recepción 3/3, 10 yds | 61% (61%) snaps<br>64% (54%) backfield<br>60% (49%) acarreos<br>12% (8%) targets | vs NE (13º que más permite) | 9.8 / 13.1 | uso al alza: 64% de los toques del backfield (antes 54%); ojo: su partido se decidió por 21 — confirmar que no fue uso de paliza; la proyección de Sleeper (9.8) todavía no refleja el uso (13.1) | **C** 1-5% |\n| 6 | RJ Harvey (DEN) | 76% (libre en 24%) | 11.7 — tierra 6-18 · recepción 6/6, 39 yds | 48% (37%) snaps<br>46% (31%) backfield<br>30% (15%) acarreos<br>15% (18%) targets | vs BUF (11º que más permite) | 9.4 / 11.7 | uso al alza: 46% de los toques del backfield (antes 31%) | **C** 1-5% |\n| 7 | Rico Dowdle (PIT) 📈4,600 | 58% (libre en 42%) | 6.8 — tierra 12-38 · recepción 3/4, 20 yds | 43% (37%) snaps<br>50% (36%) backfield<br>35% (30%) acarreos<br>11% (9%) targets | vs CAR (3º que más permite) | 10.2 / 9.6 | uso al alza: 50% de los toques del backfield (antes 36%) | **C** 1-5% |\n| 8 | Justice Hill (BAL) **Cuestionable** 📈10,116 | 49% | 13.0 — tierra 7-31 · recepción 6/7, 39 yds | 47% (45%) snaps<br>50% (25%) backfield<br>32% (15%) acarreos<br>19% (12%) targets | vs CLE (21º que más permite) | 7.7 / 12.2 | uso al alza: 50% de los toques del backfield (antes 25%); la proyección de Sleeper (7.7) todavía no refleja el uso (12.2) | **C** 1-5% |\n| 9 | Dylan Sampson (CLE) | 62% (libre en 38%) | 8.2 — tierra 9-48 · recepción 2/3, 14 yds | 55% (51%) snaps<br>46% (35%) backfield<br>32% (19%) acarreos<br>14% (15%) targets | @ BAL (25º que más permite) | 7.2 / 9.6 | uso al alza: 46% de los toques del backfield (antes 35%) | **C** 1-5% |\n| 10 | Emanuel Wilson (SEA) 📈285,120 | 32% | 11.6 — tierra 9-49 · recepción 3/4, 37 yds | 45% (39%) snaps<br>43% (53%) backfield<br>33% (49%) acarreos<br>14% (4%) targets | vs LAR (31º que más permite) | 7.6 / 8.6 | — | **C** 1-5% |\n| 11 | Jawhar Jordan (HOU) | 8% | 2.0 — tierra 5-7 · recepción 1/1, 3 yds | 43% (38%) snaps<br>46% (40%) backfield<br>42% (35%) acarreos<br>2% (5%) targets | @ PHI (19º que más permite) | 8.6 / 7.2 | — | **C** 1-5% |\n| 12 | Tyrone Tracy Jr. (NYG) 📈4,100 | 18% | 13.1 — tierra 12-52, 1 TD · recepción 1/1, 9 yds | 41% (18%) snaps<br>41% (14%) backfield<br>32% (10%) acarreos<br>6% (3%) targets | @ DET (18º que más permite) | 8.1 / 7.5 | uso al alza: 41% de los toques del backfield (antes 14%) | **C** 1-5% |\n\n### Receptores\n\n| # | Jugador | % ligas | Semana 15 | Uso sem. 15 (antes) | Semana 16: rival | Proy. Sleeper / por uso | Por qué | FAAB |\n|---|---|---|---|---|---|---|---|---|\n| 1 | Xavier Restrepo (TEN) 📈14,754 | 5% | 14.6 — 8/10, 66 yds | 85% (36%) snaps<br>29% (11%) targets | @ LV (5º que más permite) | 8.9 / 16.0 | hereda el rol de Carnell Tate (cuestionable, tobillo; tenía 26% de los targets); uso al alza: 29% de los targets (antes 11%); la proyección de Sleeper (8.9) todavía no refleja el uso (16.0) | **B** 15-25% |\n| 2 | Quentin Johnston (LAC) 📈28,210 | 30% | 12.2 — 6/9, 62 yds | 76% (78%) snaps<br>21% (15%) targets | @ MIA (22º que más permite) | 8.7 / 10.5 | hereda el rol de Tre' Harris (fuera, espalda; tenía 18% de los targets) | **B** 15-25% |\n| 3 | Konata Mumpfield (LAR) 📈10,872 | 50% | 16.9 — 6/6, 45 yds, 1 TD | 85% (55%) snaps<br>21% (10%) targets | @ SEA (31º que más permite) | 5.5 / 12.6 | hereda el rol de Davante Adams (injured reserve, isquiotibial; tenía 20% de los targets); uso al alza: 21% de los targets (antes 10%); la proyección de Sleeper (5.5) todavía no refleja el uso (12.6) | **B** 15-25% |\n| 4 | Jahan Dotson (ATL) 📈9,798 | 2% | 18.0 — 4/7, 80 yds, 1 TD | 94% (72%) snaps<br>19% (13%) targets | vs TB (21º que más permite) | 7.2 / 10.3 | hereda el rol de Drake London (cuestionable, conmoción; tenía 29% de los targets); la proyección de Sleeper (7.2) todavía no refleja el uso (10.3) | **B** 15-25% |\n| 5 | Harrison Wallace III (ARI) | 27% | 19.4 — 5/10, 84 yds, 1 TD | 80% (42%) snaps<br>26% (18%) targets | @ NO (26º que más permite) | 11.7 / 15.5 | la proyección de Sleeper (11.7) todavía no refleja el uso (15.5) | **C** 1-5% |\n| 6 | Reggie Virgil (ARI) | 2% | 18.9 — 5/9, 79 yds, 1 TD | 74% (24%) snaps<br>23% (5%) targets | @ NO (26º que más permite) | 9.1 / 13.9 | uso al alza: 23% de los targets (antes 5%); ojo: su partido se decidió por 21 — confirmar que no fue uso de paliza; la proyección de Sleeper (9.1) todavía no refleja el uso (13.9) | **C** 1-5% |\n| 7 | Ryan Flournoy (DAL) | 35% | 8.2 — 5/6, 32 yds | 74% (75%) snaps<br>24% (13%) targets | vs JAX (7º que más permite) | 8.2 / 14.6 | uso al alza: 24% de los targets (antes 13%); la proyección de Sleeper (8.2) todavía no refleja el uso (14.6) | **C** 1-5% |\n| 8 | Germie Bernard (PIT) | 31% | 10.6 — 6/9, 46 yds | 84% (72%) snaps<br>24% (15%) targets | vs CAR (4º que más permite) | 6.7 / 13.6 | la proyección de Sleeper (6.7) todavía no refleja el uso (13.6) | **C** 1-5% |\n| 9 | Devaughn Vele (NO) | 45% | 0.0 — 0/0, 0 yds | 91% (91%) snaps<br>0% (17%) targets | vs ARI (18º que más permite) | 9.4 / 10.5 | — | **C** 1-5% |\n| 10 | Elic Ayomanor (TEN) 📈86,016 | 26% | 19.0 — 6/6, 70 yds, 1 TD | 99% (65%) snaps<br>18% (12%) targets | @ LV (5º que más permite) | 10.1 / 9.6 | — | **C** 1-5% |\n| 11 | Antonio Williams (WAS) 📈3,310 | 26% | 14.6 — 4/5, 46 yds, 1 TD | 44% (67%) snaps<br>21% (16%) targets | @ MIN (30º que más permite) | 8.2 / 10.8 | — | **C** 1-5% |\n| 12 | Adonai Mitchell (NYJ) | 40% | 6.9 — 2/2, 49 yds | 54% (72%) snaps<br>8% (21%) targets | vs NE (9º que más permite) | 8.3 / 10.4 | — | **C** 1-5% |\n\n### Alas cerradas\n\n| # | Jugador | % ligas | Semana 15 | Uso sem. 15 (antes) | Semana 16: rival | Proy. Sleeper / por uso | Por qué | FAAB |\n|---|---|---|---|---|---|---|---|---|\n| 1 | Colby Parkinson (LAR) 📈14,706 | 6% | 15.1 — 8/10, 71 yds | 87% (68%) snaps<br>36% (10%) targets | @ SEA (23º que más permite) | 5.7 / 21.2 | uso al alza: 36% de los targets (antes 10%); la proyección de Sleeper (5.7) todavía no refleja el uso (21.2) | **B** 15-25% |\n| 2 | Juwan Johnson (NO) 📈6,584 | 28% | 11.5 — 6/10, 55 yds | 62% (60%) snaps<br>29% (13%) targets | vs ARI (3º que más permite) | 7.5 / 18.4 | uso al alza: 29% de los targets (antes 13%); la proyección de Sleeper (7.5) todavía no refleja el uso (18.4) | **B** 15-25% |\n| 3 | Tommy Tremble (CAR) 📈113,180 | 39% | 17.0 — 6/7, 50 yds, 1 TD | 75% (66%) snaps<br>23% (11%) targets | @ PIT (25º que más permite) | 8.6 / 13.8 | uso al alza: 23% de los targets (antes 11%); ojo: su partido se decidió por 25 — confirmar que no fue uso de paliza; la proyección de Sleeper (8.6) todavía no refleja el uso (13.8) | **B** 15-25% |\n| 4 | Michael Mayer (LV) | 32% | 3.8 — 2/5, 18 yds | 81% (79%) snaps<br>23% (15%) targets | vs TEN (21º que más permite) | 6.9 / 13.1 | la proyección de Sleeper (6.9) todavía no refleja el uso (13.1) | **B** 15-25% |\n| 5 | Dalton Schultz (HOU) | 34% | 8.6 — 5/8, 36 yds | 67% (58%) snaps<br>20% (14%) targets | @ PHI (29º que más permite) | 7.4 / 12.5 | la proyección de Sleeper (7.4) todavía no refleja el uso (12.5) | **B** 15-25% |\n| 6 | Gunnar Helm (TEN) 📈79,422 | 8% | 15.6 — 4/7, 56 yds, 1 TD | 76% (79%) snaps<br>21% (12%) targets | @ LV (5º que más permite) | 7.6 / 11.3 | la proyección de Sleeper (7.6) todavía no refleja el uso (11.3) | **B** 15-25% |\n| 7 | Sam Roush (CHI) | 13% | 5.2 — 3/3, 22 yds | 85% (42%) snaps<br>9% (4%) targets | vs GB (30º que más permite) | 3.9 / 2.2 | hereda el rol de Colston Loveland (fuera, rodilla - lcm; tenía 17% de los targets) | **B** 15-25% |\n| 8 | Cade Otton (TB) 📈1,830 | 44% | 5.2 — 2/2, 32 yds | 97% (93%) snaps<br>7% (17%) targets | @ ATL (19º que más permite) | 6.8 / 8.5 | — | **C** 1-5% |\n\n### Defensivas (streaming)\n\n| # | Defensiva | % ligas | Rival | Puntos implícitos del rival | Proyección | Capturas / robos proy. |\n|---|---|---|---|---|---|---|\n| 1 | LAC | 8% | @ MIA | 18.5 | 7.3 | 2.7 / 1.3 |\n| 2 | BAL | 32% | vs CLE | 18.8 | 7.0 | 2.4 / 1.3 |\n| 3 | NO | 7% | vs ARI | 19.2 | 7.0 | 3.0 / 1.4 |\n| 4 | NYJ | 23% | vs NE | 18.8 | 6.7 | 2.8 / 1.1 |\n| 5 | CAR | 15% | @ PIT | 19.8 | 6.6 | 2.5 / 1.3 |\n| 6 | CIN | 41% | @ IND | 23.2 | 6.2 | 2.9 / 1.4 |\n| 7 | DET | 44% | vs NYG | 21.8 | 5.9 | 2.4 / 1.4 |\n| 8 | BUF | 42% | @ DEN | 24.8 | 5.8 | 2.4 / 1.3 |\n\n### Los más agregados en Sleeper (24 h) — resolver por qué antes de recomendarlos\n\n| Jugador | Agregados | % ligas | Semana 15 |\n|---|---|---|---|\n| Emanuel Wilson (RB, SEA) | 285,120 | 32% | 11.6 — tierra 9-49 · recepción 3/4, 37 yds |\n| Brian Robinson Jr. (RB, ATL) | 129,720 | 15% | 6.8 — tierra 11-36 · recepción 2/3, 12 yds |\n| Tommy Tremble (TE, CAR) | 113,180 | 39% | 17.0 — 6/7, 50 yds, 1 TD |\n| Fernando Mendoza (QB, LV) | 87,080 | 46% | 29.0 — 17/24, 224 yds, 2 TD, 1 INT · por tierra 4-70, 1 TD |\n| Elic Ayomanor (WR, TEN) | 86,016 | 26% | 19.0 — 6/6, 70 yds, 1 TD |\n| Will Howard (QB, PIT) | 80,675 | 0% | 0.0 — 0/0, 0 yds, 0 TD, 0 INT |\n| Gunnar Helm (TE, TEN) | 79,422 | 8% | 15.6 — 4/7, 56 yds, 1 TD |\n| Jordan Addison (WR, MIN) | 50,904 | 63% | 23.6 — 7/9, 91 yds, 1 TD |\n| Pat Bryant (WR, DEN) | 36,088 | 75% | 21.4 — 7/9, 84 yds, 1 TD |\n\n*Método: línea de cierre de DraftKings vía ESPN; lesiones = lista de ESPN del partido con fecha desde la patada inicial (las bajas previas al partido no cuentan); uso = participación de la semana contra la de la temporada antes de esta semana (Sleeper); % en ligas = ligas redraft de Sleeper; proyecciones de Sleeper recalculadas en PPR; defensivas en puntuación estándar.*\n"
+}

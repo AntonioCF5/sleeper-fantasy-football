@@ -361,6 +361,14 @@ tells the user to re-check news once before accepting.
   **Resultado semana 13:** 3-1 (PIT, TB y Bajas DET/ATL ganaron; Bajas
   WSH/TEN perdió con 47). Temporada 11-17. Hay `recap-prep.md` y
   `recap.json`; el `recap.md` hablado no se escribió (no se pidió).
+  **Recap semana 15 (lun 21 dic, 9:40pm):** `week15/recap.md`, 3 takeaways por
+  partido con estadísticas de jugada por jugada (nflverse). Picks 1-2 (LAR -3.5 ✅,
+  Bajas CHI/BUF ❌ 62 pts, PIT -2.5 ❌ empate 13-13), temporada 13-20. Survivor GB
+  sobrevivió (28-7, pick asumido). PENDIENTE: NE@KC seguía en juego; re-correr
+  `podcast_recap.py 15` y llenar su bloque. Waivers hablados: Tucker 31%, Restrepo
+  17%, Emanuel Wilson / Juwan Johnson / Mendoza 15%. Antes de la previa 16 (TNF
+  HOU@PHI jueves 24; tres juegos el viernes 25): actualizar qb_start de PHI
+  (McKee), PIT (Howard), ARI (Beck) y JAX (Lawrence/Ewers).
   **Previa semana 15 (mié 16 dic, 9:45pm):** `week15/rundown.md`, 16 partidos,
   nadie descansa (TNF SF@LAC; sábado SEA@PHI y CHI@BUF; MNF NE@KC). Picks ★:
   Bajas 56.5 CHI/BUF (hasta 54.5), PIT -2.5 vs BAL (🚩, hasta -3), LAR -3.5 vs
