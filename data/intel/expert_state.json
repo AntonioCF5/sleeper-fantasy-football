@@ -1583,19 +1583,33 @@
    "published": "2026-12-18",
    "source": "fantasy-footballers",
    "processed": "2026-12-18"
+  },
+  "S8gMzhKLqTc": {
+   "video_id": "S8gMzhKLqTc",
+   "title": "Mike Wright is LIVE! Week 15 Fantasy Football Start/Sit Advice + Injury News",
+   "published": "2026-12-20",
+   "source": "fantasy-footballers",
+   "processed": "2026-12-21"
+  },
+  "NiYSXUwzE6I": {
+   "video_id": "NiYSXUwzE6I",
+   "title": "Week 15 Studs & Duds + Mike\u2019s Curse | Fantasy Football 2026 - Ep. 2039",
+   "published": "2026-12-21",
+   "source": "fantasy-footballers",
+   "processed": "2026-12-21"
   }
  },
  "feed_health": {
   "sal-vetri": {
    "consecutive_failures": 0,
-   "last_success": "2026-12-18",
+   "last_success": "2026-12-21",
    "last_failure": "2026-09-16",
    "via": "rss",
    "rss_failures": 0
   },
   "fantasy-footballers": {
    "consecutive_failures": 0,
-   "last_success": "2026-12-18",
+   "last_success": "2026-12-21",
    "last_failure": "2026-09-16",
    "via": "rss",
    "rss_failures": 0

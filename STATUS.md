@@ -415,6 +415,14 @@ tells the user to re-check news once before accepting.
 
 ## Pending / next actions
 
+### 2026-12-21 (boletín del lunes, semana 16 = semifinales en 4 ligas)
+
+- [ ] 🔴 **TRC (4º, probable vs jetsdelalaguna #1), en este orden:** 26 activos con tope de 25 → Darius Cooper (Out) al hueco de IR; luego McLaughlin $0 por McManus; luego NO DEF $0 por WAS. Stevenson entra por Sampson (regresa Judkins). Chase Brown Q (tobillo).
+- [ ] 🔴 **LoR (probable vs Magicalbacon13), decidir antes del jueves:** Mahomes por Stroud si termina sano el MNF; Harvey por Croskey-Merritt.
+- [ ] 🔴 **Dynasty Mexica (probable vs Samycas):** Boston por London (conmoción), Hill por J. Wright, CIN DEF por LAR. St. Brown (costillas) juega el LUNES: decidir el domingo con el reporte final del sábado; si no va, Restrepo. Love: ARI lo activa a más tardar el miércoles o se acaba su temporada (si lo activan, soltar a Rudolph).
+- [ ] 🟠 **MEXICA (vs ganador LaloCura/gonzalezaldo):** LAC DEF por KC; QB Lawrence si sale del protocolo antes del domingo 1pm ET, si no DeVito (Ewers no). Joe Milton es la baja gratis.
+- [ ] Gallamijos Lg eliminado del título (138.6-191.7). Confirmar los cuatro rivales el martes, cuando Sleeper cierre la semana 15.
+
 ### 2026-12-18 (boletín del viernes, semana 15)
 
 - [ ] 🔴 **Gallamijos Lg (antes del sábado, Swift juega en BUF):** Swift por Marks, Downs $0 por LAR DEF (DB vacía), Tremble por Okonkwo (Waller Doubtful/GTD), NYJ por PIT. Si Mike Green (DL, Q pie) queda inactivo el domingo: Cameron Jordan soltando PIT DEF.
