@@ -172,6 +172,11 @@ What the sheet holds, and how to read it:
   aired are re-logged at the recording-day line, with the change in `why`;
   aired picks are never edited. Wk 9 example: the MNF result took the TB 🚩
   away, so ★★ TB +5.5 became ★ TB +6.
+- **The recap's closing line must be the close.** `espn.odds(final=True)` keeps
+  its own cache, apart from the preview's. Before wk 15 they shared one, and the
+  recap printed Wednesday's lines as closes (SF -10.5 instead of -9.5 flipped who
+  covered). Before writing a cover decided by ≤1 point, check it against
+  nflverse's `spread_line` / `total_line`.
 - **Last week's data must include MNF.** `espn.scoreboard` refetches a past
   week until every game is final, and `load_sleeper` refreshes last week's stat
   rows every 3h. Before that fix, a Monday cache left CHI @ SEA unplayed all

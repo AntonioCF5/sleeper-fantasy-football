@@ -364,8 +364,13 @@ tells the user to re-check news once before accepting.
   **Recap semana 15 (lun 21 dic, 9:40pm):** `week15/recap.md`, 3 takeaways por
   partido con estadísticas de jugada por jugada (nflverse). Picks 1-2 (LAR -3.5 ✅,
   Bajas CHI/BUF ❌ 62 pts, PIT -2.5 ❌ empate 13-13), temporada 13-20. Survivor GB
-  sobrevivió (28-7, pick asumido). PENDIENTE: NE@KC seguía en juego; re-correr
-  `podcast_recap.py 15` y llenar su bloque. Waivers hablados: Tucker 31%, Restrepo
+  sobrevivió (28-7, pick asumido). NE@KC cerrado (NE 23-20, KC -11.5).
+  **Bug corregido (sleeper/espn.py):** el recap leía como "cierre" la línea que la
+  previa había guardado días antes (misma URL en caché, TTL de 7 días). Ahora los
+  finales usan su propia caché. Los recaps de las semanas 8-13 ya grabados traen el
+  mismo error en casi todos los partidos (la 14 está limpia); no se corrigieron.
+  Los picks no se afectan: se califican con la línea al momento del pick.
+  Waivers hablados: Tucker 31%, Restrepo
   17%, Emanuel Wilson / Juwan Johnson / Mendoza 15%. Antes de la previa 16 (TNF
   HOU@PHI jueves 24; tres juegos el viernes 25): actualizar qb_start de PHI
   (McKee), PIT (Howard), ARI (Beck) y JAX (Lawrence/Ewers).

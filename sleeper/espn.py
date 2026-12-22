@@ -46,9 +46,12 @@ DIVISIONS = {
 DIVISION_OF = {t: d for d, ts in DIVISIONS.items() for t in ts}
 
 
-def _get(url: str, ttl: int):
+def _get(url: str, ttl: int, tag: str = ""):
+    """tag separates two caches of one URL. Finished games use tag="final": the
+    preview caches the same odds/summary URL days before kickoff, and reading that
+    copy with FINAL_TTL passed Wednesday's line off as the close (2026 wk 15)."""
     CACHE.mkdir(parents=True, exist_ok=True)
-    f = CACHE / f"{hashlib.sha1(url.encode()).hexdigest()}.json"
+    f = CACHE / f"{hashlib.sha1((url + tag).encode()).hexdigest()}.json"
     if f.exists() and time.time() - f.stat().st_mtime < ttl:
         try:
             return json.loads(f.read_text())
@@ -82,7 +85,8 @@ def scoreboard(week: int, season, final=False):
 def summary(event_id, final=False):
     """Game summary. final=True caches a finished game's box score for a week
     (the recap keeps the default: its injuries and notes settle the day after)."""
-    return _get(f"{SITE}/summary?event={event_id}", FINAL_TTL if final else LIVE_TTL) or {}
+    return _get(f"{SITE}/summary?event={event_id}", FINAL_TTL if final else LIVE_TTL,
+                "final" if final else "") or {}
 
 
 def odds(event_id, final=False):
@@ -90,7 +94,7 @@ def odds(event_id, final=False):
     {spread: home-perspective (neg = home favored), total, ml_home, ml_away,
      open_spread, open_total, details}."""
     d = _get(f"{CORE}/events/{event_id}/competitions/{event_id}/odds",
-             FINAL_TTL if final else LIVE_TTL) or {}
+             FINAL_TTL if final else LIVE_TTL, "final" if final else "") or {}
     items = d.get("items") or []
     it = next((i for i in items if (i.get("provider") or {}).get("name") == "DraftKings"),
               items[0] if items else None)
