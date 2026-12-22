@@ -4,7 +4,7 @@
 Dinastía. ÚNICA fuente de verdad: la tarea programada `roast-semanal-gallamijos`
 lee este archivo; todo apodo, chiste, momento o regla nueva se agrega AQUÍ en el
 mismo commit en que aparezca (regla de coherencia). Última actualización:
-2026-12-15.*
+2026-12-22.*
 
 ---
 
@@ -331,6 +331,8 @@ comparar el borrador contra la edición anterior.
 | 2026-12-15 | Gallamijos J14 (fin de temporada regular): LAS POSADAS como apertura («Entren, santos peregrinos» / «Aquí no es mesón»; la puerta se abrió por puntos) · *El Padrino* "nada personal, tío. Son negocios" (Cano MVP sobre el Alacrán) · *D'oh!* (Jebus, Herbert en la banca otra vez) · *Sexto sentido* "11 semanas muerto y no lo sabe" (Sukuna) · "velorio con reunión familiar" (consolación Sukuna–tío Alacrán) · Piojo Alvarado / Cruz Azul bicampeón (viral) para La Dona · "Pinche tío, pinche sobrino y pinche domingo" · *Better Call Saul* contra *Dr. House* (R1 Cano–Doctor) · "Ni Del Toro escribe un final tan culero" · piñata/ponche/colación en el cierre | usados — descansar |
 | 2026-12-15 | Dinastía J14: CARTA A SANTA de Same Old Jets como apertura ("es ahora o en septiembre") · *La Rosa de Guadalupe* (Salado Gallagher, Eagles 27-0) · *El Grinch* le robó el invicto a La Dona · *Juego de Tronos* "al que congeló fue al Mijo" · *Mi pobre angelito* (Johnston solo en casa) · "Q.E.P.D. el título de 2025" · "se zampó el partido él solito. Sin postre" (Buz) · "Abuso de poder" (Bebé) · "Lo mejor de Fer no se puede alinear" · "El Santos le ganó al América. Anótenlo" · carbón de Santa (cierre) | usados — descansar |
 | 2026-12-15 | Moldes a descansar (editor J14): "Nº en la tabla y en puntos" · "3 seguidas" en líneas vecinas del ranking · George "escogió QB/ya sabe escoger" · "X esperó en la banca. Ganó igual" · "el nombre completo sigue pendiente" (Pan Ocha) · un mismo manager en 5+ líneas (Fer) | descansar |
+| 2026-12-22 | Gallamijos J15 (playoffs R1): PASTORELA como apertura y reparto en el cierre (ángel, pastor, ermitaño, posadero, burro) · 3 Reyes Magos «0, 0 y 0» (Chapo) · *Duro de matar* «Yippee-ki-yay» (Rorro) · *Highlander* «solo puede quedar uno» (Termómetro) · «En el portal hay 1 buey. Este año, 2» (Jebus) · *Lázaro* «levántate y alinea» (Sukuna) · «le mandaron 1 milagro y se lo gastó Atlanta» (Cano) · «El Niño Dios cuida a los pendejos» (Charly) · «Los 3 de acuerdo» (George) · «Encabrónate, que se te da» (La Dona) | usados — descansar |
+| 2026-12-22 | Dinastía J15 (fin de temporada regular): BUZÓN DE VOZ DEL POLO NORTE como apertura y menú telefónico en el cierre · *Luis Miguel, la serie* «Luisito Rey contra Micky» (La Dona–Dave) · *House of Cards* (House RW) · exhibidor de Ferrero Rocher «mucho dorado, puro cartón y ya con gato adentro» (Amarante; viral) · «traías los planos de cabeza» (Buz) · «La comisión ya investiga a la comisión» (Bebé) · «Salió a la calle sin pantalones» (Pitones) · «El Señor Sal, con la mejor silla» (Dave) | usados — descansar |
 
 **Apodos y términos de trato** — misma regla: el que se usó la edición
 pasada descansa la siguiente. El validador los lee de esta tabla, así que
@@ -338,16 +340,16 @@ hay que MOVER el estado a "libre" cuando ya pasó una edición.
 
 | Última vez | Término | Estado |
 |---|---|---|
-| 2026-12-15 | humanos promedio | usado (Gallamijos 12-15) — descansar |
+| 2026-12-15 | humanos promedio | libre |
 | 2026-11-10 | corazones | libre |
-| 2026-11-24 | mis amores | libre (ya descansó) |
-| 2026-12-01 | coaches | libre |
-| 2026-11-24 | bola de pendejos hermosos | usado (Gallamijos 11-24) — descansar |
+| 2026-12-22 | mis amores | usado (Dinastía 12-22) — descansar |
+| 2026-12-22 | coaches | usado (Gallamijos 12-22) — descansar |
+| 2026-11-24 | bola de pendejos hermosos | libre |
 | — | cabrones | libre (comodín, no cuenta como apodo de trato) |
 | 2026-12-01 | criaturas | libre |
 | 2026-09-09 | pinches salados | libre (tema de la sal: viene del himno, es vocabulario renovable) |
 | 2026-10-20 | señores del fantasy | libre (ya descansó la edición del 10-27) |
-| 2026-12-15 | caballeros | usado (Dinastía 12-15) — descansar |
+| 2026-12-15 | caballeros | libre |
 
 **Chistes del power ranking 2026-08-31** (todos a descansar): el doctor
 auto-recetándose el 1º · el comisionado al que nadie le aprueba nada · el que
@@ -503,6 +505,8 @@ existe solo para re-revisar algo ya enviado.
 | 2026-12-01 | Dinastía (jornada 12) | "🧬 *PRUEBA DE PATERNIDAD — JORNADA 12:* Caso 1: Rul–Mijo, positivo. Caso 2: La Dona–Dave, negativo: el hijo le ganó al papá. *Laura en América*: que pase el desgraciado. / Buenos días, criaturas." *(técnica nueva: resultado de laboratorio)* |
 | 2026-12-15 | Gallamijos (jornada 14, fin de temporada regular) | "🕯️ *LAS POSADAS:* Se acabó la temporada regular y hubo posada: 8 lugares y 4 peregrinos tocando con 8-6. Zenitsu y PepeSilvia: «Entren, santos peregrinos». El General y My Son Charly: «Aquí no es mesón»… / Buenos días, humanos promedio." *(usa 'posada' del banco, estacional diciembre)* |
 | 2026-12-15 | Dinastía (jornada 14) | "🎅 *CARTA A SANTA:* «Querido Santa: este año fui muy bueno. Me presenté los 14 domingos… Es ahora o en septiembre. — Same Old Jets, 0-14» / Buenos días, caballeros." *(usa 'carta a Santa de un EQUIPO' del banco)* |
+| 2026-12-22 | Gallamijos (jornada 15, playoffs R1) | "🐑 *PASTORELA:* 8 pastores salieron rumbo al portal. Llegaron 4: el Doctor, Rorro, Gallagher y Zenitsu. A los otros 4 se los llevó el diablo en el camino… / Buenos días, coaches." *(usa 'pastorela' del banco, estacional diciembre)* |
+| 2026-12-22 | Dinastía (jornada 15) | "☎️ *BUZÓN DE VOZ DEL POLO NORTE:* «Jo, jo, jo. Habla Santa. Recibí la carta de Same Old Jets… Yo traigo juguetes, no milagros…» / Buenos días, mis amores." *(técnica nueva: buzón de voz; contesta la carta publicada el 12-15)* |
 
 ## Bitácora de despedidas usadas (no repetir; anotar cada edición nueva)
 
@@ -538,6 +542,8 @@ existe solo para re-revisar algo ya enviado.
 | 2026-12-01 | Dinastía (jornada 12) | "Tarea para la jornada 13: Rorro, sentar a DeeJay Dallas. La Dona, revisar la banca antes de pedir revancha. Y Dave, alinear completo, que la suerte no se alinea sola. / Miroslava, con los resultados del laboratorio en la mano" *(molde nuevo: tarea)* |
 | 2026-12-15 | Gallamijos (jornada 14) | "A los 8 de adentro: palo y piñata, que nomás uno la rompe y es en la semana 17. A los 10 de afuera: ponche, colación y consolación. Y a Rul y a La Dona: el año que entra toquen con más de 1,846 puntos. / Miroslava, que ya apagó las velitas de la posada" |
 | 2026-12-15 | Dinastía (jornada 14) | "Quedan 3 domingos. A los 4 de arriba, lineup completo, que en playoffs no hay revancha. Y a Fer, Santa ya le dejó el carbón completo. / Miroslava, esperando respuesta de Santa" |
+| 2026-12-22 | Gallamijos (jornada 15) | "La jornada arranca el jueves, en Nochebuena: el lineup va antes del bacalao. Reparto para la función: Zenitsu de ángel, Rorro de pastor, Gallagher de ermitaño y el Doctor de posadero. El papel de burro se lo pelean los otros 14. / Miroslava, estrella de Belén con 2 argumentos de peso" |
+| 2026-12-22 | Dinastía (jornada 15) | "Si quiere reclamarle a la proyección, marque 1; Rorro ya está en la línea… Y Fer: al último le pone nombre el campeón. Su llamada es muy importante para nosotros. / Miroslava, que sí contesta, pero después del tono" *(molde nuevo: menú telefónico)* |
 | 2026-10-13 | Dinastía (jornada 5) | "Lo que se alinea el domingo se sentencia el martes, y el juez soy yo. / Besos a La Dona, que no pierde. A Amarante, mi más sentido «ya era hora». / Miroslava, que esta semana sí tuvo noticia de última hora" |
 
 *Nota: la edición del draft 2026-08-30 reusó por error el cierre de la Edición
@@ -546,7 +552,7 @@ existe solo para re-revisar algo ya enviado.
 *Ideas sin usar (banco de arranques): entrar a media frase como si ya estuviera
 al aire · ~~abrir con un dato demoledor antes de saludar~~ (usado Dinastía 09-15) · ~~saludar solo a un
 bando y ningunear al otro~~ (usado Dinastía 09-29) · ~~fe de erratas~~ (usado Gallamijos 09-29) · ~~llegar "tarde"~~ (usado Dinastía 10-06) · ~~abrir con una pregunta directa al grupo~~ (usado Gallamijos 10-06) · ~~entrar citando un rumor
-sin contexto~~ (usado Gallamijos 10-13) · ~~flash de última hora~~ (usado Dinastía 10-13) · ~~esquela~~ (usado Gallamijos 10-13) · ~~abrir con un 'en exclusiva' falso~~ (usado Gallamijos 10-20) · ~~pronóstico del clima~~ (usado Dinastía 10-20) · ~~abrir con un parte médico~~ (usado Gallamijos 10-27) · ~~abrir con una carta de lector~~ (usado Dinastía 10-27) · ~~dictado de un VAR~~ (usado Dinastía 11-03) · ~~receta de cocina~~ (usado Gallamijos 11-03) · ~~acta~~ (usado Dinastía 11-10) · ~~ticket/recibo~~ (usado Gallamijos 11-17) · ~~comunicado~~ (usado Dinastía 11-17) · ~~acción de gracias~~ (usado Gallamijos 11-24, estacional) · ~~cierre de ventanilla~~ (usado Dinastía 11-24) · ~~aviso de Protección Civil~~ (usado Gallamijos 11-10) · ~~alerta sísmica~~ (usado Gallamijos 12-01) · ~~prueba de paternidad~~ (usado Dinastía 12-01) · banco por rellenar: ~~carta a Santa de un EQUIPO~~ (usado Dinastía 12-15), ~~posada~~ (usado Gallamijos 12-15), pastorela (estacional diciembre).*
+sin contexto~~ (usado Gallamijos 10-13) · ~~flash de última hora~~ (usado Dinastía 10-13) · ~~esquela~~ (usado Gallamijos 10-13) · ~~abrir con un 'en exclusiva' falso~~ (usado Gallamijos 10-20) · ~~pronóstico del clima~~ (usado Dinastía 10-20) · ~~abrir con un parte médico~~ (usado Gallamijos 10-27) · ~~abrir con una carta de lector~~ (usado Dinastía 10-27) · ~~dictado de un VAR~~ (usado Dinastía 11-03) · ~~receta de cocina~~ (usado Gallamijos 11-03) · ~~acta~~ (usado Dinastía 11-10) · ~~ticket/recibo~~ (usado Gallamijos 11-17) · ~~comunicado~~ (usado Dinastía 11-17) · ~~acción de gracias~~ (usado Gallamijos 11-24, estacional) · ~~cierre de ventanilla~~ (usado Dinastía 11-24) · ~~aviso de Protección Civil~~ (usado Gallamijos 11-10) · ~~alerta sísmica~~ (usado Gallamijos 12-01) · ~~prueba de paternidad~~ (usado Dinastía 12-01) · banco por rellenar: ~~carta a Santa de un EQUIPO~~ (usado Dinastía 12-15), ~~posada~~ (usado Gallamijos 12-15), ~~pastorela~~ (usado Gallamijos 12-22), ~~buzón de voz~~ (usado Dinastía 12-22) · banco vacío: inventar técnicas nuevas.*
 
 ## Lecciones editoriales acumuladas (el user corrige, aquí se aprende)
 
@@ -922,7 +928,7 @@ cambios suyos sobre mi borrador, cada uno una regla:
    ("pálpito" = corazonada/pronóstico; el doble sentido con el escote es
    intencional y NO se explica jamás, regla 4). Frases de la casa: "el
    escote nunca falla", "me lo dictó el pálpito", llevar marcador de
-   aciertos ("el Palpitote va 3 de 4"). **Marcador real: 33 de 48** tras la jornada 13 (31 de 44 tras la 12) (28 de 40 tras la 11) (25 de 36 tras la 10) (21 de 32 tras la 9) (18 de 28 tras la 8) (16 de 24 tras la 7) (14 de 20 tras la 6) (12 de 16 tras la 5; 9 de 12 tras la 4; 6 de 8 tras la 3)
+   aciertos ("el Palpitote va 3 de 4"). **Marcador real: 36 de 52** tras la jornada 15 (33 de 48 tras la 13) (31 de 44 tras la 12) (28 de 40 tras la 11) (25 de 36 tras la 10) (21 de 32 tras la 9) (18 de 28 tras la 8) (16 de 24 tras la 7) (14 de 20 tras la 6) (12 de 16 tras la 5; 9 de 12 tras la 4; 6 de 8 tras la 3)
    (09-22: Tommy > Zenitsu ✓, Gallagher > Charly ✗, Rul > Amarante ✓, Faraón > Buz ✗ —
    el Faraón sentó a Burrow y con él habría ganado por 0.4). Antes: 4 de 4 tras la jornada 2
    (09-09: Charly > Chapo ✓, Rorro > Buz ✓ · 09-15: La Dona > Dave ✓ por 1.2,
@@ -944,6 +950,8 @@ cambios suyos sobre mi borrador, cada uno una regla:
    Pendientes del 12-01 (jornada 13): Gallamijos — Doctor > Scorpions 2.0, Frijol > My Son Charly; Dinastía — Dave > Rul, Charly (LaviboradeLamar) > House RW.
    Jornada 13 (calificada el 12-15; NO hubo edición el 12-08, así que la J14 no tuvo pálpito): Gallamijos — Doctor > Scorpions ✓ (141.6-104.0), Frijol > My Son Charly ✗ (La Dona 129.8-126.3); Dinastía — Dave > Rul ✓ (117.3-111.6), Charly > House RW ✗ (Bebé 154.6-118.2) → **33 de 48**.
    Pendientes del 12-15: Gallamijos playoffs R1 — Zenitsu > Frijolinsky, Fill Up, Rivers > Gallagher; Dinastía J15 — Gallagher > Same Old Jets, Rul > Los hijos de pooh.
+   Jornada 15 (12-22): Gallamijos — Zenitsu > Frijolinsky ✓ (141.3-114.0), Fill Up > Gallagher ✗ (Gallagher 126.2-117.4); Dinastía — Gallagher > Same Old Jets ✓, Rul > Los hijos de pooh ✓ → **36 de 52**.
+   Pendientes del 12-22 (semifinales, J16): Gallamijos — Rorro > Doctor, Zenitsu > Gallagher; Dinastía — Dave > La Dona, el Bebé > Rul.
    Actualizar cada martes.
 5b. ⚔️ **MARCADOR DE LA GUERRA — como TABLA** (user, 2026-09-22): se pega
    el bloque monoespaciado que `roast_facts.py` deja listo en la hoja
@@ -1436,3 +1444,10 @@ y sin pudor*, dice el himno, y tú lo cantas más fuerte que nadie").
 - 2026-12-15 · **Guion del video recap de temporada** (corrección del user): "Rorro, el campeón defensor contra el tetracampeón **al que le quitó la corona**" era falso — en 2025 el campeón vigente era Gallagher (2024); Rorro destronó a Gallagher, no al Mijo. "Romper la racha de años nones" ≠ "quitarle la corona". Antes de escribir quién le quitó qué a quién, leer el palmarés año por año. Quedó: "el campeón defensor contra el tetracampeón: cinco anillos en la misma cancha".
 - 2026-12-15 · **Guion del video recap** (corrección del user): "Gallagher sin A.J. Brown, su águila" — A.J. Brown hoy es de los **Patriots** (API: NE, IR). El equipo NFL de un jugador se lee del API en la misma sesión, NUNCA de memoria (los traspasos de 2026 cambian todo). Pase completo de verificación jugador por jugador antes de cerrar un guion: equipo, status y tipo de baja ("suspendido" no es "lesionado": Chuck Clark → "disponible", no "sano"); y no convertir un ranking de proyección de HOY en "lo proyectó último" de pretemporada (Fill Up era 17º en la J1).
 - 2026-12-15 · **Video recap, pase del user**: (1) en voz, **"Cano" no se entiende** (Eleven v3 lo traga): en guiones HABLADOS se le dice **"el Licenciado"**; en pantalla puede seguir diciendo CANO. (2) Los caídos llevan **sello de carrilla** por manager (dictados por el user: tragasables, pulerifles, se la come, **salado = Dave**, meco, pendejo). (3) Después del bloque sin voz, **Miroslava presenta lo que sigue**; no se brinca de golpe a la siguiente sección. (4) Las proyecciones de playoffs se anuncian con **"Y ahora… ¡El Palpitote del Escote!"** (es la sección del canon que pronostica). (5) Estética: nada de bloques rojo puro sobre navy (barras, banners, barridos); degradados suaves, tarjetas con filo dorado y disolvencias. (6) El outro del himno incluye el **puente "¿Quiénes somos? … Puro pinche salado … ¡Trust!"**, no solo el final.
+- 2026-12-22 · **Pase del editor a la J15**:
+  · **En playoffs cuentan los duelos del bracket**: en la Gallamijos el 9º y el 10º (La Dona y Rul) no están en ningún bracket ni tienen rival; las comparaciones «más que N ganadores» se hacen contra 8 duelos, no 9 («6 de 9» era «5 de 8»).
+  · **La remontada del lunes se cuenta con los 2 lados**: Henry + defensa NE (20.0) contra defensa KC (10.0), no solo el jugador vistoso.
+  · **El viral se usa como pasó**: el exhibidor de Ferrero SÍ fue casa de gatos; «ni el gato lo quiso» contradecía el meme. El despido de la empleada no se menciona.
+  · **«Anotó más que el pasaje» se verifica contra todos los titulares** (Virgil 18.9, Jefferson 19.4).
+  · **El subtítulo «_Jornada N — Liga_» va corto**: con texto extra el encabezado de las tarjetas tapa la cara de Miroslava.
+  · Cruces resueltos antes de escribir: McMillan, Allen, Hubbard, Dak, Mayfield y Estimé solo en la Dinastía; Gibbs, Shakir, Bryce Young, DJ Moore, McCaffrey y Nabers solo en la Gallamijos.
