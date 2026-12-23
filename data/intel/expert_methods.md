@@ -1857,3 +1857,8 @@ without testing it.
 - **Same-game pivot for a questionable star in the week's last game (FF, 2026-12-21).** If he plays Monday night, roster a playable from that same game before the earlier slates lock (LaPorta, TeSlaa or M. Fields behind St. Brown). With no such pivot, the decision is due Sunday, on Saturday's final injury report.
 - **Among desperation starts, sort by recent targets first, matchup second (FF, H. Wallace).** Targets repeat; touchdowns and garbage-time yards don't. Split a late-game workload into competitive and garbage-time quarters before trusting it.
 - **A returning back with both an injury and an availability question lowers the whole backfield (FF, Irving/Tucker).** Role clarity has its own value in weeks 16-17: prefer the single known back over a committee with a bigger name.
+
+### 2026-12-23 (Sal week-16 adds + FF Ep. 2040)
+- **Concussion clock (Sal, citing Dr. Chona).** Count the days to the next kickoff, not weeks: about half of players return at eight days, about one in four at six. A Saturday-to-Friday turnaround is a likely miss.
+- **Let the island games choose the risk level (FF).** In a week with Thursday through Monday games, leave the questionable-star decision open: ahead after the early games, take the safe pivot; behind, wait for the star.
+- **Check which side moved when a total drops (our audit).** HOU-PHI fell five points, but HOU's implied total is still 21.75, level with KC's. A falling total can be entirely the other team's problem, so compare implied team totals before benching a QB over it.

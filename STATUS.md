@@ -428,6 +428,15 @@ tells the user to re-check news once before accepting.
 
 ## Pending / next actions
 
+### 2026-12-23 (boletín atrasado del martes, semana 16 = semifinales; rivales confirmados)
+
+- [ ] 🔴 **LoR (vs Magicalbacon13, parejo 129.6-130.8):** Mahomes por Stroud antes del jueves 8:15pm ET (volado 52/48) y Tremble por Harvey si Waller sigue fuera (decidir el viernes antes de las 4:30pm ET).
+- [ ] 🔴 **Dynasty Mexica (vs Samycas):** Hill por J. Wright; Restrepo por London (se cancela Boston). Loveland pasó a Q estando en IR y bloquea altas: activarlo soltando a Jonnu Smith.
+- [ ] 🔴 **TRC (vs jetsdelalaguna, 18 abajo):** Cooper está Q en IR y bloquea altas. Si no lo declaran Out hoy, activarlo soltando GB DEF; luego McLaughlin $0 por McManus. Chase Brown juega el sábado; si no va, Tucker.
+- [ ] 🟠 **MEXICA (vs LaloCura, 30 arriba):** alineación lista. Lawrence si sale del protocolo antes del domingo 1pm ET; Virgil si no va Aaron Jones.
+- **Semana 17:** SF puede amarrar el 1 de la NFC y descansar a McCaffrey (TRC). Kaelon Black es de DiegoTostado.
+- **Proceso:** la Mac se durmió con batería, retrasó la corrida del martes hasta el miércoles y mató al subagente. `caffeinate` no evita ese reposo con batería: dejarla conectada a las 9pm.
+
 ### 2026-12-21 (boletín del lunes, semana 16 = semifinales en 4 ligas)
 
 - [ ] 🔴 **TRC (4º, probable vs jetsdelalaguna #1), en este orden:** 26 activos con tope de 25 → Darius Cooper (Out) al hueco de IR; luego McLaughlin $0 por McManus; luego NO DEF $0 por WAS. Stevenson entra por Sampson (regresa Judkins). Chase Brown Q (tobillo).

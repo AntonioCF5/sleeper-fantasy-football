@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-23",
  "note": "Curated waiver rulings — the single source of truth for claim recommendations. The daily newsletter task maintains this file (add/update/remove on every run, same commit as the edition); the dashboard's Moves tab overlays these on top of its automatic signals, and a newsletter ruling ALWAYS wins over an auto signal for that player. verdict: claim | optional | skip | protected-hold.",
  "claims": [
   {
@@ -25,28 +25,6 @@
    "why": "Torn ACL, out for the season. Age 25 and young, so never a drop in dynasty. IR is full (Maye, Doubs, Love, McMillan); he takes the first IR slot that opens (Doubs is designated to return, and Love may practice Thursday). Loveland (MCL, Out, 'back at some point') is next in line for IR after him."
   },
   {
-   "league_id": "1395839320077656064",
-   "league": "Gallamijos League",
-   "player": "Emanuel Wilson (RB, SEA)",
-   "player_id": "11435",
-   "verdict": "skip",
-   "bid": null,
-   "drop": null,
-   "date": "2026-12-07",
-   "why": "Trending (#1 add) because Jadarian Price tore his ACL in practice 12/4, which leaves Wilson as RB2 behind Charbonnet. You don't own Charbonnet anywhere, so this isn't a handcuff for you. Skip in every league unless Charbonnet gets hurt on MNF."
-  },
-  {
-   "league_id": "1385473470141313024",
-   "league": "FANTASY MEXICA",
-   "player": "Sam Roush (TE, CHI)",
-   "player_id": "13322",
-   "verdict": "skip",
-   "bid": "None",
-   "drop": "None",
-   "date": "2026-12-09",
-   "why": "Superseded: you added Njoku (5.5 proj) for Dulcich in week 13, and Roush now projects 4.1. Bowers is Questionable (no longer Out), Njoku covers if he sits."
-  },
-  {
    "league_id": "1338269686810300416",
    "league": "Dynasty Mexica",
    "player": "Ty Johnson (RB, BUF)",
@@ -69,48 +47,15 @@
    "why": "Re-confirmed 12/10: still a free agent; Sleeper depth chart HOU RB2 behind Marks. (Sal's 'Demercado back to a couple touches with Walker active' was a caption garble for KC's Emmett Johnson.) Free agent after the Montgomery IR, but you don't own Marks here, so he's only a handcuff to a rival's back. With $6 FAAB and a full roster, there's no protected-value add."
   },
   {
-   "league_id": "1385473470141313024",
-   "league": "FANTASY MEXICA",
-   "player": "Raheim Sanders (RB, CLE)",
-   "player_id": "12472",
-   "verdict": "skip",
-   "bid": null,
-   "drop": null,
-   "date": "2026-12-11",
-   "why": "#1 trending add (273k) because Judkins (concussion) is OUT and Monken named Sanders + Sampson for the \"heavy dose\". One-week committee role: Judkins should be back for week 15, Sanders projects 4 points ROS, and he would not start over Hill/Corum/Walker anyway (8.4 split with Sampson). In TRC he is dilution to YOUR Sampson, not a handcuff to protect. Skip everywhere."
-  },
-  {
-   "league_id": "1338269686810300416",
-   "league": "Dynasty Mexica",
-   "player": "Raheim Sanders (RB, CLE)",
-   "player_id": "12472",
-   "verdict": "skip",
-   "bid": null,
-   "drop": null,
-   "date": "2026-12-11",
-   "why": "#1 trending add (273k) because Judkins (concussion) is OUT and Monken named Sanders + Sampson for the \"heavy dose\". One-week committee role: Judkins should be back for week 15, Sanders projects 4 points ROS, and he would not start over Hill/Corum/Walker anyway (8.4 split with Sampson). In TRC he is dilution to YOUR Sampson, not a handcuff to protect. Skip everywhere."
-  },
-  {
-   "league_id": "1315407698006646784",
-   "league": "DYNASTY TRC",
-   "player": "Raheim Sanders (RB, CLE)",
-   "player_id": "12472",
-   "verdict": "skip",
-   "bid": null,
-   "drop": null,
-   "date": "2026-12-11",
-   "why": "#1 trending add (273k) because Judkins (concussion) is OUT and Monken named Sanders + Sampson for the \"heavy dose\". One-week committee role: Judkins should be back for week 15, Sanders projects 4 points ROS, and he would not start over Hill/Corum/Walker anyway (8.4 split with Sampson). In TRC he is dilution to YOUR Sampson, not a handcuff to protect. Skip everywhere."
-  },
-  {
    "league_id": "1315407698006646784",
    "league": "DYNASTY TRC",
    "player": "Darius Cooper (WR, PHI)",
    "player_id": "13150",
-   "verdict": "move-to-IR",
+   "verdict": "compliance",
    "bid": null,
-   "drop": null,
-   "date": "2026-12-21",
-   "why": "COMPLIANCE, do first: 26 active players on a 25-man cap (Benson was dropped off IR for GB DEF). IR has 3 of 4 used and allows Out; Cooper is Out (knee, DNP Monday). Moving him makes the roster 25/25 so the claims below can process. If his Out tag clears first, dropping WAS DEF alone gets to 25."
+   "drop": "Green Bay Packers DEF",
+   "date": "2026-12-23",
+   "why": "He is on IR but his tag is now Questionable, and this league only accepts Out/NA/Sus/COVID on IR (allow_doubtful=0), so adds are blocked. He was DNP Tuesday for a Thursday game. If Wednesday's final report says Out, nothing to do. Otherwise activate him and drop GB DEF (third defense, 8.3 vs BUF 9.1 and ATL 8.5). Never drop him: young WR."
   },
   {
    "league_id": "1315407698006646784",
@@ -120,74 +65,63 @@
    "verdict": "claim",
    "bid": "0",
    "drop": "Brandon McManus (K, LAR)",
-   "date": "2026-12-21",
-   "why": "Week 16: 9.2 at ATL (retractable roof) vs McManus 6.8 at SEA. Biggest free upgrade on the roster for the semifinal. FAAB is 100/100 used, so $0 is the only bid."
+   "date": "2026-12-23",
+   "why": "Still a free agent. Week 16: 9.2 in the ATL dome vs McManus 6.8 at SEA. Needs the Cooper IR fix first. FAAB is 100/100 used, so $0 is the only bid. Do it before McManus locks Friday 8:15pm ET."
   },
   {
    "league_id": "1315407698006646784",
    "league": "DYNASTY TRC",
-   "player": "New Orleans Saints DEF",
-   "player_id": "NO",
-   "verdict": "claim",
-   "bid": "0",
-   "drop": "Washington Commanders DEF",
-   "date": "2026-12-21",
-   "why": "Week 16: 10.3 vs ARI at home (NO -6, dome; Slovis hurt, FF expects Carson Beck) vs BUF 9.1 at DEN. Heavily added, and $0 loses to any real bid. Fallback is BUF, already rostered."
-  },
-  {
-   "league_id": "1315407698006646784",
-   "league": "DYNASTY TRC",
-   "player": "Dylan Sampson (RB, CLE)",
-   "player_id": "12469",
-   "verdict": "lineup-sit",
-   "bid": null,
-   "drop": null,
-   "date": "2026-12-21",
-   "why": "Judkins is expected to practice Wednesday and is reported back as the primary back. Stevenson (15.3 at NYJ) replaces him; Sampson projects 7.2."
-  },
-  {
-   "league_id": "1315407698006646784",
-   "league": "DYNASTY TRC",
-   "player": "Samaje Perine (RB, CIN)",
-   "player_id": "4147",
-   "verdict": "not-available",
-   "bid": null,
-   "drop": null,
-   "date": "2026-12-21",
-   "why": "Chase Brown's backup (Brown: ankle, Q). SotelosChargers rosters him and the trade deadline has passed. Your cover for Brown is Tre Tucker (10.4) or Mason (9.6)."
-  },
-  {
-   "league_id": "1385473470141313024",
-   "league": "FANTASY MEXICA",
-   "player": "Jawhar Jordan (RB, HOU)",
-   "player_id": "11588",
-   "verdict": "optional",
-   "bid": null,
-   "drop": "Joe Milton (QB, PHI)",
-   "date": "2026-12-21",
-   "why": "Milton has a high ankle sprain and FF says he's done for the year; MEXICA has no IR, so he is the free drop. Jordan had 50% and 43% of HOU snaps the last two weeks and projects 8.0: RB insurance only, not a starter. You are 18th in waiver priority."
-  },
-  {
-   "league_id": "1385473470141313024",
-   "league": "FANTASY MEXICA",
-   "player": "Trevor Lawrence (QB, JAX)",
-   "player_id": "7523",
+   "player": "Chase Brown (RB, CIN)",
+   "player_id": "9224",
    "verdict": "lineup-watch",
    "bid": null,
    "drop": null,
-   "date": "2026-12-21",
-   "why": "Still in concussion protocol Monday; JAX was hopeful about week 16 at DAL. Cleared before Sunday 1pm ET = start him. Otherwise DeVito (16.0 at NYJ). Ewers threw for 80 yards at HOU and is not the alternative. DeVito locks at 1pm and JAX plays at 8:20pm."
+   "date": "2026-12-23",
+   "why": "Ankle, limited in Tuesday's walkthrough; Taylor says he has a chance. Plays Saturday 4:30pm ET. Active = start. Out = Tre Tucker (10.0, 51.5 total) Sunday; Mason (9.0) plays Saturday night and is second. Perine is rostered by SotelosChargers."
+  },
+  {
+   "league_id": "1315407698006646784",
+   "league": "DYNASTY TRC",
+   "player": "Brian Robinson Jr. (RB, ATL)",
+   "player_id": "8154",
+   "verdict": "lineup-watch",
+   "bid": null,
+   "drop": null,
+   "date": "2026-12-23",
+   "why": "Bijan (knee) is day-to-day and FF says not practicing. Projects 5.5 as the backup; becomes a FLEX candidate only if Bijan is ruled out. Daniel Jones replacing Dalton lowers the offense."
+  },
+  {
+   "league_id": "1315407698006646784",
+   "league": "DYNASTY TRC",
+   "player": "Kaelon Black (RB, SF)",
+   "player_id": "13414",
+   "verdict": "not-available",
+   "bid": null,
+   "drop": null,
+   "date": "2026-12-23",
+   "why": "Sal's week-17 stash: SF can all but clinch the top seed Sunday and rest McCaffrey, who is YOUR RB1. DiegoTostado rosters Black and the deadline has passed. Week-17 cover is Stevenson, Brown and Mason."
   },
   {
    "league_id": "1338269686810300416",
    "league": "Dynasty Mexica",
-   "player": "Jeremiyah Love (RB, ARI)",
-   "player_id": "13287",
-   "verdict": "watch",
+   "player": "Xavier Restrepo (WR, TEN)",
+   "player_id": "12520",
+   "verdict": "lineup-start",
    "bid": null,
    "drop": null,
-   "date": "2026-12-21",
-   "why": "ARI must activate him by Wednesday or his season ends, and LaFleur says there is no guarantee. If activated: bring him off IR and drop Mason Rudolph (hamstring, multiple weeks). If not, he stays on IR. Never a drop."
+   "date": "2026-12-23",
+   "why": "Replaces London (concussion) if London isn't cleared; REVERSES Monday's Denzel Boston call. Restrepo: 85% of snaps, 10 targets, 10.6 half-PPR in week 15, at LV with a 51.5 total, and Tate is week-to-week. Boston has 2.4, 2.2 and 2.1 points in his last three, so his 9.4 projection isn't supported by usage (5 targets on 85% of snaps, 40.5 total at BAL)."
+  },
+  {
+   "league_id": "1338269686810300416",
+   "league": "Dynasty Mexica",
+   "player": "Hunter Henry (TE, NE)",
+   "player_id": "3214",
+   "verdict": "lineup-watch",
+   "bid": null,
+   "drop": null,
+   "date": "2026-12-23",
+   "why": "The second FLEX fill if London AND St. Brown are both out: 6 targets in two straight, 12.5 half-PPR Monday. Locks Sunday 1pm ET."
   },
   {
    "league_id": "1338269686810300416",
@@ -197,8 +131,30 @@
    "verdict": "lineup-start",
    "bid": null,
    "drop": null,
-   "date": "2026-12-21",
-   "why": "RB2 over Jaylen Wright (shoulder, day-to-day, 3.9). Hill: 47% of snaps, 14 opportunities, 13.0 PPR in week 15; projects 6.7. Sleeper tags him Q (concussion), so check Wednesday's practice."
+   "date": "2026-12-23",
+   "why": "RB2 over Jaylen Wright (shoulder, Q, 3.8). Hill projects 8.9, his injury tag is gone, and he had 7 carries and 7 targets in week 15."
+  },
+  {
+   "league_id": "1338269686810300416",
+   "league": "Dynasty Mexica",
+   "player": "Colston Loveland (TE, CHI)",
+   "player_id": "12517",
+   "verdict": "compliance",
+   "bid": null,
+   "drop": "Jonnu Smith (TE, GB)",
+   "date": "2026-12-23",
+   "why": "His tag moved from Out to Questionable while he sits on IR, which blocks adds here. Limited Tuesday, first practice since the MCL sprain. Drop Jonnu Smith (31, TE4) and activate him. LaPorta still starts (8.7 vs 8.1): Loveland would be in his first game back, in wind, on Friday."
+  },
+  {
+   "league_id": "1338269686810300416",
+   "league": "Dynasty Mexica",
+   "player": "Jeremiyah Love (RB, ARI)",
+   "player_id": "13287",
+   "verdict": "watch",
+   "bid": null,
+   "drop": "Austin Ekeler (RB, WAS) if activated",
+   "date": "2026-12-23",
+   "why": "ARI's 21-day window closes Wednesday per The Arizona Republic; not activated as of this edition. If activated, bring him off IR and drop Ekeler (31, 4.2). If not, he stays on IR. Never a drop."
   },
   {
    "league_id": "1314652488325922816",
@@ -208,19 +164,41 @@
    "verdict": "lineup-start",
    "bid": null,
    "drop": null,
-   "date": "2026-12-21",
-   "why": "Over Stroud. Projections tie at 20.2, so the ceiling rule decides: Stroud has 5.4 yards per attempt and a 3:4 TD:INT over three games, and HOU-PHI is a 36.5 total with rain forecast. SF-KC is 47.5. Reverse only if Mahomes comes out of MNF hurt."
+   "date": "2026-12-23",
+   "why": "Over Stroud, a 52/48 lean. He finished MNF healthy but threw for 109. Projections: Stroud 19.6, Mahomes 19.4; both teams imply 21.75. PHI has allowed 25 a game to QBs over five weeks and SF 17, which favors Stroud. Against that: 100% rain and a 7-point favorite that can run, vs a 3-point underdog in dry weather at a 46.5 total. More pass volume = more ceiling. Lock by Thursday 8:15pm ET."
   },
   {
    "league_id": "1314652488325922816",
    "league": "League of Record",
-   "player": "RJ Harvey (RB, DEN)",
-   "player_id": "12489",
+   "player": "Tommy Tremble (TE, CAR)",
+   "player_id": "7694",
    "verdict": "lineup-start",
    "bid": null,
    "drop": null,
-   "date": "2026-12-21",
-   "why": "Over Croskey-Merritt (8.2 vs 7.8). Harvey had 9 and 12 opportunities with 13 targets the last two weeks. JCM: 12-34, a fumble, no targets, and WAS is a 7-point dog at MIN."
+   "date": "2026-12-23",
+   "why": "FLEX over RJ Harvey IF Waller is still out; reverses Monday's Harvey call. Projections tie (8.2 vs 8.1). Ceiling decides: Tremble has 24.4 and 15.5 here on 7 targets each; Harvey has 11.6 and 8.7 with Coleman leading. PIT is a tougher matchup. Harvey locks Friday 4:30pm ET, so decide on Friday's CAR report. Waller trending in = keep Harvey."
+  },
+  {
+   "league_id": "1385473470141313024",
+   "league": "FANTASY MEXICA",
+   "player": "Trevor Lawrence (QB, JAX)",
+   "player_id": "7523",
+   "verdict": "lineup-watch",
+   "bid": null,
+   "drop": null,
+   "date": "2026-12-23",
+   "why": "Rapoport and JAX are optimistic he clears protocol. 23.5 at DAL (54.5 total) vs DeVito 16.6. DeVito locks Sunday 1pm ET, so Lawrence must be cleared by then."
+  },
+  {
+   "league_id": "1385473470141313024",
+   "league": "FANTASY MEXICA",
+   "player": "Jawhar Jordan (RB, HOU)",
+   "player_id": "11588",
+   "verdict": "optional",
+   "bid": null,
+   "drop": "Ray Davis (RB, BUF)",
+   "date": "2026-12-23",
+   "why": "Aaron Jones cover: Jones (knee) was limited Tuesday and plays Saturday. Jordan projects 9.0 vs Virgil 7.4, HOU is a 7-point favorite in the rain. Jordan plays Thursday, so he only helps if you choose him before Jones's status is final; Virgil is the default pivot. Ray Davis (0.8, third on the BUF depth) is the drop; Ty Johnson is the real Cook backup."
   },
   {
    "league_id": "1395839320077656064",
@@ -230,27 +208,17 @@
    "verdict": "lineup-start",
    "bid": null,
    "drop": null,
-   "date": "2026-12-21",
-   "why": "Over Egbuka in the FLEX (11.7 vs 9.5). 10 targets in two straight games, 80% of snaps; Egbuka had 3 targets."
-  },
-  {
-   "league_id": "1388097370255794176",
-   "league": "Gallamijos Dynasty",
-   "player": "Trey McBride (TE, ARI)",
-   "player_id": "8130",
-   "verdict": "lineup-start",
-   "bid": null,
-   "drop": null,
-   "date": "2026-12-21",
-   "why": "Over Otton (17.3 vs 6.8). He sat on the bench in week 15. Also fill the empty DEF slot with BUF and play Dowdle over Marks: +17.7 in total."
+   "date": "2026-12-23",
+   "why": "Over Egbuka in the FLEX (11.7 vs 9.6). 34% target share over two games; Egbuka had 3 targets. Placement game only."
   }
  ],
  "roster_compliance": {
-  "date": "2026-12-14",
-  "Gallamijos League": "17/17, IR 0/2. DB slot filled (Antonio Johnson). Every add names a drop (LAR DEF is the spare).",
-  "DYNASTY TRC": "25/25, IR 4/4 full — Kraft (season-ending MCL) can't enter IR; keep him on the bench (dynasty asset). Every add names a drop.",
-  "League of Record": "28/28, IR 4/8 — Donaldson (IR tag) still on the bench: move to IR.",
-  "Gallamijos Dynasty": "23/23, IR 3/4 — Vidal (Out) eligible (allow_out=1): move to IR. Season over (eliminated).",
-  "others": "MEXICA 19/19 (no IR); DMX 26/26, IR 4/4."
+  "date": "2026-12-23",
+  "DYNASTY TRC": "25/25, IR 4/4 with Cooper (Q) ineligible: adds blocked unless he is tagged Out.",
+  "Dynasty Mexica": "26/26, IR 4/4 with Loveland (Q) ineligible: adds blocked until he is activated.",
+  "League of Record": "28/28, IR 6/8.",
+  "FANTASY MEXICA": "19/19, no IR.",
+  "Gallamijos League": "17/17, IR 0/2.",
+  "Gallamijos Dynasty": "23/23, IR 3/4. Season over."
  }
 }
