@@ -313,6 +313,32 @@
         "why": "🚩 SRS +2.4 / FPI +3.2 vs market (both LAR by ~6); DAL weighted defense 32nd (33.5 pts allowed); LAR 1st in ypc; Stafford full practice; LAR 2-4 one-score. Against: no Nacua/Adams, DAL off bye. Pass at -4",
         "result": "W"
       }
+    ],
+    "16": [
+      {
+        "game": "CLE@BAL",
+        "bet": "spread",
+        "side": "CLE",
+        "line": 3.0,
+        "conf": 1,
+        "why": "BAL 0-8-1 since wk 5, last 5 games decided by <=3, 1-5 / 0-6 ATS at home; Hamilton, Humphrey, Wiggins DNP Wed; CLE weighted scoring D 7th. SRS BAL -0.3, FPI BAL +3. Against: CLE offense 31st weighted, 2-5 on road. Good to +3, pass at +2.5"
+      },
+      {
+        "game": "NE@NYJ",
+        "bet": "spread",
+        "side": "NE",
+        "line": 2.5,
+        "conf": 1,
+        "why": "🚩 SRS -5.7 / FPI -3.8 vs market (both have NE winning); NE 3-1 SU, 4-0 ATS in DeVito starts (wks 12-15); 16.0 pts allowed last 4 (4th); NYJ 1-5 at home, 31st weighted red zone, eliminated. Off if DeVito (chest) sits. Good to +1.5"
+      },
+      {
+        "game": "CIN@IND",
+        "bet": "total",
+        "side": "under",
+        "line": 53.5,
+        "conf": 1,
+        "why": "PF/PA model 47.4 (-6.1); only 1 of last 5 games for each team topped 53; CIN 19.8 pts/g last 4; IND 32nd weighted net yds/att. Against: IND without Stewart, Allen, Gardner. Good to 51.5"
+      }
     ]
   }
 }

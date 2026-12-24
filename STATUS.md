@@ -361,6 +361,15 @@ tells the user to re-check news once before accepting.
   **Resultado semana 13:** 3-1 (PIT, TB y Bajas DET/ATL ganaron; Bajas
   WSH/TEN perdió con 47). Temporada 11-17. Hay `recap-prep.md` y
   `recap.json`; el `recap.md` hablado no se escribió (no se pidió).
+  **Previa semana 16 (mié 23 dic, 9pm):** `week16/rundown.md`, 16 partidos (TNF
+  HOU@PHI jue 24; tres el vie 25; dos el sáb; MNF NYG@DET). Picks ★: CLE +3 @ BAL
+  (solo hasta +3), NE +2.5 @ NYJ (🚩, hasta +1.5, se cae si DeVito no juega),
+  Bajas 53.5 CIN/IND (hasta 51.5). Con condición: BUF a -2.5, CHI a -3.
+  Survivor **HOU, juega JUEVES** (75%; alternas NO 71%, DET 70%); plan 17 SF, 18 CAR.
+  qb_start: McKee, Howard, Beck, Willis, D. Jones.
+  Pendiente si se graba o actualiza después: Lawrence (falta alta), DeVito (pecho),
+  Bijan/London, Charbonnet, Chase Brown/Perine, Irving, Tate, St. Brown (lunes),
+  activación de J. Love (vence jue 24), secundaria de BAL, virus en DEN.
   **Recap semana 15 (lun 21 dic, 9:40pm):** `week15/recap.md`, 3 takeaways por
   partido con estadísticas de jugada por jugada (nflverse). Picks 1-2 (LAR -3.5 ✅,
   Bajas CHI/BUF ❌ 62 pts, PIT -2.5 ❌ empate 13-13), temporada 13-20. Survivor GB
