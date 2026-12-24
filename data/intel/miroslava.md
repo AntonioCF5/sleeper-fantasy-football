@@ -1456,3 +1456,4 @@ y sin pudor*, dice el himno, y tú lo cantas más fuerte que nadie").
   · **Cero puntos no es cero jugadas**: Micah Parsons sí jugó (22 snaps, 0.0); se dice "le trajo… cero", no que lo alineó sin jugar.
   · **Los chistes de la edición escrita de la semana no se repiten en el video** (el editor cachó 4 del 22-dic).
   · **Sellos de caídos de la Dinastía, aprobados por el user**: SE LA COME, TRAGASABLES, PULERIFLES, PENDEJO, MECO, DESTRONADO, MOMIA, VIRGEN.
+  · **Pronunciación (user)**: la voz dijo "Gayamijos" y falló el primer "Zenitsu". En VOZ va Galamijos / Galas / Zenítsu; en pantalla y chat, Gallamijos / Gallas / Zenitsu.

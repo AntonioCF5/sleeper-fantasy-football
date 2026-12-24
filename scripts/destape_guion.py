@@ -31,6 +31,17 @@ EMOJI = re.compile(
     "\U00002700-\U000027BF\U0000FE0F\U00002B00-\U00002BFF\U00002190-\U000021FF]+")
 
 
+FONETICA = (("Gallamijos", "Galamijos"), ("Gallas", "Galas"), ("Galla", "Gala"),
+            ("Zenitsu", "Zenítsu"))  # Zenitsu: sin acento Eleven v3 lo dice mal (user, 2026-12-24)
+
+
+def fonetica(s):
+    """Texto tal como debe ir al TTS; en pantalla y en chat NUNCA se usa."""
+    for escrito, hablado in FONETICA:
+        s = re.sub(rf"\b{escrito}\b", hablado, s)
+    return s
+
+
 def _habla(linea):
     """Una línea WhatsApp → una línea hablada."""
     s = EMOJI.sub("", linea)
@@ -39,8 +50,7 @@ def _habla(linea):
     s = re.sub(r"\s*\b(LOL|XD|JAJA[JA]*)\b\.?", "", s, flags=re.I)  # risa escrita: el TTS la lee literal
     # ortografía fonética (regla del himno, extendida a guiones por el user
     # 2026-09-03): la doble L suena /y/ en el TTS. "Gallaghers" se queda.
-    for dob, sen in (("Gallamijos", "Galamijos"), ("Gallas", "Galas"), ("Galla", "Gala")):
-        s = re.sub(rf"\b{dob}\b", sen, s)
+    s = fonetica(s)
     # ranking: "N. Equipo — chiste" → "Número N: Equipo. Chiste."
     m = re.match(r"\s*(\d+)\.\s*([^—-]+?)\s*[—-]\s*(.+)$", s)
     if m:
@@ -94,7 +104,18 @@ def convertir(texto, resumen=True):
     return "\n\n".join(partes)
 
 
+def tomas(md):
+    """Guion por tomas (.md de playoffs_mg) → [(id, texto para el TTS)]."""
+    return [(m.group(1), fonetica(m.group(2).strip()))
+            for m in re.finditer(r"^\*\*([A-Z]\d+\w*) ·[^\n]*\*\*\n([^\n_|>]+)", md, re.M)]
+
+
 def main():
+    if "--tomas" in sys.argv:  # guion .md por tomas: imprime lo que se manda a la voz
+        md = open([a for a in sys.argv[1:] if not a.startswith("--")][0], encoding="utf-8").read()
+        for ident, texto in tomas(md):
+            print(f"{ident}\t{texto}")
+        return
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if len(args) != 1:
         sys.exit(__doc__)

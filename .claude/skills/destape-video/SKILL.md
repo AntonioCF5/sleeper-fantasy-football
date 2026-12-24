@@ -114,6 +114,12 @@ gráficas con su voz encima.
 
 1. **Guion por tomas** (`**A2 · …**` / `**D5 · …**`), una generación de voz por
    toma (Norah, stability 0.1, ~0.2 créditos por carácter) → `<dir>/voz2/n/`.
+   El texto que va a la voz sale SIEMPRE de
+   `python3 scripts/destape_guion.py --tomas <guion.md>` (Galamijos, Galas,
+   Zenítsu); el .md se queda con la ortografía normal. El 24-dic se mandó el
+   .md directo y dijo "Gayamijos". Nombre nuevo que suene mal → a `FONETICA`.
+   Corregir una frase: regenerar solo esa frase y pegarla en su hueco del audio
+   (sin mover tiempos); el video se copia con `-c:v copy`, no se re-renderiza.
 2. **Gráficas** — `scripts/playoffs_mg.py <gallamijos|dynasty> <dir> <guion.md>`
    (motor en `recap_temporada_mg.py`). Se sincroniza buscando las frases del
    guion: si cambia el texto, cambiar también el `c("…")`.
