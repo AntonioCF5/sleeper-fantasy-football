@@ -1862,3 +1862,9 @@ without testing it.
 - **Concussion clock (Sal, citing Dr. Chona).** Count the days to the next kickoff, not weeks: about half of players return at eight days, about one in four at six. A Saturday-to-Friday turnaround is a likely miss.
 - **Let the island games choose the risk level (FF).** In a week with Thursday through Monday games, leave the questionable-star decision open: ahead after the early games, take the safe pivot; behind, wait for the star.
 - **Check which side moved when a total drops (our audit).** HOU-PHI fell five points, but HOU's implied total is still 21.75, level with KC's. A falling total can be entirely the other team's problem, so compare implied team totals before benching a QB over it.
+
+### 2026-12-23 PM (Sal week-16 RB tiers + FF Ep. 2041)
+- **Price an injury fill-in at his own slot, not the starter's (Sal).** Discount for the backup's own health and the committee likely to form: Perine lands near RB18, not Chase Brown's RB12, while Emanuel Wilson nearly inherits Charbonnet's slot because that role transfers whole.
+- **Check clinching scenarios a week ahead, including the other game (FF).** Week-17 rest risk can depend on a second result (BUF needs its own win AND a JAX loss), so name both conditions before warning about a star.
+- **A big total move is the weather signal, not the forecast alone (FF).** Most rain games barely move the line; HOU-PHI falling from 40 to 36.5 is the market saying it matters. Pair it with our implied-total check to see which side lost the points.
+- **Clear dead bench spots before the first kickoff (FF).** In a Thursday-to-Monday week, a benched player who kicks off early locks his roster spot. Drop him first if you may need a weekend add (never a protected handcuff or dynasty stash).

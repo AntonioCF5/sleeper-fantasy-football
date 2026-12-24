@@ -437,6 +437,14 @@ tells the user to re-check news once before accepting.
 
 ## Pending / next actions
 
+### 2026-12-23 PM (boletín del miércoles por la noche, semana 16; manda sobre el de la mañana)
+
+- [ ] 🔴 **LoR:** Mahomes por Stroud antes del jueves 8:15pm ET (sigue Stroud puesto). Tremble por Harvey solo si declaran fuera a Waller antes del viernes 4:30pm ET; hay que mover a Javonte o Tuten a RB.
+- [ ] 🔴 **TRC:** Cooper quedó Out, ya se puede: McLaughlin $0 por McManus. Se cancela soltar GB DEF.
+- [ ] 🔴 **Dynasty Mexica:** activar a Loveland (sin etiqueta) soltando a Jonnu Smith; CIN DEF por LAR antes del viernes 8:15pm ET; London titular si sale del protocolo (Restrepo de respaldo). Love: ARI espera activarlo el jueves → soltar a Ekeler.
+- [ ] 🟠 **MEXICA:** Lawrence practicó completo. Jawhar Jordan descartado (HOU tiene que firmarlo).
+- [ ] 🟠 **Podcast:** el guion de la semana 16 dice arrancar a Woody Marks; Sal y FF lo bajan. Decidir antes de grabar.
+
 ### 2026-12-23 (boletín atrasado del martes, semana 16 = semifinales; rivales confirmados)
 
 - [ ] 🔴 **LoR (vs Magicalbacon13, parejo 129.6-130.8):** Mahomes por Stroud antes del jueves 8:15pm ET (volado 52/48) y Tremble por Harvey si Waller sigue fuera (decidir el viernes antes de las 4:30pm ET).
