@@ -340,6 +340,7 @@ CAIDOS = [  # 9º → 18º (récord y causa verificados contra la API, 2026-12-1
     (18, "JRO91", "3-11", "Josh Allen, 312.5 puntos. Y aun así", "MANCO"),
     (15, "RYOMEN SUKUNA", "1-13", "No gana desde la jornada 3", "SALADO"),
 ]
+CAIDO_POS0 = 9    # lugar en la tabla del primer caído (otras ligas lo cambian)
 CAIDO_T0, CAIDO_PASO = 1.1, 1.5   # 1.5 s por caído: da tiempo de leer el sello
 CAIDO_FIN = CAIDO_T0 + 10 * CAIDO_PASO  # 16.1
 
@@ -369,7 +370,7 @@ def escena_caidos(b, t):
         a = clamp((t - t0) / 0.12) * clamp((t1 - t) / 0.22)
         pegar(b, halo(), 540, 860, a)
         pegar(b, avatar(rid, 330, BLANCO, 6, True), 540, 860, a, 0.92 + 0.08 * ease(p * 3))
-        pegar(b, sprite_texto(f"{9 + i}º", FB, 44, GRIS), 540, 640, a)
+        pegar(b, sprite_texto(f"{CAIDO_POS0 + i}º", FB, 44, GRIS), 540, 640, a)
         pegar(b, sprite_texto(nombre, FB, 70, BLANCO, maxw=960), 540, 1110, a)
         pegar(b, sprite_texto(rec, FB, 58, ORO), 540, 1200, a)
         pegar(b, sprite_texto(causa, FR, 40, GRIS, maxw=980), 540, 1290, a)
@@ -728,8 +729,8 @@ def duracion(p):
 
 
 def linea_de_tiempo(voz):
-    escenas = [("caidos", 0.0, CAIDOS_DUR)]
-    t = CAIDOS_DUR
+    escenas = [("caidos", 0.0, CAIDOS_DUR)] if CAIDOS else []
+    t = CAIDOS_DUR if CAIDOS else 0.0
     for nombre, toma in TOMAS:
         d = duracion(voz / f"{toma}.wav") + GAP
         escenas.append((nombre, t, t + d))
@@ -766,6 +767,22 @@ def cuadro(escenas, t):
 def audio(d, tmp):
     """Bloque de cañonazos (silencio total + un estruendo por caído) + las tomas con su pausa."""
     voz = d / "voz2" / "n"
+    partes = [canonazos(tmp)] if CAIDOS else []
+    for _, toma in TOMAS:
+        p = tmp / f"{toma}.wav"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(voz / f"{toma}.wav"),
+                        "-af", f"apad=pad_dur={GAP},aformat=sample_rates=44100:channel_layouts=mono",
+                        str(p)], check=True)
+        partes.append(p)
+    lista = tmp / "lista.txt"
+    lista.write_text("".join(f"file '{p}'\n" for p in partes))
+    salida = tmp / "pista.wav"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lista),
+                    str(salida)], check=True)
+    return salida
+
+
+def canonazos(tmp):
     boom = tmp / "boom.wav"
     subprocess.run(["ffmpeg", "-v", "error", "-y",
                     "-f", "lavfi", "-i", "anoisesrc=color=brown:d=1.6:a=0.9",
@@ -788,19 +805,7 @@ def audio(d, tmp):
     caidos = tmp / "caidos.wav"
     subprocess.run(["ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", fc, "-map", "[a]",
                     str(caidos)], check=True)
-    partes = [caidos]
-    for _, toma in TOMAS:
-        p = tmp / f"{toma}.wav"
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(voz / f"{toma}.wav"),
-                        "-af", f"apad=pad_dur={GAP},aformat=sample_rates=44100:channel_layouts=mono",
-                        str(p)], check=True)
-        partes.append(p)
-    lista = tmp / "lista.txt"
-    lista.write_text("".join(f"file '{p}'\n" for p in partes))
-    salida = tmp / "pista.wav"
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lista),
-                    str(salida)], check=True)
-    return salida
+    return caidos
 
 
 def main():

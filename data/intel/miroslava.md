@@ -1451,3 +1451,8 @@ y sin pudor*, dice el himno, y tú lo cantas más fuerte que nadie").
   · **«Anotó más que el pasaje» se verifica contra todos los titulares** (Virgil 18.9, Jefferson 19.4).
   · **El subtítulo «_Jornada N — Liga_» va corto**: con texto extra el encabezado de las tarjetas tapa la cara de Miroslava.
   · Cruces resueltos antes de escribir: McMillan, Allen, Hubbard, Dak, Mayfield y Estimé solo en la Dinastía; Gibbs, Shakir, Bryce Young, DJ Moore, McCaffrey y Nabers solo en la Gallamijos.
+- 2026-12-24 · **Videos de cuartos (Gallamijos) y recap + playoffs (Dinastía)**:
+  · **Causa del marcador, jugador por jugador**: "llenó el hueco de la defensa y le dio trece" era falso (Landman hizo 4.0; los 13.0 son de los TRES defensivos). Quedó "sus tres defensivos le dieron trece… y ganó por nueve".
+  · **Cero puntos no es cero jugadas**: Micah Parsons sí jugó (22 snaps, 0.0); se dice "le trajo… cero", no que lo alineó sin jugar.
+  · **Los chistes de la edición escrita de la semana no se repiten en el video** (el editor cachó 4 del 22-dic).
+  · **Sellos de caídos de la Dinastía, aprobados por el user**: SE LA COME, TRAGASABLES, PULERIFLES, PENDEJO, MECO, DESTRONADO, MOMIA, VIRGEN.

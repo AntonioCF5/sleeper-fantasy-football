@@ -418,6 +418,9 @@ tells the user to re-check news once before accepting.
     de los Saints y los Cardinals.
     Se corrigieron los rankings de balones (TB 6º, BAL 31º, MIN 2º): la primera hoja tenía
     box scores viejos de la semana 13.
+- **Videos de recap y playoffs** (dic 2026): `recap_temporada_mg.py` (motor) y
+  `playoffs_mg.py <gallamijos|dynasty> <dir> <guion.md>` (gráficas sincronizadas
+  con la voz a partir del guion). Proceso en el skill `destape-video`.
 - **Capa gráfica del Destape** (todo con SVG→`sips`+ffmpeg; el ffmpeg de brew
   NO trae drawtext): `destape_guion.py` (WhatsApp→guion hablado),
   `destape_montaje.py` (video 1080x1920 con escudo, escaleta de cintillos y

@@ -107,6 +107,29 @@ conector Artlist (plan AI Suite, créditos mensuales; renueva el 9 de cada mes).
 Presupuesto: un video de ~30 s a cámara ≈ 6,000 créditos; proponer siempre la
 versión de 30 s (más punch y la mitad del costo) antes que la completa.
 
+## Videos de recap y playoffs (gráficas + cabina, dic 2026)
+
+Miroslava solo abre y cierra a cuadro (cabina de analista); lo demás son
+gráficas con su voz encima.
+
+1. **Guion por tomas** (`**A2 · …**` / `**D5 · …**`), una generación de voz por
+   toma (Norah, stability 0.1, ~0.2 créditos por carácter) → `<dir>/voz2/n/`.
+2. **Gráficas** — `scripts/playoffs_mg.py <gallamijos|dynasty> <dir> <guion.md>`
+   (motor en `recap_temporada_mg.py`). Se sincroniza buscando las frases del
+   guion: si cambia el texto, cambiar también el `c("…")`.
+3. **A cuadro** — Wan 2.7 (modelId 2360), 200 créditos/s, `duration` SIEMPRE
+   explícita (entero, máx 15). El silencio inicial del audio: ~0.45 s.
+4. **Costo**: `get_generation_cost` primero. Artlist exige aprobación por
+   generación >200 créditos y la propuesta caduca a los **15 min**. En la app
+   de escritorio la tarjeta no registra el clic: juntar los clips en UN
+   `generate_batch`, recapitular en texto y, con el "sí" del user, llamar
+   `approve_generation`.
+5. **Revisar cada clip cuadro a cuadro ANTES de ensamblar**: con el prompt
+   "excited greeting, then a dramatic pause…" Wan cortó a close-up y la puso de
+   pie. Pedir "single continuous shot, no cuts, she stays seated". Si un clip
+   sale roto, se tapa con gráfica sobre la misma voz (`playoffs_mg.py entrada`)
+   en vez de pagar otro.
+
 ## Reglas que ya costaron retrabajo (no reaprender)
 
 - El ffmpeg de brew NO trae drawtext: todo texto entra como SVG→PNG vía
