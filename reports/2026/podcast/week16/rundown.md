@@ -65,7 +65,7 @@
   - **Arranca a James Cook:** tiene el 86% de los toques del backfield, y a Denver le faltaron tres tackles defensivos en la práctica.
   - **Arranca a Pat Bryant:** tiene el 23% de los targets, y lleva tres partidos seguidos arriba de 17 puntos PPR.
   - **Banca a Courtland Sutton:** bajó del 15% al 7% de los targets.
-  - **Sorpresa: RJ Harvey.** Jugó el 48% de los snaps la semana pasada, y tiene el 18% de los targets en los últimos tres.
+  - **Sorpresa: RJ Harvey,** flex en PPR completo. Atrapó sus 18 targets de los últimos tres partidos, y ya jugó el 48% de los snaps. Búfalo es 3º en recepciones permitidas a corredores (5.2 por partido), aunque no les permite touchdown por aire desde la semana 3. Tiene piso, no techo: Coleman sigue siendo el de la zona roja.
 
 ### LAR @ SEA: Halcones Marinos -3.5, total 40.5, viernes 7:15 pm CDMX (8:15 pm ET) · Navidad
 
