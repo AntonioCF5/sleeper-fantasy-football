@@ -3,10 +3,10 @@
 Mismo formato que el recap de la Gallamijos. Corchetes = etiquetas de Eleven v3.
 
 **D1 · A CUADRO (cabina, ~13 s)**
-[playful] Mis corazones… se acabó la temporada regular de la Dinastía. [excited] ¡Felicidades a mis cuatro calificados! Dave, Rul, La Dona… y el Bebé. [laughs] Y ahora, rapidito…
+[playful] Mis corazones… se acabó la temporada regular de la Dinastía. [excited] ¡Felicidades a mis cuatro calificados! Dave, Rul, La Dona… y el Bebé. [laughs]
 
 **D1b · A CUADRO, cabeza agachada (clip ya pagado, se reutiliza)**
-…un momento de silencio por los caídos.
+Y ahora, rapidito… un momento de silencio por los caídos.
 
 **CAÍDOS · sin voz, solo cañonazos (5º → 12º)**
 | # | Equipo | Récord | Causa | Sello |

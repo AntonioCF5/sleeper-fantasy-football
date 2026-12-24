@@ -135,6 +135,12 @@ gráficas con su voz encima.
    pie. Pedir "single continuous shot, no cuts, she stays seated". Si un clip
    sale roto, se tapa con gráfica sobre la misma voz (`playoffs_mg.py entrada`)
    en vez de pagar otro.
+   Revisar también boca contra voz (tira de cuadros marcando dónde hay audio):
+   Wan a veces se queda sonriendo mientras la voz sigue, sobre todo tras
+   `[laughs]` al final del clip.
+6. **Clip reutilizado `recap-temporada-2026/b2.mp4`** (cabeza agachada, 6 s): YA
+   dice "Y ahora, rapidito… un momento de silencio por los caídos". El clip
+   anterior termina ANTES de esa frase, o se oye doble (pasó el 24-dic).
 
 ## Reglas que ya costaron retrabajo (no reaprender)
 
