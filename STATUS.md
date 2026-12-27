@@ -440,6 +440,13 @@ tells the user to re-check news once before accepting.
 
 ## Pending / next actions
 
+### 2026-12-27 (boletín del domingo por la tarde, semana 16 en juego; no salieron los del jueves 24 ni el viernes 25)
+
+- [ ] 🔴 **Dynasty Mexica (76-87 vs Samycas al corte de las 5:43pm ET):** lunes, St. Brown (costilla rota, decisión de último momento) si está activo; si no, LaPorta al FLEX. Inactivos ~6:45pm ET.
+- [ ] 🔴 **MEXICA (88.6-61.4 vs LaloCura, final probable vs CDuenes):** claim de Mason Taylor soltando a DeVito. Los dos claims del martes fallaron por no llevar baja.
+- [ ] 🟠 **Gallamijos Lg (5º-8º):** Sadiq por NYJ DEF. **TRC:** Cairo Santos $0 por McManus, opcional.
+- [ ] 🟠 **Semana 17:** BAL-CIN es jueves 8:15pm ET (Burrow, Higgins, Chase Brown, Hill, Chase, CIN DEF). BUF amarra el 1 de la AFC si pierde JAX esta noche: riesgo de descanso para Cook (DMX), Moore, Shakir y BUF DEF (TRC). No encontré confirmado si SF ya amarró el 1 de la NFC (McCaffrey, TRC).
+
 ### 2026-12-23 PM (boletín del miércoles por la noche, semana 16; manda sobre el de la mañana)
 
 - [ ] 🔴 **LoR:** Mahomes por Stroud antes del jueves 8:15pm ET (sigue Stroud puesto). Tremble por Harvey solo si declaran fuera a Waller antes del viernes 4:30pm ET; hay que mover a Javonte o Tuten a RB.

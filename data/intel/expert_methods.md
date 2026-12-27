@@ -1868,3 +1868,9 @@ without testing it.
 - **Check clinching scenarios a week ahead, including the other game (FF).** Week-17 rest risk can depend on a second result (BUF needs its own win AND a JAX loss), so name both conditions before warning about a star.
 - **A big total move is the weather signal, not the forecast alone (FF).** Most rain games barely move the line; HOU-PHI falling from 40 to 36.5 is the market saying it matters. Pair it with our implied-total check to see which side lost the points.
 - **Clear dead bench spots before the first kickoff (FF).** In a Thursday-to-Monday week, a benched player who kicks off early locks his roster spot. Drop him first if you may need a weekend add (never a protected handcuff or dynasty stash).
+
+### 2026-12-27 (Sal Flock League semifinals + FF week-16 Sunday live)
+- **Only wait on a Monday-night questionable if the pivot plays in the same game or window (FF).** St. Brown with LaPorta rostered is a free wait; without one, decide before Sunday's early games.
+- **Look for the slot where the matchup is really decided (Sal).** Go slot by slot, call most of them a wash, and spend the risk where the gap is (usually the flexes).
+- **Discount a receiver living on deep TDs when the new QB doesn't throw deep (Sal, DeVonta Smith with McKee).** Held up in week 16: 5.9 half-PPR points.
+- **Don't read a role change from a blowout half (FF).** A quiet half with a big lead is script, not usage.
