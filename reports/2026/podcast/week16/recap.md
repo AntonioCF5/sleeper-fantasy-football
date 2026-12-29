@@ -1,6 +1,6 @@
 # Recap semana 16
 
-*Escrito el lunes 28 de diciembre en la noche. Cada partido trae 3 takeaways numerados: cada quien dice uno, y si el compañero dice el tuyo, pasa al siguiente. El 1 es el titular. Los rankings "de la temporada" comparan contra los 478 juegos de equipo hasta el domingo. Falta Gigantes-Leones, que se juega hoy en la noche: se agrega cuando termine.*
+*Escrito el lunes 28 de diciembre en la noche. Cada partido trae 3 takeaways numerados: cada quien dice uno, y si el compañero dice el tuyo, pasa al siguiente. El 1 es el titular. Los rankings "de la temporada" comparan contra los 478 juegos de equipo hasta el domingo. El partido del lunes usa los datos de ESPN, porque el jugada por jugada avanzado sale hasta el martes.*
 
 ## Cómo leer los números
 
@@ -12,10 +12,11 @@
 
 ## Lo que pasó
 
-- **Fue la semana con menos puntos del año.** Con 15 partidos jugados van 38.7 por partido; la anterior más baja era la 2, con 40.4. Hubo 12 bajas y 3 altas.
+- **Fue la semana con menos puntos del año.** 37.9 por partido; la anterior más baja era la 2, con 40.4. Hubo 13 bajas y 3 altas.
 - **Los partidos se decidieron pegados a la zona de anotación.** Minnesota perdió dos balones adentro de la 13 y cayó por 7. San Francisco tuvo primera y gol en la 1 y sacó tres puntos. Dallas falló dos cuartas adentro de la 20 y perdió por 6. Denver entró cuatro veces a la zona roja y sacó un touchdown.
-- **El primer lugar de la Americana casi es de Búfalo.** Van 13-2 y lo amarran si ganan o empatan, o si el sábado Jacksonville no gana. En la Nacional, San Francisco también va 13-2, con Chicago a un juego.
-- **El Norte de la Americana se decide el jueves.** Cincinnati (10-5) gana la división si le gana a Baltimore, que ya está eliminado.
+- **El primer lugar de la Americana casi es de Búfalo.** Van 13-2 y lo amarran si ganan o empatan, o si el sábado Jacksonville no gana.
+- **La Nacional sigue abierta.** San Francisco va 13-2; Chicago y Detroit, 12-3. Se enfrentan el domingo en Chicago, y el que gane se lleva el Norte.
+- **El Norte de la Americana se decide el jueves si gana Cincinnati** (10-5) contra Baltimore, que ya está eliminado.
 
 ## Nuestros picks
 
@@ -23,8 +24,8 @@
 - **Cafés +3 empató.** Perdieron por 3 en tiempo extra, con un gol de campo a 6 segundos del final. Cerró en 2.5, así que tomar el +3 fue la diferencia entre empatar y perder.
 - **Patriotas +2.5 perdió por 34-0.** Es el peor fallo del año. Los dos modelos favorecían a Nueva Inglaterra, y nos apoyamos en cuatro partidos de DeVito. No le dimos peso a la semana corta después de Kansas City, y eso que lo teníamos anotado en contra.
 - **Bajas 53.5 en Bengalíes-Potros perdió; salieron 64.** Tres series de touchdown de Cincinnati nacieron de balones perdidos, y otras dos anotaciones arrancaron de la mitad del campo en adelante. Fuimos contra un mariscal que regala balones, y eso también hace puntos.
-- **Ganadores directos: 11-4.** Fallamos Minnesota, Nueva Inglaterra, Cleveland y San Francisco.
-- **En fantasy:** bien con Pat Bryant, Sean Tucker, Smith-Njigba y Justice Hill de sorpresa. Mal al sentar a Egbuka (23 puntos), al bajar a Rashee Rice (20), y al arrancar a Stevenson y a McBride.
+- **Ganadores directos: 12-4.** Fallamos Minnesota, Nueva Inglaterra, Cleveland y San Francisco.
+- **En fantasy:** bien con Pat Bryant, Sean Tucker, Isaiah Likely, y Justice Hill de sorpresa. Mal al sentar a Egbuka (23 puntos), al bajar a Rashee Rice (20), y al arrancar a Stevenson, a McBride y a Nabers.
 
 ## Partido por partido
 
@@ -41,7 +42,7 @@
 - **El dato:** Chicago se fue de 4 de 4 en cuarta oportunidad, y las cuatro fueron en sus dos series de touchdown del segundo tiempo.
   - **Contra el casino:** cerró CHI -3.5; Green Bay cubrió por 1.5. El total era 47.5 y salieron 40: bajas por 7.5.
   - **1.** **Quitaron tres puntos del marcador y ganaron por dos.** Con un gol de campo ya bueno, Green Bay se adelantó, y Ben Johnson aceptó el castigo para jugársela en cuarta y una. La convirtió, y en otra cuarta anotó Swift. Al final Love falló la conversión de dos que empataba, con 1:16.
-  - **2.** **Chicago ganó sin una sola jugada de 20 yardas.** Hizo 232 en total; solo ocho ganadores han necesitado menos este año. El pase promedio de Caleb viajó 5 yardas. No hay que asustarse con sus 7 puntos de fantasy, pero ahora recibe a Detroit.
+  - **2.** **Chicago ganó sin una sola jugada de 20 yardas.** Hizo 232 en total; solo ocho ganadores han necesitado menos este año. El pase promedio de Caleb viajó 5 yardas. No hay que asustarse con sus 7 puntos de fantasy: ahora recibe a Detroit, la 2ª que más permite a mariscales.
   - **3.** **Savion Williams viene subiendo desde hace un mes:** 1, 5, 6 y 8 targets. Hizo 105 yardas y touchdown, y no está en casi ninguna liga. Jacobs tuvo casi todo el backfield, y aun así 29 yardas en 16 acarreos, con éxito en solo 3. Ojo en Chicago: Monangai se pierde de 2 a 4 semanas, y Swift se queda solo.
 
 ### BUF @ DEN: Bills 24, Broncos 20 · Navidad
@@ -103,7 +104,7 @@
 ### NE @ NYJ: Patriotas 0, Jets 34
 
 - **El dato:** Nueva Inglaterra hizo 97 yardas, la menor cantidad de un equipo en la temporada.
-  - **Contra el casino:** cerró NYJ -2.5; Los Jets cubrieron por 31.5. El total era 41.5 y salieron 34: bajas por 7.5.
+  - **Contra el casino:** cerró NYJ -2.5; los Jets cubrieron por 31.5. El total era 41.5 y salieron 34: bajas por 7.5.
   - **1.** **Nunca pasó de la yarda 41 de los Jets.** Sus dos primeras series llegaron ahí cerca, y las dos murieron con captura en tercera y 3. Corrió 34 jugadas contra 75. DeVito no intentó un pase de 20 yardas, y su pase promedio viajó poco más de 2 yardas. Es la primera vez que los Jets dejan en cero a los Patriotas desde 1993.
   - **2.** **Klubnik jugó mejor de lo que dice cualquiera, y no lo agregues.** Completó 19 puntos porcentuales más de lo esperado, el sexto mejor partido de un mariscal en el año. Pero Geno tiene un esguince leve, y Glenn dijo que si está listo, juega. Además viene Minnesota, la que menos permite a mariscales.
   - **3.** **Breece Hall sigue sin rendir:** 21 acarreos para 65 yardas. Lleva cuatro partidos en los que hace como la mitad de lo que vale su uso. Braelon Allen, con un acarreo menos, sacó 105 yardas por tierra y touchdown. Garrett Wilson tuvo 126, y también enfrenta a Minnesota, 30ª contra receptores.
@@ -136,7 +137,7 @@
 
 - **El dato:** San Francisco tuvo primera y gol en la yarda 1, y luego tercera y 2 en la yarda 2. Sacó tres puntos entre las dos.
   - **Contra el casino:** cerró SF -1.5; Kansas City cubrió por 12.5. El total era 47.5 y salieron 29: bajas por 18.5.
-  - **1.** **A McCaffrey lo pararon atrás dos veces seguidas desde la 1.** Ese es el partido. Kyle Shanahan ya va 0-6 contra Kansas City como entrenador en jefe. San Francisco no amarró el primer lugar: el domingo necesita al menos empatar y que Chicago no gane. Por eso es difícil que descanse titulares.
+  - **1.** **A McCaffrey lo pararon atrás dos veces seguidas desde la 1.** Ese es el partido. Kyle Shanahan ya va 0-6 contra Kansas City como entrenador en jefe. Y con el triunfo de Detroit el lunes, San Francisco ya no puede amarrar el primer lugar en la semana 17. Por eso es difícil que descanse titulares.
   - **2.** **McCaffrey hizo menos de la mitad de lo que vale su uso:** 9.7 puntos contra 21. Tuvo 7 targets y tres acarreos dentro de la yarda 5. No cambió el rol; cambió el resultado. Recibe a Filadelfia. No se sienta.
   - **3.** **Sin Evans ni Deebo, los targets se fueron a dos veteranos:** Demarcus Robinson, con el 63% de las yardas aéreas, y Keenan Allen, con 8 targets. En Kansas City, Rice y Kelce se llevaron más de la mitad de los targets, con el pase cortísimo de siempre.
 
@@ -148,9 +149,19 @@
   - **2.** **Jacksonville ganó por tierra, no con Lawrence.** Tuvo éxito en el 65% de sus acarreos, el octavo mejor partido del año. Lawrence completó 12 de 24, muy por debajo de lo esperado. Parker Washington tuvo 7 targets y 4 yardas: el uso está, el resultado no.
   - **3.** **Pickens es el volumen más seguro de la final:** 38% de los targets, tres en la zona de anotación. Lamb quedó en protocolo de conmoción. Spann-Ford, 21 puntos con el 90% de los snaps, es el ala cerrada titular porque Ferguson está en reserva de lesionados. Recibe a los Gigantes.
 
+### NYG @ DET: Gigantes 10, Leones 17 · lunes en la noche
+
+- **El dato:** los Gigantes convirtieron 1 de 12 en tercera oportunidad, y aun así cubrieron por medio punto.
+  - **Contra el casino:** cerró DET -7.5; los Gigantes cubrieron por 0.5. El total era 50.5 y salieron 27: bajas por 23.5.
+  - **1.** **Una captura decidió el spread.** Detroit ganaba 14-10 y tenía tercera y 5 en la yarda 6 con cuatro minutos. Capturaron a Goff para menos 10, y tuvo que patear: 17-10. Con el touchdown, Detroit cubría. Según ESPN, nunca bajó de 66% de probabilidad de ganar.
+  - **2.** **Dos series hicieron todo el daño.** Los dos touchdowns de Detroit salieron en 11 jugadas y 152 yardas, con pases de 30, 42 y 30. En sus otras nueve series promedió 21 yardas. Y los Gigantes cerraron el primer tiempo a 2 yardas de anotar: con dos segundos y primera y gol en la 3, McCarthy corrió y lo pararon.
+  - **3.** **Likely es el receptor uno de los Gigantes hoy:** 11 targets, 96 yardas y touchdown. Nabers tuvo 8 para solo 34 yardas, y ahora visita Dallas, la 3ª que más permite a receptores: no lo sientes. En Detroit, Gibbs lleva seis partidos seguidos de 100 yardas totales, y St. Brown hizo 104 con una costilla rota.
+
 ## Lesiones
 
 - **Willis (Miami):** cirugía, fuera el resto del año. Entra Kyle McCord contra Búfalo.
+- **J.J. McCarthy (Gigantes):** salió lastimado al final del partido y entró Winston. Al medio tiempo ya lo habían revisado por conmoción y lo dieron de alta. No hay diagnóstico todavía.
+- **Brian Branch (Detroit):** conmoción y espalda; lo llevaron al hospital a revisión. Es el safety de una defensa que se juega la división el domingo.
 - **Geno Smith (Jets):** esguince leve de rodilla. Si está listo, juega; si no, Klubnik.
 - **Lamar Jackson (Baltimore):** fuera los dos partidos que quedan. Sigue Brissett.
 - **Shough (Nueva Orleans):** descartado para la semana 17. Sigue Rattler.
@@ -176,31 +187,31 @@
 
 **Corredores**
 1. **Audric Estimé (Nueva Orleans, 28%):** 50% del backfield (antes 37%) en el 45% de los snaps, con 15 acarreos y 3 targets. Lo comparte con Etienne. Visita Atlanta, la 5ª que más permite a corredores. **17%.**
-2. **Justice Hill (Baltimore, libre en el 46%):** 50% del backfield (antes 27%) en el 54% de los snaps, con 16 acarreos. Sus snaps van 40, 47 y 54%. Visita Cincinnati, la 22ª, y juega el jueves. **15%.**
+2. **Justice Hill (Baltimore, libre en el 46%):** 50% del backfield (antes 27%) en el 54% de los snaps, con 16 acarreos. Sus snaps van 40, 47 y 54%. Visita Cincinnati, la 23ª, y juega el jueves. **15%.**
 3. **RJ Harvey (Denver, libre en el 24%):** 50% del backfield (antes 33%) en el 48% de los snaps, con 6 targets. En PPR completo sube. Visita Nueva Inglaterra, la 12ª. **13%.**
-4. **Emanuel Wilson (Seattle, libre en el 42%):** 76% del backfield (antes 52%) en el 69% de los snaps, con 24 acarreos. Visita Carolina, la 3ª en la temporada y 14ª ajustada por rival. Todo depende de Charbonnet. **9%; sin Charbonnet, 21%.**
-5. **Brian Robinson Jr. (Atlanta, libre en el 41%):** 71% del backfield (antes 31%), pero en el 45% de los snaps. Recibe a Nueva Orleans, la que más permite a corredores. Espera la noticia de Bijan el miércoles. **5%; sin Bijan, 19%.**
-6. **Croskey-Merritt (Washington, libre en el 26%):** 75% del backfield (antes 58%) en el 60% de los snaps. El rol es el mejor de la lista y el rival el peor: Jacksonville, la 32ª. **9%.**
-7. **Dylan Sampson (Cleveland, libre en el 47%):** 50% del backfield (antes 36%) en el 69% de los snaps, con 5 targets. Recibe a Indianápolis, la 10ª. **7%.**
-
+4. **Tyrone Tracy Jr. (Gigantes, 24%):** 57% del backfield (antes 17%), con 10 acarreos contra 5 de Skattebo, y 3 targets. Los snaps salen el martes. Visita Dallas, la 2ª que más permite a corredores. Nadie ha explicado por qué bajó Skattebo, así que revisa los reportes del miércoles. **11%.**
+5. **Emanuel Wilson (Seattle, libre en el 42%):** 76% del backfield (antes 52%) en el 69% de los snaps, con 24 acarreos. Visita Carolina, la 3ª en la temporada y 15ª ajustada por rival. Todo depende de Charbonnet. **9%; sin Charbonnet, 21%.**
+6. **Brian Robinson Jr. (Atlanta, libre en el 41%):** 71% del backfield (antes 31%), pero en el 45% de los snaps. Recibe a Nueva Orleans, la que más permite a corredores. Espera la noticia de Bijan el miércoles. **5%; sin Bijan, 19%.**
+7. **Croskey-Merritt (Washington, libre en el 27%):** 75% del backfield (antes 58%) en el 60% de los snaps. El rol es el mejor de la lista y el rival el peor: Jacksonville, la 32ª. **9%.**
+8. **Dylan Sampson (Cleveland, libre en el 47%):** 50% del backfield (antes 36%) en el 69% de los snaps, con 5 targets. Recibe a Indianápolis, la 10ª. **7%.**
 - *Si está libre en tu liga:* Jeremiyah Love (Arizona, 76%), con el 46% de los acarreos en su regreso. Recibe a Las Vegas, la 8ª.
 
 **Receptores**
-1. **Jordyn Tyson (Nueva Orleans, libre en el 43%):** 40% de los targets (antes 17%) en el 73% de los snaps. Visita Atlanta, la 10ª. Fue una paliza, así que no cuentes con 40%, pero ya le ganó el puesto a Vele. **17%.**
+1. **Jordyn Tyson (Nueva Orleans, libre en el 43%):** 40% de los targets (antes 17%) en el 73% de los snaps. Visita Atlanta, la 11ª. Fue una paliza, así que no cuentes con 40%, pero ya le ganó el puesto a Vele. **17%.**
 2. **Konata Mumpfield (Rams, 46%):** 32% de los targets (antes 10%) en el 87% de los snaps, con 12. Visita Tampa, la 21ª. Vale mientras Adams no juegue. **15%.**
 3. **Antonio Williams (Washington, 30%):** 33% de los targets (antes 17%) en el 79% de los snaps, aunque fueron 6. Visita Jacksonville, la 6ª, el sábado. **11%.**
-4. **Marvin Harrison Jr. (Houston, 41%):** 32% de los targets (antes 11%) en el 72% de los snaps, con dos semanas seguidas anotando. Visita Green Bay, la 16ª y 26ª ajustada, el lunes. **9%.**
+4. **Marvin Harrison Jr. (Houston, 42%):** 32% de los targets (antes 11%) en el 72% de los snaps, con dos semanas seguidas anotando. Visita Green Bay, la 16ª y 26ª ajustada, el lunes. **9%.**
 5. **Reggie Virgil (Arizona, 13%):** 23% de los targets (antes 8%) en el 89% de los snaps. Sacó 25 yardas porque Beck no conectó un pase largo, pero lleva tres partidos seguidos arriba del 20% de los targets. Recibe a Las Vegas, la 7ª en la temporada y 2ª ajustada por rival. **7%.**
 6. **Savion Williams (Green Bay, 1%):** 23% de los targets (antes 10%) en el 60% de los snaps. Recibe a Houston, la 25ª. **7%.**
-7. **Calvin Ridley (Tennessee, 4%):** 26% de los targets (antes 6%) en el 87% de los snaps, y 42% de las yardas aéreas. Recibe a Pittsburgh, la 22ª. Solo si sigue fuera Tate. **5%.**
+7. **Calvin Ridley (Tennessee, 3%):** 26% de los targets (antes 6%) en el 87% de los snaps, y 42% de las yardas aéreas. Recibe a Pittsburgh, la 22ª. Solo si sigue fuera Tate. **5%.**
 8. **Jahan Dotson (Atlanta, 8%):** 23% de los targets (antes 14%) en el 98% de los snaps. Recibe a Nueva Orleans, la 26ª. Solo si no juega London. **5%.**
 9. **Demarcus Robinson (San Francisco, 3%):** 31% de los targets (la semana pasada, 3%) en el 73% de los snaps. Recibe a Filadelfia, la 2ª que más permite. Solo si no juegan Evans ni Deebo. **3%.**
 10. **Ryan Flournoy (Dallas, 33%):** 5% de los targets en el 68% de los snaps, sin recepciones. Es el seguro de Lamb. **1%; sin Lamb, 9%.**
 
 **Alas cerradas**
-1. **Mark Andrews (Baltimore, 37%):** 19% de los targets (antes 15%) en el 65% de los snaps. Visita Cincinnati, la 5ª que más permite y la 1ª ajustada por rival, el jueves. **11%.**
+1. **Mark Andrews (Baltimore, 36%):** 19% de los targets (antes 15%) en el 65% de los snaps. Visita Cincinnati, la 5ª que más permite y la 1ª ajustada por rival, el jueves. **11%.**
 2. **Dallas Goedert (Filadelfia, 39%):** 12% de los targets (antes 16%), pero en el 85% de los snaps. Visita San Francisco, la 11ª. **7%.**
-3. **Brevyn Spann-Ford (Dallas, 1%):** 15% de los targets (antes 7%) en el 90% de los snaps. Es el titular lo que queda del año. Recibe a los Gigantes, la 18ª. **7%.**
+3. **Brevyn Spann-Ford (Dallas, 1%):** 15% de los targets (antes 7%) en el 90% de los snaps. Es el titular lo que queda del año. Recibe a los Gigantes, la 17ª. **7%.**
 4. **Colby Parkinson (Rams, 6%):** 13% de los targets en el 79% de los snaps, y viene de 6, 10 y 5 targets. Visita Tampa, la 8ª. Salió tocado de la cadera, y McVay dice que va a estar bien. **5%.**
 5. **Jonnu Smith (Green Bay, 2%):** 17% de los targets (antes 2%) en el 81% de los snaps. Recibe a Houston, la 27ª. Ligas profundas. **1%.**
 
@@ -208,19 +219,20 @@
 1. **Shedeur Sanders (Cleveland, 35%):** 232 yardas y touchdown, con el 18% de los acarreos del equipo. Recibe a Indianápolis, la 14ª. **9%.**
 2. **Spencer Rattler (Nueva Orleans, 14%):** 24.5 puntos, con dos touchdowns en tercera y larga. Visita Atlanta, la 15ª. **7%; en superflex, 17%.**
 3. **Jacoby Brissett (Baltimore, 14%):** 217 yardas y touchdown. Visita Cincinnati, la 10ª y la 1ª ajustada por rival, el jueves. **5%.**
-4. **Sam Darnold (Seattle, 49%):** 19 de 23, pero solo 173 yardas. Visita Carolina, la 16ª. Piso, no techo. **3%.**
-
+4. **Sam Darnold (Seattle, 50%):** 19 de 23, pero solo 173 yardas. Visita Carolina, la 16ª. Piso, no techo. **3%.**
+5. **J.J. McCarthy (Gigantes, 27%):** 182 yardas y touchdown. Visita Dallas, la 5ª que más permite. Salió lastimado al final: espera el reporte médico. **1%; si practica completo, 9%.**
 - *Superflex:* Drew Allar (Pittsburgh, casi en ninguna liga) es titular en Tennessee, la que más permite a mariscales. **5%.**
 
 **Defensivas**
-1. **Búfalo (41%)** en Miami: 13.5 puntos implícitos, y Miami cambia a Willis por McCord. Es la mejor de la semana por mucho.
+1. **Búfalo (42%)** en Miami: 13.5 puntos implícitos, y Miami cambia a Willis por McCord. Es la mejor de la semana por mucho.
 2. **Las Vegas (12%)** en Arizona: 20.5 implícitos. Beck viene de ser 0 de 8 en pase largo.
 3. **Cleveland (46%)** contra Indianápolis: 18 implícitos. Richardson viene de cinco balones perdidos.
-4. **Green Bay (41%)** contra Houston: 20 implícitos, el lunes.
+4. **Green Bay (42%)** contra Houston: 20 implícitos, el lunes.
 5. **Tennessee (2%)** contra Pittsburgh: 19.5 implícitos, con Allar en su primera titularidad.
 
 ## Los que NO
 
+- **Malachi Fields (Gigantes, 35 mil agregados):** 4 targets para 9 yardas el lunes. En sus últimos tres partidos suma 10 targets y 14 yardas.
 - **Cade Klubnik (Jets, 137 mil agregados):** Geno es el titular si está sano, y el rival es Minnesota, la 32ª que permite a mariscales.
 - **Isaac TeSlaa (Detroit, 112 mil agregados):** el lunes fue banca por decisión del coach, sin lesión. Ni siquiera se uniformó.
 - **Caleb Douglas (Miami, libre en el 43%):** 180 yardas, pero pierde a su mariscal y enfrenta a Búfalo, la 3ª que más permite ajustada por rival. El rival ayuda; McCord es la duda. Flex de emergencia, no una puja.

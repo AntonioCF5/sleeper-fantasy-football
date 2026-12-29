@@ -1,7 +1,7 @@
 {
  "season": "2026",
  "week": 16,
- "generated": "2026-12-28T21:26:07.252077-06:00",
+ "generated": "2026-12-28T22:24:14.343838-06:00",
  "record": "Semana 16: **0-2-1** · Temporada: **13-22-1**",
  "picks": [
   {
@@ -35,17 +35,17 @@
  "summary": {
   "fav": [
    10,
-   5,
+   6,
    0
   ],
   "home": [
    8,
-   7,
+   8,
    0
   ],
   "ou": [
    3,
-   12,
+   13,
    0
   ]
  },
@@ -319,14 +319,25 @@
    "miss": -3.0,
    "ou": "bajas",
    "picks": []
-  }
- ],
- "pending": [
+  },
   {
    "game": "NYG@DET",
-   "date": "2026-12-29T01:15:00+00:00"
+   "away": "NYG",
+   "home": "DET",
+   "as": 10,
+   "hs": 17,
+   "winner": "DET",
+   "spread": -7.5,
+   "total": 50.5,
+   "line_txt": "DET -7.5",
+   "ats": "NYG",
+   "cover_by": 0.5,
+   "miss": -0.5,
+   "ou": "bajas",
+   "picks": []
   }
  ],
+ "pending": [],
  "games": [
   {
    "game": "HOU@PHI",
@@ -1113,7 +1124,7 @@
       "name": "Emanuel Wilson",
       "now": 0.7647058823529411,
       "snap": 0.6935483870967742,
-      "owned": 58.3
+      "owned": 57.8
      },
      "game": "LAR@SEA",
      "news": "Zach Charbonnet (concussion) hopeful to return in Week 17"
@@ -1154,7 +1165,7 @@
       "name": "Konata Mumpfield",
       "now": 0.3157894736842105,
       "snap": 0.8709677419354839,
-      "owned": 46.1
+      "owned": 45.7
      },
      "game": "LAR@SEA",
      "news": "Davante Adams (hamstring) unlikely to play in Week 17"
@@ -1651,7 +1662,7 @@
       "name": "Jahan Dotson",
       "now": 0.23333333333333334,
       "snap": 0.9795918367346939,
-      "owned": 7.5
+      "owned": 7.7
      },
      "game": "TB@ATL",
      "news": "Drake London - Day-to-day, per coach"
@@ -1675,7 +1686,7 @@
       "name": "Brian Robinson Jr.",
       "now": 0.7142857142857143,
       "snap": 0.4489795918367347,
-      "owned": 58.9
+      "owned": 58.5
      },
      "game": "TB@ATL",
      "news": "Bijan Robinson - Deemed day-to-day by head coach"
@@ -1743,7 +1754,7 @@
       "name": "Sean Tucker",
       "now": 0.8918918918918919,
       "snap": 0.7083333333333334,
-      "owned": 85.3
+      "owned": 85.2
      },
      "game": "TB@ATL",
      "news": "Bucky Irving - Not entirely ruled out from returning"
@@ -2186,7 +2197,7 @@
       "name": "Spencer Rattler",
       "now": 1.0,
       "snap": 1.0,
-      "owned": 13.9
+      "owned": 13.8
      },
      "game": "ARI@NO",
      "news": "Tyler Shough (shoulder) will not play in Week 17",
@@ -2473,7 +2484,7 @@
       "name": "Tommy DeVito",
       "now": 0.7941176470588235,
       "snap": 0.7941176470588235,
-      "owned": 6.5
+      "owned": 6.4
      },
      "game": "NE@NYJ",
      "news": "Drake Maye (fibula) will not return in Week 17",
@@ -3041,7 +3052,7 @@
       "name": "Brock Bowers",
       "now": 0.28125,
       "snap": 0.8732394366197183,
-      "owned": 97.9
+      "owned": 98.0
      },
      "game": "TEN@LV",
      "news": "Michael Mayer (knee) inactive for Week 16"
@@ -3082,7 +3093,7 @@
       "name": "Calvin Ridley",
       "now": 0.2647058823529412,
       "snap": 0.8688524590163934,
-      "owned": 3.5
+      "owned": 3.4
      },
      "game": "TEN@LV",
      "news": "Carnell Tate - Won't play Sunday"
@@ -3476,6 +3487,100 @@
     }
    ],
    "blowout": null
+  },
+  {
+   "game": "NYG@DET",
+   "away": "NYG",
+   "home": "DET",
+   "away_id": "19",
+   "home_id": "8",
+   "as": 10,
+   "hs": 17,
+   "row": {
+    "game": "NYG@DET",
+    "away": "NYG",
+    "home": "DET",
+    "as": 10,
+    "hs": 17,
+    "winner": "DET",
+    "spread": -7.5,
+    "total": 50.5,
+    "line_txt": "DET -7.5",
+    "ats": "NYG",
+    "cover_by": 0.5,
+    "miss": -0.5,
+    "ou": "bajas",
+    "picks": []
+   },
+   "box": {
+    "NYG": {
+     "yds": "256",
+     "ypp": "4.7",
+     "to": "0",
+     "third": "1-12",
+     "sacks": "2",
+     "rz": "0-1",
+     "top": "24:24",
+     "ypa": "5.6",
+     "ypc": "3.4"
+    },
+    "DET": {
+     "yds": "353",
+     "ypp": "5.4",
+     "to": "2",
+     "third": "6-14",
+     "sacks": "3",
+     "rz": "1-2",
+     "top": "35:36",
+     "ypa": "6.9",
+     "ypc": "3.8"
+    }
+   },
+   "top": [
+    {
+     "pid": "9221",
+     "name": "Jahmyr Gibbs",
+     "pos": "RB",
+     "team": "DET",
+     "ppr": 24.4,
+     "line": "tierra 25-94, 1 TD · recepción 4/6, 10 yds, 1 TD"
+    },
+    {
+     "pid": "8131",
+     "name": "Isaiah Likely",
+     "pos": "TE",
+     "team": "NYG",
+     "ppr": 22.6,
+     "line": "7/11, 96 yds, 1 TD"
+    },
+    {
+     "pid": "8148",
+     "name": "Jameson Williams",
+     "pos": "WR",
+     "team": "DET",
+     "ppr": 16.0,
+     "line": "6/6, 94 yds"
+    },
+    {
+     "pid": "7547",
+     "name": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "team": "DET",
+     "ppr": 15.4,
+     "line": "5/9, 104 yds"
+    },
+    {
+     "pid": "3163",
+     "name": "Jared Goff",
+     "pos": "QB",
+     "team": "DET",
+     "ppr": 13.0,
+     "line": "24/32, 275 yds, 1 TD, 0 INT"
+    }
+   ],
+   "swings": [],
+   "injuries": [],
+   "blowout": null
   }
  ],
  "injuries": [
@@ -3534,7 +3639,7 @@
     "name": "Emanuel Wilson",
     "now": 0.7647058823529411,
     "snap": 0.6935483870967742,
-    "owned": 58.3
+    "owned": 57.8
    },
    "game": "LAR@SEA",
    "news": "Zach Charbonnet (concussion) hopeful to return in Week 17"
@@ -3558,7 +3663,7 @@
     "name": "Konata Mumpfield",
     "now": 0.3157894736842105,
     "snap": 0.8709677419354839,
-    "owned": 46.1
+    "owned": 45.7
    },
    "game": "LAR@SEA",
    "news": "Davante Adams (hamstring) unlikely to play in Week 17"
@@ -3582,7 +3687,7 @@
     "name": "Jahan Dotson",
     "now": 0.23333333333333334,
     "snap": 0.9795918367346939,
-    "owned": 7.5
+    "owned": 7.7
    },
    "game": "TB@ATL",
    "news": "Drake London - Day-to-day, per coach"
@@ -3606,7 +3711,7 @@
     "name": "Brian Robinson Jr.",
     "now": 0.7142857142857143,
     "snap": 0.4489795918367347,
-    "owned": 58.9
+    "owned": 58.5
    },
    "game": "TB@ATL",
    "news": "Bijan Robinson - Deemed day-to-day by head coach"
@@ -3674,7 +3779,7 @@
     "name": "Sean Tucker",
     "now": 0.8918918918918919,
     "snap": 0.7083333333333334,
-    "owned": 85.3
+    "owned": 85.2
    },
    "game": "TB@ATL",
    "news": "Bucky Irving - Not entirely ruled out from returning"
@@ -3760,7 +3865,7 @@
     "name": "Spencer Rattler",
     "now": 1.0,
     "snap": 1.0,
-    "owned": 13.9
+    "owned": 13.8
    },
    "game": "ARI@NO",
    "news": "Tyler Shough (shoulder) will not play in Week 17",
@@ -3848,7 +3953,7 @@
     "name": "Tommy DeVito",
     "now": 0.7941176470588235,
     "snap": 0.7941176470588235,
-    "owned": 6.5
+    "owned": 6.4
    },
    "game": "NE@NYJ",
    "news": "Drake Maye (fibula) will not return in Week 17",
@@ -3916,7 +4021,7 @@
     "name": "Brock Bowers",
     "now": 0.28125,
     "snap": 0.8732394366197183,
-    "owned": 97.9
+    "owned": 98.0
    },
    "game": "TEN@LV",
    "news": "Michael Mayer (knee) inactive for Week 16"
@@ -3940,7 +4045,7 @@
     "name": "Calvin Ridley",
     "now": 0.2647058823529412,
     "snap": 0.8688524590163934,
-    "owned": 3.5
+    "owned": 3.4
    },
    "game": "TEN@LV",
    "news": "Carnell Tate - Won't play Sunday"
@@ -3971,11 +4076,11 @@
     "name": "J.J. McCarthy",
     "pos": "QB",
     "team": "NYG",
-    "owned": 26.6,
-    "started": 9.5,
-    "trend": 9297,
-    "pts_wk": 5.6,
-    "line_wk": "13/21, 128 yds, 0 TD, 0 INT",
+    "owned": 26.8,
+    "started": 9.7,
+    "trend": 9075,
+    "pts_wk": 11.8,
+    "line_wk": "16/29, 182 yds, 1 TD, 0 INT",
     "now": null,
     "pre": {
      "snap": 0.7507374631268436,
@@ -4013,9 +4118,9 @@
     "name": "Shedeur Sanders",
     "pos": "QB",
     "team": "CLE",
-    "owned": 34.9,
-    "started": 13.4,
-    "trend": 4176,
+    "owned": 35.2,
+    "started": 13.6,
+    "trend": 4496,
     "pts_wk": 14.7,
     "line_wk": "23/37, 232 yds, 1 TD, 0 INT",
     "now": {
@@ -4061,9 +4166,9 @@
     "name": "Spencer Rattler",
     "pos": "QB",
     "team": "NO",
-    "owned": 13.9,
-    "started": 8.6,
-    "trend": 57024,
+    "owned": 13.8,
+    "started": 8.7,
+    "trend": 61088,
     "pts_wk": 24.5,
     "line_wk": "18/27, 293 yds, 3 TD, 0 INT",
     "now": {
@@ -4111,7 +4216,7 @@
     "name": "Tommy DeVito",
     "pos": "QB",
     "team": "NE",
-    "owned": 6.5,
+    "owned": 6.4,
     "started": 2.7,
     "trend": 0,
     "pts_wk": 2.0,
@@ -4162,7 +4267,7 @@
     "pos": "QB",
     "team": "ATL",
     "owned": 7.0,
-    "started": 1.2,
+    "started": 1.1,
     "trend": 0,
     "pts_wk": 6.8,
     "line_wk": "20/31, 196 yds, 0 TD, 1 INT",
@@ -4213,7 +4318,7 @@
     "team": "NYJ",
     "owned": 0,
     "started": 0,
-    "trend": 137304,
+    "trend": 137700,
     "pts_wk": 19.1,
     "line_wk": "18/27, 260 yds, 2 TD, 0 INT",
     "now": {
@@ -4261,9 +4366,9 @@
     "name": "Sam Darnold",
     "pos": "QB",
     "team": "SEA",
-    "owned": 49.3,
-    "started": 19.5,
-    "trend": 1590,
+    "owned": 49.6,
+    "started": 19.3,
+    "trend": 1644,
     "pts_wk": 11.2,
     "line_wk": "19/23, 173 yds, 1 TD, 0 INT",
     "now": {
@@ -4280,9 +4385,9 @@
      "touch": null,
      "g": 11
     },
-    "proj": 16.5,
+    "proj": 16.4,
     "uproj": null,
-    "est": 16.5,
+    "est": 16.4,
     "opp": "@ CAR",
     "opp_rank": 16,
     "inj": null,
@@ -4309,8 +4414,8 @@
     "name": "Jacoby Brissett",
     "pos": "QB",
     "team": "BAL",
-    "owned": 13.7,
-    "started": 3.0,
+    "owned": 13.8,
+    "started": 3.1,
     "trend": 0,
     "pts_wk": 13.0,
     "line_wk": "22/33, 217 yds, 1 TD, 1 INT",
@@ -4359,9 +4464,9 @@
     "name": "Brian Robinson Jr.",
     "pos": "RB",
     "team": "ATL",
-    "owned": 58.9,
-    "started": 29.8,
-    "trend": 5910,
+    "owned": 58.5,
+    "started": 29.3,
+    "trend": 6300,
     "pts_wk": 5.2,
     "line_wk": "tierra 8-29 · recepción 2/2, 3 yds",
     "now": {
@@ -4412,9 +4517,9 @@
     "name": "Emanuel Wilson",
     "pos": "RB",
     "team": "SEA",
-    "owned": 58.3,
-    "started": 20.9,
-    "trend": 14616,
+    "owned": 57.8,
+    "started": 20.6,
+    "trend": 15264,
     "pts_wk": 13.9,
     "line_wk": "tierra 24-113 · recepción 2/2, 6 yds",
     "now": {
@@ -4464,9 +4569,9 @@
     "name": "Samaje Perine",
     "pos": "RB",
     "team": "CIN",
-    "owned": 58.4,
-    "started": 28.6,
-    "trend": 29904,
+    "owned": 58.3,
+    "started": 27.9,
+    "trend": 30060,
     "pts_wk": 31.6,
     "line_wk": "tierra 20-137, 1 TD · recepción 3/4, 29 yds, 1 TD",
     "now": {
@@ -4516,9 +4621,9 @@
     "name": "Jacory Croskey-Merritt",
     "pos": "RB",
     "team": "WAS",
-    "owned": 73.6,
-    "started": 29.6,
-    "trend": 15885,
+    "owned": 73.3,
+    "started": 29.9,
+    "trend": 16128,
     "pts_wk": 21.2,
     "line_wk": "tierra 23-128, 1 TD · recepción 1/1, 14 yds",
     "now": {
@@ -4567,8 +4672,8 @@
     "name": "RJ Harvey",
     "pos": "RB",
     "team": "DEN",
-    "owned": 76.0,
-    "started": 42.3,
+    "owned": 76.1,
+    "started": 41.9,
     "trend": 0,
     "pts_wk": 13.2,
     "line_wk": "tierra 8-33 · recepción 5/6, 49 yds",
@@ -4618,8 +4723,8 @@
     "pos": "RB",
     "team": "NO",
     "owned": 27.8,
-    "started": 8.7,
-    "trend": 65403,
+    "started": 9.2,
+    "trend": 69918,
     "pts_wk": 23.7,
     "line_wk": "tierra 15-79, 2 TD · recepción 3/3, 8 yds",
     "now": {
@@ -4668,9 +4773,9 @@
     "name": "Justice Hill",
     "pos": "RB",
     "team": "BAL",
-    "owned": 53.5,
-    "started": 22.4,
-    "trend": 53181,
+    "owned": 54.0,
+    "started": 22.9,
+    "trend": 54342,
     "pts_wk": 17.3,
     "line_wk": "tierra 16-102, 1 TD · recepción 1/2, 1 yds",
     "now": {
@@ -4691,7 +4796,7 @@
     "uproj": 12.0,
     "est": 10.1,
     "opp": "@ CIN",
-    "opp_rank": 22,
+    "opp_rank": 23,
     "inj": null,
     "tier": "C",
     "faab": "1-5%",
@@ -4707,10 +4812,10 @@
       "PIT"
      ],
      "ranks": [
-      22,
+      23,
       16
      ],
-     "avg": 19.0,
+     "avg": 19.5,
      "pos": "RB"
     }
    },
@@ -4719,11 +4824,11 @@
     "name": "Tyrone Tracy Jr.",
     "pos": "RB",
     "team": "NYG",
-    "owned": 22.9,
-    "started": 5.0,
-    "trend": 14850,
-    "pts_wk": 5.9,
-    "line_wk": "tierra 7-25 · recepción 2/2, 14 yds",
+    "owned": 23.9,
+    "started": 5.2,
+    "trend": 14328,
+    "pts_wk": 6.8,
+    "line_wk": "tierra 10-34 · recepción 2/3, 14 yds",
     "now": null,
     "pre": {
      "snap": 0.2048780487804878,
@@ -4761,8 +4866,8 @@
     "name": "Dylan Sampson",
     "pos": "RB",
     "team": "CLE",
-    "owned": 52.8,
-    "started": 15.8,
+    "owned": 52.6,
+    "started": 15.7,
     "trend": 0,
     "pts_wk": 8.6,
     "line_wk": "tierra 8-28 · recepción 4/5, 18 yds",
@@ -4800,9 +4905,9 @@
      ],
      "ranks": [
       10,
-      22
+      23
      ],
-     "avg": 16.0,
+     "avg": 16.5,
      "pos": "RB"
     }
    },
@@ -4811,7 +4916,7 @@
     "name": "J.K. Dobbins",
     "pos": "RB",
     "team": "JAX",
-    "owned": 39.4,
+    "owned": 38.8,
     "started": 9.3,
     "trend": 0,
     "pts_wk": 9.9,
@@ -4861,9 +4966,9 @@
     "name": "Tank Bigsby",
     "pos": "RB",
     "team": "PHI",
-    "owned": 35.3,
-    "started": 11.8,
-    "trend": 13230,
+    "owned": 35.2,
+    "started": 11.6,
+    "trend": 13405,
     "pts_wk": 13.7,
     "line_wk": "tierra 12-69, 1 TD · recepción 2/2, -12 yds",
     "now": {
@@ -4900,9 +5005,9 @@
      ],
      "ranks": [
       30,
-      18
+      17
      ],
-     "avg": 24.0,
+     "avg": 23.5,
      "pos": "RB"
     }
    },
@@ -4911,7 +5016,7 @@
     "name": "Emari Demercado",
     "pos": "RB",
     "team": "HOU",
-    "owned": 2.6,
+    "owned": 2.5,
     "started": 0.4,
     "trend": 0,
     "pts_wk": 7.2,
@@ -4963,9 +5068,9 @@
     "name": "Jordyn Tyson",
     "pos": "WR",
     "team": "NO",
-    "owned": 57.1,
-    "started": 15.7,
-    "trend": 9848,
+    "owned": 57.4,
+    "started": 15.8,
+    "trend": 10208,
     "pts_wk": 14.6,
     "line_wk": "6/10, 86 yds",
     "now": {
@@ -4986,7 +5091,7 @@
     "uproj": 24.3,
     "est": 16.6,
     "opp": "@ ATL",
-    "opp_rank": 10,
+    "opp_rank": 11,
     "inj": null,
     "tier": "B",
     "faab": "15-25%",
@@ -5003,10 +5108,10 @@
       "TB"
      ],
      "ranks": [
-      10,
+      11,
       21
      ],
-     "avg": 15.5,
+     "avg": 16.0,
      "pos": "WR"
     }
    },
@@ -5016,8 +5121,8 @@
     "pos": "WR",
     "team": "MIA",
     "owned": 56.6,
-    "started": 27.0,
-    "trend": 27936,
+    "started": 26.9,
+    "trend": 28816,
     "pts_wk": 26.0,
     "line_wk": "8/13, 180 yds",
     "now": {
@@ -5066,9 +5171,9 @@
     "name": "Konata Mumpfield",
     "pos": "WR",
     "team": "LAR",
-    "owned": 46.1,
-    "started": 16.0,
-    "trend": 8766,
+    "owned": 45.7,
+    "started": 15.9,
+    "trend": 10809,
     "pts_wk": 13.3,
     "line_wk": "6/12, 73 yds",
     "now": {
@@ -5119,7 +5224,7 @@
     "pos": "WR",
     "team": "PIT",
     "owned": 79.3,
-    "started": 36.6,
+    "started": 36.7,
     "trend": 0,
     "pts_wk": 8.7,
     "line_wk": "4/11, 47 yds",
@@ -5169,9 +5274,9 @@
     "name": "Antonio Williams",
     "pos": "WR",
     "team": "WAS",
-    "owned": 30.0,
-    "started": 6.2,
-    "trend": 12487,
+    "owned": 29.8,
+    "started": 6.4,
+    "trend": 13401,
     "pts_wk": 21.3,
     "line_wk": "5/6, 103 yds, 1 TD",
     "now": {
@@ -5220,9 +5325,9 @@
     "name": "Marvin Harrison Jr.",
     "pos": "WR",
     "team": "HOU",
-    "owned": 41.3,
-    "started": 11.7,
-    "trend": 8532,
+    "owned": 41.6,
+    "started": 11.8,
+    "trend": 9152,
     "pts_wk": 18.6,
     "line_wk": "6/8, 66 yds, 1 TD",
     "now": {
@@ -5272,8 +5377,8 @@
     "pos": "WR",
     "team": "LAC",
     "owned": 35.6,
-    "started": 13.5,
-    "trend": 15582,
+    "started": 13.2,
+    "trend": 15652,
     "pts_wk": 15.4,
     "line_wk": "6/7, 34 yds, 1 TD",
     "now": {
@@ -5322,9 +5427,9 @@
     "name": "Jahan Dotson",
     "pos": "WR",
     "team": "ATL",
-    "owned": 7.5,
-    "started": 3.2,
-    "trend": 3324,
+    "owned": 7.7,
+    "started": 3.1,
+    "trend": 3336,
     "pts_wk": 12.7,
     "line_wk": "5/7, 77 yds",
     "now": {
@@ -5373,9 +5478,9 @@
     "name": "Calvin Ridley",
     "pos": "WR",
     "team": "TEN",
-    "owned": 3.5,
+    "owned": 3.4,
     "started": 0.8,
-    "trend": 6656,
+    "trend": 6616,
     "pts_wk": 16.1,
     "line_wk": "6/9, 101 yds",
     "now": {
@@ -5426,7 +5531,7 @@
     "pos": "WR",
     "team": "ARI",
     "owned": 13.0,
-    "started": 5.0,
+    "started": 4.8,
     "trend": 0,
     "pts_wk": 4.5,
     "line_wk": "2/7, 25 yds",
@@ -5477,8 +5582,8 @@
     "name": "Makai Lemon",
     "pos": "WR",
     "team": "PHI",
-    "owned": 46.2,
-    "started": 11.0,
+    "owned": 46.3,
+    "started": 10.7,
     "trend": 0,
     "pts_wk": 7.4,
     "line_wk": "4/7, 34 yds",
@@ -5517,9 +5622,9 @@
      ],
      "ranks": [
       14,
-      20
+      18
      ],
-     "avg": 17.0,
+     "avg": 16.0,
      "pos": "WR"
     }
    },
@@ -5528,8 +5633,8 @@
     "name": "Xavier Restrepo",
     "pos": "WR",
     "team": "TEN",
-    "owned": 19.1,
-    "started": 10.9,
+    "owned": 19.0,
+    "started": 10.5,
     "trend": 0,
     "pts_wk": 7.0,
     "line_wk": "4/9, 30 yds",
@@ -5631,9 +5736,9 @@
     "name": "Mark Andrews",
     "pos": "TE",
     "team": "BAL",
-    "owned": 36.7,
+    "owned": 36.2,
     "started": 11.1,
-    "trend": 3051,
+    "trend": 3024,
     "pts_wk": 8.9,
     "line_wk": "5/6, 39 yds",
     "now": {
@@ -5679,8 +5784,8 @@
     "name": "Chig Okonkwo",
     "pos": "TE",
     "team": "WAS",
-    "owned": 41.9,
-    "started": 16.1,
+    "owned": 41.6,
+    "started": 15.8,
     "trend": 0,
     "pts_wk": 4.6,
     "line_wk": "2/2, 26 yds",
@@ -5716,9 +5821,9 @@
      ],
      "ranks": [
       24,
-      17
+      18
      ],
-     "avg": 20.5,
+     "avg": 21.0,
      "pos": "TE"
     }
    },
@@ -5728,8 +5833,8 @@
     "pos": "TE",
     "team": "NO",
     "owned": 34.5,
-    "started": 16.3,
-    "trend": 4960,
+    "started": 16.0,
+    "trend": 5294,
     "pts_wk": 11.2,
     "line_wk": "1/1, 42 yds, 1 TD",
     "now": {
@@ -5775,9 +5880,9 @@
     "name": "Jonnu Smith",
     "pos": "TE",
     "team": "GB",
-    "owned": 1.5,
+    "owned": 1.6,
     "started": 0.5,
-    "trend": 2583,
+    "trend": 2562,
     "pts_wk": 8.5,
     "line_wk": "5/6, 35 yds",
     "now": {
@@ -5826,8 +5931,8 @@
     "name": "Dalton Schultz",
     "pos": "TE",
     "team": "HOU",
-    "owned": 30.9,
-    "started": 12.3,
+    "owned": 30.6,
+    "started": 11.9,
     "trend": 0,
     "pts_wk": 0,
     "line_wk": "0/1, 0 yds",
@@ -5897,7 +6002,7 @@
     "uproj": 9.2,
     "est": 7.9,
     "opp": "vs NYG",
-    "opp_rank": 18,
+    "opp_rank": 17,
     "inj": null,
     "tier": "C",
     "faab": "1-5%",
@@ -5910,10 +6015,10 @@
       "WAS"
      ],
      "ranks": [
-      18,
+      17,
       2
      ],
-     "avg": 10.0,
+     "avg": 9.5,
      "pos": "TE"
     }
    },
@@ -5922,7 +6027,7 @@
     "name": "Dallas Goedert",
     "pos": "TE",
     "team": "PHI",
-    "owned": 39.0,
+    "owned": 38.9,
     "started": 6.4,
     "trend": 0,
     "pts_wk": 6.9,
@@ -5959,9 +6064,9 @@
      ],
      "ranks": [
       11,
-      18
+      17
      ],
-     "avg": 14.5,
+     "avg": 14.0,
      "pos": "TE"
     }
    }
@@ -5972,7 +6077,7 @@
     "name": "BUF",
     "pos": "DST",
     "team": "BUF",
-    "owned": 41.4,
+    "owned": 41.6,
     "proj": 11.5,
     "opp": "@ MIA",
     "opp_implied": 13.5,
@@ -5987,7 +6092,7 @@
     "name": "LV",
     "pos": "DST",
     "team": "LV",
-    "owned": 11.8,
+    "owned": 11.7,
     "proj": 7.4,
     "opp": "@ ARI",
     "opp_implied": 20.5,
@@ -6002,7 +6107,7 @@
     "name": "CLE",
     "pos": "DST",
     "team": "CLE",
-    "owned": 46.1,
+    "owned": 45.9,
     "proj": 7.2,
     "opp": "vs IND",
     "opp_implied": 18.0,
@@ -6017,12 +6122,12 @@
     "name": "GB",
     "pos": "DST",
     "team": "GB",
-    "owned": 41.4,
-    "proj": 7.1,
+    "owned": 41.7,
+    "proj": 7.0,
     "opp": "vs HOU",
     "opp_implied": 20.0,
-    "sacks": 2.45,
-    "takeaways": 1.23,
+    "sacks": 2.44,
+    "takeaways": 1.22,
     "tier": "DST",
     "faab": "0-1%",
     "why": []
@@ -6032,7 +6137,7 @@
     "name": "CIN",
     "pos": "DST",
     "team": "CIN",
-    "owned": 40.2,
+    "owned": 40.0,
     "proj": 7.0,
     "opp": "vs BAL",
     "opp_implied": 21.5,
@@ -6047,7 +6152,7 @@
     "name": "NE",
     "pos": "DST",
     "team": "NE",
-    "owned": 25.4,
+    "owned": 25.1,
     "proj": 6.1,
     "opp": "vs DEN",
     "opp_implied": 20.75,
@@ -6062,7 +6167,7 @@
     "name": "CHI",
     "pos": "DST",
     "team": "CHI",
-    "owned": 45.6,
+    "owned": 45.4,
     "proj": 6.0,
     "opp": "vs DET",
     "opp_implied": 23.5,
@@ -6077,7 +6182,7 @@
     "name": "TEN",
     "pos": "DST",
     "team": "TEN",
-    "owned": 1.8,
+    "owned": 1.7,
     "proj": 5.9,
     "opp": "vs PIT",
     "opp_implied": 19.5,
@@ -6095,7 +6200,7 @@
    "name": "Cade Klubnik",
    "pos": "QB",
    "team": "NYJ",
-   "adds": 137304,
+   "adds": 137700,
    "owned": 0,
    "pts_wk": 19.1,
    "line_wk": "18/27, 260 yds, 2 TD, 0 INT",
@@ -6106,10 +6211,10 @@
    "name": "Isaac TeSlaa",
    "pos": "WR",
    "team": "DET",
-   "adds": 112512,
-   "owned": 16.0,
+   "adds": 99152,
+   "owned": 15.4,
    "pts_wk": null,
-   "line_wk": "juega el lunes",
+   "line_wk": "no jugó",
    "inj": "Out"
   },
   {
@@ -6117,7 +6222,7 @@
    "name": "Audric Estime",
    "pos": "RB",
    "team": "NO",
-   "adds": 65403,
+   "adds": 69918,
    "owned": 27.8,
    "pts_wk": 23.7,
    "line_wk": "tierra 15-79, 2 TD · recepción 3/3, 8 yds",
@@ -6128,8 +6233,8 @@
    "name": "Spencer Rattler",
    "pos": "QB",
    "team": "NO",
-   "adds": 57024,
-   "owned": 13.9,
+   "adds": 61088,
+   "owned": 13.8,
    "pts_wk": 24.5,
    "line_wk": "18/27, 293 yds, 3 TD, 0 INT",
    "inj": null
@@ -6139,21 +6244,10 @@
    "name": "Savion Williams",
    "pos": "WR",
    "team": "GB",
-   "adds": 53795,
+   "adds": 56973,
    "owned": 1.1,
    "pts_wk": 22.5,
    "line_wk": "6/8, 105 yds, 1 TD",
-   "inj": null
-  },
-  {
-   "pid": "13289",
-   "name": "Drew Allar",
-   "pos": "QB",
-   "team": "PIT",
-   "adds": 53595,
-   "owned": 0,
-   "pts_wk": 7.8,
-   "line_wk": "6/7, 62 yds, 0 TD, 1 INT · por tierra 1-3, 1 TD",
    "inj": null
   },
   {
@@ -6161,10 +6255,21 @@
    "name": "Justice Hill",
    "pos": "RB",
    "team": "BAL",
-   "adds": 53181,
-   "owned": 53.5,
+   "adds": 54342,
+   "owned": 54.0,
    "pts_wk": 17.3,
    "line_wk": "tierra 16-102, 1 TD · recepción 1/2, 1 yds",
+   "inj": null
+  },
+  {
+   "pid": "13289",
+   "name": "Drew Allar",
+   "pos": "QB",
+   "team": "PIT",
+   "adds": 52965,
+   "owned": 0,
+   "pts_wk": 7.8,
+   "line_wk": "6/7, 62 yds, 0 TD, 1 INT · por tierra 1-3, 1 TD",
    "inj": null
   },
   {
@@ -6172,10 +6277,10 @@
    "name": "Malachi Fields",
    "pos": "WR",
    "team": "NYG",
-   "adds": 37560,
-   "owned": 31.2,
+   "adds": 35075,
+   "owned": 31.3,
    "pts_wk": 1.9,
-   "line_wk": "1/3, 9 yds",
+   "line_wk": "1/4, 9 yds",
    "inj": null
   },
   {
@@ -6183,8 +6288,8 @@
    "name": "Samaje Perine",
    "pos": "RB",
    "team": "CIN",
-   "adds": 29904,
-   "owned": 58.4,
+   "adds": 30060,
+   "owned": 58.3,
    "pts_wk": 31.6,
    "line_wk": "tierra 20-137, 1 TD · recepción 3/4, 29 yds, 1 TD",
    "inj": "Questionable"
@@ -6194,7 +6299,7 @@
    "name": "Caleb Douglas",
    "pos": "WR",
    "team": "MIA",
-   "adds": 27936,
+   "adds": 28816,
    "owned": 56.6,
    "pts_wk": 26.0,
    "line_wk": "8/13, 180 yds",
@@ -6204,34 +6309,13 @@
  "watch": {
   "streaks": [
    {
-    "pid": "9221",
-    "name": "Jahmyr Gibbs",
-    "pos": "RB",
-    "team": "DET",
-    "what": "17+ acarreos",
-    "n": 10,
-    "owned": 98.7,
-    "sched": {
-     "opps": [
-      "CHI",
-      "GB"
-     ],
-     "ranks": [
-      21,
-      6
-     ],
-     "avg": 13.5,
-     "pos": "RB"
-    }
-   },
-   {
     "pid": "6794",
     "name": "Justin Jefferson",
     "pos": "WR",
     "team": "MIN",
     "what": "8+ targets",
     "n": 9,
-    "owned": 98.4,
+    "owned": 98.3,
     "sched": {
      "opps": [
       "NYJ",
@@ -6252,7 +6336,7 @@
     "team": "TEN",
     "what": "17+ acarreos",
     "n": 6,
-    "owned": 94.4,
+    "owned": 94.1,
     "sched": {
      "opps": [
       "PIT",
@@ -6260,9 +6344,30 @@
      ],
      "ranks": [
       16,
-      17
+      18
      ],
-     "avg": 16.5,
+     "avg": 17.0,
+     "pos": "RB"
+    }
+   },
+   {
+    "pid": "9221",
+    "name": "Jahmyr Gibbs",
+    "pos": "RB",
+    "team": "DET",
+    "what": "100+ yardas totales y 10 con 17+ acarreos",
+    "n": 6,
+    "owned": 98.8,
+    "sched": {
+     "opps": [
+      "CHI",
+      "GB"
+     ],
+     "ranks": [
+      21,
+      6
+     ],
+     "avg": 13.5,
      "pos": "RB"
     }
    },
@@ -6273,7 +6378,7 @@
     "team": "KC",
     "what": "17+ acarreos",
     "n": 6,
-    "owned": 98.4,
+    "owned": 98.3,
     "sched": {
      "opps": [
       "LAC",
@@ -6294,7 +6399,7 @@
     "team": "CLE",
     "what": "7+ targets",
     "n": 6,
-    "owned": 91.0,
+    "owned": 90.7,
     "sched": {
      "opps": [
       "IND",
@@ -6315,7 +6420,7 @@
     "team": "KC",
     "what": "7+ targets",
     "n": 6,
-    "owned": 92.6,
+    "owned": 92.5,
     "sched": {
      "opps": [
       "LAC",
@@ -6357,7 +6462,7 @@
     "team": "CAR",
     "what": "100+ yardas totales y 17+ acarreos",
     "n": 3,
-    "owned": 97.4,
+    "owned": 97.3,
     "sched": {
      "opps": [
       "SEA",
@@ -6378,7 +6483,7 @@
     "team": "MIN",
     "what": "7+ targets",
     "n": 3,
-    "owned": 85.3,
+    "owned": 85.2,
     "sched": {
      "opps": [
       "NYJ",
@@ -6399,7 +6504,7 @@
     "team": "LV",
     "what": "7+ targets",
     "n": 3,
-    "owned": 97.9,
+    "owned": 98.0,
     "sched": {
      "opps": [
       "ARI",
@@ -6420,7 +6525,7 @@
     "team": "SEA",
     "what": "8+ targets",
     "n": 3,
-    "owned": 98.4,
+    "owned": 98.6,
     "sched": {
      "opps": [
       "CAR",
@@ -6435,13 +6540,34 @@
     }
    },
    {
+    "pid": "11632",
+    "name": "Malik Nabers",
+    "pos": "WR",
+    "team": "NYG",
+    "what": "8+ targets",
+    "n": 3,
+    "owned": 96.7,
+    "sched": {
+     "opps": [
+      "DAL",
+      "PHI"
+     ],
+     "ranks": [
+      3,
+      2
+     ],
+     "avg": 2.5,
+     "pos": "WR"
+    }
+   },
+   {
     "pid": "8146",
     "name": "Garrett Wilson",
     "pos": "WR",
     "team": "NYJ",
     "what": "8+ targets",
     "n": 3,
-    "owned": 92.8,
+    "owned": 92.7,
     "sched": {
      "opps": [
       "MIN",
@@ -6470,9 +6596,9 @@
      ],
      "ranks": [
       25,
-      11
+      10
      ],
-     "avg": 18.0,
+     "avg": 17.5,
      "pos": "WR"
     }
    },
@@ -6483,17 +6609,17 @@
     "team": "BAL",
     "what": "8+ targets",
     "n": 3,
-    "owned": 95.6,
+    "owned": 95.5,
     "sched": {
      "opps": [
       "CIN",
       "PIT"
      ],
      "ranks": [
-      18,
+      19,
       22
      ],
-     "avg": 20.0,
+     "avg": 20.5,
      "pos": "WR"
     }
    }
@@ -6549,7 +6675,7 @@
     "pre": 0.9682539682539683,
     "held": true,
     "line": "20/33, 206 yds, 0 TD, 2 INT",
-    "owned": 96.0,
+    "owned": 95.8,
     "sched": {
      "opps": [
       "PHI",
@@ -6557,9 +6683,9 @@
      ],
      "ranks": [
       6,
-      3
+      4
      ],
-     "avg": 4.5,
+     "avg": 5.0,
      "pos": "QB"
     }
    },
@@ -6575,17 +6701,17 @@
     "pre": 0.7146666666666667,
     "held": false,
     "line": "tierra 17-24",
-    "owned": 94.6,
+    "owned": 94.5,
     "sched": {
      "opps": [
       "CIN",
       "PIT"
      ],
      "ranks": [
-      22,
+      23,
       16
      ],
-     "avg": 19.0,
+     "avg": 19.5,
      "pos": "RB"
     }
    },
@@ -6601,7 +6727,7 @@
     "pre": 0.28343949044585987,
     "held": true,
     "line": "1/7, 4 yds",
-    "owned": 94.3,
+    "owned": 94.2,
     "sched": {
      "opps": [
       "WAS",
@@ -6609,9 +6735,9 @@
      ],
      "ranks": [
       12,
-      19
+      20
      ],
-     "avg": 15.5,
+     "avg": 16.0,
      "pos": "WR"
     }
    },
@@ -6634,10 +6760,10 @@
       "MIN"
      ],
      "ranks": [
-      4,
+      2,
       32
      ],
-     "avg": 18.0,
+     "avg": 17.0,
      "pos": "QB"
     }
    },
@@ -6653,7 +6779,7 @@
     "pre": 0.6509186351706037,
     "held": true,
     "line": "tierra 10-20 · recepción 5/7, 27 yds",
-    "owned": 98.5,
+    "owned": 98.6,
     "sched": {
      "opps": [
       "PHI",
@@ -6705,17 +6831,17 @@
     "pre": 0.7988668555240793,
     "held": false,
     "line": "tierra 11-42 · recepción 1/2, 7 yds",
-    "owned": 96.1,
+    "owned": 96.0,
     "sched": {
      "opps": [
       "NYG",
       "WAS"
      ],
      "ranks": [
-      18,
+      17,
       24
      ],
-     "avg": 21.0,
+     "avg": 20.5,
      "pos": "RB"
     }
    },
@@ -6731,7 +6857,7 @@
     "pre": 0.2054794520547945,
     "held": false,
     "line": "1/2, 3 yds, 1 TD",
-    "owned": 97.0,
+    "owned": 97.1,
     "sched": {
      "opps": [
       "BAL",
@@ -6791,9 +6917,9 @@
      ],
      "ranks": [
       14,
-      20
+      18
      ],
-     "avg": 17.0,
+     "avg": 16.0,
      "pos": "WR"
     }
    }
@@ -6848,8 +6974,18 @@
     "line": "6/7, 62 yds, 0 TD, 1 INT · por tierra 1-3, 1 TD",
     "owned": 0,
     "why": "entró con el partido en juego"
+   },
+   {
+    "pid": "2306",
+    "name": "Jameis Winston",
+    "team": "NYG",
+    "starter": "J.J. McCarthy",
+    "snap": 0,
+    "line": "2/3, 26 yds, 0 TD, 0 INT",
+    "owned": 1.8,
+    "why": "entró con el partido en juego"
    }
   ]
  },
- "md": "# Recap del podcast — Semana 16, 2026\n\n*Generado lun 28 dic, 9:26 pm CDMX · 15 partidos terminados · pendientes: NYG @ DET (lun 28 dic 7:15 pm) (vuelve a correr después)*\n\n**Nuestro récord de picks** — Semana 16: **0-2-1** · Temporada: **13-22-1**\n\n- CLE@BAL: CLE +3 ★ → ➖ empate\n- NE@NYJ: NE +2.5 ★ → ❌ perdido\n- CIN@IND: bajas 53.5 ★ → ❌ perdido\n\n## Resultados\n\n| Partido | Final | Línea de cierre | Contra la línea | Total | Altas/bajas |\n|---|---|---|---|---|---|\n| HOU @ PHI | HOU 17 - 13 PHI | HOU -6.5 | PHI por 2.5 | 30 (35.5) | bajas |\n| GB @ CHI | GB 19 - 21 CHI | CHI -3.5 | GB por 1.5 | 40 (47.5) | bajas |\n| BUF @ DEN | BUF 24 - 20 DEN | BUF -3 | BUF por 1 | 44 (53.5) | bajas |\n| LAR @ SEA | LAR 13 - 20 SEA | SEA -3.5 | SEA por 3.5 | 33 (37.5) | bajas |\n| CIN @ IND | CIN 41 - 23 IND | CIN -8.5 | CIN por 9.5 | 64 (53.5) | altas |\n| WSH @ MIN | WSH 17 - 10 MIN | MIN -7 | WSH por 14 | 27 (42.5) | bajas |\n| TB @ ATL | TB 26 - 9 ATL | TB -3 | TB por 14 | 35 (41.5) | bajas |\n| LAC @ MIA | LAC 22 - 20 MIA | LAC -4.5 | MIA por 2.5 | 42 (42.5) | bajas |\n| ARI @ NO | ARI 16 - 41 NO | NO -7.5 | NO por 17.5 | 57 (44.5) | altas |\n| NE @ NYJ | NE 0 - 34 NYJ | NYJ -2.5 | NYJ por 31.5 | 34 (41.5) | bajas |\n| CAR @ PIT | CAR 16 - 6 PIT | CAR -3 | CAR por 7 | 22 (43.5) | bajas |\n| CLE @ BAL | CLE 20 - 23 BAL | BAL -2.5 | BAL por 0.5 | 43 (42.5) | altas |\n| TEN @ LV | TEN 10 - 16 LV | LV -1.5 | LV por 4.5 | 26 (52.5) | bajas |\n| SF @ KC | SF 9 - 20 KC | SF -1.5 | KC por 12.5 | 29 (47.5) | bajas |\n| JAX @ DAL | JAX 30 - 24 DAL | JAX -3 | JAX por 3 | 54 (56.5) | bajas |\n\n## La semana en números\n\n- Favoritos contra la línea: **10-5** · locales: **8-7** · altas/bajas: **3-12**\n- Donde más falló el mercado: NE @ NYJ (NYJ cubrió por 31.5); ARI @ NO (NO cubrió por 17.5); WSH @ MIN (WSH cubrió por 14)\n\n## Lesiones que mueven el fantasy\n\n| Jugador | Lesión | Estatus | Rol antes | Jugó (snaps) | Quién lo absorbió |\n|---|---|---|---|---|---|\n| Malik Willis (QB, MIA) | Ingle | Fuera | 100% de snaps | 100% | — |\n|  ↳ *Malik Willis (groin/core) out for the remainder of 2026 * | | | | | |\n| Tyler Shough (QB, NO) | Hombro - articulación AC | Fuera | 99% de snaps | — | Spencer Rattler (100% de snaps, 14% en ligas) |\n|  ↳ *Tyler Shough (shoulder) will not play in Week 17* | | | | | |\n| Geno Smith (QB, NYJ) | Rodilla - LCM | Cuestionable | 95% de snaps | 12% | Cade Klubnik (88% de snaps, 0% en ligas) |\n|  ↳ *Geno Smith - Has low-grade MCL sprain* | | | | | |\n| Michael Penix Jr. (QB, ATL) | Hombro - articulación AC | Injured Reserve | 90% de snaps | — | Daniel Jones (100% de snaps, 7% en ligas) |\n|  ↳ *Michael Penix - Not expected to start again when eligible* | | | | | |\n| Drake Maye (QB, NE) | Lower Leg | Fuera | 89% de snaps | — | Tommy DeVito (79% de snaps, 6% en ligas) |\n|  ↳ *Drake Maye (fibula) will not return in Week 17* | | | | | |\n| Bijan Robinson (RB, ATL) | Rodilla | Fuera | 77% de toques backfield | — | Brian Robinson Jr. (71% de toques backfield, 59% en ligas) |\n|  ↳ *Bijan Robinson - Deemed day-to-day by head coach* | | | | | |\n| Bucky Irving (RB, TB) | Personal | Fuera | 71% de toques backfield | — | Sean Tucker (89% de toques backfield, 85% en ligas) |\n|  ↳ *Bucky Irving - Not entirely ruled out from returning* | | | | | |\n| Zach Charbonnet (RB, SEA) | Conmoción | Fuera | 60% de toques backfield | — | Emanuel Wilson (76% de toques backfield, 58% en ligas) |\n|  ↳ *Zach Charbonnet (concussion) hopeful to return in Week 17* | | | | | |\n| CeeDee Lamb (WR, DAL) | Conmoción | Cuestionable | 32% de targets | 83% | — |\n|  ↳ *CeeDee Lamb in the Concussion Protocol* | | | | | |\n| Drake London (WR, ATL) | Conmoción | Fuera | 27% de targets | — | Jahan Dotson (23% de targets, 8% en ligas) |\n|  ↳ *Drake London - Day-to-day, per coach* | | | | | |\n| Carnell Tate (WR, TEN) | Tobillo | Fuera | 25% de targets | — | Calvin Ridley (26% de targets, 4% en ligas) |\n|  ↳ *Carnell Tate - Won't play Sunday* | | | | | |\n| DJ Moore (WR, BUF) | Rodilla | Cuestionable | 21% de targets | 73% | — |\n|  ↳ *DJ Moore (knee) receives good news on injury* | | | | | |\n| Davante Adams (WR, LAR) | Isquiotibial | Injured Reserve | 20% de targets | — | Konata Mumpfield (32% de targets, 46% en ligas) |\n|  ↳ *Davante Adams (hamstring) unlikely to play in Week 17* | | | | | |\n| Tre' Harris (WR, LAC) | Espalda | Fuera | 18% de targets | — | Quentin Johnston (24% de targets, 36% en ligas) |\n|  ↳ *Tre' Harris - Won't play against Miami* | | | | | |\n| Dalton Kincaid (TE, BUF) | Cadera | Cuestionable | 17% de targets | 60% | — |\n|  ↳ *Dalton Kincaid - Managing hip issue* | | | | | |\n| Michael Mayer (TE, LV) | Rodilla | Fuera | 15% de targets | — | Brock Bowers (28% de targets, 98% en ligas) |\n|  ↳ *Michael Mayer (knee) inactive for Week 16* | | | | | |\n| Pat Freiermuth (TE, PIT) | Rodilla | Fuera | 13% de targets | — | Darnell Washington (9% de targets, 5% en ligas) |\n|  ↳ *Pat Freiermuth (knee/hamstring) hopeful to return in Week 17* | | | | | |\n\nOtras: Will Shipley (RB, PHI, fuera); Darius Cooper (WR, PHI, fuera); Marlin Klein (TE, HOU, fuera); Tank Dell (WR, HOU, fuera); Kyle Monangai (RB, CHI, dudoso); Keleki Latu (TE, BUF, fuera); Irv Charles (WR, SEA, fuera); Colby Parkinson (TE, LAR, cuestionable); Samaje Perine (RB, CIN, cuestionable); Treylon Burks (WR, WSH, fuera); Kenny Gainwell (RB, TB, injured reserve); Jalen Reagor (WR, MIA, fuera); Barion Brown (WR, NO, fuera); Kedon Slovis (QB, ARI, fuera); TreVeyon Henderson (RB, NE, injured reserve); Mason Rudolph (QB, PIT, fuera); Darren Waller (TE, CAR, fuera); Ian Thomas (TE, LV, cuestionable); Deebo Samuel Sr. (WR, SF, fuera); Luke Schoonmaker (TE, DAL, fuera); LeQuint Allen Jr. (RB, JAX, fuera); Travis Hunter (WR, JAX, fuera); Brian Thomas Jr. (WR, JAX, cuestionable); Josh Cameron (WR, JAX, cuestionable)\n\n## Partido por partido\n\n### HOU @ PHI: HOU 17, PHI 13\n\n- **La línea:** cerró HOU -6.5, total 35.5 → PHI cubrió por 2.5; 30 puntos (bajas)\n- **HOU:** 256 yds (3.9 por jugada; 4.1 por pase, 3.8 por acarreo) · balones perdidos 0 · 3ª 6-17 · capturas recibidas 0 · zona roja 1-1 · posesión 33:15\n- **PHI:** 217 yds (3.8 por jugada; 3.5 por pase, 4.1 por acarreo) · balones perdidos 1 · 3ª 2-14 · capturas recibidas 3 · zona roja 1-2 · posesión 26:45\n- **Fantasy (PPR):** Marvin Harrison Jr. (WR, HOU) 18.6 — 6/8, 66 yds, 1 TD; C.J. Stroud (QB, HOU) 14.1 — 16/28, 114 yds, 2 TD, 0 INT; Tank Bigsby (RB, PHI) 13.7 — tierra 12-69, 1 TD · recepción 2/2, -12 yds; Woody Marks (RB, HOU) 9.9 — tierra 17-68 · recepción 2/2, 11 yds; Foster Moreau (TE, HOU) 8.6 — 1/1, 16 yds, 1 TD\n- **Uso:** A.J. Dillon (RB, PHI): 53% de los toques del backfield (antes 16%), 63% de los snaps (antes 12%); Tanner McKee (QB, PHI): 100% de los snaps (antes 71%); Emari Demercado (RB, HOU): 44% de los toques del backfield (antes 18%); Marvin Harrison Jr. (WR, HOU): 32% de los targets (antes 11%); Makai Lemon (WR, PHI): 29% de los targets (antes 19%)\n- **Lesiones:** Will Shipley (RB, PHI) Oblicuo — Fuera; Darius Cooper (WR, PHI) Rodilla — Fuera; Marlin Klein (TE, HOU) Conmoción — Fuera; Tank Dell (WR, HOU) Abdomen — Fuera\n\n### GB @ CHI: GB 19, CHI 21\n\n- **La línea:** cerró CHI -3.5, total 47.5 → GB cubrió por 1.5; 40 puntos (bajas)\n- **GB:** 297 yds (5.2 por jugada; 6.6 por pase, 1.9 por acarreo) · balones perdidos 2 · 3ª 6-11 · capturas recibidas 2 · zona roja 1-3 · posesión 23:41\n- **CHI:** 230 yds (3.4 por jugada; 3.5 por pase, 3.3 por acarreo) · balones perdidos 1 · 3ª 5-14 · capturas recibidas 3 · zona roja 3-3 · posesión 36:19\n- **Fantasy (PPR):** Savion Williams (WR, GB) 22.5 — 6/8, 105 yds, 1 TD; D'Andre Swift (RB, CHI) 22.0 — tierra 19-63, 2 TD · recepción 2/2, 17 yds; Jordan Love (QB, GB) 17.2 — 21/37, 270 yds, 2 TD, 2 INT; Matthew Golden (WR, GB) 16.5 — 4/6, 65 yds, 1 TD; Christian Watson (WR, GB) 10.1 — 4/8, 57 yds\n- **Uso:** Jonnu Smith (TE, GB): 17% de los targets (antes 2%), 81% de los snaps (antes 31%); Sam Roush (TE, CHI): 84% de los snaps (antes 45%); Josh Jacobs (RB, GB): 100% de los toques del backfield (antes 66%); Savion Williams (WR, GB): 23% de los targets (antes 10%)\n- **Lesiones:** Kyle Monangai (RB, CHI) Rodilla - LCM — Dudoso\n\n### BUF @ DEN: BUF 24, DEN 20\n\n- **La línea:** cerró BUF -3, total 53.5 → BUF cubrió por 1; 44 puntos (bajas)\n- **BUF:** 362 yds (5.6 por jugada; 6.5 por pase, 3.7 por acarreo) · balones perdidos 2 · 3ª 8-13 · capturas recibidas 4 · zona roja 2-3 · posesión 30:46\n- **DEN:** 377 yds (5.7 por jugada; 6.8 por pase, 3.3 por acarreo) · balones perdidos 1 · 3ª 5-14 · capturas recibidas 0 · zona roja 1-4 · posesión 29:14\n- **Fantasy (PPR):** Pat Bryant (WR, DEN) 27.1 — 10/11, 131 yds, 1 TD; Josh Allen (QB, BUF) 26.1 — 26/39, 291 yds, 3 TD, 0 INT · por tierra 4-25; Khalil Shakir (WR, BUF) 23.3 — 7/10, 103 yds, 1 TD; Bo Nix (QB, DEN) 18.4 — 28/46, 311 yds, 1 TD, 0 INT; Dalton Kincaid (TE, BUF) 18.1 — 7/8, 51 yds, 1 TD\n- **Uso:** Pat Bryant (WR, DEN): 26% de los targets (antes 16%)\n- **Lesiones:** Dalton Kincaid (TE, BUF) Cadera — Cuestionable; DJ Moore (WR, BUF) Rodilla — Cuestionable; Keleki Latu (TE, BUF) Pulgar — Fuera\n\n### LAR @ SEA: LAR 13, SEA 20\n\n- **La línea:** cerró SEA -3.5, total 37.5 → SEA cubrió por 3.5; 33 puntos (bajas)\n- **LAR:** 261 yds (4.4 por jugada; 4.7 por pase, 3.9 por acarreo) · balones perdidos 2 · 3ª 5-11 · capturas recibidas 0 · zona roja 1-2 · posesión 23:31\n- **SEA:** 312 yds (5.1 por jugada; 7.2 por pase, 3.8 por acarreo) · balones perdidos 0 · 3ª 5-12 · capturas recibidas 1 · zona roja 1-1 · posesión 36:29\n- **Fantasy (PPR):** Jaxon Smith-Njigba (WR, SEA) 27.2 — 9/11, 121 yds, 1 TD; Blake Corum (RB, LAR) 15.5 — tierra 13-56, 1 TD · recepción 3/4, 9 yds; Emanuel Wilson (RB, SEA) 13.9 — tierra 24-113 · recepción 2/2, 6 yds; Konata Mumpfield (WR, LAR) 13.3 — 6/12, 73 yds; Sam Darnold (QB, SEA) 11.2 — 19/23, 173 yds, 1 TD, 0 INT\n- **Uso:** Eric Saubert (TE, SEA): 71% de los snaps (antes 33%); Konata Mumpfield (WR, LAR): 32% de los targets (antes 10%), 87% de los snaps (antes 57%); Emanuel Wilson (RB, SEA): 76% de los toques del backfield (antes 52%), 69% de los snaps (antes 39%); CJ Daniels (WR, LAR): 50% de los snaps (antes 22%); Jaxon Smith-Njigba (WR, SEA): 48% de los targets (antes 36%)\n- **Lesiones:** Irv Charles (WR, SEA) Costillas — Fuera; Zach Charbonnet (RB, SEA) Conmoción — Fuera; Colby Parkinson (TE, LAR) Cadera — Cuestionable; Davante Adams (WR, LAR) Isquiotibial — Injured Reserve\n\n### CIN @ IND: CIN 41, IND 23\n\n- **La línea:** cerró CIN -8.5, total 53.5 → CIN cubrió por 9.5; 64 puntos (altas)\n- **Nuestro pick:** bajas 53.5 → perdido\n- **CIN:** 299 yds (5.2 por jugada; 4.4 por pase, 5.7 por acarreo) · balones perdidos 0 · 3ª 5-10 · capturas recibidas 1 · zona roja 5-6 · posesión 32:40\n- **IND:** 383 yds (5.9 por jugada; 5.8 por pase, 6.0 por acarreo) · balones perdidos 5 · 3ª 2-6 · capturas recibidas 1 · zona roja 3-5 · posesión 27:20\n- **Fantasy (PPR):** Samaje Perine (RB, CIN) 31.6 — tierra 20-137, 1 TD · recepción 3/4, 29 yds, 1 TD; Joe Burrow (QB, CIN) 21.5 — 17/23, 117 yds, 4 TD, 0 INT; Tyler Warren (TE, IND) 21.3 — 7/10, 83 yds, 1 TD; Anthony Richardson Sr. (QB, IND) 20.4 — 18/33, 203 yds, 1 TD, 4 INT · por tierra 10-83, 1 TD; Ja'Marr Chase (WR, CIN) 14.0 — 5/5, 30 yds, 1 TD\n- **Uso:** Samaje Perine (RB, CIN): 70% de los toques del backfield (antes 31%), 72% de los snaps (antes 36%); Anthony Gould (WR, IND): 22% de los targets (antes 10%), 69% de los snaps (antes 42%) *(partido decidido por 18: confirmar que no es uso de paliza)*\n- **Lesiones:** Samaje Perine (RB, CIN) Rodilla — Cuestionable\n\n### WSH @ MIN: WSH 17, MIN 10\n\n- **La línea:** cerró MIN -7, total 42.5 → WSH cubrió por 14; 27 puntos (bajas)\n- **WSH:** 336 yds (6.0 por jugada; 8.3 por pase, 4.4 por acarreo) · balones perdidos 0 · 3ª 4-12 · capturas recibidas 4 · zona roja 1-2 · posesión 27:56\n- **MIN:** 335 yds (5.2 por jugada; 5.6 por pase, 4.8 por acarreo) · balones perdidos 2 · 3ª 3-11 · capturas recibidas 2 · zona roja 1-3 · posesión 32:04\n- **Fantasy (PPR):** Antonio Williams (WR, WAS) 21.3 — 5/6, 103 yds, 1 TD; Jacory Croskey-Merritt (RB, WAS) 21.2 — tierra 23-128, 1 TD · recepción 1/1, 14 yds; Kirk Cousins (QB, MIN) 14.3 — 27/36, 231 yds, 0 TD, 1 INT · por tierra 1-1, 1 TD; Jayden Daniels (QB, WAS) 13.4 — 13/19, 218 yds, 1 TD, 0 INT; Aaron Jones Sr. (RB, MIN) 12.5 — tierra 13-71 · recepción 3/3, 24 yds\n- **Uso:** John Bates (TE, WAS): 83% de los snaps (antes 40%); Antonio Williams (WR, WAS): 33% de los targets (antes 17%)\n- **Lesiones:** Treylon Burks (WR, WSH) Cuádriceps — Fuera\n\n### TB @ ATL: TB 26, ATL 9\n\n- **La línea:** cerró TB -3, total 41.5 → TB cubrió por 14; 35 puntos (bajas)\n- **TB:** 360 yds (5.2 por jugada; 6.5 por pase, 4.2 por acarreo) · balones perdidos 0 · 3ª 10-17 · capturas recibidas 1 · zona roja 2-4 · posesión 39:10\n- **ATL:** 199 yds (4.4 por jugada; 4.7 por pase, 3.3 por acarreo) · balones perdidos 1 · 3ª 3-11 · capturas recibidas 4 · zona roja 0-1 · posesión 20:50\n- **Fantasy (PPR):** Emeka Egbuka (WR, TB) 22.9 — 8/9, 89 yds, 1 TD; Sean Tucker (RB, TB) 21.9 — tierra 30-125, 1 TD · recepción 3/4, 4 yds; Baker Mayfield (QB, TB) 14.1 — 23/30, 212 yds, 1 TD, 0 INT; Jahan Dotson (WR, ATL) 12.7 — 5/7, 77 yds; Ted Hurst III (WR, TB) 10.1 — 5/8, 51 yds\n- **Uso:** Sean Tucker (RB, TB): 89% de los toques del backfield (antes 20%), 71% de los snaps (antes 16%); Zachariah Branch (WR, ATL): 76% de los snaps (antes 33%); Brian Robinson Jr. (RB, ATL): 71% de los toques del backfield (antes 31%); Chris Blair (WR, ATL): 61% de los snaps (antes 30%); Ted Hurst III (WR, TB): 27% de los targets (antes 14%) *(partido decidido por 17: confirmar que no es uso de paliza)*\n- **Lesiones:** Drake London (WR, ATL) Conmoción — Fuera; Bijan Robinson (RB, ATL) Rodilla — Fuera; Michael Penix Jr. (QB, ATL) Hombro - articulación AC — Injured Reserve; Bucky Irving (RB, TB) Personal — Fuera; Kenny Gainwell (RB, TB) Hombro — Injured Reserve\n\n### LAC @ MIA: LAC 22, MIA 20\n\n- **La línea:** cerró LAC -4.5, total 42.5 → MIA cubrió por 2.5; 42 puntos (bajas)\n- **LAC:** 285 yds (4.5 por jugada; 5.6 por pase, 3.1 por acarreo) · balones perdidos 0 · 3ª 9-17 · capturas recibidas 3 · zona roja 2-5 · posesión 33:29\n- **MIA:** 347 yds (5.8 por jugada; 6.1 por pase, 5.4 por acarreo) · balones perdidos 2 · 3ª 3-12 · capturas recibidas 4 · zona roja 2-3 · posesión 26:31\n- **Fantasy (PPR):** Caleb Douglas (WR, MIA) 26.0 — 8/13, 180 yds; Justin Herbert (QB, LAC) 19.9 — 21/31, 213 yds, 1 TD, 0 INT · por tierra 3-14, 1 TD; Ollie Gordon II (RB, MIA) 15.8 — tierra 16-62, 1 TD · recepción 3/4, 6 yds; Quentin Johnston (WR, LAC) 15.4 — 6/7, 34 yds, 1 TD; Omarion Hampton (RB, LAC) 10.8 — tierra 23-73 · recepción 2/2, 15 yds\n- **Uso:** Omarion Hampton (RB, LAC): 86% de los toques del backfield (antes 61%); Caleb Douglas (WR, MIA): 43% de los targets (antes 22%)\n- **Lesiones:** Malik Willis (QB, MIA) Ingle — Fuera; Jalen Reagor (WR, MIA) Ingle — Fuera; Tre' Harris (WR, LAC) Espalda — Fuera\n\n### ARI @ NO: ARI 16, NO 41\n\n- **La línea:** cerró NO -7.5, total 44.5 → NO cubrió por 17.5; 57 puntos (altas)\n- **ARI:** 298 yds (4.8 por jugada; 3.9 por pase, 6.0 por acarreo) · balones perdidos 4 · 3ª 5-14 · capturas recibidas 2 · zona roja 1-2 · posesión 29:22\n- **NO:** 417 yds (6.7 por jugada; 8.9 por pase, 4.7 por acarreo) · balones perdidos 0 · 3ª 8-15 · capturas recibidas 3 · zona roja 4-4 · posesión 30:38\n- **Fantasy (PPR):** Spencer Rattler (QB, NO) 24.5 — 18/27, 293 yds, 3 TD, 0 INT; Audric Estime (RB, NO) 23.7 — tierra 15-79, 2 TD · recepción 3/3, 8 yds; Chris Olave (WR, NO) 16.9 — 3/5, 79 yds, 1 TD; Tyler Allgeier (RB, ARI) 15.5 — tierra 10-71, 1 TD · recepción 2/2, 4 yds; Jordyn Tyson (WR, NO) 14.6 — 6/10, 86 yds\n- **Uso:** Reggie Virgil (WR, ARI): 23% de los targets (antes 8%), 89% de los snaps (antes 29%); Harrison Wallace III (WR, ARI): 92% de los snaps (antes 49%); Spencer Rattler (QB, NO): 100% de los snaps (antes 61%); Simi Fehoko (WR, ARI): 81% de los snaps (antes 44%); Carson Beck (QB, ARI): 100% de los snaps (antes 64%) *(partido decidido por 25: confirmar que no es uso de paliza)*\n- **Lesiones:** Tyler Shough (QB, NO) Hombro - articulación AC — Fuera; Barion Brown (WR, NO) Rodilla — Fuera; Kedon Slovis (QB, ARI) Abdomen — Fuera\n\n### NE @ NYJ: NE 0, NYJ 34\n\n- **La línea:** cerró NYJ -2.5, total 41.5 → NYJ cubrió por 31.5; 34 puntos (bajas)\n- **Nuestro pick:** NE +2.5 → perdido\n- **NE:** 97 yds (2.9 por jugada; 1.5 por pase, 4.2 por acarreo) · balones perdidos 1 · 3ª 2-9 · capturas recibidas 3 · zona roja 0-0 · posesión 17:51\n- **NYJ:** 450 yds (5.9 por jugada; 8.4 por pase, 4.1 por acarreo) · balones perdidos 1 · 3ª 7-13 · capturas recibidas 2 · zona roja 3-6 · posesión 42:09\n- **Fantasy (PPR):** Garrett Wilson (WR, NYJ) 25.6 — 7/8, 126 yds, 1 TD; Braelon Allen (RB, NYJ) 20.0 — tierra 20-105, 1 TD · recepción 1/1, 25 yds; Cade Klubnik (QB, NYJ) 19.1 — 18/27, 260 yds, 2 TD, 0 INT; Omar Cooper Jr. (WR, NYJ) 16.2 — 4/4, 62 yds, 1 TD; Isaiah Williams (WR, NYJ) 9.2 — 1/1, 22 yds, 1 TD\n- **Uso:** Geno Smith (QB, NYJ): jugó solo 12% de los snaps (antes 95%); Cade Klubnik (QB, NYJ): 88% de los snaps (antes 29%); Corey Kiner (RB, NE): 43% de los toques del backfield (antes 22%) *(partido decidido por 34: confirmar que no es uso de paliza)*\n- **Lesiones:** Geno Smith (QB, NYJ) Rodilla - LCM — Cuestionable; TreVeyon Henderson (RB, NE) Enfermedad — Injured Reserve; Drake Maye (QB, NE) Lower Leg — Fuera\n\n### CAR @ PIT: CAR 16, PIT 6\n\n- **La línea:** cerró CAR -3, total 43.5 → CAR cubrió por 7; 22 puntos (bajas)\n- **CAR:** 323 yds (4.2 por jugada; 4.1 por pase, 4.4 por acarreo) · balones perdidos 3 · 3ª 3-17 · capturas recibidas 3 · zona roja 2-4 · posesión 36:17\n- **PIT:** 224 yds (3.9 por jugada; 5.1 por pase, 2.1 por acarreo) · balones perdidos 5 · 3ª 1-11 · capturas recibidas 1 · zona roja 1-3 · posesión 23:43\n- **Fantasy (PPR):** Tetairoa McMillan (WR, CAR) 21.7 — 10/15, 117 yds; Chuba Hubbard (RB, CAR) 17.7 — tierra 27-124, 1 TD · recepción 2/4, 13 yds; Jalen Coker (WR, CAR) 14.8 — 5/9, 38 yds, 1 TD; Bryce Young (QB, CAR) 13.3 — 18/34, 172 yds, 1 TD, 0 INT · por tierra 5-24; DK Metcalf (WR, PIT) 8.7 — 4/11, 47 yds\n- **Uso:** Will Howard (QB, PIT): 83% de los snaps (antes 0%) — primer partido con snaps; Tetairoa McMillan (WR, CAR): 44% de los targets (antes 25%); DK Metcalf (WR, PIT): 33% de los targets (antes 22%)\n- **Lesiones:** Mason Rudolph (QB, PIT) Isquiotibial — Fuera; Pat Freiermuth (TE, PIT) Rodilla — Fuera; Darren Waller (TE, CAR) Rodilla — Fuera\n\n### CLE @ BAL: CLE 20, BAL 23\n\n- **La línea:** cerró BAL -2.5, total 42.5 → BAL cubrió por 0.5; 43 puntos (altas)\n- **Nuestro pick:** CLE +3 → empate\n- **CLE:** 256 yds (3.9 por jugada; 4.0 por pase, 3.7 por acarreo) · balones perdidos 0 · 3ª 2-16 · capturas recibidas 7 · zona roja 1-2 · posesión 34:26\n- **BAL:** 313 yds (4.1 por jugada; 4.4 por pase, 3.8 por acarreo) · balones perdidos 2 · 3ª 6-15 · capturas recibidas 7 · zona roja 1-2 · posesión 35:28\n- **Fantasy (PPR):** Denzel Boston (WR, CLE) 18.9 — 5/6, 79 yds, 1 TD; Justice Hill (RB, BAL) 17.3 — tierra 16-102, 1 TD · recepción 1/2, 1 yds; Shedeur Sanders (QB, CLE) 14.7 — 23/37, 232 yds, 1 TD, 0 INT; Jacoby Brissett (QB, BAL) 13.0 — 22/33, 217 yds, 1 TD, 1 INT; Ja'Kobi Lane (WR, BAL) 12.8 — 5/7, 78 yds\n- **Uso:** Joe Fagnano (QB, BAL): jugó solo 1% de los snaps (antes 90%); Shedeur Sanders (QB, CLE): 100% de los snaps (antes 57%); Ja'Kobi Lane (WR, BAL): 23% de los targets (antes 12%), 90% de los snaps (antes 58%); Justice Hill (RB, BAL): 50% de los toques del backfield (antes 27%)\n\n### TEN @ LV: TEN 10, LV 16\n\n- **La línea:** cerró LV -1.5, total 52.5 → LV cubrió por 4.5; 26 puntos (bajas)\n- **TEN:** 269 yds (4.4 por jugada; 5.2 por pase, 3.0 por acarreo) · balones perdidos 2 · 3ª 6-14 · capturas recibidas 4 · zona roja 1-1 · posesión 24:20\n- **LV:** 376 yds (5.4 por jugada; 6.2 por pase, 4.4 por acarreo) · balones perdidos 1 · 3ª 4-14 · capturas recibidas 2 · zona roja 1-3 · posesión 35:40\n- **Fantasy (PPR):** Ashton Jeanty (RB, LV) 25.7 — tierra 19-101, 1 TD · recepción 6/7, 56 yds; Tony Pollard (RB, TEN) 20.5 — tierra 19-51, 1 TD · recepción 5/5, 44 yds; Brock Bowers (TE, LV) 19.0 — 9/9, 99 yds; Calvin Ridley (WR, TEN) 16.1 — 6/9, 101 yds; Ian Thomas (TE, LV) 14.5 — 8/8, 65 yds\n- **Uso:** Calvin Ridley (WR, TEN): 26% de los targets (antes 6%), 87% de los snaps (antes 44%); Xavier Restrepo (WR, TEN): 26% de los targets (antes 14%), 75% de los snaps (antes 45%); Elic Ayomanor (WR, TEN): 98% de los snaps (antes 68%); Ian Thomas (TE, LV): 25% de los targets (antes 2%)\n- **Lesiones:** Michael Mayer (TE, LV) Rodilla — Fuera; Ian Thomas (TE, LV) Conmoción — Cuestionable; Carnell Tate (WR, TEN) Tobillo — Fuera\n\n### SF @ KC: SF 9, KC 20\n\n- **La línea:** cerró SF -1.5, total 47.5 → KC cubrió por 12.5; 29 puntos (bajas)\n- **SF:** 221 yds (4.2 por jugada; 5.1 por pase, 2.3 por acarreo) · balones perdidos 3 · 3ª 4-13 · capturas recibidas 3 · zona roja 0-2 · posesión 27:38\n- **KC:** 299 yds (4.5 por jugada; 5.4 por pase, 3.4 por acarreo) · balones perdidos 1 · 3ª 5-13 · capturas recibidas 1 · zona roja 2-5 · posesión 32:22\n- **Fantasy (PPR):** Rashee Rice (WR, KC) 19.6 — 8/9, 56 yds, 1 TD; Kenneth Walker III (RB, KC) 17.1 — tierra 20-65 · recepción 3/4, 16 yds, 1 TD; Keenan Allen (WR, SF) 14.9 — 7/8, 79 yds; Patrick Mahomes (QB, KC) 14.8 — 23/35, 196 yds, 2 TD, 1 INT; Demarcus Robinson (WR, SF) 12.4 — 5/9, 74 yds\n- **Uso:** Demarcus Robinson (WR, SF): 31% de los targets (antes 5%), 73% de los snaps (antes 38%); Rashee Rice (WR, KC): 27% de los targets (antes 17%); Travis Kelce (TE, KC): 30% de los targets (antes 20%)\n- **Lesiones:** Deebo Samuel Sr. (WR, SF) Hombro — Fuera\n\n### JAX @ DAL: JAX 30, DAL 24\n\n- **La línea:** cerró JAX -3, total 56.5 → JAX cubrió por 3; 54 puntos (bajas)\n- **JAX:** 300 yds (4.9 por jugada; 4.7 por pase, 5.1 por acarreo) · balones perdidos 1 · 3ª 3-10 · capturas recibidas 2 · zona roja 3-3 · posesión 30:34\n- **DAL:** 355 yds (5.5 por jugada; 6.4 por pase, 3.7 por acarreo) · balones perdidos 2 · 3ª 2-11 · capturas recibidas 2 · zona roja 3-5 · posesión 29:26\n- **Fantasy (PPR):** George Pickens (WR, DAL) 31.3 — 10/15, 93 yds, 2 TD; Dak Prescott (QB, DAL) 21.9 — 26/41, 287 yds, 3 TD, 2 INT; Brevyn Spann-Ford (TE, DAL) 21.3 — 6/6, 93 yds, 1 TD; Jakobi Meyers (WR, JAX) 15.6 — 4/4, 41 yds, 1 TD; Trevor Lawrence (QB, JAX) 14.6 — 12/24, 141 yds, 2 TD, 1 INT · por tierra 4-20\n- **Uso:** Brevyn Spann-Ford (TE, DAL): 90% de los snaps (antes 57%); George Pickens (WR, DAL): 38% de los targets (antes 26%)\n- **Lesiones:** Luke Schoonmaker (TE, DAL) Tobillo — Fuera; CeeDee Lamb (WR, DAL) Conmoción — Cuestionable; LeQuint Allen Jr. (RB, JAX) Hombro — Fuera; Travis Hunter (WR, JAX) Pulgar — Fuera; Brian Thomas Jr. (WR, JAX) Isquiotibial — Cuestionable; Josh Cameron (WR, JAX) Cuello — Cuestionable\n\n## Para comprar, vender y vigilar\n\n**Rachas** (partidos seguidos; calendario = lugar del rival en puntos que permite a la posición, 1º = el más blando):\n- Jahmyr Gibbs (RB, DET, 99% en ligas): 10 seguidos con 17+ acarreos — próximos: CHI 21º, GB 6º (promedio 14º)\n- Justin Jefferson (WR, MIN, 98% en ligas): 9 seguidos con 8+ targets — próximos: NYJ 28º, CHI 8º (promedio 18º)\n- Tony Pollard (RB, TEN, 94% en ligas): 6 seguidos con 17+ acarreos — próximos: PIT 16º, HOU 17º (promedio 16º)\n- Kenneth Walker III (RB, KC, 98% en ligas): 6 seguidos con 17+ acarreos — próximos: LAC 4º, LV 8º (promedio 6º)\n- Harold Fannin Jr. (TE, CLE, 91% en ligas): 6 seguidos con 7+ targets — próximos: IND 14º, CIN 5º (promedio 10º)\n- Travis Kelce (TE, KC, 93% en ligas): 6 seguidos con 7+ targets — próximos: LAC 21º, LV 9º (promedio 15º)\n- Josh Allen (QB, BUF, 98% en ligas): 4 seguidos con 20+ puntos — próximos: MIA 12º, NYJ 19º (promedio 16º)\n- Chuba Hubbard (RB, CAR, 97% en ligas): 3 seguidos con 100+ yardas totales y 17+ acarreos — próximos: SEA 28º, ATL 5º (promedio 16º)\n- T.J. Hockenson (TE, MIN, 85% en ligas): 3 seguidos con 7+ targets — próximos: NYJ 13º, CHI 28º (promedio 20º)\n- Brock Bowers (TE, LV, 98% en ligas): 3 seguidos con 7+ targets — próximos: ARI 3º, KC 6º (promedio 4º)\n- Jaxon Smith-Njigba (WR, SEA, 98% en ligas): 3 seguidos con 8+ targets — próximos: CAR 4º, LAR 27º (promedio 16º)\n- Garrett Wilson (WR, NYJ, 93% en ligas): 3 seguidos con 8+ targets — próximos: MIN 30º, BUF 9º (promedio 20º)\n- Christian Watson (WR, GB, 97% en ligas): 3 seguidos con 8+ targets — próximos: HOU 25º, DET 11º (promedio 18º)\n- Zay Flowers (WR, BAL, 96% en ligas): 3 seguidos con 8+ targets — próximos: CIN 18º, PIT 22º (promedio 20º)\n\n**Perdieron el rol sin estar lesionados:**\n- Mack Hollins (WR, NE): 0% de los targets (antes 19%) con 85% de los snaps — 0/0, 0 yds *(paliza de 34: puede ser guion)*\n- Adonai Mitchell (WR, NYJ): 0% de los targets (antes 20%) con 63% de los snaps — 0/0, 0 yds *(paliza de 34: puede ser guion)*\n- Quinshon Judkins (RB, CLE): 42% de los toques del backfield (antes 71%) con 19% de los snaps — tierra 9-36 · recepción 1/1, 4 yds\n\n**Titulares que fallaron** (menos de la mitad de su promedio):\n- Brock Purdy (QB, SF): 4.6 contra 23.3 de promedio — 20/33, 206 yds, 0 TD, 2 INT; 100% de snaps (antes 97%): uso intacto: candidato a comprar barato. próximos: PHI 6º, ARI 3º (promedio 4º)\n- Derrick Henry (RB, BAL): 0.4 contra 15.1 de promedio — tierra 17-24; 50% de toques del backfield (antes 71%): el uso también bajó: cuidado. próximos: CIN 22º, PIT 16º (promedio 19º)\n- Parker Washington (WR, JAX): 1.4 contra 14.9 de promedio — 1/7, 4 yds; 29% de targets (antes 28%): uso intacto: candidato a comprar barato. próximos: WAS 12º, IND 19º (promedio 16º)\n- Caleb Williams (QB, CHI): 7.4 contra 20.7 de promedio — 17/28, 120 yds, 1 TD, 0 INT; 100% de snaps (antes 99%): uso intacto: candidato a comprar barato. próximos: DET 4º, MIN 32º (promedio 18º)\n- Christian McCaffrey (RB, SF): 9.7 contra 22.3 de promedio — tierra 10-20 · recepción 5/7, 27 yds; 83% de toques del backfield (antes 65%): uso intacto: candidato a comprar barato. próximos: PHI 19º, ARI 7º (promedio 13º)\n- Trey McBride (TE, ARI): 4.2 contra 16.5 de promedio — 2/9, 22 yds; 29% de targets (antes 29%): uso intacto: candidato a comprar barato. próximos: LV 9º, SF 11º (promedio 10º)\n- Javonte Williams (RB, DAL): 5.9 contra 17.3 de promedio — tierra 11-42 · recepción 1/2, 7 yds; 60% de toques del backfield (antes 80%): el uso también bajó: cuidado. próximos: NYG 18º, WAS 24º (promedio 21º)\n- Tee Higgins (WR, CIN): 7.3 contra 17.7 de promedio — 1/2, 3 yds, 1 TD; 9% de targets (antes 21%): el uso también bajó: cuidado. próximos: BAL 13º, CLE 24º (promedio 18º)\n- Nico Collins (WR, HOU): 4.3 contra 14.6 de promedio — 3/5, 8 yds; 20% de targets (antes 22%): uso intacto: candidato a comprar barato. próximos: GB 16º, TEN 1º (promedio 8º)\n- DeVonta Smith (WR, PHI): 7.4 contra 17.4 de promedio — 3/7, 44 yds; 29% de targets (antes 34%): uso intacto: candidato a comprar barato. próximos: SF 14º, NYG 20º (promedio 17º)\n- George Kittle (TE, SF): 4.7 contra 14.2 de promedio — 2/4, 27 yds; 14% de targets (antes 23%): el uso también bajó: cuidado. próximos: PHI 29º, ARI 3º (promedio 16º)\n- Jaylen Warren (RB, PIT): 4.1 contra 13.3 de promedio — tierra 13-23 · recepción 1/1, 8 yds; 61% de toques del backfield (antes 65%): uso intacto: candidato a comprar barato. próximos: TEN 11º, BAL 26º (promedio 18º)\n- Luther Burden III (WR, CHI): 5.2 contra 13.6 de promedio — 3/4, 22 yds; 18% de targets (antes 21%): el uso también bajó: cuidado. próximos: DET 11º, MIN 30º (promedio 20º)\n- Quinshon Judkins (RB, CLE): 5.0 contra 11.6 de promedio — tierra 9-36 · recepción 1/1, 4 yds; 42% de toques del backfield (antes 71%): el uso también bajó: cuidado. próximos: IND 10º, CIN 22º (promedio 16º)\n- Hunter Henry (TE, NE): 3.7 contra 9.0 de promedio — 2/3, 17 yds; 23% de targets (antes 15%): uso intacto: candidato a comprar barato. próximos: DEN 4º, MIA 15º (promedio 10º)\n\n**Mariscales en duda** (alguien más jugó):\n- Riley Leonard (IND, 0% en ligas) por Anthony Richardson Sr.: 9% de los snaps, 1/2, 12 yds, 0 TD, 0 INT — paliza de 18: puede ser solo relevo\n- Joe Flacco (CIN, 1% en ligas) por Joe Burrow: 11% de los snaps, 1/1, 7 yds, 0 TD, 0 INT — paliza de 18: puede ser solo relevo\n- Cade Klubnik (NYJ, 0% en ligas) por Geno Smith: 88% de los snaps, 18/27, 260 yds, 2 TD, 0 INT — paliza de 34: puede ser solo relevo\n- Behren Morton (NE, 0% en ligas) por Tommy DeVito: 21% de los snaps, 0/1, 0 yds, 0 TD, 0 INT — paliza de 34: puede ser solo relevo\n- Drew Allar (PIT, 0% en ligas) por Will Howard: 17% de los snaps, 6/7, 62 yds, 0 TD, 1 INT · por tierra 1-3, 1 TD — entró con el partido en juego\n\n**Sin Michael Penix Jr.:** Jahan Dotson (WR) 5/7, 77 yds; Kyle Pitts Sr. (TE) 3/6, 36 yds; Zachariah Branch (WR) 4/5, 39 yds\n**Sin Malik Willis:** Caleb Douglas (WR) 8/13, 180 yds; Chris Bell (WR) 4/5, 32 yds; Greg Dulcich (TE) 1/5, 6 yds\n**Sin Tyler Shough:** Jordyn Tyson (WR) 6/10, 86 yds; Chris Olave (WR) 3/5, 79 yds, 1 TD; Audric Estime (RB) tierra 15-79, 2 TD · recepción 3/3, 8 yds\n**Sin Geno Smith:** Garrett Wilson (WR) 7/8, 126 yds, 1 TD; Kenyon Sadiq (TE) 4/5, 30 yds; Omar Cooper Jr. (WR) 4/4, 62 yds, 1 TD\n**Sin Drake Maye:** Rhamondre Stevenson (RB) tierra 6-25 · recepción 4/4, 19 yds; Hunter Henry (TE) 2/3, 17 yds; DeMario Douglas (WR) 1/3, 3 yds\n\n## Waivers para la semana 17\n\n*Disponibles = en 50% de las ligas redraft de Sleeper o menos (hasta 80% si su rol cambió esta semana: \"si está libre en tu liga\"). Orden: nivel (A heredó un backfield de trabajo · B rol o proyección de titular · C profundidad), luego la proyección PPR de la semana 17 (promedio de la de Sleeper y la implícita por el uso). FAAB = % del presupuesto. Confirma la duración de cada lesión antes de decir un nivel A al aire.*\n\n### Mariscales\n\n| # | Jugador | % ligas | Semana 16 | Uso sem. 16 (antes) | Semana 17: rival | Proy. Sleeper / por uso | Por qué | FAAB |\n|---|---|---|---|---|---|---|---|---|\n| 1 | J.J. McCarthy (NYG) 📈9,297 | 27% | 5.6 — 13/21, 128 yds, 0 TD, 0 INT | — | @ DAL (5º que más permite) | 19.7 / — | — | **B** 15-25% |\n| 2 | Shedeur Sanders (CLE) 📈4,176 | 35% | 14.7 — 23/37, 232 yds, 1 TD, 0 INT | 100% (57%) snaps<br>18% (17%) acarreos | vs IND (14º que más permite) | 17.6 / — | — | **B** 15-25% |\n| 3 | Spencer Rattler (NO) 📈57,024 | 14% | 24.5 — 18/27, 293 yds, 3 TD, 0 INT | 100% (61%) snaps<br>3% (8%) acarreos | @ ATL (15º que más permite) | 16.4 / — | hereda el rol de Tyler Shough (fuera, hombro - articulación ac; tenía 99% de los snaps) | **B** 15-25% |\n| 4 | Tommy DeVito (NE) | 6% | 2.0 — 9/13, 49 yds, 0 TD, 0 INT | 79% (74%) snaps<br>0% (10%) acarreos | vs DEN (13º que más permite) | 13.4 / — | hereda el rol de Drake Maye (fuera, lower leg; tenía 89% de los snaps) | **B** 15-25% |\n| 5 | Daniel Jones (ATL) | 7% | 6.8 — 20/31, 196 yds, 0 TD, 1 INT | 100% (98%) snaps<br>0% (12%) acarreos | vs NO (21º que más permite) | 12.7 / — | hereda el rol de Michael Penix Jr. (injured reserve, hombro - articulación ac; tenía 90% de los snaps) | **B** 15-25% |\n| 6 | Cade Klubnik (NYJ) 📈137,304 | 0% | 19.1 — 18/27, 260 yds, 2 TD, 0 INT | 88% (29%) snaps<br>2% (5%) acarreos | vs MIN (32º que más permite) | 11.4 / — | hereda el rol de Geno Smith (cuestionable, rodilla - lcm; tenía 95% de los snaps) | **B** 15-25% |\n| 7 | Sam Darnold (SEA) 📈1,590 | 49% | 11.2 — 19/23, 173 yds, 1 TD, 0 INT | 100% (92%) snaps<br>5% (5%) acarreos | @ CAR (16º que más permite) | 16.5 / — | — | **C** 1-5% |\n| 8 | Jacoby Brissett (BAL) | 14% | 13.0 — 22/33, 217 yds, 1 TD, 1 INT | 99% (96%) snaps<br>11% (14%) acarreos | @ CIN (10º que más permite) | 15.6 / — | — | **C** 1-5% |\n\n### Corredores\n\n| # | Jugador | % ligas | Semana 16 | Uso sem. 16 (antes) | Semana 17: rival | Proy. Sleeper / por uso | Por qué | FAAB |\n|---|---|---|---|---|---|---|---|---|\n| 1 | Brian Robinson Jr. (ATL) 📈5,910 | 59% (libre en 41%) | 5.2 — tierra 8-29 · recepción 2/2, 3 yds | 45% (30%) snaps<br>71% (31%) backfield<br>80% (30%) acarreos<br>7% (5%) targets | vs NO (1º que más permite) | 4.8 / 17.1 | hereda el rol de Bijan Robinson (fuera, rodilla; tenía 77% de los toques del backfield); uso al alza: 71% de los toques del backfield (antes 31%); ojo: su partido se decidió por 17 — confirmar que no fue uso de paliza; la proyección de Sleeper (4.8) todavía no refleja el uso (17.1) | **A** 30-60% |\n| 2 | Emanuel Wilson (SEA) 📈14,616 | 58% (libre en 42%) | 13.9 — tierra 24-113 · recepción 2/2, 6 yds | 69% (39%) snaps<br>76% (52%) backfield<br>65% (47%) acarreos<br>9% (5%) targets | @ CAR (3º que más permite) | 6.5 / 15.2 | hereda el rol de Zach Charbonnet (fuera, conmoción; tenía 60% de los toques del backfield); uso al alza: 76% de los toques del backfield (antes 52%); la proyección de Sleeper (6.5) todavía no refleja el uso (15.2) | **A** 30-60% |\n| 3 | Samaje Perine (CIN) **Cuestionable** 📈29,904 | 58% (libre en 42%) | 31.6 — tierra 20-137, 1 TD · recepción 3/4, 29 yds, 1 TD | 72% (36%) snaps<br>70% (31%) backfield<br>61% (28%) acarreos<br>18% (4%) targets | vs BAL (26º que más permite) | 9.0 / 14.8 | uso al alza: 70% de los toques del backfield (antes 31%); ojo: su partido se decidió por 18 — confirmar que no fue uso de paliza; la proyección de Sleeper (9.0) todavía no refleja el uso (14.8) | **B** 15-25% |\n| 4 | Jacory Croskey-Merritt (WAS) 📈15,885 | 74% (libre en 26%) | 21.2 — tierra 23-128, 1 TD · recepción 1/1, 14 yds | 60% (46%) snaps<br>75% (58%) backfield<br>70% (47%) acarreos<br>6% (6%) targets | @ JAX (32º que más permite) | 8.5 / 14.5 | uso al alza: 75% de los toques del backfield (antes 58%); la proyección de Sleeper (8.5) todavía no refleja el uso (14.5) | **B** 15-25% |\n| 5 | RJ Harvey (DEN) | 76% (libre en 24%) | 13.2 — tierra 8-33 · recepción 5/6, 49 yds | 48% (38%) snaps<br>50% (33%) backfield<br>42% (16%) acarreos<br>14% (17%) targets | @ NE (12º que más permite) | 9.8 / 12.6 | uso al alza: 50% de los toques del backfield (antes 33%) | **B** 15-25% |\n| 6 | Audric Estime (NO) 📈65,403 | 28% | 23.7 — tierra 15-79, 2 TD · recepción 3/3, 8 yds | 45% (42%) snaps<br>50% (37%) backfield<br>47% (34%) acarreos<br>12% (2%) targets | @ ATL (5º que más permite) | 10.6 / 11.7 | uso al alza: 50% de los toques del backfield (antes 37%); ojo: su partido se decidió por 25 — confirmar que no fue uso de paliza | **B** 15-25% |\n| 7 | Justice Hill (BAL) 📈53,181 | 54% (libre en 46%) | 17.3 — tierra 16-102, 1 TD · recepción 1/2, 1 yds | 54% (45%) snaps<br>50% (27%) backfield<br>43% (16%) acarreos<br>6% (13%) targets | @ CIN (22º que más permite) | 8.2 / 12.0 | uso al alza: 50% de los toques del backfield (antes 27%); la proyección de Sleeper (8.2) todavía no refleja el uso (12.0) | **C** 1-5% |\n| 8 | Tyrone Tracy Jr. (NYG) 📈14,850 | 23% | 5.9 — tierra 7-25 · recepción 2/2, 14 yds | — | @ DAL (2º que más permite) | 10.0 / — | — | **C** 1-5% |\n| 9 | Dylan Sampson (CLE) | 53% (libre en 47%) | 8.6 — tierra 8-28 · recepción 4/5, 18 yds | 69% (52%) snaps<br>50% (36%) backfield<br>36% (21%) acarreos<br>14% (15%) targets | vs IND (10º que más permite) | 9.1 / 10.2 | uso al alza: 50% de los toques del backfield (antes 36%) | **C** 1-5% |\n| 10 | J.K. Dobbins (JAX) | 39% | 9.9 — tierra 13-79 · recepción 1/1, 10 yds | 33% (30%) snaps<br>45% (40%) backfield<br>37% (37%) acarreos<br>4% (3%) targets | vs WAS (24º que más permite) | 5.1 / 10.7 | la proyección de Sleeper (5.1) todavía no refleja el uso (10.7) | **C** 1-5% |\n| 11 | Tank Bigsby (PHI) 📈13,230 | 35% | 13.7 — tierra 12-69, 1 TD · recepción 2/2, -12 yds | 34% (25%) snaps<br>47% (30%) backfield<br>43% (24%) acarreos<br>8% (3%) targets | @ SF (30º que más permite) | 7.5 / 7.3 | uso al alza: 47% de los toques del backfield (antes 30%) | **C** 1-5% |\n| 12 | Emari Demercado (HOU) | 3% | 7.2 — tierra 14-54 · recepción 1/2, 8 yds | 49% (18%) snaps<br>44% (18%) backfield<br>38% (16%) acarreos<br>8% (3%) targets | @ GB (6º que más permite) | 6.9 / 6.9 | uso al alza: 44% de los toques del backfield (antes 18%) | **C** 1-5% |\n\n### Receptores\n\n| # | Jugador | % ligas | Semana 16 | Uso sem. 16 (antes) | Semana 17: rival | Proy. Sleeper / por uso | Por qué | FAAB |\n|---|---|---|---|---|---|---|---|---|\n| 1 | Jordyn Tyson (NO) 📈9,848 | 57% (libre en 43%) | 14.6 — 6/10, 86 yds | 73% (60%) snaps<br>40% (17%) targets | @ ATL (10º que más permite) | 8.9 / 24.3 | uso al alza: 40% de los targets (antes 17%); ojo: su partido se decidió por 25 — confirmar que no fue uso de paliza; la proyección de Sleeper (8.9) todavía no refleja el uso (24.3) | **B** 15-25% |\n| 2 | Caleb Douglas (MIA) 📈27,936 | 57% (libre en 43%) | 26.0 — 8/13, 180 yds | 83% (77%) snaps<br>43% (22%) targets | vs BUF (9º que más permite) | 9.4 / 20.8 | uso al alza: 43% de los targets (antes 22%); la proyección de Sleeper (9.4) todavía no refleja el uso (20.8) | **B** 15-25% |\n| 3 | Konata Mumpfield (LAR) 📈8,766 | 46% | 13.3 — 6/12, 73 yds | 87% (57%) snaps<br>32% (10%) targets | @ TB (21º que más permite) | 11.3 / 18.7 | hereda el rol de Davante Adams (injured reserve, isquiotibial; tenía 20% de los targets); uso al alza: 32% de los targets (antes 10%); la proyección de Sleeper (11.3) todavía no refleja el uso (18.7) | **B** 15-25% |\n| 4 | DK Metcalf (PIT) | 79% (libre en 21%) | 8.7 — 4/11, 47 yds | 93% (90%) snaps<br>33% (22%) targets | @ TEN (1º que más permite) | 9.8 / 18.6 | uso al alza: 33% de los targets (antes 22%); la proyección de Sleeper (9.8) todavía no refleja el uso (18.6) | **B** 15-25% |\n| 5 | Antonio Williams (WAS) 📈12,487 | 30% | 21.3 — 5/6, 103 yds, 1 TD | 79% (65%) snaps<br>33% (17%) targets | @ JAX (6º que más permite) | 10.6 / 16.7 | uso al alza: 33% de los targets (antes 17%); la proyección de Sleeper (10.6) todavía no refleja el uso (16.7) | **B** 15-25% |\n| 6 | Marvin Harrison Jr. (HOU) 📈8,532 | 41% | 18.6 — 6/8, 66 yds, 1 TD | 72% (59%) snaps<br>32% (11%) targets | @ GB (16º que más permite) | 6.3 / 19.4 | uso al alza: 32% de los targets (antes 11%); la proyección de Sleeper (6.3) todavía no refleja el uso (19.4) | **B** 15-25% |\n| 7 | Quentin Johnston (LAC) 📈15,582 | 36% | 15.4 — 6/7, 34 yds, 1 TD | 75% (78%) snaps<br>24% (15%) targets | vs KC (32º que más permite) | 7.8 / 11.9 | hereda el rol de Tre' Harris (fuera, espalda; tenía 18% de los targets); la proyección de Sleeper (7.8) todavía no refleja el uso (11.9) | **B** 15-25% |\n| 8 | Jahan Dotson (ATL) 📈3,324 | 8% | 12.7 — 5/7, 77 yds | 98% (74%) snaps<br>23% (14%) targets | vs NO (26º que más permite) | 7.2 / 12.3 | hereda el rol de Drake London (fuera, conmoción; tenía 27% de los targets); la proyección de Sleeper (7.2) todavía no refleja el uso (12.3) | **B** 15-25% |\n| 9 | Calvin Ridley (TEN) 📈6,656 | 4% | 16.1 — 6/9, 101 yds | 87% (44%) snaps<br>26% (6%) targets | vs PIT (22º que más permite) | 5.0 / 14.5 | hereda el rol de Carnell Tate (fuera, tobillo; tenía 25% de los targets); uso al alza: 26% de los targets (antes 6%); la proyección de Sleeper (5.0) todavía no refleja el uso (14.5) | **B** 15-25% |\n| 10 | Reggie Virgil (ARI) | 13% | 4.5 — 2/7, 25 yds | 89% (29%) snaps<br>23% (8%) targets | vs LV (7º que más permite) | 9.3 / 13.5 | uso al alza: 23% de los targets (antes 8%); ojo: su partido se decidió por 25 — confirmar que no fue uso de paliza; la proyección de Sleeper (9.3) todavía no refleja el uso (13.5) | **C** 1-5% |\n| 11 | Makai Lemon (PHI) | 46% | 7.4 — 4/7, 34 yds | 93% (82%) snaps<br>29% (19%) targets | @ SF (14º que más permite) | 6.6 / 15.0 | uso al alza: 29% de los targets (antes 19%); la proyección de Sleeper (6.6) todavía no refleja el uso (15.0) | **C** 1-5% |\n| 12 | Xavier Restrepo (TEN) | 19% | 7.0 — 4/9, 30 yds | 75% (45%) snaps<br>26% (14%) targets | vs PIT (22º que más permite) | 6.8 / 14.5 | uso al alza: 26% de los targets (antes 14%); la proyección de Sleeper (6.8) todavía no refleja el uso (14.5) | **C** 1-5% |\n\n### Alas cerradas\n\n| # | Jugador | % ligas | Semana 16 | Uso sem. 16 (antes) | Semana 17: rival | Proy. Sleeper / por uso | Por qué | FAAB |\n|---|---|---|---|---|---|---|---|---|\n| 1 | Darnell Washington (PIT) | 5% | 5.9 — 3/3, 29 yds | 70% (63%) snaps<br>9% (9%) targets | @ TEN (12º que más permite) | 4.2 / 5.0 | hereda el rol de Pat Freiermuth (fuera, rodilla; tenía 13% de los targets) | **B** 15-25% |\n| 2 | Mark Andrews (BAL) 📈3,051 | 37% | 8.9 — 5/6, 39 yds | 65% (62%) snaps<br>19% (15%) targets | @ CIN (5º que más permite) | 8.2 / 10.0 | — | **C** 1-5% |\n| 3 | Chig Okonkwo (WAS) | 42% | 4.6 — 2/2, 26 yds | 60% (68%) snaps<br>11% (19%) targets | @ JAX (24º que más permite) | 7.7 / 9.4 | — | **C** 1-5% |\n| 4 | Juwan Johnson (NO) 📈4,960 | 34% | 11.2 — 1/1, 42 yds, 1 TD | 34% (60%) snaps<br>4% (14%) targets | @ ATL (19º que más permite) | 8.5 / 8.4 | — | **C** 1-5% |\n| 5 | Jonnu Smith (GB) 📈2,583 | 2% | 8.5 — 5/6, 35 yds | 81% (31%) snaps<br>17% (2%) targets | vs HOU (27º que más permite) | 6.4 / 10.4 | uso al alza: 17% de los targets (antes 2%); la proyección de Sleeper (6.4) todavía no refleja el uso (10.4) | **C** 1-5% |\n| 6 | Dalton Schultz (HOU) | 31% | 0.0 — 0/1, 0 yds | 62% (58%) snaps<br>4% (15%) targets | @ GB (32º que más permite) | 7.1 / 8.9 | — | **C** 1-5% |\n| 7 | Brevyn Spann-Ford (DAL) | 1% | 21.3 — 6/6, 93 yds, 1 TD | 90% (57%) snaps<br>15% (7%) targets | vs NYG (18º que más permite) | 6.6 / 9.2 | — | **C** 1-5% |\n| 8 | Dallas Goedert (PHI) | 39% | 6.9 — 3/3, 39 yds | 85% (66%) snaps<br>12% (16%) targets | @ SF (11º que más permite) | 6.9 / 8.1 | — | **C** 1-5% |\n\n### Defensivas (streaming)\n\n| # | Defensiva | % ligas | Rival | Puntos implícitos del rival | Proyección | Capturas / robos proy. |\n|---|---|---|---|---|---|---|\n| 1 | BUF | 41% | @ MIA | 13.5 | 11.5 | 3.1 / 1.6 |\n| 2 | LV | 12% | @ ARI | 20.5 | 7.4 | 3.0 / 1.4 |\n| 3 | CLE | 46% | vs IND | 18.0 | 7.2 | 2.6 / 1.3 |\n| 4 | GB | 41% | vs HOU | 20.0 | 7.1 | 2.5 / 1.2 |\n| 5 | CIN | 40% | vs BAL | 21.5 | 7.0 | 3.2 / 1.6 |\n| 6 | NE | 25% | vs DEN | 20.8 | 6.1 | 2.1 / 1.1 |\n| 7 | CHI | 46% | vs DET | 23.5 | 6.0 | 2.6 / 1.3 |\n| 8 | TEN | 2% | vs PIT | 19.5 | 5.9 | 2.2 / 1.1 |\n\n### Los más agregados en Sleeper (24 h) — resolver por qué antes de recomendarlos\n\n| Jugador | Agregados | % ligas | Semana 16 |\n|---|---|---|---|\n| Cade Klubnik (QB, NYJ) | 137,304 | 0% | 19.1 — 18/27, 260 yds, 2 TD, 0 INT |\n| Isaac TeSlaa (WR, DET) **Fuera** | 112,512 | 16% | juega el lunes |\n| Audric Estime (RB, NO) | 65,403 | 28% | 23.7 — tierra 15-79, 2 TD · recepción 3/3, 8 yds |\n| Spencer Rattler (QB, NO) | 57,024 | 14% | 24.5 — 18/27, 293 yds, 3 TD, 0 INT |\n| Savion Williams (WR, GB) | 53,795 | 1% | 22.5 — 6/8, 105 yds, 1 TD |\n| Drew Allar (QB, PIT) | 53,595 | 0% | 7.8 — 6/7, 62 yds, 0 TD, 1 INT · por tierra 1-3, 1 TD |\n| Justice Hill (RB, BAL) | 53,181 | 54% | 17.3 — tierra 16-102, 1 TD · recepción 1/2, 1 yds |\n| Malachi Fields (WR, NYG) | 37,560 | 31% | 1.9 — 1/3, 9 yds |\n| Samaje Perine (RB, CIN) **Cuestionable** | 29,904 | 58% | 31.6 — tierra 20-137, 1 TD · recepción 3/4, 29 yds, 1 TD |\n| Caleb Douglas (WR, MIA) | 27,936 | 57% | 26.0 — 8/13, 180 yds |\n\n*Método: línea de cierre de DraftKings vía ESPN; lesiones = lista de ESPN del partido con fecha desde la patada inicial (las bajas previas al partido no cuentan); uso = participación de la semana contra la de la temporada antes de esta semana (Sleeper); % en ligas = ligas redraft de Sleeper; proyecciones de Sleeper recalculadas en PPR; defensivas en puntuación estándar.*\n"
+ "md": "# Recap del podcast — Semana 16, 2026\n\n*Generado lun 28 dic, 10:24 pm CDMX · 16 partidos terminados*\n\n**Nuestro récord de picks** — Semana 16: **0-2-1** · Temporada: **13-22-1**\n\n- CLE@BAL: CLE +3 ★ → ➖ empate\n- NE@NYJ: NE +2.5 ★ → ❌ perdido\n- CIN@IND: bajas 53.5 ★ → ❌ perdido\n\n## Resultados\n\n| Partido | Final | Línea de cierre | Contra la línea | Total | Altas/bajas |\n|---|---|---|---|---|---|\n| HOU @ PHI | HOU 17 - 13 PHI | HOU -6.5 | PHI por 2.5 | 30 (35.5) | bajas |\n| GB @ CHI | GB 19 - 21 CHI | CHI -3.5 | GB por 1.5 | 40 (47.5) | bajas |\n| BUF @ DEN | BUF 24 - 20 DEN | BUF -3 | BUF por 1 | 44 (53.5) | bajas |\n| LAR @ SEA | LAR 13 - 20 SEA | SEA -3.5 | SEA por 3.5 | 33 (37.5) | bajas |\n| CIN @ IND | CIN 41 - 23 IND | CIN -8.5 | CIN por 9.5 | 64 (53.5) | altas |\n| WSH @ MIN | WSH 17 - 10 MIN | MIN -7 | WSH por 14 | 27 (42.5) | bajas |\n| TB @ ATL | TB 26 - 9 ATL | TB -3 | TB por 14 | 35 (41.5) | bajas |\n| LAC @ MIA | LAC 22 - 20 MIA | LAC -4.5 | MIA por 2.5 | 42 (42.5) | bajas |\n| ARI @ NO | ARI 16 - 41 NO | NO -7.5 | NO por 17.5 | 57 (44.5) | altas |\n| NE @ NYJ | NE 0 - 34 NYJ | NYJ -2.5 | NYJ por 31.5 | 34 (41.5) | bajas |\n| CAR @ PIT | CAR 16 - 6 PIT | CAR -3 | CAR por 7 | 22 (43.5) | bajas |\n| CLE @ BAL | CLE 20 - 23 BAL | BAL -2.5 | BAL por 0.5 | 43 (42.5) | altas |\n| TEN @ LV | TEN 10 - 16 LV | LV -1.5 | LV por 4.5 | 26 (52.5) | bajas |\n| SF @ KC | SF 9 - 20 KC | SF -1.5 | KC por 12.5 | 29 (47.5) | bajas |\n| JAX @ DAL | JAX 30 - 24 DAL | JAX -3 | JAX por 3 | 54 (56.5) | bajas |\n| NYG @ DET | NYG 10 - 17 DET | DET -7.5 | NYG por 0.5 | 27 (50.5) | bajas |\n\n## La semana en números\n\n- Favoritos contra la línea: **10-6** · locales: **8-8** · altas/bajas: **3-13**\n- Donde más falló el mercado: NE @ NYJ (NYJ cubrió por 31.5); ARI @ NO (NO cubrió por 17.5); WSH @ MIN (WSH cubrió por 14)\n\n## Lesiones que mueven el fantasy\n\n| Jugador | Lesión | Estatus | Rol antes | Jugó (snaps) | Quién lo absorbió |\n|---|---|---|---|---|---|\n| Malik Willis (QB, MIA) | Ingle | Fuera | 100% de snaps | 100% | — |\n|  ↳ *Malik Willis (groin/core) out for the remainder of 2026 * | | | | | |\n| Tyler Shough (QB, NO) | Hombro - articulación AC | Fuera | 99% de snaps | — | Spencer Rattler (100% de snaps, 14% en ligas) |\n|  ↳ *Tyler Shough (shoulder) will not play in Week 17* | | | | | |\n| Geno Smith (QB, NYJ) | Rodilla - LCM | Cuestionable | 95% de snaps | 12% | Cade Klubnik (88% de snaps, 0% en ligas) |\n|  ↳ *Geno Smith - Has low-grade MCL sprain* | | | | | |\n| Michael Penix Jr. (QB, ATL) | Hombro - articulación AC | Injured Reserve | 90% de snaps | — | Daniel Jones (100% de snaps, 7% en ligas) |\n|  ↳ *Michael Penix - Not expected to start again when eligible* | | | | | |\n| Drake Maye (QB, NE) | Lower Leg | Fuera | 89% de snaps | — | Tommy DeVito (79% de snaps, 6% en ligas) |\n|  ↳ *Drake Maye (fibula) will not return in Week 17* | | | | | |\n| Bijan Robinson (RB, ATL) | Rodilla | Fuera | 77% de toques backfield | — | Brian Robinson Jr. (71% de toques backfield, 58% en ligas) |\n|  ↳ *Bijan Robinson - Deemed day-to-day by head coach* | | | | | |\n| Bucky Irving (RB, TB) | Personal | Fuera | 71% de toques backfield | — | Sean Tucker (89% de toques backfield, 85% en ligas) |\n|  ↳ *Bucky Irving - Not entirely ruled out from returning* | | | | | |\n| Zach Charbonnet (RB, SEA) | Conmoción | Fuera | 60% de toques backfield | — | Emanuel Wilson (76% de toques backfield, 58% en ligas) |\n|  ↳ *Zach Charbonnet (concussion) hopeful to return in Week 17* | | | | | |\n| CeeDee Lamb (WR, DAL) | Conmoción | Cuestionable | 32% de targets | 83% | — |\n|  ↳ *CeeDee Lamb in the Concussion Protocol* | | | | | |\n| Drake London (WR, ATL) | Conmoción | Fuera | 27% de targets | — | Jahan Dotson (23% de targets, 8% en ligas) |\n|  ↳ *Drake London - Day-to-day, per coach* | | | | | |\n| Carnell Tate (WR, TEN) | Tobillo | Fuera | 25% de targets | — | Calvin Ridley (26% de targets, 3% en ligas) |\n|  ↳ *Carnell Tate - Won't play Sunday* | | | | | |\n| DJ Moore (WR, BUF) | Rodilla | Cuestionable | 21% de targets | 73% | — |\n|  ↳ *DJ Moore (knee) receives good news on injury* | | | | | |\n| Davante Adams (WR, LAR) | Isquiotibial | Injured Reserve | 20% de targets | — | Konata Mumpfield (32% de targets, 46% en ligas) |\n|  ↳ *Davante Adams (hamstring) unlikely to play in Week 17* | | | | | |\n| Tre' Harris (WR, LAC) | Espalda | Fuera | 18% de targets | — | Quentin Johnston (24% de targets, 36% en ligas) |\n|  ↳ *Tre' Harris - Won't play against Miami* | | | | | |\n| Dalton Kincaid (TE, BUF) | Cadera | Cuestionable | 17% de targets | 60% | — |\n|  ↳ *Dalton Kincaid - Managing hip issue* | | | | | |\n| Michael Mayer (TE, LV) | Rodilla | Fuera | 15% de targets | — | Brock Bowers (28% de targets, 98% en ligas) |\n|  ↳ *Michael Mayer (knee) inactive for Week 16* | | | | | |\n| Pat Freiermuth (TE, PIT) | Rodilla | Fuera | 13% de targets | — | Darnell Washington (9% de targets, 5% en ligas) |\n|  ↳ *Pat Freiermuth (knee/hamstring) hopeful to return in Week 17* | | | | | |\n\nOtras: Will Shipley (RB, PHI, fuera); Darius Cooper (WR, PHI, fuera); Marlin Klein (TE, HOU, fuera); Tank Dell (WR, HOU, fuera); Kyle Monangai (RB, CHI, dudoso); Keleki Latu (TE, BUF, fuera); Irv Charles (WR, SEA, fuera); Colby Parkinson (TE, LAR, cuestionable); Samaje Perine (RB, CIN, cuestionable); Treylon Burks (WR, WSH, fuera); Kenny Gainwell (RB, TB, injured reserve); Jalen Reagor (WR, MIA, fuera); Barion Brown (WR, NO, fuera); Kedon Slovis (QB, ARI, fuera); TreVeyon Henderson (RB, NE, injured reserve); Mason Rudolph (QB, PIT, fuera); Darren Waller (TE, CAR, fuera); Ian Thomas (TE, LV, cuestionable); Deebo Samuel Sr. (WR, SF, fuera); Luke Schoonmaker (TE, DAL, fuera); LeQuint Allen Jr. (RB, JAX, fuera); Travis Hunter (WR, JAX, fuera); Brian Thomas Jr. (WR, JAX, cuestionable); Josh Cameron (WR, JAX, cuestionable)\n\n## Partido por partido\n\n### HOU @ PHI: HOU 17, PHI 13\n\n- **La línea:** cerró HOU -6.5, total 35.5 → PHI cubrió por 2.5; 30 puntos (bajas)\n- **HOU:** 256 yds (3.9 por jugada; 4.1 por pase, 3.8 por acarreo) · balones perdidos 0 · 3ª 6-17 · capturas recibidas 0 · zona roja 1-1 · posesión 33:15\n- **PHI:** 217 yds (3.8 por jugada; 3.5 por pase, 4.1 por acarreo) · balones perdidos 1 · 3ª 2-14 · capturas recibidas 3 · zona roja 1-2 · posesión 26:45\n- **Fantasy (PPR):** Marvin Harrison Jr. (WR, HOU) 18.6 — 6/8, 66 yds, 1 TD; C.J. Stroud (QB, HOU) 14.1 — 16/28, 114 yds, 2 TD, 0 INT; Tank Bigsby (RB, PHI) 13.7 — tierra 12-69, 1 TD · recepción 2/2, -12 yds; Woody Marks (RB, HOU) 9.9 — tierra 17-68 · recepción 2/2, 11 yds; Foster Moreau (TE, HOU) 8.6 — 1/1, 16 yds, 1 TD\n- **Uso:** A.J. Dillon (RB, PHI): 53% de los toques del backfield (antes 16%), 63% de los snaps (antes 12%); Tanner McKee (QB, PHI): 100% de los snaps (antes 71%); Emari Demercado (RB, HOU): 44% de los toques del backfield (antes 18%); Marvin Harrison Jr. (WR, HOU): 32% de los targets (antes 11%); Makai Lemon (WR, PHI): 29% de los targets (antes 19%)\n- **Lesiones:** Will Shipley (RB, PHI) Oblicuo — Fuera; Darius Cooper (WR, PHI) Rodilla — Fuera; Marlin Klein (TE, HOU) Conmoción — Fuera; Tank Dell (WR, HOU) Abdomen — Fuera\n\n### GB @ CHI: GB 19, CHI 21\n\n- **La línea:** cerró CHI -3.5, total 47.5 → GB cubrió por 1.5; 40 puntos (bajas)\n- **GB:** 297 yds (5.2 por jugada; 6.6 por pase, 1.9 por acarreo) · balones perdidos 2 · 3ª 6-11 · capturas recibidas 2 · zona roja 1-3 · posesión 23:41\n- **CHI:** 230 yds (3.4 por jugada; 3.5 por pase, 3.3 por acarreo) · balones perdidos 1 · 3ª 5-14 · capturas recibidas 3 · zona roja 3-3 · posesión 36:19\n- **Fantasy (PPR):** Savion Williams (WR, GB) 22.5 — 6/8, 105 yds, 1 TD; D'Andre Swift (RB, CHI) 22.0 — tierra 19-63, 2 TD · recepción 2/2, 17 yds; Jordan Love (QB, GB) 17.2 — 21/37, 270 yds, 2 TD, 2 INT; Matthew Golden (WR, GB) 16.5 — 4/6, 65 yds, 1 TD; Christian Watson (WR, GB) 10.1 — 4/8, 57 yds\n- **Uso:** Jonnu Smith (TE, GB): 17% de los targets (antes 2%), 81% de los snaps (antes 31%); Sam Roush (TE, CHI): 84% de los snaps (antes 45%); Josh Jacobs (RB, GB): 100% de los toques del backfield (antes 66%); Savion Williams (WR, GB): 23% de los targets (antes 10%)\n- **Lesiones:** Kyle Monangai (RB, CHI) Rodilla - LCM — Dudoso\n\n### BUF @ DEN: BUF 24, DEN 20\n\n- **La línea:** cerró BUF -3, total 53.5 → BUF cubrió por 1; 44 puntos (bajas)\n- **BUF:** 362 yds (5.6 por jugada; 6.5 por pase, 3.7 por acarreo) · balones perdidos 2 · 3ª 8-13 · capturas recibidas 4 · zona roja 2-3 · posesión 30:46\n- **DEN:** 377 yds (5.7 por jugada; 6.8 por pase, 3.3 por acarreo) · balones perdidos 1 · 3ª 5-14 · capturas recibidas 0 · zona roja 1-4 · posesión 29:14\n- **Fantasy (PPR):** Pat Bryant (WR, DEN) 27.1 — 10/11, 131 yds, 1 TD; Josh Allen (QB, BUF) 26.1 — 26/39, 291 yds, 3 TD, 0 INT · por tierra 4-25; Khalil Shakir (WR, BUF) 23.3 — 7/10, 103 yds, 1 TD; Bo Nix (QB, DEN) 18.4 — 28/46, 311 yds, 1 TD, 0 INT; Dalton Kincaid (TE, BUF) 18.1 — 7/8, 51 yds, 1 TD\n- **Uso:** Pat Bryant (WR, DEN): 26% de los targets (antes 16%)\n- **Lesiones:** Dalton Kincaid (TE, BUF) Cadera — Cuestionable; DJ Moore (WR, BUF) Rodilla — Cuestionable; Keleki Latu (TE, BUF) Pulgar — Fuera\n\n### LAR @ SEA: LAR 13, SEA 20\n\n- **La línea:** cerró SEA -3.5, total 37.5 → SEA cubrió por 3.5; 33 puntos (bajas)\n- **LAR:** 261 yds (4.4 por jugada; 4.7 por pase, 3.9 por acarreo) · balones perdidos 2 · 3ª 5-11 · capturas recibidas 0 · zona roja 1-2 · posesión 23:31\n- **SEA:** 312 yds (5.1 por jugada; 7.2 por pase, 3.8 por acarreo) · balones perdidos 0 · 3ª 5-12 · capturas recibidas 1 · zona roja 1-1 · posesión 36:29\n- **Fantasy (PPR):** Jaxon Smith-Njigba (WR, SEA) 27.2 — 9/11, 121 yds, 1 TD; Blake Corum (RB, LAR) 15.5 — tierra 13-56, 1 TD · recepción 3/4, 9 yds; Emanuel Wilson (RB, SEA) 13.9 — tierra 24-113 · recepción 2/2, 6 yds; Konata Mumpfield (WR, LAR) 13.3 — 6/12, 73 yds; Sam Darnold (QB, SEA) 11.2 — 19/23, 173 yds, 1 TD, 0 INT\n- **Uso:** Eric Saubert (TE, SEA): 71% de los snaps (antes 33%); Konata Mumpfield (WR, LAR): 32% de los targets (antes 10%), 87% de los snaps (antes 57%); Emanuel Wilson (RB, SEA): 76% de los toques del backfield (antes 52%), 69% de los snaps (antes 39%); CJ Daniels (WR, LAR): 50% de los snaps (antes 22%); Jaxon Smith-Njigba (WR, SEA): 48% de los targets (antes 36%)\n- **Lesiones:** Irv Charles (WR, SEA) Costillas — Fuera; Zach Charbonnet (RB, SEA) Conmoción — Fuera; Colby Parkinson (TE, LAR) Cadera — Cuestionable; Davante Adams (WR, LAR) Isquiotibial — Injured Reserve\n\n### CIN @ IND: CIN 41, IND 23\n\n- **La línea:** cerró CIN -8.5, total 53.5 → CIN cubrió por 9.5; 64 puntos (altas)\n- **Nuestro pick:** bajas 53.5 → perdido\n- **CIN:** 299 yds (5.2 por jugada; 4.4 por pase, 5.7 por acarreo) · balones perdidos 0 · 3ª 5-10 · capturas recibidas 1 · zona roja 5-6 · posesión 32:40\n- **IND:** 383 yds (5.9 por jugada; 5.8 por pase, 6.0 por acarreo) · balones perdidos 5 · 3ª 2-6 · capturas recibidas 1 · zona roja 3-5 · posesión 27:20\n- **Fantasy (PPR):** Samaje Perine (RB, CIN) 31.6 — tierra 20-137, 1 TD · recepción 3/4, 29 yds, 1 TD; Joe Burrow (QB, CIN) 21.5 — 17/23, 117 yds, 4 TD, 0 INT; Tyler Warren (TE, IND) 21.3 — 7/10, 83 yds, 1 TD; Anthony Richardson Sr. (QB, IND) 20.4 — 18/33, 203 yds, 1 TD, 4 INT · por tierra 10-83, 1 TD; Ja'Marr Chase (WR, CIN) 14.0 — 5/5, 30 yds, 1 TD\n- **Uso:** Samaje Perine (RB, CIN): 70% de los toques del backfield (antes 31%), 72% de los snaps (antes 36%); Anthony Gould (WR, IND): 22% de los targets (antes 10%), 69% de los snaps (antes 42%) *(partido decidido por 18: confirmar que no es uso de paliza)*\n- **Lesiones:** Samaje Perine (RB, CIN) Rodilla — Cuestionable\n\n### WSH @ MIN: WSH 17, MIN 10\n\n- **La línea:** cerró MIN -7, total 42.5 → WSH cubrió por 14; 27 puntos (bajas)\n- **WSH:** 336 yds (6.0 por jugada; 8.3 por pase, 4.4 por acarreo) · balones perdidos 0 · 3ª 4-12 · capturas recibidas 4 · zona roja 1-2 · posesión 27:56\n- **MIN:** 335 yds (5.2 por jugada; 5.6 por pase, 4.8 por acarreo) · balones perdidos 2 · 3ª 3-11 · capturas recibidas 2 · zona roja 1-3 · posesión 32:04\n- **Fantasy (PPR):** Antonio Williams (WR, WAS) 21.3 — 5/6, 103 yds, 1 TD; Jacory Croskey-Merritt (RB, WAS) 21.2 — tierra 23-128, 1 TD · recepción 1/1, 14 yds; Kirk Cousins (QB, MIN) 14.3 — 27/36, 231 yds, 0 TD, 1 INT · por tierra 1-1, 1 TD; Jayden Daniels (QB, WAS) 13.4 — 13/19, 218 yds, 1 TD, 0 INT; Aaron Jones Sr. (RB, MIN) 12.5 — tierra 13-71 · recepción 3/3, 24 yds\n- **Uso:** John Bates (TE, WAS): 83% de los snaps (antes 40%); Antonio Williams (WR, WAS): 33% de los targets (antes 17%)\n- **Lesiones:** Treylon Burks (WR, WSH) Cuádriceps — Fuera\n\n### TB @ ATL: TB 26, ATL 9\n\n- **La línea:** cerró TB -3, total 41.5 → TB cubrió por 14; 35 puntos (bajas)\n- **TB:** 360 yds (5.2 por jugada; 6.5 por pase, 4.2 por acarreo) · balones perdidos 0 · 3ª 10-17 · capturas recibidas 1 · zona roja 2-4 · posesión 39:10\n- **ATL:** 199 yds (4.4 por jugada; 4.7 por pase, 3.3 por acarreo) · balones perdidos 1 · 3ª 3-11 · capturas recibidas 4 · zona roja 0-1 · posesión 20:50\n- **Fantasy (PPR):** Emeka Egbuka (WR, TB) 22.9 — 8/9, 89 yds, 1 TD; Sean Tucker (RB, TB) 21.9 — tierra 30-125, 1 TD · recepción 3/4, 4 yds; Baker Mayfield (QB, TB) 14.1 — 23/30, 212 yds, 1 TD, 0 INT; Jahan Dotson (WR, ATL) 12.7 — 5/7, 77 yds; Ted Hurst III (WR, TB) 10.1 — 5/8, 51 yds\n- **Uso:** Sean Tucker (RB, TB): 89% de los toques del backfield (antes 20%), 71% de los snaps (antes 16%); Zachariah Branch (WR, ATL): 76% de los snaps (antes 33%); Brian Robinson Jr. (RB, ATL): 71% de los toques del backfield (antes 31%); Chris Blair (WR, ATL): 61% de los snaps (antes 30%); Ted Hurst III (WR, TB): 27% de los targets (antes 14%) *(partido decidido por 17: confirmar que no es uso de paliza)*\n- **Lesiones:** Drake London (WR, ATL) Conmoción — Fuera; Bijan Robinson (RB, ATL) Rodilla — Fuera; Michael Penix Jr. (QB, ATL) Hombro - articulación AC — Injured Reserve; Bucky Irving (RB, TB) Personal — Fuera; Kenny Gainwell (RB, TB) Hombro — Injured Reserve\n\n### LAC @ MIA: LAC 22, MIA 20\n\n- **La línea:** cerró LAC -4.5, total 42.5 → MIA cubrió por 2.5; 42 puntos (bajas)\n- **LAC:** 285 yds (4.5 por jugada; 5.6 por pase, 3.1 por acarreo) · balones perdidos 0 · 3ª 9-17 · capturas recibidas 3 · zona roja 2-5 · posesión 33:29\n- **MIA:** 347 yds (5.8 por jugada; 6.1 por pase, 5.4 por acarreo) · balones perdidos 2 · 3ª 3-12 · capturas recibidas 4 · zona roja 2-3 · posesión 26:31\n- **Fantasy (PPR):** Caleb Douglas (WR, MIA) 26.0 — 8/13, 180 yds; Justin Herbert (QB, LAC) 19.9 — 21/31, 213 yds, 1 TD, 0 INT · por tierra 3-14, 1 TD; Ollie Gordon II (RB, MIA) 15.8 — tierra 16-62, 1 TD · recepción 3/4, 6 yds; Quentin Johnston (WR, LAC) 15.4 — 6/7, 34 yds, 1 TD; Omarion Hampton (RB, LAC) 10.8 — tierra 23-73 · recepción 2/2, 15 yds\n- **Uso:** Omarion Hampton (RB, LAC): 86% de los toques del backfield (antes 61%); Caleb Douglas (WR, MIA): 43% de los targets (antes 22%)\n- **Lesiones:** Malik Willis (QB, MIA) Ingle — Fuera; Jalen Reagor (WR, MIA) Ingle — Fuera; Tre' Harris (WR, LAC) Espalda — Fuera\n\n### ARI @ NO: ARI 16, NO 41\n\n- **La línea:** cerró NO -7.5, total 44.5 → NO cubrió por 17.5; 57 puntos (altas)\n- **ARI:** 298 yds (4.8 por jugada; 3.9 por pase, 6.0 por acarreo) · balones perdidos 4 · 3ª 5-14 · capturas recibidas 2 · zona roja 1-2 · posesión 29:22\n- **NO:** 417 yds (6.7 por jugada; 8.9 por pase, 4.7 por acarreo) · balones perdidos 0 · 3ª 8-15 · capturas recibidas 3 · zona roja 4-4 · posesión 30:38\n- **Fantasy (PPR):** Spencer Rattler (QB, NO) 24.5 — 18/27, 293 yds, 3 TD, 0 INT; Audric Estime (RB, NO) 23.7 — tierra 15-79, 2 TD · recepción 3/3, 8 yds; Chris Olave (WR, NO) 16.9 — 3/5, 79 yds, 1 TD; Tyler Allgeier (RB, ARI) 15.5 — tierra 10-71, 1 TD · recepción 2/2, 4 yds; Jordyn Tyson (WR, NO) 14.6 — 6/10, 86 yds\n- **Uso:** Reggie Virgil (WR, ARI): 23% de los targets (antes 8%), 89% de los snaps (antes 29%); Harrison Wallace III (WR, ARI): 92% de los snaps (antes 49%); Spencer Rattler (QB, NO): 100% de los snaps (antes 61%); Simi Fehoko (WR, ARI): 81% de los snaps (antes 44%); Carson Beck (QB, ARI): 100% de los snaps (antes 64%) *(partido decidido por 25: confirmar que no es uso de paliza)*\n- **Lesiones:** Tyler Shough (QB, NO) Hombro - articulación AC — Fuera; Barion Brown (WR, NO) Rodilla — Fuera; Kedon Slovis (QB, ARI) Abdomen — Fuera\n\n### NE @ NYJ: NE 0, NYJ 34\n\n- **La línea:** cerró NYJ -2.5, total 41.5 → NYJ cubrió por 31.5; 34 puntos (bajas)\n- **Nuestro pick:** NE +2.5 → perdido\n- **NE:** 97 yds (2.9 por jugada; 1.5 por pase, 4.2 por acarreo) · balones perdidos 1 · 3ª 2-9 · capturas recibidas 3 · zona roja 0-0 · posesión 17:51\n- **NYJ:** 450 yds (5.9 por jugada; 8.4 por pase, 4.1 por acarreo) · balones perdidos 1 · 3ª 7-13 · capturas recibidas 2 · zona roja 3-6 · posesión 42:09\n- **Fantasy (PPR):** Garrett Wilson (WR, NYJ) 25.6 — 7/8, 126 yds, 1 TD; Braelon Allen (RB, NYJ) 20.0 — tierra 20-105, 1 TD · recepción 1/1, 25 yds; Cade Klubnik (QB, NYJ) 19.1 — 18/27, 260 yds, 2 TD, 0 INT; Omar Cooper Jr. (WR, NYJ) 16.2 — 4/4, 62 yds, 1 TD; Isaiah Williams (WR, NYJ) 9.2 — 1/1, 22 yds, 1 TD\n- **Uso:** Geno Smith (QB, NYJ): jugó solo 12% de los snaps (antes 95%); Cade Klubnik (QB, NYJ): 88% de los snaps (antes 29%); Corey Kiner (RB, NE): 43% de los toques del backfield (antes 22%) *(partido decidido por 34: confirmar que no es uso de paliza)*\n- **Lesiones:** Geno Smith (QB, NYJ) Rodilla - LCM — Cuestionable; TreVeyon Henderson (RB, NE) Enfermedad — Injured Reserve; Drake Maye (QB, NE) Lower Leg — Fuera\n\n### CAR @ PIT: CAR 16, PIT 6\n\n- **La línea:** cerró CAR -3, total 43.5 → CAR cubrió por 7; 22 puntos (bajas)\n- **CAR:** 323 yds (4.2 por jugada; 4.1 por pase, 4.4 por acarreo) · balones perdidos 3 · 3ª 3-17 · capturas recibidas 3 · zona roja 2-4 · posesión 36:17\n- **PIT:** 224 yds (3.9 por jugada; 5.1 por pase, 2.1 por acarreo) · balones perdidos 5 · 3ª 1-11 · capturas recibidas 1 · zona roja 1-3 · posesión 23:43\n- **Fantasy (PPR):** Tetairoa McMillan (WR, CAR) 21.7 — 10/15, 117 yds; Chuba Hubbard (RB, CAR) 17.7 — tierra 27-124, 1 TD · recepción 2/4, 13 yds; Jalen Coker (WR, CAR) 14.8 — 5/9, 38 yds, 1 TD; Bryce Young (QB, CAR) 13.3 — 18/34, 172 yds, 1 TD, 0 INT · por tierra 5-24; DK Metcalf (WR, PIT) 8.7 — 4/11, 47 yds\n- **Uso:** Will Howard (QB, PIT): 83% de los snaps (antes 0%) — primer partido con snaps; Tetairoa McMillan (WR, CAR): 44% de los targets (antes 25%); DK Metcalf (WR, PIT): 33% de los targets (antes 22%)\n- **Lesiones:** Mason Rudolph (QB, PIT) Isquiotibial — Fuera; Pat Freiermuth (TE, PIT) Rodilla — Fuera; Darren Waller (TE, CAR) Rodilla — Fuera\n\n### CLE @ BAL: CLE 20, BAL 23\n\n- **La línea:** cerró BAL -2.5, total 42.5 → BAL cubrió por 0.5; 43 puntos (altas)\n- **Nuestro pick:** CLE +3 → empate\n- **CLE:** 256 yds (3.9 por jugada; 4.0 por pase, 3.7 por acarreo) · balones perdidos 0 · 3ª 2-16 · capturas recibidas 7 · zona roja 1-2 · posesión 34:26\n- **BAL:** 313 yds (4.1 por jugada; 4.4 por pase, 3.8 por acarreo) · balones perdidos 2 · 3ª 6-15 · capturas recibidas 7 · zona roja 1-2 · posesión 35:28\n- **Fantasy (PPR):** Denzel Boston (WR, CLE) 18.9 — 5/6, 79 yds, 1 TD; Justice Hill (RB, BAL) 17.3 — tierra 16-102, 1 TD · recepción 1/2, 1 yds; Shedeur Sanders (QB, CLE) 14.7 — 23/37, 232 yds, 1 TD, 0 INT; Jacoby Brissett (QB, BAL) 13.0 — 22/33, 217 yds, 1 TD, 1 INT; Ja'Kobi Lane (WR, BAL) 12.8 — 5/7, 78 yds\n- **Uso:** Joe Fagnano (QB, BAL): jugó solo 1% de los snaps (antes 90%); Shedeur Sanders (QB, CLE): 100% de los snaps (antes 57%); Ja'Kobi Lane (WR, BAL): 23% de los targets (antes 12%), 90% de los snaps (antes 58%); Justice Hill (RB, BAL): 50% de los toques del backfield (antes 27%)\n\n### TEN @ LV: TEN 10, LV 16\n\n- **La línea:** cerró LV -1.5, total 52.5 → LV cubrió por 4.5; 26 puntos (bajas)\n- **TEN:** 269 yds (4.4 por jugada; 5.2 por pase, 3.0 por acarreo) · balones perdidos 2 · 3ª 6-14 · capturas recibidas 4 · zona roja 1-1 · posesión 24:20\n- **LV:** 376 yds (5.4 por jugada; 6.2 por pase, 4.4 por acarreo) · balones perdidos 1 · 3ª 4-14 · capturas recibidas 2 · zona roja 1-3 · posesión 35:40\n- **Fantasy (PPR):** Ashton Jeanty (RB, LV) 25.7 — tierra 19-101, 1 TD · recepción 6/7, 56 yds; Tony Pollard (RB, TEN) 20.5 — tierra 19-51, 1 TD · recepción 5/5, 44 yds; Brock Bowers (TE, LV) 19.0 — 9/9, 99 yds; Calvin Ridley (WR, TEN) 16.1 — 6/9, 101 yds; Ian Thomas (TE, LV) 14.5 — 8/8, 65 yds\n- **Uso:** Calvin Ridley (WR, TEN): 26% de los targets (antes 6%), 87% de los snaps (antes 44%); Xavier Restrepo (WR, TEN): 26% de los targets (antes 14%), 75% de los snaps (antes 45%); Elic Ayomanor (WR, TEN): 98% de los snaps (antes 68%); Ian Thomas (TE, LV): 25% de los targets (antes 2%)\n- **Lesiones:** Michael Mayer (TE, LV) Rodilla — Fuera; Ian Thomas (TE, LV) Conmoción — Cuestionable; Carnell Tate (WR, TEN) Tobillo — Fuera\n\n### SF @ KC: SF 9, KC 20\n\n- **La línea:** cerró SF -1.5, total 47.5 → KC cubrió por 12.5; 29 puntos (bajas)\n- **SF:** 221 yds (4.2 por jugada; 5.1 por pase, 2.3 por acarreo) · balones perdidos 3 · 3ª 4-13 · capturas recibidas 3 · zona roja 0-2 · posesión 27:38\n- **KC:** 299 yds (4.5 por jugada; 5.4 por pase, 3.4 por acarreo) · balones perdidos 1 · 3ª 5-13 · capturas recibidas 1 · zona roja 2-5 · posesión 32:22\n- **Fantasy (PPR):** Rashee Rice (WR, KC) 19.6 — 8/9, 56 yds, 1 TD; Kenneth Walker III (RB, KC) 17.1 — tierra 20-65 · recepción 3/4, 16 yds, 1 TD; Keenan Allen (WR, SF) 14.9 — 7/8, 79 yds; Patrick Mahomes (QB, KC) 14.8 — 23/35, 196 yds, 2 TD, 1 INT; Demarcus Robinson (WR, SF) 12.4 — 5/9, 74 yds\n- **Uso:** Demarcus Robinson (WR, SF): 31% de los targets (antes 5%), 73% de los snaps (antes 38%); Rashee Rice (WR, KC): 27% de los targets (antes 17%); Travis Kelce (TE, KC): 30% de los targets (antes 20%)\n- **Lesiones:** Deebo Samuel Sr. (WR, SF) Hombro — Fuera\n\n### JAX @ DAL: JAX 30, DAL 24\n\n- **La línea:** cerró JAX -3, total 56.5 → JAX cubrió por 3; 54 puntos (bajas)\n- **JAX:** 300 yds (4.9 por jugada; 4.7 por pase, 5.1 por acarreo) · balones perdidos 1 · 3ª 3-10 · capturas recibidas 2 · zona roja 3-3 · posesión 30:34\n- **DAL:** 355 yds (5.5 por jugada; 6.4 por pase, 3.7 por acarreo) · balones perdidos 2 · 3ª 2-11 · capturas recibidas 2 · zona roja 3-5 · posesión 29:26\n- **Fantasy (PPR):** George Pickens (WR, DAL) 31.3 — 10/15, 93 yds, 2 TD; Dak Prescott (QB, DAL) 21.9 — 26/41, 287 yds, 3 TD, 2 INT; Brevyn Spann-Ford (TE, DAL) 21.3 — 6/6, 93 yds, 1 TD; Jakobi Meyers (WR, JAX) 15.6 — 4/4, 41 yds, 1 TD; Trevor Lawrence (QB, JAX) 14.6 — 12/24, 141 yds, 2 TD, 1 INT · por tierra 4-20\n- **Uso:** Brevyn Spann-Ford (TE, DAL): 90% de los snaps (antes 57%); George Pickens (WR, DAL): 38% de los targets (antes 26%)\n- **Lesiones:** Luke Schoonmaker (TE, DAL) Tobillo — Fuera; CeeDee Lamb (WR, DAL) Conmoción — Cuestionable; LeQuint Allen Jr. (RB, JAX) Hombro — Fuera; Travis Hunter (WR, JAX) Pulgar — Fuera; Brian Thomas Jr. (WR, JAX) Isquiotibial — Cuestionable; Josh Cameron (WR, JAX) Cuello — Cuestionable\n\n### NYG @ DET: NYG 10, DET 17\n\n- **La línea:** cerró DET -7.5, total 50.5 → NYG cubrió por 0.5; 27 puntos (bajas)\n- **NYG:** 256 yds (4.7 por jugada; 5.6 por pase, 3.4 por acarreo) · balones perdidos 0 · 3ª 1-12 · capturas recibidas 2 · zona roja 0-1 · posesión 24:24\n- **DET:** 353 yds (5.4 por jugada; 6.9 por pase, 3.8 por acarreo) · balones perdidos 2 · 3ª 6-14 · capturas recibidas 3 · zona roja 1-2 · posesión 35:36\n- **Fantasy (PPR):** Jahmyr Gibbs (RB, DET) 24.4 — tierra 25-94, 1 TD · recepción 4/6, 10 yds, 1 TD; Isaiah Likely (TE, NYG) 22.6 — 7/11, 96 yds, 1 TD; Jameson Williams (WR, DET) 16.0 — 6/6, 94 yds; Amon-Ra St. Brown (WR, DET) 15.4 — 5/9, 104 yds; Jared Goff (QB, DET) 13.0 — 24/32, 275 yds, 1 TD, 0 INT\n\n## Para comprar, vender y vigilar\n\n**Rachas** (partidos seguidos; calendario = lugar del rival en puntos que permite a la posición, 1º = el más blando):\n- Justin Jefferson (WR, MIN, 98% en ligas): 9 seguidos con 8+ targets — próximos: NYJ 28º, CHI 8º (promedio 18º)\n- Tony Pollard (RB, TEN, 94% en ligas): 6 seguidos con 17+ acarreos — próximos: PIT 16º, HOU 18º (promedio 17º)\n- Jahmyr Gibbs (RB, DET, 99% en ligas): 6 seguidos con 100+ yardas totales y 10 con 17+ acarreos — próximos: CHI 21º, GB 6º (promedio 14º)\n- Kenneth Walker III (RB, KC, 98% en ligas): 6 seguidos con 17+ acarreos — próximos: LAC 4º, LV 8º (promedio 6º)\n- Harold Fannin Jr. (TE, CLE, 91% en ligas): 6 seguidos con 7+ targets — próximos: IND 14º, CIN 5º (promedio 10º)\n- Travis Kelce (TE, KC, 92% en ligas): 6 seguidos con 7+ targets — próximos: LAC 21º, LV 9º (promedio 15º)\n- Josh Allen (QB, BUF, 98% en ligas): 4 seguidos con 20+ puntos — próximos: MIA 12º, NYJ 19º (promedio 16º)\n- Chuba Hubbard (RB, CAR, 97% en ligas): 3 seguidos con 100+ yardas totales y 17+ acarreos — próximos: SEA 28º, ATL 5º (promedio 16º)\n- T.J. Hockenson (TE, MIN, 85% en ligas): 3 seguidos con 7+ targets — próximos: NYJ 13º, CHI 28º (promedio 20º)\n- Brock Bowers (TE, LV, 98% en ligas): 3 seguidos con 7+ targets — próximos: ARI 3º, KC 6º (promedio 4º)\n- Jaxon Smith-Njigba (WR, SEA, 99% en ligas): 3 seguidos con 8+ targets — próximos: CAR 4º, LAR 27º (promedio 16º)\n- Malik Nabers (WR, NYG, 97% en ligas): 3 seguidos con 8+ targets — próximos: DAL 3º, PHI 2º (promedio 2º)\n- Garrett Wilson (WR, NYJ, 93% en ligas): 3 seguidos con 8+ targets — próximos: MIN 30º, BUF 9º (promedio 20º)\n- Christian Watson (WR, GB, 97% en ligas): 3 seguidos con 8+ targets — próximos: HOU 25º, DET 10º (promedio 18º)\n- Zay Flowers (WR, BAL, 96% en ligas): 3 seguidos con 8+ targets — próximos: CIN 19º, PIT 22º (promedio 20º)\n\n**Perdieron el rol sin estar lesionados:**\n- Mack Hollins (WR, NE): 0% de los targets (antes 19%) con 85% de los snaps — 0/0, 0 yds *(paliza de 34: puede ser guion)*\n- Adonai Mitchell (WR, NYJ): 0% de los targets (antes 20%) con 63% de los snaps — 0/0, 0 yds *(paliza de 34: puede ser guion)*\n- Quinshon Judkins (RB, CLE): 42% de los toques del backfield (antes 71%) con 19% de los snaps — tierra 9-36 · recepción 1/1, 4 yds\n\n**Titulares que fallaron** (menos de la mitad de su promedio):\n- Brock Purdy (QB, SF): 4.6 contra 23.3 de promedio — 20/33, 206 yds, 0 TD, 2 INT; 100% de snaps (antes 97%): uso intacto: candidato a comprar barato. próximos: PHI 6º, ARI 4º (promedio 5º)\n- Derrick Henry (RB, BAL): 0.4 contra 15.1 de promedio — tierra 17-24; 50% de toques del backfield (antes 71%): el uso también bajó: cuidado. próximos: CIN 23º, PIT 16º (promedio 20º)\n- Parker Washington (WR, JAX): 1.4 contra 14.9 de promedio — 1/7, 4 yds; 29% de targets (antes 28%): uso intacto: candidato a comprar barato. próximos: WAS 12º, IND 20º (promedio 16º)\n- Caleb Williams (QB, CHI): 7.4 contra 20.7 de promedio — 17/28, 120 yds, 1 TD, 0 INT; 100% de snaps (antes 99%): uso intacto: candidato a comprar barato. próximos: DET 2º, MIN 32º (promedio 17º)\n- Christian McCaffrey (RB, SF): 9.7 contra 22.3 de promedio — tierra 10-20 · recepción 5/7, 27 yds; 83% de toques del backfield (antes 65%): uso intacto: candidato a comprar barato. próximos: PHI 19º, ARI 7º (promedio 13º)\n- Trey McBride (TE, ARI): 4.2 contra 16.5 de promedio — 2/9, 22 yds; 29% de targets (antes 29%): uso intacto: candidato a comprar barato. próximos: LV 9º, SF 11º (promedio 10º)\n- Javonte Williams (RB, DAL): 5.9 contra 17.3 de promedio — tierra 11-42 · recepción 1/2, 7 yds; 60% de toques del backfield (antes 80%): el uso también bajó: cuidado. próximos: NYG 17º, WAS 24º (promedio 20º)\n- Tee Higgins (WR, CIN): 7.3 contra 17.7 de promedio — 1/2, 3 yds, 1 TD; 9% de targets (antes 21%): el uso también bajó: cuidado. próximos: BAL 13º, CLE 24º (promedio 18º)\n- Nico Collins (WR, HOU): 4.3 contra 14.6 de promedio — 3/5, 8 yds; 20% de targets (antes 22%): uso intacto: candidato a comprar barato. próximos: GB 16º, TEN 1º (promedio 8º)\n- DeVonta Smith (WR, PHI): 7.4 contra 17.4 de promedio — 3/7, 44 yds; 29% de targets (antes 34%): uso intacto: candidato a comprar barato. próximos: SF 14º, NYG 18º (promedio 16º)\n- George Kittle (TE, SF): 4.7 contra 14.2 de promedio — 2/4, 27 yds; 14% de targets (antes 23%): el uso también bajó: cuidado. próximos: PHI 29º, ARI 3º (promedio 16º)\n- Jaylen Warren (RB, PIT): 4.1 contra 13.3 de promedio — tierra 13-23 · recepción 1/1, 8 yds; 61% de toques del backfield (antes 65%): uso intacto: candidato a comprar barato. próximos: TEN 11º, BAL 26º (promedio 18º)\n- Luther Burden III (WR, CHI): 5.2 contra 13.6 de promedio — 3/4, 22 yds; 18% de targets (antes 21%): el uso también bajó: cuidado. próximos: DET 10º, MIN 30º (promedio 20º)\n- Quinshon Judkins (RB, CLE): 5.0 contra 11.6 de promedio — tierra 9-36 · recepción 1/1, 4 yds; 42% de toques del backfield (antes 71%): el uso también bajó: cuidado. próximos: IND 10º, CIN 23º (promedio 16º)\n- Hunter Henry (TE, NE): 3.7 contra 9.0 de promedio — 2/3, 17 yds; 23% de targets (antes 15%): uso intacto: candidato a comprar barato. próximos: DEN 4º, MIA 15º (promedio 10º)\n\n**Mariscales en duda** (alguien más jugó):\n- Riley Leonard (IND, 0% en ligas) por Anthony Richardson Sr.: 9% de los snaps, 1/2, 12 yds, 0 TD, 0 INT — paliza de 18: puede ser solo relevo\n- Joe Flacco (CIN, 1% en ligas) por Joe Burrow: 11% de los snaps, 1/1, 7 yds, 0 TD, 0 INT — paliza de 18: puede ser solo relevo\n- Cade Klubnik (NYJ, 0% en ligas) por Geno Smith: 88% de los snaps, 18/27, 260 yds, 2 TD, 0 INT — paliza de 34: puede ser solo relevo\n- Behren Morton (NE, 0% en ligas) por Tommy DeVito: 21% de los snaps, 0/1, 0 yds, 0 TD, 0 INT — paliza de 34: puede ser solo relevo\n- Drew Allar (PIT, 0% en ligas) por Will Howard: 17% de los snaps, 6/7, 62 yds, 0 TD, 1 INT · por tierra 1-3, 1 TD — entró con el partido en juego\n- Jameis Winston (NYG, 2% en ligas) por J.J. McCarthy: 0% de los snaps, 2/3, 26 yds, 0 TD, 0 INT — entró con el partido en juego\n\n**Sin Michael Penix Jr.:** Jahan Dotson (WR) 5/7, 77 yds; Kyle Pitts Sr. (TE) 3/6, 36 yds; Zachariah Branch (WR) 4/5, 39 yds\n**Sin Malik Willis:** Caleb Douglas (WR) 8/13, 180 yds; Chris Bell (WR) 4/5, 32 yds; Greg Dulcich (TE) 1/5, 6 yds\n**Sin Tyler Shough:** Jordyn Tyson (WR) 6/10, 86 yds; Chris Olave (WR) 3/5, 79 yds, 1 TD; Audric Estime (RB) tierra 15-79, 2 TD · recepción 3/3, 8 yds\n**Sin Geno Smith:** Garrett Wilson (WR) 7/8, 126 yds, 1 TD; Kenyon Sadiq (TE) 4/5, 30 yds; Omar Cooper Jr. (WR) 4/4, 62 yds, 1 TD\n**Sin Drake Maye:** Rhamondre Stevenson (RB) tierra 6-25 · recepción 4/4, 19 yds; Hunter Henry (TE) 2/3, 17 yds; DeMario Douglas (WR) 1/3, 3 yds\n\n## Waivers para la semana 17\n\n*Disponibles = en 50% de las ligas redraft de Sleeper o menos (hasta 80% si su rol cambió esta semana: \"si está libre en tu liga\"). Orden: nivel (A heredó un backfield de trabajo · B rol o proyección de titular · C profundidad), luego la proyección PPR de la semana 17 (promedio de la de Sleeper y la implícita por el uso). FAAB = % del presupuesto. Confirma la duración de cada lesión antes de decir un nivel A al aire.*\n\n### Mariscales\n\n| # | Jugador | % ligas | Semana 16 | Uso sem. 16 (antes) | Semana 17: rival | Proy. Sleeper / por uso | Por qué | FAAB |\n|---|---|---|---|---|---|---|---|---|\n| 1 | J.J. McCarthy (NYG) 📈9,075 | 27% | 11.8 — 16/29, 182 yds, 1 TD, 0 INT | — | @ DAL (5º que más permite) | 19.7 / — | — | **B** 15-25% |\n| 2 | Shedeur Sanders (CLE) 📈4,496 | 35% | 14.7 — 23/37, 232 yds, 1 TD, 0 INT | 100% (57%) snaps<br>18% (17%) acarreos | vs IND (14º que más permite) | 17.6 / — | — | **B** 15-25% |\n| 3 | Spencer Rattler (NO) 📈61,088 | 14% | 24.5 — 18/27, 293 yds, 3 TD, 0 INT | 100% (61%) snaps<br>3% (8%) acarreos | @ ATL (15º que más permite) | 16.4 / — | hereda el rol de Tyler Shough (fuera, hombro - articulación ac; tenía 99% de los snaps) | **B** 15-25% |\n| 4 | Tommy DeVito (NE) | 6% | 2.0 — 9/13, 49 yds, 0 TD, 0 INT | 79% (74%) snaps<br>0% (10%) acarreos | vs DEN (13º que más permite) | 13.4 / — | hereda el rol de Drake Maye (fuera, lower leg; tenía 89% de los snaps) | **B** 15-25% |\n| 5 | Daniel Jones (ATL) | 7% | 6.8 — 20/31, 196 yds, 0 TD, 1 INT | 100% (98%) snaps<br>0% (12%) acarreos | vs NO (21º que más permite) | 12.7 / — | hereda el rol de Michael Penix Jr. (injured reserve, hombro - articulación ac; tenía 90% de los snaps) | **B** 15-25% |\n| 6 | Cade Klubnik (NYJ) 📈137,700 | 0% | 19.1 — 18/27, 260 yds, 2 TD, 0 INT | 88% (29%) snaps<br>2% (5%) acarreos | vs MIN (32º que más permite) | 11.4 / — | hereda el rol de Geno Smith (cuestionable, rodilla - lcm; tenía 95% de los snaps) | **B** 15-25% |\n| 7 | Sam Darnold (SEA) 📈1,644 | 50% | 11.2 — 19/23, 173 yds, 1 TD, 0 INT | 100% (92%) snaps<br>5% (5%) acarreos | @ CAR (16º que más permite) | 16.4 / — | — | **C** 1-5% |\n| 8 | Jacoby Brissett (BAL) | 14% | 13.0 — 22/33, 217 yds, 1 TD, 1 INT | 99% (96%) snaps<br>11% (14%) acarreos | @ CIN (10º que más permite) | 15.6 / — | — | **C** 1-5% |\n\n### Corredores\n\n| # | Jugador | % ligas | Semana 16 | Uso sem. 16 (antes) | Semana 17: rival | Proy. Sleeper / por uso | Por qué | FAAB |\n|---|---|---|---|---|---|---|---|---|\n| 1 | Brian Robinson Jr. (ATL) 📈6,300 | 58% (libre en 42%) | 5.2 — tierra 8-29 · recepción 2/2, 3 yds | 45% (30%) snaps<br>71% (31%) backfield<br>80% (30%) acarreos<br>7% (5%) targets | vs NO (1º que más permite) | 4.8 / 17.1 | hereda el rol de Bijan Robinson (fuera, rodilla; tenía 77% de los toques del backfield); uso al alza: 71% de los toques del backfield (antes 31%); ojo: su partido se decidió por 17 — confirmar que no fue uso de paliza; la proyección de Sleeper (4.8) todavía no refleja el uso (17.1) | **A** 30-60% |\n| 2 | Emanuel Wilson (SEA) 📈15,264 | 58% (libre en 42%) | 13.9 — tierra 24-113 · recepción 2/2, 6 yds | 69% (39%) snaps<br>76% (52%) backfield<br>65% (47%) acarreos<br>9% (5%) targets | @ CAR (3º que más permite) | 6.5 / 15.2 | hereda el rol de Zach Charbonnet (fuera, conmoción; tenía 60% de los toques del backfield); uso al alza: 76% de los toques del backfield (antes 52%); la proyección de Sleeper (6.5) todavía no refleja el uso (15.2) | **A** 30-60% |\n| 3 | Samaje Perine (CIN) **Cuestionable** 📈30,060 | 58% (libre en 42%) | 31.6 — tierra 20-137, 1 TD · recepción 3/4, 29 yds, 1 TD | 72% (36%) snaps<br>70% (31%) backfield<br>61% (28%) acarreos<br>18% (4%) targets | vs BAL (26º que más permite) | 9.0 / 14.8 | uso al alza: 70% de los toques del backfield (antes 31%); ojo: su partido se decidió por 18 — confirmar que no fue uso de paliza; la proyección de Sleeper (9.0) todavía no refleja el uso (14.8) | **B** 15-25% |\n| 4 | Jacory Croskey-Merritt (WAS) 📈16,128 | 73% (libre en 27%) | 21.2 — tierra 23-128, 1 TD · recepción 1/1, 14 yds | 60% (46%) snaps<br>75% (58%) backfield<br>70% (47%) acarreos<br>6% (6%) targets | @ JAX (32º que más permite) | 8.5 / 14.5 | uso al alza: 75% de los toques del backfield (antes 58%); la proyección de Sleeper (8.5) todavía no refleja el uso (14.5) | **B** 15-25% |\n| 5 | RJ Harvey (DEN) | 76% (libre en 24%) | 13.2 — tierra 8-33 · recepción 5/6, 49 yds | 48% (38%) snaps<br>50% (33%) backfield<br>42% (16%) acarreos<br>14% (17%) targets | @ NE (12º que más permite) | 9.8 / 12.6 | uso al alza: 50% de los toques del backfield (antes 33%) | **B** 15-25% |\n| 6 | Audric Estime (NO) 📈69,918 | 28% | 23.7 — tierra 15-79, 2 TD · recepción 3/3, 8 yds | 45% (42%) snaps<br>50% (37%) backfield<br>47% (34%) acarreos<br>12% (2%) targets | @ ATL (5º que más permite) | 10.6 / 11.7 | uso al alza: 50% de los toques del backfield (antes 37%); ojo: su partido se decidió por 25 — confirmar que no fue uso de paliza | **B** 15-25% |\n| 7 | Justice Hill (BAL) 📈54,342 | 54% (libre en 46%) | 17.3 — tierra 16-102, 1 TD · recepción 1/2, 1 yds | 54% (45%) snaps<br>50% (27%) backfield<br>43% (16%) acarreos<br>6% (13%) targets | @ CIN (23º que más permite) | 8.2 / 12.0 | uso al alza: 50% de los toques del backfield (antes 27%); la proyección de Sleeper (8.2) todavía no refleja el uso (12.0) | **C** 1-5% |\n| 8 | Tyrone Tracy Jr. (NYG) 📈14,328 | 24% | 6.8 — tierra 10-34 · recepción 2/3, 14 yds | — | @ DAL (2º que más permite) | 10.0 / — | — | **C** 1-5% |\n| 9 | Dylan Sampson (CLE) | 53% (libre en 47%) | 8.6 — tierra 8-28 · recepción 4/5, 18 yds | 69% (52%) snaps<br>50% (36%) backfield<br>36% (21%) acarreos<br>14% (15%) targets | vs IND (10º que más permite) | 9.1 / 10.2 | uso al alza: 50% de los toques del backfield (antes 36%) | **C** 1-5% |\n| 10 | J.K. Dobbins (JAX) | 39% | 9.9 — tierra 13-79 · recepción 1/1, 10 yds | 33% (30%) snaps<br>45% (40%) backfield<br>37% (37%) acarreos<br>4% (3%) targets | vs WAS (24º que más permite) | 5.1 / 10.7 | la proyección de Sleeper (5.1) todavía no refleja el uso (10.7) | **C** 1-5% |\n| 11 | Tank Bigsby (PHI) 📈13,405 | 35% | 13.7 — tierra 12-69, 1 TD · recepción 2/2, -12 yds | 34% (25%) snaps<br>47% (30%) backfield<br>43% (24%) acarreos<br>8% (3%) targets | @ SF (30º que más permite) | 7.5 / 7.3 | uso al alza: 47% de los toques del backfield (antes 30%) | **C** 1-5% |\n| 12 | Emari Demercado (HOU) | 2% | 7.2 — tierra 14-54 · recepción 1/2, 8 yds | 49% (18%) snaps<br>44% (18%) backfield<br>38% (16%) acarreos<br>8% (3%) targets | @ GB (6º que más permite) | 6.9 / 6.9 | uso al alza: 44% de los toques del backfield (antes 18%) | **C** 1-5% |\n\n### Receptores\n\n| # | Jugador | % ligas | Semana 16 | Uso sem. 16 (antes) | Semana 17: rival | Proy. Sleeper / por uso | Por qué | FAAB |\n|---|---|---|---|---|---|---|---|---|\n| 1 | Jordyn Tyson (NO) 📈10,208 | 57% (libre en 43%) | 14.6 — 6/10, 86 yds | 73% (60%) snaps<br>40% (17%) targets | @ ATL (11º que más permite) | 8.9 / 24.3 | uso al alza: 40% de los targets (antes 17%); ojo: su partido se decidió por 25 — confirmar que no fue uso de paliza; la proyección de Sleeper (8.9) todavía no refleja el uso (24.3) | **B** 15-25% |\n| 2 | Caleb Douglas (MIA) 📈28,816 | 57% (libre en 43%) | 26.0 — 8/13, 180 yds | 83% (77%) snaps<br>43% (22%) targets | vs BUF (9º que más permite) | 9.4 / 20.8 | uso al alza: 43% de los targets (antes 22%); la proyección de Sleeper (9.4) todavía no refleja el uso (20.8) | **B** 15-25% |\n| 3 | Konata Mumpfield (LAR) 📈10,809 | 46% | 13.3 — 6/12, 73 yds | 87% (57%) snaps<br>32% (10%) targets | @ TB (21º que más permite) | 11.3 / 18.7 | hereda el rol de Davante Adams (injured reserve, isquiotibial; tenía 20% de los targets); uso al alza: 32% de los targets (antes 10%); la proyección de Sleeper (11.3) todavía no refleja el uso (18.7) | **B** 15-25% |\n| 4 | DK Metcalf (PIT) | 79% (libre en 21%) | 8.7 — 4/11, 47 yds | 93% (90%) snaps<br>33% (22%) targets | @ TEN (1º que más permite) | 9.8 / 18.6 | uso al alza: 33% de los targets (antes 22%); la proyección de Sleeper (9.8) todavía no refleja el uso (18.6) | **B** 15-25% |\n| 5 | Antonio Williams (WAS) 📈13,401 | 30% | 21.3 — 5/6, 103 yds, 1 TD | 79% (65%) snaps<br>33% (17%) targets | @ JAX (6º que más permite) | 10.6 / 16.7 | uso al alza: 33% de los targets (antes 17%); la proyección de Sleeper (10.6) todavía no refleja el uso (16.7) | **B** 15-25% |\n| 6 | Marvin Harrison Jr. (HOU) 📈9,152 | 42% | 18.6 — 6/8, 66 yds, 1 TD | 72% (59%) snaps<br>32% (11%) targets | @ GB (16º que más permite) | 6.3 / 19.4 | uso al alza: 32% de los targets (antes 11%); la proyección de Sleeper (6.3) todavía no refleja el uso (19.4) | **B** 15-25% |\n| 7 | Quentin Johnston (LAC) 📈15,652 | 36% | 15.4 — 6/7, 34 yds, 1 TD | 75% (78%) snaps<br>24% (15%) targets | vs KC (32º que más permite) | 7.8 / 11.9 | hereda el rol de Tre' Harris (fuera, espalda; tenía 18% de los targets); la proyección de Sleeper (7.8) todavía no refleja el uso (11.9) | **B** 15-25% |\n| 8 | Jahan Dotson (ATL) 📈3,336 | 8% | 12.7 — 5/7, 77 yds | 98% (74%) snaps<br>23% (14%) targets | vs NO (26º que más permite) | 7.2 / 12.3 | hereda el rol de Drake London (fuera, conmoción; tenía 27% de los targets); la proyección de Sleeper (7.2) todavía no refleja el uso (12.3) | **B** 15-25% |\n| 9 | Calvin Ridley (TEN) 📈6,616 | 3% | 16.1 — 6/9, 101 yds | 87% (44%) snaps<br>26% (6%) targets | vs PIT (22º que más permite) | 5.0 / 14.5 | hereda el rol de Carnell Tate (fuera, tobillo; tenía 25% de los targets); uso al alza: 26% de los targets (antes 6%); la proyección de Sleeper (5.0) todavía no refleja el uso (14.5) | **B** 15-25% |\n| 10 | Reggie Virgil (ARI) | 13% | 4.5 — 2/7, 25 yds | 89% (29%) snaps<br>23% (8%) targets | vs LV (7º que más permite) | 9.3 / 13.5 | uso al alza: 23% de los targets (antes 8%); ojo: su partido se decidió por 25 — confirmar que no fue uso de paliza; la proyección de Sleeper (9.3) todavía no refleja el uso (13.5) | **C** 1-5% |\n| 11 | Makai Lemon (PHI) | 46% | 7.4 — 4/7, 34 yds | 93% (82%) snaps<br>29% (19%) targets | @ SF (14º que más permite) | 6.6 / 15.0 | uso al alza: 29% de los targets (antes 19%); la proyección de Sleeper (6.6) todavía no refleja el uso (15.0) | **C** 1-5% |\n| 12 | Xavier Restrepo (TEN) | 19% | 7.0 — 4/9, 30 yds | 75% (45%) snaps<br>26% (14%) targets | vs PIT (22º que más permite) | 6.8 / 14.5 | uso al alza: 26% de los targets (antes 14%); la proyección de Sleeper (6.8) todavía no refleja el uso (14.5) | **C** 1-5% |\n\n### Alas cerradas\n\n| # | Jugador | % ligas | Semana 16 | Uso sem. 16 (antes) | Semana 17: rival | Proy. Sleeper / por uso | Por qué | FAAB |\n|---|---|---|---|---|---|---|---|---|\n| 1 | Darnell Washington (PIT) | 5% | 5.9 — 3/3, 29 yds | 70% (63%) snaps<br>9% (9%) targets | @ TEN (12º que más permite) | 4.2 / 5.0 | hereda el rol de Pat Freiermuth (fuera, rodilla; tenía 13% de los targets) | **B** 15-25% |\n| 2 | Mark Andrews (BAL) 📈3,024 | 36% | 8.9 — 5/6, 39 yds | 65% (62%) snaps<br>19% (15%) targets | @ CIN (5º que más permite) | 8.2 / 10.0 | — | **C** 1-5% |\n| 3 | Chig Okonkwo (WAS) | 42% | 4.6 — 2/2, 26 yds | 60% (68%) snaps<br>11% (19%) targets | @ JAX (24º que más permite) | 7.7 / 9.4 | — | **C** 1-5% |\n| 4 | Juwan Johnson (NO) 📈5,294 | 34% | 11.2 — 1/1, 42 yds, 1 TD | 34% (60%) snaps<br>4% (14%) targets | @ ATL (19º que más permite) | 8.5 / 8.4 | — | **C** 1-5% |\n| 5 | Jonnu Smith (GB) 📈2,562 | 2% | 8.5 — 5/6, 35 yds | 81% (31%) snaps<br>17% (2%) targets | vs HOU (27º que más permite) | 6.4 / 10.4 | uso al alza: 17% de los targets (antes 2%); la proyección de Sleeper (6.4) todavía no refleja el uso (10.4) | **C** 1-5% |\n| 6 | Dalton Schultz (HOU) | 31% | 0.0 — 0/1, 0 yds | 62% (58%) snaps<br>4% (15%) targets | @ GB (32º que más permite) | 7.1 / 8.9 | — | **C** 1-5% |\n| 7 | Brevyn Spann-Ford (DAL) | 1% | 21.3 — 6/6, 93 yds, 1 TD | 90% (57%) snaps<br>15% (7%) targets | vs NYG (17º que más permite) | 6.6 / 9.2 | — | **C** 1-5% |\n| 8 | Dallas Goedert (PHI) | 39% | 6.9 — 3/3, 39 yds | 85% (66%) snaps<br>12% (16%) targets | @ SF (11º que más permite) | 6.9 / 8.1 | — | **C** 1-5% |\n\n### Defensivas (streaming)\n\n| # | Defensiva | % ligas | Rival | Puntos implícitos del rival | Proyección | Capturas / robos proy. |\n|---|---|---|---|---|---|---|\n| 1 | BUF | 42% | @ MIA | 13.5 | 11.5 | 3.1 / 1.6 |\n| 2 | LV | 12% | @ ARI | 20.5 | 7.4 | 3.0 / 1.4 |\n| 3 | CLE | 46% | vs IND | 18.0 | 7.2 | 2.6 / 1.3 |\n| 4 | GB | 42% | vs HOU | 20.0 | 7.0 | 2.4 / 1.2 |\n| 5 | CIN | 40% | vs BAL | 21.5 | 7.0 | 3.2 / 1.6 |\n| 6 | NE | 25% | vs DEN | 20.8 | 6.1 | 2.1 / 1.1 |\n| 7 | CHI | 45% | vs DET | 23.5 | 6.0 | 2.6 / 1.3 |\n| 8 | TEN | 2% | vs PIT | 19.5 | 5.9 | 2.2 / 1.1 |\n\n### Los más agregados en Sleeper (24 h) — resolver por qué antes de recomendarlos\n\n| Jugador | Agregados | % ligas | Semana 16 |\n|---|---|---|---|\n| Cade Klubnik (QB, NYJ) | 137,700 | 0% | 19.1 — 18/27, 260 yds, 2 TD, 0 INT |\n| Isaac TeSlaa (WR, DET) **Fuera** | 99,152 | 15% | no jugó |\n| Audric Estime (RB, NO) | 69,918 | 28% | 23.7 — tierra 15-79, 2 TD · recepción 3/3, 8 yds |\n| Spencer Rattler (QB, NO) | 61,088 | 14% | 24.5 — 18/27, 293 yds, 3 TD, 0 INT |\n| Savion Williams (WR, GB) | 56,973 | 1% | 22.5 — 6/8, 105 yds, 1 TD |\n| Justice Hill (RB, BAL) | 54,342 | 54% | 17.3 — tierra 16-102, 1 TD · recepción 1/2, 1 yds |\n| Drew Allar (QB, PIT) | 52,965 | 0% | 7.8 — 6/7, 62 yds, 0 TD, 1 INT · por tierra 1-3, 1 TD |\n| Malachi Fields (WR, NYG) | 35,075 | 31% | 1.9 — 1/4, 9 yds |\n| Samaje Perine (RB, CIN) **Cuestionable** | 30,060 | 58% | 31.6 — tierra 20-137, 1 TD · recepción 3/4, 29 yds, 1 TD |\n| Caleb Douglas (WR, MIA) | 28,816 | 57% | 26.0 — 8/13, 180 yds |\n\n*Método: línea de cierre de DraftKings vía ESPN; lesiones = lista de ESPN del partido con fecha desde la patada inicial (las bajas previas al partido no cuentan); uso = participación de la semana contra la de la temporada antes de esta semana (Sleeper); % en ligas = ligas redraft de Sleeper; proyecciones de Sleeper recalculadas en PPR; defensivas en puntuación estándar.*\n"
 }

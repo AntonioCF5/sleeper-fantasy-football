@@ -367,8 +367,9 @@ tells the user to re-check news once before accepting.
   "Los que NO" (Klubnik, TeSlaa, Douglas, Perine). Picks **0-2-1** (Cafés +3
   empate, Patriotas +2.5 y Bajas CIN/IND perdidos); temporada **13-22-1**.
   Lección: los modelos calificaron al equipo, no a la ofensiva de DeVito.
-  **Pendiente: Gigantes-Leones (lunes)**: re-correr `podcast_recap.py 16`,
-  agregar su bloque y su waiver. Survivor: HOU ✓ (asumido), sigue SF.
+  Incluye Gigantes-Leones (DET 17-10, datos de ESPN; sin snaps hasta el martes).
+  Trampa: `espn.scoreboard` guarda 3 h; si se corre durante el MNF, vencer
+  `data/cache` antes de volver a correr. Survivor: HOU ✓ (asumido), sigue SF.
   Condiciones de waivers que cambian el miércoles: Bijan, London, Charbonnet,
   Chase Brown. Falta la previa de la semana 17 (hay jueves, sábado y lunes).
   **Previa semana 16 (mié 23 dic, 9pm):** `week16/rundown.md`, 16 partidos (TNF
