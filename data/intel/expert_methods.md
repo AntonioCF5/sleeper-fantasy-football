@@ -1874,3 +1874,9 @@ without testing it.
 - **Look for the slot where the matchup is really decided (Sal).** Go slot by slot, call most of them a wash, and spend the risk where the gap is (usually the flexes).
 - **Discount a receiver living on deep TDs when the new QB doesn't throw deep (Sal, DeVonta Smith with McKee).** Held up in week 16: 5.9 half-PPR points.
 - **Don't read a role change from a blowout half (FF).** A quiet half with a big lead is script, not usage.
+
+### 2026-12-28 (Sal week-17 adds + FF Ep. 2042)
+- **Block-add in finals week (Sal).** Roster a hot waiver player you'd never start if your opponent would. Only worth it when your drop is truly dead.
+- **Name the injury condition for a replacement receiver (Sal).** Demarcus Robinson counts only if both Deebo and Evans are out; Flournoy only if Lamb is. No condition met, no start.
+- **Compare a receiver's targets per route with and without a teammate (FF, Collins/Harrison).** It explains a slump better than the box score. Check raw target share too: Collins' held at 18-20%.
+- **Recheck the QB before repeating a receiver call from a morning show (our audit).** FF liked Caleb Douglas for week 17 hours before Miami shut down Malik Willis.

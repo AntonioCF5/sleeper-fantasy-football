@@ -440,6 +440,14 @@ tells the user to re-check news once before accepting.
 
 ## Pending / next actions
 
+### 2026-12-28 (boletín del lunes, semana 17 = finales; escrito con NYG-DET en el 3er cuarto)
+
+- [ ] 🔴 **MEXICA, FINAL vs CDuenes (151-143 proyectado):** KC DEF por LAC (cierra sábado 8pm ET) y Aaron Jones por Dotson en el FLEX. Se retira el claim de Mason Taylor (proyección de 9.2 a 5.0).
+- [ ] 🔴 **TRC (3er lugar vs damarante):** Chase Brown por Brian Robinson antes del jueves 8:15pm ET. Flournoy (taxi) solo si Lamb no juega; en ese caso sale ATL DEF.
+- [ ] 🔴 **Dynasty Mexica (probable 3er lugar):** Boston por Restrepo; London si sale del protocolo (noticia el miércoles). Hill se queda de RB2.
+- [ ] 🟠 **LoR (3er lugar):** Coker por Raymond (cambia lo de ayer, que era Omar Cooper). **Gallamijos Lg (probable 7º):** Goedert por NYJ DEF, Sanders por Mayfield, LAR DEF por NYJ.
+- Brady dice que los titulares de Buffalo juegan pase lo que pase con Jacksonville. SF no puede amarrar el 1 de la NFC antes de su kickoff.
+
 ### 2026-12-27 (boletín del domingo por la tarde, semana 16 en juego; no salieron los del jueves 24 ni el viernes 25)
 
 - [ ] 🔴 **Dynasty Mexica (76-87 vs Samycas al corte de las 5:43pm ET):** lunes, St. Brown (costilla rota, decisión de último momento) si está activo; si no, LaPorta al FLEX. Inactivos ~6:45pm ET.
