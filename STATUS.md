@@ -361,6 +361,16 @@ tells the user to re-check news once before accepting.
   **Resultado semana 13:** 3-1 (PIT, TB y Bajas DET/ATL ganaron; Bajas
   WSH/TEN perdió con 47). Temporada 11-17. Hay `recap-prep.md` y
   `recap.json`; el `recap.md` hablado no se escribió (no se pidió).
+  **Recap semana 16 (lun 28 dic, 9:45pm):** `week16/recap.md`, 3 takeaways por
+  partido con jugada por jugada de nflverse, waivers por posición (RB Estimé,
+  Hill, Harvey; WR Tyson, Mumpfield; TE Andrews; QB Shedeur; DST Búfalo) y
+  "Los que NO" (Klubnik, TeSlaa, Douglas, Perine). Picks **0-2-1** (Cafés +3
+  empate, Patriotas +2.5 y Bajas CIN/IND perdidos); temporada **13-22-1**.
+  Lección: los modelos calificaron al equipo, no a la ofensiva de DeVito.
+  **Pendiente: Gigantes-Leones (lunes)**: re-correr `podcast_recap.py 16`,
+  agregar su bloque y su waiver. Survivor: HOU ✓ (asumido), sigue SF.
+  Condiciones de waivers que cambian el miércoles: Bijan, London, Charbonnet,
+  Chase Brown. Falta la previa de la semana 17 (hay jueves, sábado y lunes).
   **Previa semana 16 (mié 23 dic, 9pm):** `week16/rundown.md`, 16 partidos (TNF
   HOU@PHI jue 24; tres el vie 25; dos el sáb; MNF NYG@DET). Picks ★: CLE +3 @ BAL
   (solo hasta +3), NE +2.5 @ NYJ (🚩, hasta +1.5, se cae si DeVito no juega),
