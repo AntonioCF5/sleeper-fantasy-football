@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "note": "Curated waiver rulings — the single source of truth for claim recommendations. The daily newsletter task maintains this file (add/update/remove on every run, same commit as the edition); the dashboard's Moves tab overlays these on top of its automatic signals, and a newsletter ruling ALWAYS wins over an auto signal for that player. verdict: claim | optional | skip | protected-hold.",
  "claims": [
   {
@@ -10,7 +10,7 @@
    "verdict": "protected-hold",
    "bid": null,
    "drop": null,
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "why": "Already yours on taxi. Don't promote him: the active roster is full (25/25) and promotion costs a spot. A 23-year-old who is never cut."
   },
   {
@@ -18,7 +18,7 @@
    "league": "Dynasty Mexica",
    "player": "Malik Washington (WR, MIA)",
    "player_id": "11610",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "verdict": "protected-hold",
    "bid": null,
    "drop": null,
@@ -32,30 +32,8 @@
    "verdict": "protected-hold",
    "bid": null,
    "drop": null,
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "why": "Out (knee) and legal on IR. Leave him there. If the tag drops this week he blocks adds, so make any TRC add first. Never drop him: young WR."
-  },
-  {
-   "league_id": "1385473470141313024",
-   "league": "FANTASY MEXICA",
-   "player": "Mason Taylor (TE, NYJ)",
-   "player_id": "12498",
-   "verdict": "skip",
-   "bid": null,
-   "drop": null,
-   "date": "2026-12-28",
-   "why": "Yesterday's claim is withdrawn. His week-17 projection fell from 9.2 to 5.0, barely above Njoku (4.4), and Bowers has no injury tag after 9 catches for 99 yards. Keep DeVito: he and Daniel Jones are the QB cover if Lawrence has a setback before Saturday."
-  },
-  {
-   "league_id": "1385473470141313024",
-   "league": "FANTASY MEXICA",
-   "player": "Kansas City Chiefs DEF",
-   "player_id": "KC",
-   "verdict": "lineup-start",
-   "bid": null,
-   "drop": null,
-   "date": "2026-12-28",
-   "why": "Final vs CDuenes: 18.0 projected at LAC vs 10.6 for LAC, the defense in your lineup now. Locks Saturday 8pm ET, when both teams play each other."
   },
   {
    "league_id": "1385473470141313024",
@@ -65,19 +43,52 @@
    "verdict": "lineup-start",
    "bid": null,
    "drop": null,
-   "date": "2026-12-28",
-   "why": "FLEX in the final: 9.6 at NYJ vs 6.2 for Jahan Dotson, whose week-16 role (23% target share) came with London out. Reconsider only if London is ruled out again. Both play Sunday 1pm ET."
+   "date": "2026-12-29",
+   "why": "Final vs CDuenes. Jones in at FLEX, Golden to WR, Reggie Virgil out: 9.6 vs 7.4. Jones had 13 carries, 50% of Minnesota's, in week 16. Virgil turned 7 targets into 25 yards. Sunday 1pm ET."
+  },
+  {
+   "league_id": "1385473470141313024",
+   "league": "FANTASY MEXICA",
+   "player": "Charlie Smyth (K, NO)",
+   "player_id": "11653",
+   "verdict": "claim",
+   "bid": null,
+   "drop": "Los Angeles Chargers DEF",
+   "date": "2026-12-29",
+   "why": "5.8 projected vs 5.1 for Bates. Smyth kicks indoors in Atlanta; Bates is in Chicago with gusts forecast near 30 mph and missed one Monday. LAC DEF is a dead spot now that KC DEF starts against the Chargers. No FAAB here: claims go by priority and you are 18th."
+  },
+  {
+   "league_id": "1385473470141313024",
+   "league": "FANTASY MEXICA",
+   "player": "Matthew Golden (WR, GB)",
+   "player_id": "12501",
+   "verdict": "lineup-start",
+   "bid": null,
+   "drop": null,
+   "date": "2026-12-29",
+   "why": "Stays in at 14.1. He plays Monday, and Green Bay is eliminated before kickoff if Seattle wins or ties at Carolina. There is no report of anyone resting. Virgil (7.4) is the pivot only if Green Bay says it will sit starters; he locks Sunday 4:05pm ET."
+  },
+  {
+   "league_id": "1395839320077656064",
+   "league": "Gallamijos League",
+   "player": "Brevyn Spann-Ford (TE, DAL)",
+   "player_id": "11593",
+   "verdict": "claim",
+   "bid": null,
+   "drop": "New York Jets DEF",
+   "date": "2026-12-29",
+   "why": "7th-place game vs maudlgarza. 8.3 projected vs Tremble 7.3, who had no catches in week 16 and faces Seattle. He played 90% of snaps, Schoonmaker is out for the season, and NYG-DAL has the week's highest total (53.5). Better still if Lamb sits. Replaces the Goedert ruling (6.9). NYJ DEF is your third defense. Claims run by table priority."
   },
   {
    "league_id": "1395839320077656064",
    "league": "Gallamijos League",
    "player": "Dallas Goedert (TE, PHI)",
    "player_id": "5022",
-   "verdict": "claim",
+   "verdict": "skip",
    "bid": null,
-   "drop": "New York Jets DEF",
-   "date": "2026-12-28",
-   "why": "Placement game only. 6.9 projected vs Tremble 5.0, who had no catches in week 16. Replaces the Sadiq ruling (his projection fell from 7.7 to 4.5). NYJ DEF is your third defense at 7.3. Fallback: Brevyn Spann-Ford (6.6). No FAAB here; claims run by table priority."
+   "drop": null,
+   "date": "2026-12-29",
+   "why": "Replaced by Spann-Ford: 6.9 projected vs 8.3."
   },
   {
    "league_id": "1395839320077656064",
@@ -87,8 +98,8 @@
    "verdict": "lineup-start",
    "bid": null,
    "drop": null,
-   "date": "2026-12-28",
-   "why": "17.6 vs 13.1 for Mayfield. Monken confirmed Monday he stays the starter. He took seven sacks in week 16, so the floor is low, but Cleveland's implied total is about 22.5 against about 18.5 for Tampa Bay."
+   "date": "2026-12-29",
+   "why": "17.7 vs 12.7 for Mayfield. Home against the Colts."
   },
   {
    "league_id": "1395839320077656064",
@@ -98,19 +109,8 @@
    "verdict": "lineup-start",
    "bid": null,
    "drop": null,
-   "date": "2026-12-28",
-   "why": "10.0 vs 7.3 for the Jets, whose 29 points came against a broken Patriots offense."
-  },
-  {
-   "league_id": "1338269686810300416",
-   "league": "Dynasty Mexica",
-   "player": "Tyler Bass (K, BUF)",
-   "player_id": "7042",
-   "verdict": "optional",
-   "bid": "1",
-   "drop": "Austin Ekeler (RB, WAS)",
-   "date": "2026-12-28",
-   "why": "9.4 vs Reichard 8.4. Buffalo is a 16.5-point favorite over Miami. Ekeler is 31, projects 4.1 and has no trade market. One point, so optional."
+   "date": "2026-12-29",
+   "why": "10.5 at Tampa Bay vs 7.3 for the Jets."
   },
   {
    "league_id": "1338269686810300416",
@@ -120,8 +120,8 @@
    "verdict": "lineup-start",
    "bid": null,
    "drop": null,
-   "date": "2026-12-28",
-   "why": "RB2 over Love (7.1 vs 8.9 projected). The projection trails his role: 40%, 47% and 54% of snaps in weeks 14-16, and 16 carries for 102 yards Sunday. Baltimore is an 8.5-point underdog, which suits him. Locks Thursday 8:15pm ET."
+   "date": "2026-12-29",
+   "why": "Stays at RB2, and the projection now agrees: 12.0 vs 10.0 for Love. Snaps 40%, 47%, 54% in weeks 14-16. Locks Thursday 8:15pm ET."
   },
   {
    "league_id": "1338269686810300416",
@@ -131,19 +131,8 @@
    "verdict": "lineup-start",
    "bid": null,
    "drop": null,
-   "date": "2026-12-28",
-   "why": "FLEX over Restrepo, 9.6 vs 5.3. Questionable (abdomen) but returned and scored; 85% and 88% of snaps the last two weeks. If London (12.8) clears the protocol, he goes in ahead of Boston."
-  },
-  {
-   "league_id": "1338269686810300416",
-   "league": "Dynasty Mexica",
-   "player": "Ty Johnson (RB, BUF)",
-   "player_id": "6039",
-   "verdict": "watch-trade",
-   "bid": null,
-   "drop": null,
-   "date": "2026-12-28",
-   "why": "Handcuff to YOUR James Cook, rostered by Samycas. Brady says Buffalo's starters play Sunday regardless of Jacksonville's result, so this is only a blowout note."
+   "date": "2026-12-29",
+   "why": "In for London if he isn't cleared (9.9 projected, 88% of snaps in week 16). Love (10.0) is the backup and plays later, at 4:05pm ET, so he covers a Boston scratch. If London is cleared (12.8), he starts."
   },
   {
    "league_id": "1338269686810300416",
@@ -153,8 +142,19 @@
    "verdict": "lineup-start",
    "bid": null,
    "drop": null,
-   "date": "2026-12-28",
-   "why": "7.8 vs 7.7 for the Rams: a coin flip now, down from yesterday's gap. Slight lean to Cincinnati as an 8.5-point home favorite. Locks Thursday 8:15pm ET."
+   "date": "2026-12-29",
+   "why": "8.4 vs 8.1 for the Rams. Near coin flip; Cincinnati is a 10.5-point home favorite against Jacoby Brissett. Locks Thursday 8:15pm ET."
+  },
+  {
+   "league_id": "1338269686810300416",
+   "league": "Dynasty Mexica",
+   "player": "Tyler Bass (K, BUF)",
+   "player_id": "7042",
+   "verdict": "optional",
+   "bid": "1",
+   "drop": "Austin Ekeler (RB, WAS)",
+   "date": "2026-12-29",
+   "why": "9.0 vs 8.4 for Reichard, who kicks in New Jersey wind. Ekeler is 31, projects 4.0 and has no trade market. Half a point, so optional."
   },
   {
    "league_id": "1314652488325922816",
@@ -164,8 +164,8 @@
    "verdict": "lineup-start",
    "bid": null,
    "drop": null,
-   "date": "2026-12-28",
-   "why": "WR3 over Kalif Raymond, 9.0 vs 5.0, on 9 targets and 86% of snaps in week 16. Replaces yesterday's Omar Cooper call: Cooper's projection fell from 14.4 to 7.6 and the Jets' QB is unsettled."
+   "date": "2026-12-29",
+   "why": "WR3 over Kalif Raymond, 9.0 vs 4.7, on 9 targets and 86% of snaps in week 16. Carolina has locked up its division, so check for rest news; Omar Cooper (7.5) is the fallback."
   },
   {
    "league_id": "1315407698006646784",
@@ -175,8 +175,8 @@
    "verdict": "lineup-start",
    "bid": null,
    "drop": null,
-   "date": "2026-12-28",
-   "why": "Listed as a full participant Monday (walkthrough estimate). In for Brian Robinson, 12.3 vs 4.8. Locks Thursday 8:15pm ET, so check the inactives. If he sits, Tre Tucker (10.6)."
+   "date": "2026-12-29",
+   "why": "Full practice Monday and Tuesday. Sleeper's Out tag is left over from week 16. In for Brian Robinson, 12.7 vs 5.8. Locks Thursday 8:15pm ET. If he is inactive, Tyrone Tracy (12.5), not Tre Tucker (10.0)."
   },
   {
    "league_id": "1315407698006646784",
@@ -186,23 +186,23 @@
    "verdict": "watch",
    "bid": null,
    "drop": null,
-   "date": "2026-12-28",
-   "why": "Already yours, on taxi. Sal has him top-24 if Lamb (concussion protocol) sits. Only then promote him and drop ATL DEF, your third defense. He projects 8.3 now, and had 2 targets and no catches in week 16."
+   "date": "2026-12-29",
+   "why": "Already yours, on taxi, 8.4 projected. Promote him only if Lamb is ruled out, dropping ATL DEF, your third defense. Even then he has to beat Shakir (12.4) or Tracy (12.5) to start."
   },
   {
    "league_id": "1315407698006646784",
    "league": "DYNASTY TRC",
-   "player": "Cairo Santos (K, CHI)",
-   "player_id": "2020",
+   "player": "Charlie Smyth (K, NO)",
+   "player_id": "11653",
    "verdict": "optional",
    "bid": "0",
    "drop": "Brandon McManus (K, LAR)",
-   "date": "2026-12-28",
-   "why": "8.1 vs 7.3 for McManus, home vs DET. Under a point. FAAB is spent, so $0 is the only bid."
+   "date": "2026-12-29",
+   "why": "8.0 indoors vs 7.3 for McManus. Replaces the Cairo Santos idea: same projection, but Chicago is windy. FAAB is spent, so $0."
   }
  ],
  "roster_compliance": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "DYNASTY TRC": "25/25, IR 4/4, all eligible.",
   "Dynasty Mexica": "26/26, IR 2/4 (Maye, Malik Washington). Adds need a drop.",
   "League of Record": "28/28, IR 6/8.",

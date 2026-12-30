@@ -1880,3 +1880,7 @@ without testing it.
 - **Name the injury condition for a replacement receiver (Sal).** Demarcus Robinson counts only if both Deebo and Evans are out; Flournoy only if Lamb is. No condition met, no start.
 - **Compare a receiver's targets per route with and without a teammate (FF, Collins/Harrison).** It explains a slump better than the box score. Check raw target share too: Collins' held at 18-20%.
 - **Recheck the QB before repeating a receiver call from a morning show (our audit).** FF liked Caleb Douglas for week 17 hours before Miami shut down Malik Willis.
+
+### 2026-12-29 (FF Ep. 2043, week-17 waivers)
+- **Check whether a Monday-night team can be eliminated on Sunday (FF, Packers).** If the result that eliminates it comes before its own kickoff, line up a pivot that locks after that result is known. Treat "they'll rest starters" as speculation until the team says so (our audit).
+- **Set the pickup bar by need (FF).** About 10 points for a safe fill-in, about 20 if you need the pickup to win the final.

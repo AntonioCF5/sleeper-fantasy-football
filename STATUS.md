@@ -451,6 +451,13 @@ tells the user to re-check news once before accepting.
 
 ## Pending / next actions
 
+### 2026-12-29 (boletín del martes, semana 17 = finales; rivales confirmados, manda sobre el del lunes)
+
+- [ ] 🔴 **MEXICA, FINAL vs CDuenes (151-142):** Aaron Jones por Virgil (Golden pasa a WR, Jones al FLEX). KC DEF ya está puesta. Claim de Charlie Smyth (K, NO) soltando LAC DEF. Golden juega el lunes y GB queda eliminado si SEA gana o empata en CAR: solo sentarlo si GB anuncia que descansa titulares (Virgil cierra domingo 4:05pm ET).
+- [ ] 🔴 **TRC (3er lugar vs damarante):** Chase Brown por Brian Robinson antes del jueves 8:15pm ET (la etiqueta Out de Sleeper es vieja; practicó completo). Si no va, Tracy.
+- [ ] 🔴 **Dynasty Mexica (3er lugar vs Juliosg):** London está puesto y sigue en protocolo; noticia el miércoles. Si no va, Boston (Love de respaldo). CIN DEF por LAR antes del jueves.
+- [ ] 🟠 **LoR (3er lugar vs Da-Beers):** Coker por Raymond. **Gallamijos Lg (7º vs maudlgarza):** claim de Spann-Ford por NYJ DEF (reemplaza a Goedert), Sanders por Mayfield, LAR DEF por NYJ.
+
 ### 2026-12-28 (boletín del lunes, semana 17 = finales; escrito con NYG-DET en el 3er cuarto)
 
 - [ ] 🔴 **MEXICA, FINAL vs CDuenes (151-143 proyectado):** KC DEF por LAC (cierra sábado 8pm ET) y Aaron Jones por Dotson en el FLEX. Se retira el claim de Mason Taylor (proyección de 9.2 a 5.0).
