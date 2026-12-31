@@ -273,7 +273,7 @@
   "vac_tgt_pct": 52.8,
   "vac_rush_pct": 8.3,
   "play_caller": "Bobby Slowik (OC)",
-  "qb_start": "Malik Willis"
+  "qb_start": "Kyle McCord"
  },
  "MIN": {
   "win_total": 8.5,
@@ -326,7 +326,8 @@
   "new_oc": true,
   "vac_tgt_pct": 36.2,
   "vac_rush_pct": 4.1,
-  "play_caller": "Matt Nagy (OC) — CONFIRMED 2026-09-07 (ESPN 32-team play-caller survey + The Ringer play-caller taxonomy both list Nagy as the Giants' play-caller)"
+  "play_caller": "Matt Nagy (OC) — CONFIRMED 2026-09-07 (ESPN 32-team play-caller survey + The Ringer play-caller taxonomy both list Nagy as the Giants' play-caller)",
+  "qb_start": "Jameis Winston"
  },
  "NYJ": {
   "win_total": 5.5,
@@ -368,7 +369,7 @@
   "vac_tgt_pct": 50.5,
   "vac_rush_pct": 33.9,
   "play_caller": "Mike McCarthy (HC)",
-  "qb_start": "Will Howard"
+  "qb_start": "Drew Allar"
  },
  "SF": {
   "win_total": 9.5,

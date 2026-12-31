@@ -361,6 +361,18 @@ tells the user to re-check news once before accepting.
   **Resultado semana 13:** 3-1 (PIT, TB y Bajas DET/ATL ganaron; Bajas
   WSH/TEN perdió con 47). Temporada 11-17. Hay `recap-prep.md` y
   `recap.json`; el `recap.md` hablado no se escribió (no se pidió).
+  **Previa semana 17 (mié 30 dic, 10pm):** `week17/rundown.md`, 16 partidos (TNF
+  BAL@CIN jue 31; WSH@JAX y KC@LAC sáb 2; doce el dom 3; MNF HOU@GB lun 4).
+  Picks ★: JAX -6.5 (hasta -7), BAL +11.5 (hasta +10.5), Altas 46.5 LV/ARI
+  (hasta 47). Con condición: SEA a -3, TEN a +3, KC a -6.5, NYG a +3.5, DET a
+  +6.5. Survivor: SF vs PHI (91%), dom 3:25pm CDMX; sem 18 NE.
+  Auditoría de la temporada (sem 8-16, hojas generadas antes de los partidos):
+  alertas 🚩 8-11, nuestras bajas 5-9, favoritos 3-7; las altas cuando el modelo
+  de puntos ve 3+ arriba de la línea van 30-16 (1-3 la sem 16): pista, no sistema.
+  `qb_start`: PIT Allar, MIA McCord, NYG Winston. Por revisar si se graba después
+  del miércoles: Lamb, Diggs, tackle Coleman (WSH), Geno/Klubnik, DJ Moore, y si
+  GB queda eliminado el domingo (gana o empata SEA). BUF juega con titulares
+  aunque amarre el sábado (Brady).
   **Recap semana 16 (lun 28 dic, 9:45pm):** `week16/recap.md`, 3 takeaways por
   partido con jugada por jugada de nflverse, waivers por posición (RB Estimé,
   Hill, Harvey; WR Tyson, Mumpfield; TE Andrews; QB Shedeur; DST Búfalo) y
@@ -371,7 +383,7 @@ tells the user to re-check news once before accepting.
   Trampa: `espn.scoreboard` guarda 3 h; si se corre durante el MNF, vencer
   `data/cache` antes de volver a correr. Survivor: HOU ✓ (asumido), sigue SF.
   Condiciones de waivers que cambian el miércoles: Bijan, London, Charbonnet,
-  Chase Brown. Falta la previa de la semana 17 (hay jueves, sábado y lunes).
+  Chase Brown.
   **Previa semana 16 (mié 23 dic, 9pm):** `week16/rundown.md`, 16 partidos (TNF
   HOU@PHI jue 24; tres el vie 25; dos el sáb; MNF NYG@DET). Picks ★: CLE +3 @ BAL
   (solo hasta +3), NE +2.5 @ NYJ (🚩, hasta +1.5, se cae si DeVito no juega),

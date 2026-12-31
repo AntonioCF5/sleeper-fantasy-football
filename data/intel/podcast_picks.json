@@ -342,6 +342,32 @@
         "why": "PF/PA model 47.4 (-6.1); only 1 of last 5 games for each team topped 53; CIN 19.8 pts/g last 4; IND 32nd weighted net yds/att. Against: IND without Stewart, Allen, Gardner. Good to 51.5",
         "result": "L"
       }
+    ],
+    "17": [
+      {
+        "game": "WSH@JAX",
+        "bet": "spread",
+        "side": "JAX",
+        "line": -6.5,
+        "conf": 1,
+        "why": "5-0 at EverBank, all by 17+ (avg 35-10); weighted scoring D 5th; WSH without Diggs/Burks (DNP), LT Coleman DNP Wed, Q. Martin DNP. SRS JAX -9.5, FPI -12.6 (flags only 8-11 since wk 8, so not the reason). Against: JAX 32nd net yds/att last 4 (one game without Lawrence). Good to -7"
+      },
+      {
+        "game": "BAL@CIN",
+        "bet": "spread",
+        "side": "BAL",
+        "line": 11.5,
+        "conf": 1,
+        "why": "Last 6 games decided by <=3; 22 sacks last 4 (1st) vs CIN 6; CIN 28.8 pts allowed last 4 (28th), weighted softest vs QB and TE. SRS CIN -8, FPI -10. Against: BAL without Hamilton, Humphrey, Awuzie, Hawkins, Stanley. Good to +10.5"
+      },
+      {
+        "game": "LV@ARI",
+        "bet": "total",
+        "side": "over",
+        "line": 46.5,
+        "conf": 1,
+        "why": "PF/PA model 50.6 (+4.1; overs 30-16 this season when it is 3+ above the line, 1-3 last week); weighted scoring D 30th and 32nd; ARI's last 3 totaled 77, 49, 57. Against: total already up from 42.5; LV 32nd red zone last 4, C Linderbaum on IR. Good to 47"
+      }
     ]
   }
 }
