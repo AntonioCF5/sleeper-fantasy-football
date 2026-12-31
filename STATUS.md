@@ -451,6 +451,13 @@ tells the user to re-check news once before accepting.
 
 ## Pending / next actions
 
+### 2026-12-30 (boletín del miércoles, semana 17 = finales; manda sobre el del martes)
+
+- [ ] 🔴 **MEXICA, FINAL vs CDuenes (148-142):** sigue sin hacerse Aaron Jones por Virgil (Golden a WR, Jones al FLEX). Smyth (K, NO) sigue libre: alta soltando LAC DEF. Savion Williams (ya es tuyo) cubre a Golden el lunes.
+- [ ] 🔴 **TRC (3er lugar vs damarante):** Chase Brown (sin designación) por Brian Robinson antes del jueves 8:15pm ET. McCaffrey a RB y Stevenson al FLEX. Tracy si Moore o Stevenson quedan fuera el viernes. Darius Cooper está Q en IR y bloquea altas: no hacer claims.
+- [ ] 🔴 **Dynasty Mexica (3er lugar vs Juliosg):** Love por DeVonta Smith (no practicó, pantorrilla). Boston solo si London no sale del protocolo. CIN DEF por LAR antes del jueves.
+- [ ] 🟠 **LoR:** Coker por Omar Cooper. **Gallamijos Lg:** Spann-Ford ya se fue (se queda Tremble); Sanders por Mayfield, LAR DEF por NYJ.
+
 ### 2026-12-29 (boletín del martes, semana 17 = finales; rivales confirmados, manda sobre el del lunes)
 
 - [ ] 🔴 **MEXICA, FINAL vs CDuenes (151-142):** Aaron Jones por Virgil (Golden pasa a WR, Jones al FLEX). KC DEF ya está puesta. Claim de Charlie Smyth (K, NO) soltando LAC DEF. Golden juega el lunes y GB queda eliminado si SEA gana o empata en CAR: solo sentarlo si GB anuncia que descansa titulares (Virgil cierra domingo 4:05pm ET).

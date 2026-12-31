@@ -1884,3 +1884,10 @@ without testing it.
 ### 2026-12-29 (FF Ep. 2043, week-17 waivers)
 - **Check whether a Monday-night team can be eliminated on Sunday (FF, Packers).** If the result that eliminates it comes before its own kickoff, line up a pivot that locks after that result is known. Treat "they'll rest starters" as speculation until the team says so (our audit).
 - **Set the pickup bar by need (FF).** About 10 points for a safe fill-in, about 20 if you need the pickup to win the final.
+
+### 2026-12-30 (Sal Flock League finals + FF Ep. 2044)
+- **Don't start a quarterback just to offset an opponent's receiver (FF).** Start your highest projection. The hedge is at most a tiebreaker, and a touchdown is worth more to the receiver than to his QB anyway.
+- **Let the matchup odds settle close calls (FF).** Favorites take the likelier touchdown (Tuten); underdogs take the wider range (Jeremiyah Love, Winston).
+- **Weigh role security over matchup when comparing slots (Sal).** Solo backfield and red-zone share first, opponent second.
+- **Strip out one fluky long touchdown before judging recent form (Sal, Burden).**
+- **Recheck the injury premise behind a backup call (our audit).** FF's Brian Robinson call assumed Bijan was out; he practiced in full the same day.
