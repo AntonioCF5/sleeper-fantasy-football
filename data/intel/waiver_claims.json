@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "note": "Curated waiver rulings — the single source of truth for claim recommendations. The daily newsletter task maintains this file (add/update/remove on every run, same commit as the edition); the dashboard's Moves tab overlays these on top of its automatic signals, and a newsletter ruling ALWAYS wins over an auto signal for that player. verdict: claim | optional | skip | protected-hold.",
  "claims": [
   {
@@ -25,180 +25,15 @@
    "why": "Torn ACL, out for the season, and already on IR. Age 25, so never a drop in dynasty."
   },
   {
-   "league_id": "1385473470141313024",
-   "league": "FANTASY MEXICA",
-   "player": "Aaron Jones Sr. (RB, MIN)",
-   "player_id": "4199",
-   "verdict": "lineup-start",
-   "bid": null,
-   "drop": null,
-   "date": "2026-12-30",
-   "why": "Final vs CDuenes. Jones at FLEX, Golden to WR, Reggie Virgil out: 9.7 vs 7.4. Jones has had 11, 10, 8 and 13 carries in the last four games. You're a 5-point favorite, so take the projection. Locks Sunday 1pm ET."
-  },
-  {
-   "league_id": "1385473470141313024",
-   "league": "FANTASY MEXICA",
-   "player": "Charlie Smyth (K, NO)",
-   "player_id": "11653",
-   "verdict": "claim",
-   "bid": null,
-   "drop": "Los Angeles Chargers DEF",
-   "date": "2026-12-30",
-   "why": "Still a free agent, and other managers were making instant adds today. 5.8 projected indoors in Atlanta vs 5.2 for Bates in Chicago, with gusts forecast near 31 mph. LAC DEF is a dead spot because KC DEF starts."
-  },
-  {
-   "league_id": "1385473470141313024",
-   "league": "FANTASY MEXICA",
-   "player": "Matthew Golden (WR, GB)",
-   "player_id": "12501",
-   "verdict": "lineup-start",
-   "bid": null,
-   "drop": null,
-   "date": "2026-12-30",
-   "why": "Stays in at 13.1. Seattle winning or tying Sunday eliminates Green Bay before its Monday game, but LaFleur is preparing as if a spot is at stake and leaves any resting decision for next week. Savion Williams is the Monday cover if Golden himself is scratched."
-  },
-  {
-   "league_id": "1385473470141313024",
-   "league": "FANTASY MEXICA",
-   "player": "Savion Williams (WR, GB)",
-   "player_id": "12482",
-   "verdict": "watch",
-   "bid": null,
-   "drop": null,
-   "date": "2026-12-30",
-   "why": "Already yours: he cleared waivers Wednesday for Dotson. Bench him. He projects 4.8, though that looks low against 5, 6 and 8 targets the last three weeks (7.7, 8.7 and 21.5 points here). He covers Golden on Monday night."
-  },
-  {
-   "league_id": "1395839320077656064",
-   "league": "Gallamijos League",
-   "player": "Brevyn Spann-Ford (TE, DAL)",
-   "player_id": "11593",
-   "verdict": "skip",
-   "bid": null,
-   "drop": null,
-   "date": "2026-12-30",
-   "why": "Gone: aledlg added him Wednesday. Stay with Tremble (7.3); the best free agent, Jonnu Smith, projects 7.1."
-  },
-  {
-   "league_id": "1395839320077656064",
-   "league": "Gallamijos League",
-   "player": "Justin Tucker (K, KC)",
-   "player_id": "1264",
-   "verdict": "optional",
-   "bid": null,
-   "drop": "New York Jets DEF",
-   "date": "2026-12-30",
-   "why": "6.7 indoors at the Chargers vs 6.1 for Reichard, who kicks at the Jets with gusts forecast near 24 mph. NYJ DEF is a dead spot once LAR DEF starts. Small gain in a 7th-place game. Locks Saturday 8pm ET."
-  },
-  {
-   "league_id": "1395839320077656064",
-   "league": "Gallamijos League",
-   "player": "Austin Booker (DL, CHI)",
-   "player_id": "11760",
-   "verdict": "optional",
-   "bid": null,
-   "drop": "Pittsburgh Steelers DEF",
-   "date": "2026-12-30",
-   "why": "4.3 vs 3.2 for Jalen Redmond, who is questionable (shoulder). Only worth it to avoid a zero. PIT DEF is your third defense."
-  },
-  {
-   "league_id": "1395839320077656064",
-   "league": "Gallamijos League",
-   "player": "Shedeur Sanders (QB, CLE)",
-   "player_id": "12524",
-   "verdict": "lineup-start",
-   "bid": null,
-   "drop": null,
-   "date": "2026-12-30",
-   "why": "17.6 vs 12.9 for Mayfield. Home against the Colts, and Sal likes him as a streamer."
-  },
-  {
-   "league_id": "1395839320077656064",
-   "league": "Gallamijos League",
-   "player": "Los Angeles Rams DEF",
-   "player_id": "LAR",
-   "verdict": "lineup-start",
-   "bid": null,
-   "drop": null,
-   "date": "2026-12-30",
-   "why": "10.5 at Tampa Bay vs 7.5 for the Jets."
-  },
-  {
-   "league_id": "1338269686810300416",
-   "league": "Dynasty Mexica",
-   "player": "Jeremiyah Love (RB, ARI)",
-   "player_id": "13287",
-   "verdict": "lineup-start",
-   "bid": null,
-   "drop": null,
-   "date": "2026-12-30",
-   "why": "In at FLEX for DeVonta Smith: 10.2 vs 10.1, and Smith missed practice (calf) and has Tanner McKee at a 13-2 San Francisco team favored by 16.5. Love had 13 carries, 46% of Arizona's, and 108 yards in his first game back. FF starts him over Josh Jacobs. Locks Sunday 4:05pm ET."
-  },
-  {
-   "league_id": "1338269686810300416",
-   "league": "Dynasty Mexica",
-   "player": "Denzel Boston (WR, CLE)",
-   "player_id": "13346",
-   "verdict": "lineup-start",
-   "bid": null,
-   "drop": null,
-   "date": "2026-12-30",
-   "why": "Only if Drake London isn't cleared: 9.6 vs 12.9 for London. London was limited Wednesday and Atlanta says he's trending the right way. Both play Sunday 1pm ET."
-  },
-  {
-   "league_id": "1338269686810300416",
-   "league": "Dynasty Mexica",
-   "player": "Justice Hill (RB, BAL)",
-   "player_id": "5995",
-   "verdict": "lineup-start",
-   "bid": null,
-   "drop": null,
-   "date": "2026-12-30",
-   "why": "Stays at RB2 at 10.3. Snaps 40%, 47%, 54% in weeks 14-16, and FF prefers him to Derrick Henry. Locks Thursday 8:15pm ET."
-  },
-  {
-   "league_id": "1338269686810300416",
-   "league": "Dynasty Mexica",
-   "player": "Cincinnati Bengals DEF",
-   "player_id": "CIN",
-   "verdict": "lineup-start",
-   "bid": null,
-   "drop": null,
-   "date": "2026-12-30",
-   "why": "8.4 vs 8.1 for the Rams. Close, but Cincinnati is now an 11.5-point home favorite and Baltimore is without tackle Ronnie Stanley. Locks Thursday 8:15pm ET."
-  },
-  {
-   "league_id": "1338269686810300416",
-   "league": "Dynasty Mexica",
-   "player": "Tyler Bass (K, BUF)",
-   "player_id": "7042",
-   "verdict": "optional",
-   "bid": "1",
-   "drop": "Austin Ekeler (RB, WAS)",
-   "date": "2026-12-30",
-   "why": "8.9 in Miami vs 8.5 for Reichard in New Jersey wind. Ekeler is 31, projects 4.0 and has no trade market."
-  },
-  {
-   "league_id": "1314652488325922816",
-   "league": "League of Record",
-   "player": "Jalen Coker (WR, CAR)",
-   "player_id": "11646",
-   "verdict": "lineup-start",
-   "bid": null,
-   "drop": null,
-   "date": "2026-12-30",
-   "why": "WR3 over Omar Cooper, 9.0 vs 7.5. Coker played 86% of snaps with 9 targets in week 16; Cooper played 48% with 4. No report of Carolina resting anyone. Locks Sunday 1pm ET."
-  },
-  {
    "league_id": "1315407698006646784",
    "league": "DYNASTY TRC",
-   "player": "Chase Brown (RB, CIN)",
-   "player_id": "9224",
+   "player": "Nico Collins (WR, HOU)",
+   "player_id": "7569",
    "verdict": "lineup-start",
    "bid": null,
    "drop": null,
-   "date": "2026-12-30",
-   "why": "No injury designation for Thursday. In for Brian Robinson, 13.8 vs 6.5. Bijan Robinson practiced in full, which ends the case for Brian. Locks Thursday 8:15pm ET."
+   "date": "2026-12-31",
+   "why": "In for Christian McCaffrey, who has a kidney issue and is expected to miss Sunday. Move Stevenson to RB and put Collins at FLEX: 13.1 vs 0. Collins has averaged 37 yards the last four games, but his target share is steady at 18-20%. Plays Monday 8:15pm ET."
   },
   {
    "league_id": "1315407698006646784",
@@ -208,8 +43,30 @@
    "verdict": "watch",
    "bid": null,
    "drop": null,
-   "date": "2026-12-30",
-   "why": "First replacement (10.9) if DJ Moore or Rhamondre Stevenson is ruled out by Friday. Moore missed Wednesday's walkthrough; Stevenson was listed as limited. Tracy locks Sunday 1pm ET, before Stevenson's Sunday-night game."
+   "date": "2026-12-31",
+   "why": "Starts at RB (10.8) if Friday's report lists Stevenson as questionable, doubtful or out, or if DJ Moore is out. If Stevenson is only questionable, play Tracy at RB, Stevenson at FLEX and keep Collins on the bench as the Monday cover. That beats trusting Stevenson at RB unless he's at least about 82% to play. Locks Sunday 1pm ET."
+  },
+  {
+   "league_id": "1315407698006646784",
+   "league": "DYNASTY TRC",
+   "player": "Christian McCaffrey (RB, SF)",
+   "player_id": "4034",
+   "verdict": "watch",
+   "bid": null,
+   "drop": null,
+   "date": "2026-12-31",
+   "why": "Out of the lineup now. When he's ruled Out, he can go to your open IR spot (3 of 4 used), which frees an active spot without a drop. Never a drop: he's the best trade asset on the roster once deals reopen."
+  },
+  {
+   "league_id": "1315407698006646784",
+   "league": "DYNASTY TRC",
+   "player": "Charlie Smyth (K, NO)",
+   "player_id": "11653",
+   "verdict": "optional",
+   "bid": "0",
+   "drop": null,
+   "date": "2026-12-31",
+   "why": "7.9 in a dome vs 7.3 for McManus. Only after McCaffrey is ruled Out and moved to IR, so nobody is dropped. Your FAAB is used up, so it has to be a $0 add. Locks Sunday 1pm ET."
   },
   {
    "league_id": "1315407698006646784",
@@ -219,19 +76,184 @@
    "verdict": "protected-hold",
    "bid": null,
    "drop": null,
-   "date": "2026-12-30",
-   "why": "Now Questionable (knee), and this league doesn't allow Questionable players on IR, so TRC can't add anyone until he's ruled Out. He missed Wednesday's practice. Leave him; you don't need an add. Never drop him: young WR."
+   "date": "2026-12-31",
+   "why": "Back on the active roster, which clears the illegal IR spot. Limited Thursday (knee). Age 25, hold."
   },
   {
-   "league_id": "1315407698006646784",
-   "league": "DYNASTY TRC",
+   "league_id": "1385473470141313024",
+   "league": "FANTASY MEXICA",
+   "player": "Aaron Jones Sr. (RB, MIN)",
+   "player_id": "4199",
+   "verdict": "lineup-start",
+   "bid": null,
+   "drop": null,
+   "date": "2026-12-31",
+   "why": "Final vs CDuenes. Jones at FLEX, Golden to WR, Reggie Virgil out: 9.6 vs 7.4. Jones has had 8 to 13 carries in each of the last four games. You're the favorite, so take the carries. Locks Sunday 1pm ET."
+  },
+  {
+   "league_id": "1385473470141313024",
+   "league": "FANTASY MEXICA",
+   "player": "Jordan James (RB, SF)",
+   "player_id": "12467",
+   "verdict": "optional",
+   "bid": null,
+   "drop": "Los Angeles Chargers DEF",
+   "date": "2026-12-31",
+   "why": "The best free-agent back (6.7) with McCaffrey expected out, and San Francisco is favored by 15.5. He covers you if Aaron Jones is a surprise scratch, and it keeps him from CDuenes, whose only backs are Stevenson (missed Thursday), Swift and Sean Tucker. LAC DEF is a dead spot because KC DEF starts."
+  },
+  {
+   "league_id": "1385473470141313024",
+   "league": "FANTASY MEXICA",
    "player": "Charlie Smyth (K, NO)",
    "player_id": "11653",
    "verdict": "skip",
    "bid": null,
    "drop": null,
-   "date": "2026-12-30",
-   "why": "8.0 vs 7.3 for McManus, but adds are blocked while Darius Cooper is Questionable on IR. Reopen at $0 only if Cooper is ruled Out before Sunday 1pm ET."
+   "date": "2026-12-31",
+   "why": "Closed: you added Tyler Loop instead and he has already kicked tonight."
+  },
+  {
+   "league_id": "1385473470141313024",
+   "league": "FANTASY MEXICA",
+   "player": "Matthew Golden (WR, GB)",
+   "player_id": "12501",
+   "verdict": "lineup-start",
+   "bid": null,
+   "drop": null,
+   "date": "2026-12-31",
+   "why": "Stays in at 13.1. Green Bay has not said it will rest anyone. Savion Williams is the Monday cover if Golden is scratched."
+  },
+  {
+   "league_id": "1385473470141313024",
+   "league": "FANTASY MEXICA",
+   "player": "Savion Williams (WR, GB)",
+   "player_id": "12482",
+   "verdict": "watch",
+   "bid": null,
+   "drop": null,
+   "date": "2026-12-31",
+   "why": "Already yours. Bench him (4.8); he covers Golden on Monday night. Targets of 5, 6 and 8 the last three weeks."
+  },
+  {
+   "league_id": "1395839320077656064",
+   "league": "Gallamijos League",
+   "player": "Shedeur Sanders (QB, CLE)",
+   "player_id": "12524",
+   "verdict": "lineup-start",
+   "bid": null,
+   "drop": null,
+   "date": "2026-12-31",
+   "why": "17.8 vs 12.8 for Mayfield. Home against the Colts, favored by 6.5. Locks Sunday 1pm ET."
+  },
+  {
+   "league_id": "1395839320077656064",
+   "league": "Gallamijos League",
+   "player": "Los Angeles Rams DEF",
+   "player_id": "LAR",
+   "verdict": "lineup-start",
+   "bid": null,
+   "drop": null,
+   "date": "2026-12-31",
+   "why": "10.6 at Tampa Bay vs 7.5 for the Jets. Locks Sunday 1pm ET."
+  },
+  {
+   "league_id": "1395839320077656064",
+   "league": "Gallamijos League",
+   "player": "Justin Tucker (K, KC)",
+   "player_id": "1264",
+   "verdict": "optional",
+   "bid": null,
+   "drop": "New York Jets DEF",
+   "date": "2026-12-31",
+   "why": "6.7 indoors vs 6.1 for Reichard. NYJ DEF is a dead spot once LAR DEF starts. Small gain in a 7th-place game. Locks Saturday 8pm ET."
+  },
+  {
+   "league_id": "1395839320077656064",
+   "league": "Gallamijos League",
+   "player": "Austin Booker (DL, CHI)",
+   "player_id": "11760",
+   "verdict": "optional",
+   "bid": null,
+   "drop": "Pittsburgh Steelers DEF",
+   "date": "2026-12-31",
+   "why": "4.3 vs 3.1 for Jalen Redmond, who is questionable (shoulder). Worth it only to avoid a zero. PIT DEF is your third defense."
+  },
+  {
+   "league_id": "1338269686810300416",
+   "league": "Dynasty Mexica",
+   "player": "Drake London (WR, ATL)",
+   "player_id": "8112",
+   "verdict": "lineup-start",
+   "bid": null,
+   "drop": null,
+   "date": "2026-12-31",
+   "why": "12.9. Full practice Thursday in the concussion protocol. Boston (9.7) is the fallback, but he's limited with a hamstring. If neither goes, Doubs. Locks Sunday 1pm ET."
+  },
+  {
+   "league_id": "1338269686810300416",
+   "league": "Dynasty Mexica",
+   "player": "Jeremiyah Love (RB, ARI)",
+   "player_id": "13287",
+   "verdict": "lineup-start",
+   "bid": null,
+   "drop": null,
+   "date": "2026-12-31",
+   "why": "Done: he's in at FLEX (10.3). FF calls him a 10 out of 10 against the Raiders. Sal is cooler, RB31."
+  },
+  {
+   "league_id": "1338269686810300416",
+   "league": "Dynasty Mexica",
+   "player": "Sam LaPorta (TE, DET)",
+   "player_id": "10859",
+   "verdict": "watch",
+   "bid": null,
+   "drop": null,
+   "date": "2026-12-31",
+   "why": "Same-game cover (7.9) if Amon-Ra St. Brown's two broken ribs rule him out. St. Brown already sits at FLEX, so it's a straight swap. Check inactives Sunday at 2:55pm ET."
+  },
+  {
+   "league_id": "1338269686810300416",
+   "league": "Dynasty Mexica",
+   "player": "Tyler Bass (K, BUF)",
+   "player_id": "7042",
+   "verdict": "optional",
+   "bid": "1",
+   "drop": "Austin Ekeler (RB, WAS)",
+   "date": "2026-12-31",
+   "why": "9.0 in Miami vs 8.4 for Reichard. Ekeler is 31, projects 4.1 and has no trade market."
+  },
+  {
+   "league_id": "1314652488325922816",
+   "league": "League of Record",
+   "player": "Jalen Coker (WR, CAR)",
+   "player_id": "11646",
+   "verdict": "lineup-start",
+   "bid": null,
+   "drop": null,
+   "date": "2026-12-31",
+   "why": "Over Omar Cooper, 9.0 vs 7.5. FF would probably sit Coker against Seattle, but the alternative is worse: 86% of snaps and 9 targets in week 16 vs 48% and 4 for Cooper. Locks Sunday 1pm ET."
+  },
+  {
+   "league_id": "1314652488325922816",
+   "league": "League of Record",
+   "player": "RJ Harvey (RB, DEN)",
+   "player_id": "12489",
+   "verdict": "lineup-start",
+   "bid": null,
+   "drop": null,
+   "date": "2026-12-31",
+   "why": "Stays at FLEX. Level with Croskey-Merritt at 8.0, but he has 5 to 7 targets in each of the last four games, and Sal ranks him RB20."
+  },
+  {
+   "league_id": "1388097370255794176",
+   "league": "Gallamijos Dynasty",
+   "player": "Kaelon Black (RB, SF)",
+   "player_id": "13414",
+   "verdict": "protected-hold",
+   "bid": null,
+   "drop": null,
+   "date": "2026-12-31",
+   "why": "Age 25 and about to make his first start with McCaffrey expected out (14.4 half-PPR). You have no game this week. Hold him and shop him when trades reopen, if he plays well."
   }
  ],
  "roster_compliance": {

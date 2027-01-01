@@ -1891,3 +1891,10 @@ without testing it.
 - **Weigh role security over matchup when comparing slots (Sal).** Solo backfield and red-zone share first, opponent second.
 - **Strip out one fluky long touchdown before judging recent form (Sal, Burden).**
 - **Recheck the injury premise behind a backup call (our audit).** FF's Brian Robinson call assumed Bijan was out; he practiced in full the same day.
+
+### 2026-12-31 (Sal week-17 RB tiers + FF Ep. 2045)
+- **Re-project carries under this week's spread (Sal).** Volume earned while protecting a lead (Estime, Braelon Allen) doesn't carry into a game the team should trail. Strip fourth-quarter blowout carries first.
+- **Regress touchdown rate (Sal).** Good backs score about once per 20 carries; one per four or five won't last.
+- **Underdogs can stack a streaming QB with their own elite pass catcher (FF, Mendoza with Bowers).** The catcher's monster game needs the QB's. Favorites should take the guaranteed touches instead.
+- **Check a dud by routes and targets, not points (FF, Loveland).** He led Chicago in both.
+- **Use a late-game bench player as cover, not just as a start (our audit).** With a questionable star on Sunday night, starting a slightly weaker early player and holding a Monday player in reserve beats trusting the star unless he's very likely to play.

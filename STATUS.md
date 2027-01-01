@@ -463,6 +463,13 @@ tells the user to re-check news once before accepting.
 
 ## Pending / next actions
 
+### 2026-12-31 (boletín del jueves, semana 17 = finales; manda sobre el del miércoles; escrito con BAL-CIN en el 3er cuarto)
+
+- [ ] 🔴 **TRC (3er lugar vs damarante, 138-135):** McCaffrey (riñón) no jugaría el domingo y sigue puesto. Stevenson a RB y Nico Collins al FLEX. Revisar el reporte del viernes: si Stevenson queda Q, Tracy a RB, Stevenson al FLEX y Collins en la banca como relevo del lunes; si Moore no va, Tracy a RB y Collins a WR. Cuando declaren Out a McCaffrey, pasarlo a IR (hay un lugar) y Smyth (K) $0.
+- [ ] 🔴 **MEXICA, FINAL vs CDuenes (149-141):** sigue sin hacerse Aaron Jones por Virgil (Golden a WR, Jones al FLEX). Opcional: Jordan James (RB, SF) soltando LAC DEF.
+- [ ] 🟠 **LoR:** sigue pendiente Coker por Omar Cooper. **Gallamijos Lg:** Sanders por Mayfield y LAR DEF por NYJ.
+- **Dynasty Mexica:** alineación lista; London practicó completo. LaPorta solo si St. Brown queda inactivo.
+
 ### 2026-12-30 (boletín del miércoles, semana 17 = finales; manda sobre el del martes)
 
 - [ ] 🔴 **MEXICA, FINAL vs CDuenes (148-142):** sigue sin hacerse Aaron Jones por Virgil (Golden a WR, Jones al FLEX). Smyth (K, NO) sigue libre: alta soltando LAC DEF. Savion Williams (ya es tuyo) cubre a Golden el lunes.
