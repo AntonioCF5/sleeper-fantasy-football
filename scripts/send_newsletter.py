@@ -199,7 +199,8 @@ def main():
     args = [a for a in sys.argv[1:] if not a.startswith("-")]
     html_only = "--html-only" in sys.argv
     day = args[0] if args else date.today().isoformat()
-    season = day[:4]
+    # January/February editions belong to the season that started last year.
+    season = str(int(day[:4]) - (day[5:7] in ("01", "02")))
     md_path = ROOT / "reports" / season / "expert-daily" / f"{day}.md"
     if not md_path.exists():
         sys.exit(f"no newsletter found at {md_path}")
