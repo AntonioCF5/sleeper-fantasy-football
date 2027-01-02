@@ -463,6 +463,14 @@ tells the user to re-check news once before accepting.
 
 ## Pending / next actions
 
+### 2027-01-01 (boletín del viernes, semana 17 = finales; manda sobre el del jueves; sin videos nuevos)
+
+- [ ] 🔴 **MEXICA, FINAL vs CDuenes (156-141):** sigue sin hacerse Aaron Jones por Virgil (Golden a WR, Jones al FLEX), antes del domingo 1pm ET. Opcional: Jordan James (RB, SF) soltando ARI DEF; CDuenes depende de Stevenson (Q) y no tiene RB en la banca.
+- [ ] 🔴 **TRC (3er lugar vs damarante, 135-135):** alineación ya correcta. McCaffrey (Out) a IR y Smyth (K) $0. Si Stevenson queda inactivo el domingo en la noche, solo queda Jonnu Smith.
+- [ ] 🟠 **LoR (133-124):** sigue pendiente Coker por Omar Cooper. **Gallamijos Lg (167-145):** Sanders por Mayfield y LAR DEF por NYJ.
+- **Dynasty Mexica (139-116):** alineación lista. Revisar inactivos de St. Brown el domingo 2:55pm ET.
+- **Herramientas:** los comandos "lentos" del boletín eran la Mac durmiéndose con batería; correr los scripts con `caffeinate -i` o dejarla conectada.
+
 ### 2026-12-31 (boletín del jueves, semana 17 = finales; manda sobre el del miércoles; escrito con BAL-CIN en el 3er cuarto)
 
 - [ ] 🔴 **TRC (3er lugar vs damarante, 138-135):** McCaffrey (riñón) no jugaría el domingo y sigue puesto. Stevenson a RB y Nico Collins al FLEX. Revisar el reporte del viernes: si Stevenson queda Q, Tracy a RB, Stevenson al FLEX y Collins en la banca como relevo del lunes; si Moore no va, Tracy a RB y Collins a WR. Cuando declaren Out a McCaffrey, pasarlo a IR (hay un lugar) y Smyth (K) $0.
